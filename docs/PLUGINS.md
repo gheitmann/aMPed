@@ -17,6 +17,27 @@ Fenster-ID und eingebetteten Icons. Kein eigener Code, keine Abhängigkeit auße
 | System Menu.dll | 88886 | System Menu | `DD504C28-8FBC-47E2-9A30-07D1603A4C0C` |
 | Watch Menu.dll | (siehe Quelle) | Watch Menu | (siehe Quelle) |
 
+## Ergebnis (11.12.2026)
+
+Neu gebaut: `src/AmpedMenus/*.cs` (klassisches C# 5, eine Datei je Plugin),
+Build über `tools/build_menus.py` mit `csc` gegen die 1.39-`Core.dll`:
+
+| Plattform | Ergebnis |
+|---|---|
+| x86 | 6 × 7.680 B, `art=0x14c` |
+| x64 | 6 × 7.168 B, `art=0x8664` |
+
+Im x64-Testclient geladen: `PluginManager` meldet „not found in Mediaportal.xml
+so adding it now“, Fenster 88887 öffnet, 0 Typfehler.
+
+Zwei Stolpersteine:
+
+- **`PluginIcons`** ist in 1.39 nicht mehr öffentlich auflösbar (Attribut fehlt in
+  `Core.dll`/`Utils.dll`) — Attribut entfernt, Icons liegen weiter als Resource
+  in `src/AmpedMenus/res/`, werden aber nicht mehr deklariert.
+- **`CompatibleVersion` ist Pflicht:** ohne `[assembly: CompatibleVersion("1.39.0.0")]`
+  lädt MP das Plugin nicht („tagged as incompatible“), obwohl die DLL lädt.
+
 ## Konsequenz für x64
 
 Weil der Code ein Stub ist, ist Variante A billig: **neu schreiben statt Quellen
