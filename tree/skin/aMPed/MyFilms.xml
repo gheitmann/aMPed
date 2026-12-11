@@ -1,0 +1,1038 @@
+<window>
+    <id>7986</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:#myfilms.config.pluginname | #myfilms.config.currentconfig | #myfilms.view</define>
+    <define property="true">#header.hover:hover_MyFilms.png</define>
+    <define>#itemtext:#selectedindex/#myfilms.nbobjects.value #itemtype</define>
+    <define>#topitem:#myfilms.nbobjects.value #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">MyFilms.Fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">MyFilms.Fanart.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- MyFilms  -->
+    <settings>
+      	<skininterfaceversion>
+	    <version>
+        	<major>1</major>
+          	<minor>0</minor>
+          	<build>0</build>
+          	<revision>0</revision>
+	    </version>
+	</skininterfaceversion>
+	</settings>
+
+        <!-- DUMMY LABELS -->
+        <control>
+            <type>label</type>
+            <description>Dummy control Visible for Views</description>
+            <id>34</id>
+			<label></label>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<visible>no</visible>
+			<!-- to make a control visible only when you are in a VIEW do this: <visible>control.isvisible(34)</visible> -->
+			<!-- to make a control invisible when you are in a VIEW do this: <visible>[Control.isvisible(36)|control.isvisible(39)]</visible> -->
+			<!-- Note: Dummy control 34 is maintained for backwards compatibility, but skins may use more specific View controls  -->
+        </control>
+        <control>
+            <type>label</type>
+            <description>Dummy control Visible when Fanart found</description>
+            <id>35</id>
+			<label></label>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only when FANART is found: <visible>control.isvisible(35)</visible> -->
+			<!-- to make a control Invisible only when FANART is found: <visible>!control.isvisible(35)</visible> -->
+       	</control>
+		<control>
+			<description>Dummy control for Films View</description>
+			<type>label</type>
+			<id>36</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in FILMS VIEW (Movies) do this: <visible>control.isvisible(36)</visible> -->
+			<!-- to make a control Invisible in FILMS VIEW (Movies) do this: <visible>!control.isvisible(36)</visible> -->
+		</control>
+		<control>
+			<description>Dummy control for Views other than Person views(Category, Year, Country, etc.)</description>
+			<type>label</type>
+			<id>37</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in non person VIEWS: <visible>control.isvisible(37)</visible> -->
+			<!-- to make a control Invisible in non person VIEWS: <visible>!control.isvisible(37)</visible> -->
+		</control>
+		<control>
+			<description>Dummy control for PERSONS VIEWS</description>
+			<type>label</type>
+			<id>38</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in PERSONS VIEWS (Actors, Writer, etc.): <visible>control.isvisible(38)</visible> -->
+			<!-- to make a control Invisible in PERSONS VIEWS (Actors, Writer, etc.): <visible>!control.isvisible(38)</visible> -->
+		</control>
+		<control>
+			<description>Dummy control for Groups/Hierarchies like Box Sets</description>
+			<type>label</type>
+			<id>39</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in GROUP HIERARCHY: <visible>control.isvisible(39)</visible> -->
+			<!-- to make a control Invisible in GROUP HIERARCHY: <visible>!control.isvisible(39)</visible> -->
+		</control>
+		<control>
+			<description>Dummy control for Views Menu</description>
+			<type>label</type>
+			<id>40</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in VIEWS MENU: <visible>control.isvisible(40)</visible> -->
+			<!-- to make a control Invisible in VIEWS MENU: <visible>!control.isvisible(40)</visible> -->
+		</control>
+		<control>
+			<description>Dummy control for Indexed View Level</description>
+			<type>label</type>
+			<id>41</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<!-- to make a control Visible only in Index View level: <visible>control.isvisible(41)</visible> -->
+			<!-- to make a control Invisible in Index View level: <visible>!control.isvisible(41)</visible> -->
+		</control>
+
+		<!-- Update/Download Status  -->
+		<control Style="Menu Group">
+			<description>Update/Downloads group (displays on Menu)</description>
+			<type>group</type>
+            <dimColor>ffffffff</dimColor>
+			<posY>460</posY>
+			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+			<control>
+				<description>Update active Icon indicator on Menu</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>30</posX>
+				<posY>540</posY>
+				<width>25</width>
+				<height>25</height>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>isupdate.png</texture>
+				<visible>[string.equals(#myfilms.statusmessage)|string.equals(#myfilms.details.downloads.count)|[plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)]]</visible>
+				<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+			</control>
+			<control>
+				<description>Global Updates Status Message</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>70</posX>
+				<posY>540</posY>
+				<textcolor>90ffffff</textcolor>
+				<label>#myfilms.statusmessage</label>
+			</control>
+		<!-- Persons download indicator -->
+			<control>
+				<description>Persons Download icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>30</posX>
+				<posY>575</posY>
+				<width>30</width>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>MyFilms\Persons.png</texture>
+				<visible>string.equals(#myfilms.details.downloads.count)</visible>
+			</control>
+			<control>
+				<description>Person Image/Info Download Status Messages</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>70</posX>
+				<posY>570</posY>
+				<textcolor>90ffffff</textcolor>
+				<label>#myfilms.details.downloads.count - #myfilms.details.downloads.name</label>
+				<visible>string.equals(#myfilms.details.downloads.count)</visible>
+			</control>
+			<control>
+				<description>OnlineVideos icon</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>20</posX>
+				<posY>600</posY>
+				<width>50</width>
+				<height>50</height>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>hover_onlinevideos.png</texture>
+				<visible>plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)</visible>
+			</control>
+			<control>
+				<description>OnlineVideos Trailer downloads count</description>
+				<type>fadelabel</type>
+				<id>47016</id>
+				<posX>70</posX>
+				<posY>600</posY>
+				<align>left</align>
+				<label>#OnlineVideos.currentDownloads</label>
+				<textcolor>90ffffff</textcolor>
+				<visible>plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)</visible>
+			</control>
+		</control>
+
+        <!-- Global Filter Icons -->
+        <control>
+			<description>Global Filter Icons group</description>
+			<type>group</type>
+			<posX>90</posX>
+			<posY>112</posY>
+			<layout>StackLayout(5,Horizontal,true)</layout>
+            <dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<control>
+				<type>image</type>
+				<description>Rating Global Filter Icon</description>
+				<id>0</id>
+				<width>27</width>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>stargood.png</texture>
+				<visible>string.contains(#myfilms.globalfilter.minrating,True)</visible>
+			</control>
+			<control>
+				<type>image</type>
+				<description>UnWatched Global Filter Icon</description>
+				<id>0</id>
+				<width>24</width>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>MyFilms\overlayunwatched.png</texture>
+				<visible>string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+			</control>
+			<control>
+				<type>image</type>
+				<description>Media Available Global Filter Icon</description>
+				<id>0</id>
+				<width>24</width>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<texture>MyFilms\online.png</texture>
+				<visible>string.contains(#myfilms.globalfilter.isonline,True)</visible>
+			</control>
+			<control>
+				<type>image</type>
+				<description>Trailer Global Filter Icon</description>
+				<id>0</id>
+				<width>38</width>
+				<keepaspectratio>yes</keepaspectratio>
+				<valign>top</valign>
+				<texture>MyFilms\Trailer.png</texture>
+				<visible>string.contains(#myfilms.globalfilter.trailersonly,True)</visible>
+			</control>
+			<control>
+				<description>Update active Icon indicator whenever any downloads/updates are in process</description>
+				<type>image</type>
+				<id>0</id>
+				<width>26</width>
+				<height>26</height>
+				<valign>top</valign>
+				<keepaspectratio>no</keepaspectratio>
+				<texture>isupdate.png</texture>
+				<visible>[string.equals(#myfilms.statusmessage)|string.equals(#myfilms.details.downloads.count)|[plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)]]</visible>
+				<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+			</control>
+		</control>
+		<control Style="View">
+			<type>fadelabel</type>
+			<description>Selection</description>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>135</posY>
+			<label>#myfilms.select</label>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]+[control.hasfocus(50)|control.isvisible(10101)]</visible>
+		</control>
+				
+		<!-- User Name and Watched Counts -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>Favorite Icon</description>
+			<id>0</id>
+			<width>26</width>
+            <height>24</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+			<texture>love.png</texture>
+			<visible>string.contains(#myfilms.user.name.value)+string.equals(#myfilms.user.rating.value)</visible>
+			<animation effect="slide" time="450" start="-36,-1" end="-36,-1" condition="!string.equals(#myfilms.user.onlinestatus,online)">conditional</animation>
+			<animation effect="slide" time="450" start="-66,1" end="-66,1" condition="string.equals(#myfilms.user.onlinestatus,online)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Trakt User Online Icon</description>
+			<id>0</id>
+			<width>24</width>
+            <height>24</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+			<texture>myfilms\Trakt.png</texture>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]+!control.isvisible(40)+string.contains(#myfilms.user.name.value)+string.equals(#myfilms.user.onlinestatus,online)</visible>
+			<animation effect="slide" time="0" start="-36,-1" end="-36,-1" condition="string.equals(#myfilms.user.onlinestatus,online)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Align Right">
+			<description>User Watched Count/Global</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+			<textcolor>#amped.played.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<align>right</align>
+			<label>#(iif(neq(#myfilms.user.name.value,''),'#myfilms.user.name.value',''))#(iif(neq(#myfilms.user.watchedcount.value,'0'),': #myfilms.user.watchedcount.value(#myfilms.user.watchedcountglobal.value)',''))</label>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]+!control.isvisible(40)+string.contains(#myfilms.user.name.value)+string.equals(#myfilms.user.watchedcount.value)+!string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+			<animation effect="zoom" time="250" start="75,75" end="75,75" condition="string.contains(#myfilms.user.watchedcount.value)">conditional</animation>
+			<animation effect="slide" time="250" start="-80,0" end="-80,0" condition="string.contains(#myfilms.user.watchedcount.value)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Watched">
+			<description>Movie/File Status Icons group</description>
+			<type>group</type>
+			<width>450</width>
+			<layout>StackLayout(10,Horizontal,true)</layout>
+            <dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<control>
+				<type>image</type>
+				<description>Watched Icon</description>
+				<id>0</id>
+				<width>20</width>
+				<texture>MyFilms\overlaywatched.png</texture>
+				<colordiffuse>#amped.played.color</colordiffuse>
+				<keepaspectratio>yes</keepaspectratio>
+				<centered>yes</centered>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+!control.isvisible(40)+string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+			</control>
+			<control>
+				<type>image</type>
+				<description>UnWatched Icon</description>
+				<id>0</id>
+				<width>20</width>
+				<texture>MyFilms\overlayunwatched.png</texture>
+				<colordiffuse>ffffffff</colordiffuse>
+				<keepaspectratio>yes</keepaspectratio>
+				<centered>yes</centered>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+!control.isvisible(40)+!string.contains(#myfilms.user.watched.value)</visible>
+			</control>
+			<control>
+				<description>Movie available Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<colordiffuse>MediumSeaGreen</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.source.isonline,available)</visible>
+			</control>
+			<control>
+				<description>Movie offline Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<colordiffuse>gold</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.source.isonline,offline)</visible>
+			</control>
+			<control>
+				<description>Movie unavailable Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<colordiffuse>crimson</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.source.isonline,unavailable)</visible>
+			</control>
+			<control>
+				<description>Movie unknown Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<valign>top</valign>
+				<keepaspectratio>yes</keepaspectratio>
+				<colordiffuse>grey</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.source.isonline,unknown)</visible>
+			</control>
+			<control>
+				<description>Trailer available Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+				<valign>top</valign>
+				<colordiffuse>MediumSeaGreen</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.sourcetrailer.isonline,available)</visible>
+			</control>
+			<control>
+				<description>Trailer unavailable Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+				<valign>top</valign>
+				<colordiffuse>crimson</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.sourcetrailer.isonline,unavailable)</visible>
+			</control>
+			<control>
+				<description>Trailer offline Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+				<valign>top</valign>
+				<colordiffuse>gold</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.equals(#myfilms.user.sourcetrailer.isonline,offline)</visible>
+			</control>
+			<control>
+				<description>Trailer unknown Icon</description>
+				<type>image</type>
+				<id>0</id>
+				<width>24</width>
+				<texture>MyFilms\status.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+				<valign>top</valign>
+				<colordiffuse>grey</colordiffuse>
+				<visible>[Control.isvisible(36)|control.isvisible(39)]+string.contains(#myfilms.user.sourcetrailer.isonline,unknown)</visible>
+			</control>
+		</control>
+
+		<!-- Menu -->
+        <!-- <control>
+			<type>fadelabel</type>
+			<description>Menu Label</description>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>110</posY>
+			<width>280</width>
+            <font>font16</font>
+			<align>left</align>
+			<label>924</label>
+			<textcolor>#amped.textf.color</textcolor>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="450" start="-300,0">visible</animation>
+			<animation effect="slide" time="450" end="-300,0">hidden</animation>
+		</control> -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+[[Control.isvisible(36)|Control.isvisible(39)]+[string.equals(#myfilms.db.actors.value)|string.equals(#myfilms.db.description.value)]|[Control.isvisible(38)+string.equals(#myfilms.person.biography.value)|string.equals(#myfilms.person.dateofbirth.value)]]</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Filmstrip/Coverflow</description>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>4</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+                <control>
+                    <type>button</type>
+                    <description>Layout</description>
+                    <id>2</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>9876</onup>
+                    <ondown>3</ondown>
+                    <label>101</label>
+                </control>
+                <control>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                    <label>103</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Switch view</description>
+                    <id>5</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>4</ondown>
+                    <label>457</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Search</description>
+                    <id>4</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>6</ondown>
+                    <label>137</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Options</description>
+                    <id>6</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>4</onup>
+                    <ondown>7</ondown>
+                    <label>496</label>
+                </control>
+				<control>
+					<type>button</type>
+					<description>Global Filter Options</description>
+					<id>7</id>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<onup>6</onup>
+					<ondown>8</ondown>
+				</control>
+				<control>
+					<type>button</type>
+					<description>Global Updates</description>
+					<id>8</id>
+					<onright>50</onright>
+					<onup>7</onup>
+					<ondown>10</ondown>
+				</control>
+				<control>
+					<type>button</type>
+					<description>Online Lists</description>
+					<id>10</id>
+					<onright>50</onright>
+					<onup>8</onup>
+					<ondown>10012</ondown>
+				</control>
+		<!-- Additional Buttons for Links to other Plugins - no room on 4x3 -->
+				<control Style="Link">
+					<description>TV-Series</description>
+					<type>button</type>
+					<id>10012</id>
+					<hyperlink>9811</hyperlink>
+					<label>1300</label>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<onup>8</onup>
+					<ondown>9876</ondown>
+					<visible>plugin.isenabled(MP-TV Series)</visible>
+				</control>
+				<control Style="Link">
+					<description>Video settings</description>
+					<type>button</type>
+					<id>9876</id>
+					<label>Video Settings</label>
+					<hyperlink>703</hyperlink>
+					<onright>50</onright>
+					<onup>10012</onup>
+					<ondown>2</ondown>
+				</control>
+            </control>
+        </control>
+
+      <!-- Top Info - Objects, View, Title, Rating Stars -->
+		<control Style="Title">
+			<type>textboxscrollup</type>
+			<description>Master Title</description>
+			<id>1</id>
+			<label>#selecteditem</label>
+		</control>
+      <!-- Related Movie Title -->
+		<control Style="Title2">
+			<type>textboxscrollup</type>
+			<description>Related Movie Title</description>
+			<id>1</id>
+            <label>#myfilms.moviecontext.value</label>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Title3">
+			<type>textboxscrollup</type>
+			<description>View Count</description>
+			<id>1</id>
+			<posY>635</posY>
+			<label>#(L(342)): #selecteditem2</label>
+			<visible>[Control.isvisible(37)|control.isvisible(38)]+!string.equals(#selecteditem2,)</visible>
+		</control>
+		<control Style="Title3">
+			<type>textboxscrollup</type>
+			<description>Secondary Title</description>
+			<id>1</id>
+			<posY>130</posY>
+            <label>#myfilms.user.secondarytitle.value</label>
+			<visible>Control.isvisible(10101)+[Control.isvisible(36)|control.isvisible(39)]+!string.equals(#myfilms.db.edition.value)+!string.equals(#myfilms.user.secondarytitle.value,#myfilms.user.mastertitle.value)+!Control.HasFocus(4444)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Title2">
+			<type>textboxscrollup</type>
+			<description>Edition name</description>
+			<id>1</id>
+            <label>#myfilms.db.edition.value</label>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]+!Control.HasFocus(4444)+string.equals(#myfilms.db.edition.value)+!Control.HasFocus(4444)</visible>
+			<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+			</subitems>
+			<percentage>#myfilms.db.rating.value</percentage>
+			<imagesToDraw>10</imagesToDraw>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]</visible>
+		</control>
+        <control Style="Title3">
+            <description>Tagline</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>135</posY>
+            <label>#myfilms.db.tagline.value</label>
+			<visible>Control.HasFocus(4444)</visible>
+			<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+      <!-- Actors List Layout -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#myfilms.db.actors.value)+Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+[Control.isvisible(36)|control.isvisible(39)]</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.db.actors.value</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]]+[Control.isvisible(36)|control.isvisible(39)]</visible>
+       </control>
+	   <!-- Actors Icons/Filmstrip/Coverflow Details-->
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#myfilms.db.actors.value)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]+[Control.isvisible(36)|control.isvisible(39)]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.db.actors.value</label>
+            <visible>string.equals(#myfilms.db.actors.value)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]+[Control.isvisible(36)|control.isvisible(39)]</visible>
+       </control>
+
+      <!-- Plot -->
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.db.description.value</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]]+[Control.isvisible(36)|control.isvisible(39)]</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot Icons/Filmstrip/Coverflow No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.db.description.value</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+[Control.isvisible(36)|control.isvisible(39)]+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.db.description.value</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+[Control.isvisible(36)|control.isvisible(39)]+Player.hasmedia</visible>
+       </control>
+
+      <!-- Cover Image -->
+		<control Style="Cover">
+            <type>image</type>
+			<description>Movie Cover - List Layouts</description>
+            <id>0</id>
+            <texture>#myfilms.coverimage</texture>
+            <visible>[control.isvisible(36)|control.isvisible(39)]+[facadeview.list|[facadeview.album+!control.isvisible(10101)]|control.hasfocus(4444)]</visible>
+        </control>
+		<!-- <control Style="Cover">
+            <type>image</type>
+			<description>Movie Cover - List Layouts</description>
+            <id>0</id>
+            <texture>#myfilms.coverimage</texture>
+            <visible>[control.isvisible(36)|control.isvisible(39)]+[facadeview.list|[facadeview.album+!control.isvisible(10101)]|control.hasfocus(4444)]</visible>
+			<animation effect="zoom" start="100,100" end="150,150" center="1500,760" time="300" condition="![control.hasfocus(4444)|!control.hasfocus(50)|window.isvisible(7987)|[window.isvisible(7111992)+control.isvisible(24)]|[window.isvisible(4755)+string.equals(#OnlineVideos.state, details)]]+!Player.hasmedia" reversible="true">conditional</animation>
+        </control>  -->
+		<control Style="Cover Icons">
+            <type>image</type>
+			<description>Movie Cover - Icons Layout</description>
+            <id>0</id>
+            <texture>#myfilms.coverimage</texture>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+[Control.IsVisible(36)|Control.IsVisible(39)]+Control.hasfocus(50)</visible>
+        </control>
+		<control Style="Fanart">
+            <type>image</type>
+			<description>Movie Cover - Big List Layout</description>
+            <id>0</id>
+            <texture>#myfilms.coverimage</texture>
+            <visible>facadeview.album+Control.IsVisible(10101)+[Control.IsVisible(36)|Control.IsVisible(39)]+control.hasfocus(50)</visible>
+        </control>
+		
+      <!-- Group Image -->
+		<control Style="Thumb">
+			<type>image</type>
+			<description>Group Cover on Film List (4x3 List Layout)</description>
+			<id>0</id>
+			<posY>180</posY>
+			<texture mask="Picturethumbmask.png">#myfilms.groupcoverimage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<border>-</border>
+			<visible>!Control.IsVisible(10101)+Control.isvisible(39)+!Player.hasmedia</visible>
+		</control>
+		<control Style="Thumb">
+            <type>image</type>
+			<description>Group Cover Info View (16x9)</description>
+            <id>0</id>
+			<posX>50</posX>
+			<posY>210</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture>#myfilms.groupcoverimage</texture>
+            <visible>Control.IsVisible(10101)+Control.isvisible(39)+Control.hasfocus(4444)</visible>
+        </control>
+
+      <!-- Views Menu Image -->
+		<control Style="Thumb">
+            <type>image</type>
+            <description>Views Menu Image</description>
+            <id>0</id>
+            <texture>#myfilms.menuimage</texture>
+            <visible>facadeview.list+Control.isvisible(40)</visible>
+        </control> 
+
+      <!-- View Image -->
+		<control Style="Cover">
+            <type>image</type>
+			<description>View Image - List Layouts</description>
+            <id>0</id>
+            <texture>#myfilms.viewcoverimage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <visible>Control.isvisible(37)+[facadeview.list|control.hasfocus(4444)|[facadeview.album+!control.isvisible(10101)]]</visible>
+        </control>
+		<control Style="Fanart">
+            <type>image</type>
+			<description>Movie Cover - Big List Layout</description>
+            <id>0</id>
+            <texture>#myfilms.viewcoverimage</texture>
+			<border></border>
+            <visible>facadeview.album+Control.IsVisible(10101)+Control.IsVisible(37)+control.hasfocus(50)</visible>
+        </control>
+		<control Style="Cover Icons">
+            <type>image</type>
+			<description>View Image - Icons Layouts</description>
+            <id>0</id>
+            <texture>#myfilms.viewcoverimage</texture>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)+Control.isvisible(37)</visible>
+        </control>
+		<control Style="Logo Small">
+			<type>image</type>
+			<description>View Thumb on Film List (List Layout 4x3)</description>
+			<id>44441</id>
+            <posX>28</posX>
+            <posY>55</posY>
+            <width>70</width>
+            <height>70</height>
+			<border>-</border>
+			<align>left</align>
+			<valign>middle</valign>
+			<texture mask="Picturethumbmask.png">#myfilms.viewcoverimage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[Control.isvisible(36)|Control.isvisible(39)]</visible>
+		</control>
+		<control Style="Thumb">
+            <type>image</type>
+			<description>View Image - Widescreen Big List Layout or Info View</description>
+            <id>0</id>
+			<posX>50</posX>
+			<posY>210</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture>#myfilms.viewcoverimage</texture>
+            <visible>Control.IsVisible(10101)+!Control.isvisible(39)+Control.hasfocus(4444)</visible>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+
+		<!-- Person Image -->
+		<control Style="Cover">
+            <type>image</type>
+			<description>Person Image - List Layouts</description>
+            <id>0</id>
+            <texture>#myfilms.personcoverimage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <visible>Control.isvisible(38)+[facadeview.list|control.hasfocus(4444)|[facadeview.album+!control.isvisible(10101)]]</visible>
+        </control>
+		<control Style="Fanart">
+            <type>image</type>
+			<description>Movie Cover - Big List Layout</description>
+            <id>0</id>
+            <texture>#myfilms.personcoverimage</texture>
+			<border></border>
+            <visible>facadeview.album+Control.IsVisible(10101)+Control.IsVisible(38)+control.hasfocus(50)</visible>
+        </control>
+		<control Style="Cover Icons">
+            <type>image</type>
+			<description>Person Image - Icons Layout</description>
+            <id>0</id>
+            <texture>#myfilms.personcoverimage</texture>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(38)+Control.hasfocus(50)</visible>
+        </control>
+		<control Style="Logo Small">
+			<type>image</type>
+			<description>Person Thumb on Film Lists</description>
+			<id>44442</id>
+            <posX>28</posX>
+            <posY>55</posY>
+            <width>70</width>
+            <height>70</height>
+			<border>-</border>
+			<align>left</align>
+			<valign>middle</valign>
+			<texture mask="Picturethumbmask.png">#myfilms.personcoverimage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[Control.isvisible(36)|Control.isvisible(39)]</visible>
+		</control>
+		<control Style="Thumb">
+            <type>image</type>
+			<description>View Image - Widescreen Big List Layout or Info View</description>
+            <id>0</id>
+			<posX>50</posX>
+			<posY>210</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture>#myfilms.personcoverimage</texture>
+            <visible>Control.IsVisible(10101)+!Control.isvisible(39)+!Control.isvisible(38)+Control.hasfocus(4444)</visible>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Thumb">
+            <type>image</type>
+			<description>View Image - Widescreen Big List Layout or Info View</description>
+            <id>0</id>
+			<posX>50</posX>
+			<posY>210</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture>#myfilms.coverimage</texture>
+            <visible>Control.IsVisible(10101)+Control.isvisible(38)+string.equals(#myfilms.moviecontext.value)+Control.hasfocus(4444)</visible>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+      <!-- Persons List Layout -->
+        <control Style="Actors List BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#myfilms.person.dateofbirth.value)+Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]]</visible>
+        </control>
+        <control Style="Actors List">
+			<description>Person Date of Birth</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#myfilms.person.dateofbirth.label: #myfilms.person.dateofbirth.value, #myfilms.person.placeofbirth.value</label>
+            <visible>string.equals(#myfilms.person.dateofbirth.value)+Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]]</visible>
+       </control>
+	   <!-- Actors Icons/Filmstrip/Coverflow Details-->
+        <control Style="Actors BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#myfilms.person.dateofbirth.value)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#myfilms.person.dateofbirth.label: #myfilms.person.dateofbirth.value, #myfilms.person.placeofbirth.value</label>
+            <visible>string.equals(#myfilms.person.dateofbirth.value)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+       </control>
+
+      <!-- Bio -->
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.person.biography.value</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+Control.isvisible(38)</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot Icons No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.person.biography.value</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#myfilms.person.biography.value</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(38)+Player.hasmedia</visible>
+       </control>
+			  
+  <!-- Logos/Format (All Views) -->
+		<control Style="Logos">
+            <type>image</type>
+            <description>thumb Logos ID 2012</description>
+            <id>2012</id>
+            <texture>#myfilms.logos_id2012</texture>
+			<centered>yes</centered>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]</visible>
+        </control>
+		<!-- <control>
+			<description>Certification Logo</description>
+			<type>image</type>
+			<id>0</id>
+		    <posX>350</posX>
+		    <posY>635</posY>
+			<width>57</width>
+			<height>37</height>
+			<texture>logos\ratings\#myfilms.config.country\#myfilms.db.certification.logo.value.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]</visible>
+		</control>
+		<control Style="Logos">
+            <type>image</type>
+            <description>thumb Logos ID 2003</description>
+            <id>2003</id>
+            <texture>#myfilms.logos_id2003</texture>
+			<posX>100</posX>
+			<posY>85</posY>
+			<height>30</height>
+			<width>200</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<spaceBetweenItems>0</spaceBetweenItems>
+            <colordiffuse>ffffffff</colordiffuse>
+        </control>
+		<control Style="Background">
+            <description>Format</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <posY>505</posY>
+            <label>#myfilms.index</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+			<visible>[Control.isvisible(36)|control.isvisible(39)]+!Control.isvisible(2001)+!Control.isvisible(2012)</visible>
+        </control> -->
+		
+      <!-- Detail ticker -->
+	  <control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Detail ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#myfilms.db.length.value,''),'#myfilms.db.length.value #myfilms.db.length.unit | ',''))#(iif(neq(#myfilms.db.year.value,''),'#myfilms.db.year.value | ',''))#(iif(neq(#myfilms.db.rating.value ,''),'#myfilms.db.rating.value | ',''))#(iif(neq(#myfilms.user.rating.value ,''),'#myfilms.user.rating.value (#myfilms.user.name.value) | ',''))#(iif(neq(#myfilms.user.item1.value,''),'#myfilms.user.item1.value | ',''))#(iif(neq(#myfilms.user.item2.value ,''),'#myfilms.user.item2.value | ',''))#(iif(neq(#myfilms.user.item3.value ,''),'#myfilms.user.item3.value | ',''))#(iif(neq(#myfilms.user.item4.value ,''),'#myfilms.user.item4.label: #myfilms.user.item4.value | ',''))#(iif(neq(#myfilms.user.item5.value ,''),'#myfilms.user.item5.label: #myfilms.user.item5.value | ',''))</label>
+         <visible>string.equals(#myfilms.db.length.value)+[Control.isvisible(36)|control.isvisible(39)]</visible>
+	</control>
+
+		<!-- Facade -->
+        <control>
+            <type>group</type>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+				<id>50</id>
+				<visible>control.hasfocus(50)</visible>
+				<animation effect="fade" time="250">visible</animation>
+				<animation effect="fade" time="250">hidden</animation>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<control Style="Cover Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <onleft>4</onleft>
+                    <onright>4</onright>
+                </control>
+                <control>
+                    <type>listcontrol</type>
+                    <description>listcontrol</description>
+                    <onleft>4</onleft>
+                    <onright>4444</onright>
+                </control>
+                <control Style="Album">
+                    <description>album view listcontrol</description>
+                    <type>listcontrol</type>
+                    <subtype>album</subtype>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>4444</onright>
+                </control>
+				<control>
+                    <description>Filmstrip</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+					<ondown>4444</ondown>
+					<onup>4</onup>
+					<onleft>4</onleft>
+					<onright>4</onright>
+                </control>
+				<control>
+					<description>Cover Flow</description>
+					<type>coverflow</type>
+					<id>50</id>
+					<onup>4</onup>
+					<ondown>4444</ondown>
+					<onleft>4</onleft>
+					<onright>4</onright>
+				</control>
+            </control>
+        </control>
+
+	<!-- ********** Wait Animation ********** -->
+	<control Style="Wait">
+		<description>Import Animation</description>
+		<type>animation</type>
+		<id>2080</id>
+		<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+		<Duration>0:0:01.5</Duration>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>no</visible>
+	</control>
+		<import>MyFilmsLatestMedia.xml</import>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

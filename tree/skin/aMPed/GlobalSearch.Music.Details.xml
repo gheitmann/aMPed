@@ -1,0 +1,435 @@
+<window>
+    <id>30886</id>
+    <defaultcontrol>4447</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Search Music</define>
+    <define property="true">#header.hover:hover_Search Music.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Blue Abstract.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>11</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <layout>StackLayout</layout>
+				<visible>![Control.hasfocus(4445)|Control.hasfocus(4446)|Control.hasfocus(4447)]</visible>
+                <control>
+                    <type>button</type>
+                    <description>Play now</description>
+                    <id>11</id>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                    <onup>4</onup>
+                    <ondown>12</ondown>
+                    <label>4552</label>
+                    <height>32</height>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Play next</description>
+                    <id>12</id>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                    <onup>11</onup>
+                    <ondown>15</ondown>
+                    <label>4551</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Add to favorites</description>
+                    <id>15</id>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                    <onup>12</onup>
+                    <ondown>14</ondown>
+                    <label>930</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Add album to playlist</description>
+                    <id>14</id>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                    <onup>15</onup>
+                    <ondown>13</ondown>
+                    <label>33041</label>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Add to playlist</description>
+                    <id>13</id>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                    <onup>14</onup>
+                    <ondown>8</ondown>
+                    <label>926</label>
+                </control>
+                <control>
+                    <type>image</type>
+                    <description>Divider image</description>
+                    <id>999</id>
+                    <texture>hbar1.png</texture>
+                    <keepaspectratio>yes</keepaspectratio>
+                </control>
+				<control Style="Link">
+                    <description>Jump to Music</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>2</label>
+                    <hyperlink>501</hyperlink>
+                    <onup>13</onup>
+                    <ondown>9</ondown>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                </control>
+				<control Style="Link">
+                    <description>Jump to Playlist</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>4555</label>
+                    <hyperlink>500</hyperlink>
+                    <onup>8</onup>
+                    <ondown>4</ondown>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                </control>
+				<control Style="Link">
+                    <description>Jump to playing now</description>
+                    <type>button</type>
+                    <id>4</id>
+                    <label>4540</label>
+                    <hyperlink>510</hyperlink>
+                    <onup>9</onup>
+                    <ondown>11</ondown>
+                    <onleft>4445</onleft>
+                    <onright>4445</onright>
+                </control>
+            </control>
+        </control>
+		
+        <!-- Title -->
+        <control Style="Title">
+            <description>Album Artst</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>40</posY>
+			<font>font18</font>
+            <label>#GlobalSearch.Music.Details.AlbumArtist</label>
+        </control>
+        <control Style="Title2">
+            <description>Album</description>
+            <type>textboxscrollup</type>
+            <id>2</id>
+			<posY>80</posY>
+            <label>#GlobalSearch.Music.Details.Album</label>
+        </control>
+        <control Style="Tagline">
+            <description>Song</description>
+            <type>textboxscrollup</type>
+            <id>3</id>
+            <label>#GlobalSearch.Music.Details.Track. #GlobalSearch.Music.Details.Title</label>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <description>-</description>
+            <id>0</id>
+            <subitems>
+                <subitem>starbad.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#GlobalSearch.Music.Details.Rating</percentage>
+        </control>
+        <control Style="Thumb">
+            <type>image</type>
+            <description>album art image</description>
+            <id>7</id>
+            <texture>#GlobalSearch.Music.Details.CoverArt</texture>
+        </control>
+
+        <!-- <control>
+            <type>image</type>
+            <description>album art image</description>
+            <id>7</id>
+            <texture>#GlobalSearch.Music.Details.CoverArt</texture>
+			<posX>675</posX>
+			<posY>465</posY>
+			<width>200</width>
+			<height>200</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>right</align>
+			<valign>bottom</valign>
+			<visible>!control.isvisible(10101)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control>
+            <type>image</type>
+            <description>album art image</description>
+            <id>1</id>
+            <texture>#GlobalSearch.Music.Details.CoverArt</texture>
+			<posX>1025</posX>
+			<posY>430</posY>
+			<width>225</width>
+			<height>225</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>right</align>
+			<valign>bottom</valign>
+			<visible>control.isvisible(10101)</visible>
+			<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Watched">
+		  <description>Favorite Icon</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <height>25</height>
+          <align>left</align>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <texture>love.png</texture>
+		  <visible>string.equals(#GlobalSearch.Music.Details.IsFavorite,True)</visible>
+		</control>    --> 
+
+		<!-- Details Info Menu -->
+		<control>
+			<description>Details Info group</description>
+			<type>group</type>
+			<posX>35</posX>
+			<posY>150</posY>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>Control.hasfocus(4445)|Control.hasfocus(4446)|Control.hasfocus(4447)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<control>
+                <description>Artist Info</description>
+                <type>button</type>
+				<textureFocus>led.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>20</textXOff>
+				<textYOff>5</textYOff>
+                <id>4445</id>
+                <label>484</label>
+                <onleft>11</onleft>
+                <onright>4445</onright>
+                <onup>4447</onup>
+                <ondown>4446</ondown>
+            </control>
+			<control>
+                <description>Album Info</description>
+                <type>button</type>
+				<textureFocus>led.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>20</textXOff>
+				<textYOff>5</textYOff>
+                <id>4446</id>
+                <label>483</label>
+                <onleft>11</onleft>
+                <onright>4446</onright>
+                <onup>4445</onup>
+                <ondown>4447</ondown>
+            </control>
+			<control>
+                <description>Track Info</description>
+                <type>button</type>
+				<textureFocus>led.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>20</textXOff>
+				<textYOff>5</textYOff>
+                <id>4447</id>
+				<label>#(string.rtrim(L(435),':'))</label>
+                <onleft>11</onleft>
+                <onright>4447</onright>
+                <onup>4446</onup>
+                <ondown>4445</ondown>
+            </control>
+          </control>
+
+		<!-- Artist Info -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#GlobalSearch.Music.Details.ArtistInfo.Born,)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(686)) #GlobalSearch.Music.Details.ArtistInfo.Born</label>
+            <visible>!string.equals(#GlobalSearch.Music.Details.ArtistInfo.Born,)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#GlobalSearch.Music.Details.ArtistInfo.Bio</label>
+            <visible>String.equals(#GlobalSearch.Music.Details.ArtistInfo.Bio)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(689)) #(L(394))</label>
+            <visible>String.equals(#GlobalSearch.Music.Details.ArtistInfo.Bio,)+Control.hasfocus(4445)</visible>
+        </control>
+		
+        <!-- Artist Details Ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#GlobalSearch.Music.Details.ArtistInfo.YearsActive,' '),'#GlobalSearch.Music.Details.ArtistInfo.YearsActive | ',''))#(iif(neq(#GlobalSearch.Music.Details.ArtistInfo.Genres,' '),'#GlobalSearch.Music.Details.ArtistInfo.Genres | ',''))#(iif(neq(#GlobalSearch.Music.Details.ArtistInfo.Styles,' '),'#GlobalSearch.Music.Details.ArtistInfo.Styles | ',''))#(iif(neq(#GlobalSearch.Music.Details.ArtistInfo.Instruments,' '),'#GlobalSearch.Music.Details.ArtistInfo.Instruments',''))</label>
+            <visible>Control.hasfocus(4445)+[string.equals(#GlobalSearch.Music.Details.ArtistInfo.YearsActive)|string.equals(#GlobalSearch.Music.Details.ArtistInfo.Genres)|string.equals(#GlobalSearch.Music.Details.ArtistInfo.Tones)|string.equals(#GlobalSearch.Music.Details.ArtistInfo.Styles)]</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(L(175)) #GlobalSearch.Music.Details.ArtistInfo.Tones</label>
+            <visible>Control.hasfocus(4445)+!string.equals(#GlobalSearch.Music.Details.ArtistInfo.Tones,)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+		  
+		<!-- Album Info -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>[string.equals(#GlobalSearch.Music.Details.ArtistInfo.Bio)|string.equals(#GlobalSearch.Music.Details.ArtistInfo.Born)]+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(175)) #GlobalSearch.Music.Details.AlbumInfo.Tones</label>
+            <visible>string.equals(#GlobalSearch.Music.Details.AlbumInfo.Tones)+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Plot List">
+            <type>imagelist</type>
+            <description>Album Rating</description>
+            <id>0</id>
+			<posY>470</posY>
+            <subitems>
+                <subitem>starbad.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <imagesToDraw>10</imagesToDraw>
+			<width>200</width>
+			<height>12</height>
+			<textureWidth>12</textureWidth>
+			<textureHeight>12</textureHeight>
+            <percentage>#GlobalSearch.Music.Details.AlbumInfo.Rating</percentage>
+            <visible>string.equals(#GlobalSearch.Music.Details.AlbumInfo.Rating)+Control.hasfocus(4446)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#GlobalSearch.Music.Details.AlbumInfo.Review</label>
+            <visible>String.equals(#GlobalSearch.Music.Details.AlbumInfo.Review)+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(183)) #(L(394))</label>
+            <visible>string.equals(#GlobalSearch.Music.Details.AlbumInfo.Review,)+Control.hasfocus(4446)</visible>
+        </control>
+		
+        <!-- Album Details Ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#GlobalSearch.Music.Details.AlbumInfo.Year,' '),'#GlobalSearch.Music.Details.AlbumInfo.Year | ' ,''))#(iif(neq(#GlobalSearch.Music.Details.AlbumInfo.Rating ,' '),string.format('{0}: {1} | ', L(931), #GlobalSearch.Music.Details.AlbumInfo.Rating),''))#(iif(neq(#GlobalSearch.Music.Details.AlbumInfo.Genre,' '),'#GlobalSearch.Music.Details.AlbumInfo.Genre | ',''))#(iif(neq(#GlobalSearch.Music.Details.AlbumInfo.Styles,' '),'#GlobalSearch.Music.Details.AlbumInfo.Styles',''))</label>
+            <visible>Control.hasfocus(4446)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+		
+		<!-- Track Info -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#GlobalSearch.Music.Details.Genre)+Control.hasfocus(4447)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(174)) #GlobalSearch.Music.Details.Genre #(iif(neq(#GlobalSearch.Music.Details.Composer,' '),'Composer: #GlobalSearch.Music.Details.Composer','')) #(iif(neq( #GlobalSearch.Music.Details.Conductor,' '),'Conductor: #GlobalSearch.Music.Details.Conductor',''))</label>
+            <visible>string.equals(#GlobalSearch.Music.Details.Genre)+Control.hasfocus(4447)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<width>480</width>
+			<label>#GlobalSearch.Music.Details.Lyrics</label>
+            <visible>String.equals(#GlobalSearch.Music.Details.Lyrics)+Control.hasfocus(4447)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<width>480</width>
+			<label>Lyrics #(L(394))</label>
+            <visible>String.equals(#GlobalSearch.Music.Details.Lyrics,)+Control.hasfocus(4447)</visible>
+        </control>
+		
+		  <!-- Track Details Ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#GlobalSearch.Music.Details.Duration,''),'#GlobalSearch.Music.Details.Duration | ',''))#(iif(neq(#GlobalSearch.Music.Details.BitRate,''),'#GlobalSearch.Music.Details.BitRate kbps | ',''))#(iif(neq(#GlobalSearch.Music.Details.BitRateMode,''),'#GlobalSearch.Music.Details.BitRateMode | ',''))#(iif(neq(#GlobalSearch.Music.Details.BPM,'0'),'#GlobalSearch.Music.Details.BPM | ',''))#(iif(neq(#GlobalSearch.Music.Details.SampleRateFormatted,''),'#GlobalSearch.Music.Details.SampleRateFormatted | ',''))#(iif(neq(#GlobalSearch.Music.Details.FileType,''),'#GlobalSearch.Music.Details.FileType | ',''))#(iif(neq(#GlobalSearch.Music.Details.Codec,''),'#GlobalSearch.Music.Details.Codec | ',''))#(iif(neq(#GlobalSearch.Music.Details.Channels,''),string.format('{0} {1} | ', L(627), #GlobalSearch.Music.Details.Channels),''))#(iif(neq(#GlobalSearch.Music.Details.DateAdded,''),string.format('{0} {1} | ', L(1230),#GlobalSearch.Music.Details.DateAdded),''))#(iif(neq(#GlobalSearch.Music.Details.TimesPlayed,''),'Played: #GlobalSearch.Music.Details.TimesPlayedx | ',''))#(iif(neq(#GlobalSearch.Music.Details.DateTimePlayed,''),string.format('{0} {1} | ', L(1231), #GlobalSearch.Music.Details.DateTimePlayed),''))</label>
+            <visible>Control.hasfocus(4447)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+        <control Style="Ticker2">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <label>#(iif(neq(#GlobalSearch.Music.Details.Track,' '),'Track #GlobalSearch.Music.Details.Track',''))#(iif(neq(#GlobalSearch.Music.Details.TrackTotal,' '),'/#GlobalSearch.Music.Details.TrackTotal Tracks | ',''))#(iif(neq(#GlobalSearch.Music.Details.DiscId,' '),'Disc #GlobalSearch.Music.Details.DiscId',''))#(iif(neq(#GlobalSearch.Music.Details.DiscTotal,' '),'/#GlobalSearch.Music.Details.DiscTotal Discs | ',''))</label>
+            <visible>Control.hasfocus(4447)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+        </control>
+
+        <!-- <control>
+            <type>button</type>
+            <description>Dummy</description>
+            <id>567</id>
+            <posX>-1000</posX>
+            <onleft>11</onleft>
+            <onright>11</onright>
+            <onup>11</onup>
+            <ondown>11</ondown>
+            <label />
+        </control> -->
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

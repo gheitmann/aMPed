@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <!-- Dummy Controls -->
+          <control>
+                <description>dummy (Music - Album)</description>
+                <type>label</type>
+                <id>3337</id>
+                <posX>370</posX>
+                <posY>1635</posY>
+                <label>#Play.Current.Album</label>
+                <visible>Player.hasaudio+[string.equals(#Play.Current.Album)|string.contains(#Play.Current.Year,GMT)]</visible>
+            </control>
+            <control>
+                <description>dummy (Youtube.fm)</description>
+                <type>label</type>
+                <id>3443</id>
+                <posX>370</posX>
+                <posY>1670</posY>
+                <label>#Play.Current.Artist</label>
+                <visible>Player.hasvideo+!Player.hasduration</visible>
+            </control>
+          <control>
+                <description>dummy (Radio)</description>
+                <type>image</type>
+                <id>3444</id>
+                <posX>300</posX>
+                <posY>1635</posY>
+                <width>40</width>
+                <height>40</height>
+                <texture>#Play.Current.Thumb</texture>
+                <visible>Control.hasthumb(3444)+Player.hasaudio+!string.equals(#duration)</visible>
+            </control>
+            <control>
+                <description>dummy (Radio no Youtube)</description>
+                <type>label</type>
+                <id>3441</id>
+                <posX>300</posX>
+                <posY>1670</posY>
+                <label>Radio</label>
+                <visible>Control.isvisible(3444)+!string.equals(#Play.Current.Artist)</visible>
+            </control>
+			
+        <!-- Now Playing When Fanart Handler ON -->
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART AVAILABILITY CONDITION</description>
+            <type>label</type>
+            <id>91919294</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+            <visible>no</visible>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART 1 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <posX>0</posX>
+            <posY>0</posY>
+            <id>91919295</id>
+            <width>1</width>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART 2 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919296</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+
+        <!--  Background -->
+		<control Style="Overlay BG">
+			<description>Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>470</posY>
+			<width>238</width>
+			<height>225</height>
+			<texture>basic_button_nofocus.png</texture>
+			<colordiffuse>#amped.bg.color</colordiffuse>
+			<visible>player.hasmedia</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Overlay BG">
+			<description>Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>470</posY>
+			<width>238</width>
+			<height>225</height>
+			<texture>basic_button_focus.png</texture>
+			<colordiffuse>#amped.button.color</colordiffuse>
+			<visible>player.hasmedia</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+
+		<!--  Music Overlay -->
+		<control Style="Video">
+			<description>CD Cover</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>514</posY>
+			<width>195</width>
+			<height>127</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>CDcover.png</texture>
+			<visible>Player.hasmedia+[Control.isvisible(3337)|control.isvisible(3441)|control.isvisible(3443)]+!control.isvisible(3444)+!control.isvisible(91919294)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="-5,0" condition="true">conditional</animation>
+		</control>
+		<control Style="Video">
+			<description>music logo</description>
+			<type>image</type>
+			<id>3336</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>#Play.Current.Thumb</texture>
+			<visible>Player.hasmedia+[Control.isvisible(3337)|Control.isvisible(3441)]+!control.isvisible(91919294)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<!-- <control Style="Video">
+			<description>music logo</description>
+			<type>image</type>
+			<id>3336</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">7</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>#Play.Current.Thumb</texture>
+			<visible>Player.hasmedia+[Control.isvisible(3337)|Control.isvisible(3441)]</visible>
+		</control> -->
+		<control Style="Video">
+			<description>music logo</description>
+			<type>image</type>
+			<id>3339</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>#Play.Current.ArtistThumb</texture>
+			<visible>Player.hasmedia+!Control.hasthumb(3336)+Control.isvisible(3337)+player.hasduration+!control.isvisible(91919294)</visible>
+		</control>
+		<control Style="Video">
+			<description>Missing music logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>520</posY>
+			<width>210</width>
+			<height>112</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>missing_coverart_music.png</texture>
+			<visible>Player.hasmedia+!Control.hasthumb(3336)+!Control.hasthumb(3339)+Control.isvisible(3337)+player.hasduration+!control.isvisible(91919294)</visible>
+		</control>
+		<control Style="Video">
+			<description>Missing Radio logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>520</posY>
+			<width>210</width>
+			<height>112</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>hover_my Streamradio.png</texture>
+			<visible>Player.hasmedia+!Control.hasthumb(3336)+[Control.isvisible(3337)|Control.isvisible(3441)]+!player.hasduration+!control.isvisible(91919294)</visible>
+		</control>
+		<control Style="Video">
+			<description>CD Cover Shine</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>123</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>CDcover_shine.png</texture>
+			<visible>Player.hasmedia+[Control.isvisible(3337)|Control.isvisible(3441)|Control.isvisible(3443)]+!control.isvisible(3444)+!control.isvisible(91919294)</visible>
+		</control>
+        <!-- Fanart -->
+		<control Style="Video">
+            <description>FANART PLAYING IMAGE 1</description>
+            <id>897688</id>
+            <type>image</type>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+            <texture>#fanarthandler.music.backdrop1.play</texture>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+            <visible>Player.hasmedia+control.isvisible(91919295)+control.isvisible(91919294)</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+            <animation effect="fade" start="0" end="100" time="500" delay="250">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="450">Hidden</animation>
+        </control>
+		<control Style="Video">
+            <description>FANART PLAYING IMAGE 2</description>
+            <id>897689</id>
+            <type>image</type>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+            <texture>#fanarthandler.music.backdrop2.play</texture>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+            <visible>Player.hasmedia+control.isvisible(91919296)+control.isvisible(91919294)</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+            <animation effect="fade" start="0" end="100" time="500" delay="250">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="450">Hidden</animation>
+        </control>
+
+        <!-- Video/TV -->
+		<control Style="Video">
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+			<action>18</action>
+			<textureFocus>tv_green_border.png</textureFocus>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>player.hasvideo</visible>
+		</control>
+
+		<!-- Common Overlay Buttons/Info -->
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Progress Right">
+				<type>label</type>
+				<description>Current PlayTime</description>
+				<id>3338</id>
+				<posY>487</posY>
+				<width>230</width>
+				<height>30</height>
+				<label>#currentplaytime</label>
+				<textcolor>#amped.text1f.color</textcolor>
+				<valign>middle</valign>
+				<shadowAngle>45</shadowAngle>
+				<shadowDistance>4</shadowDistance>
+				<shadowColor>#amped.shadow.color</shadowColor>
+				<visible>player.hasmedia</visible>
+			</control>
+			<control Style="Video">
+                <description>play logo</description>
+                <type>image</type>
+                <id>0</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_play.png</texture>
+                <visible>player.playing</visible>
+            </control>
+			<control Style="Video">
+                <description>Pause logo</description>
+                <type>image</type>
+                <id>0</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_pause.png</texture>
+                <visible>player.paused</visible>
+            </control>
+			<control Style="Video">
+                <description>FF logo</description>
+                <type>image</type>
+                <id>0</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_fastforward.png</texture>
+                <visible>player.forwarding</visible>
+            </control>
+			<control Style="Video">
+                <description>RW logo</description>
+                <type>image</type>
+                <id>0</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_rewind.png</texture>
+                <visible>player.rewinding</visible>
+            </control>
+			<control Style="Video">
+                <description>scrolling info label</description>
+                <type>fadelabel</type>
+                <id>0</id>
+                <posY>635</posY>
+				<width>200</width>
+                <height>30</height>
+                <align>left</align>
+                <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.Album\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
+                <textcolor>#amped.text2f.color</textcolor>
+                <visible>Player.hasmedia+!string.equals(#mvCentral.isPlaying,true)</visible>
+				<animation effect="zoom" time="10" start="100,100" end="90,90" condition="Player.hasmedia">conditional</animation>
+            </control>
+			<control Style="Video">
+                <description>scrolling info label (mvCentral)</description>
+                <type>fadelabel</type>
+                <id>0</id>
+                <posY>635</posY>
+				<width>200</width>
+                <height>30</height>
+                <align>left</align>
+                <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.mvArtist\r#Play.Current.Album\r#Play.Current.mvAlbum\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
+                <textcolor>#amped.text2f.color</textcolor>
+                <visible>Player.hasmedia+string.equals(#mvCentral.isPlaying,true)</visible>
+				<animation effect="zoom" time="10" start="100,100" end="90,90" condition="Player.hasmedia">conditional</animation>
+            </control>
+		</control>
+    </controls>
+</window>

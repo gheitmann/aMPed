@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2009</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Dialog Bg">
+		<type>image</type>
+		<id>0</id>
+		<posY>225</posY>
+		<height>370</height>
+		<texture>dialog_background.png</texture>
+	</control>
+	<control Style="Title Label">
+		<description>dialog Heading</description>
+		<type>fadelabel</type>
+		<id>4</id>
+		<label>181</label>
+		<posY>255</posY>
+		<height>35</height>
+		<font>font16</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Dialog List">
+		<description>options listcontrol</description>
+		<type>listcontrol</type>
+		<id>3</id>
+		<posY>300</posY>
+		<height>270</height>
+		<textureFocus>menu_list_focus.png</textureFocus>
+		<textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+		<spinPosX>460</spinPosX>
+		<spinPosY>540</spinPosY>
+        <spinColor>77ffffff</spinColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    </controls>
+</window>

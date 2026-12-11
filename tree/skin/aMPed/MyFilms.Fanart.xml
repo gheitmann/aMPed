@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+	<!-- ********* MY FILMS WIDE FANART *********  -->
+		<control Style="Backdrop">
+            <description>fanart</description>
+            <type>image</type>
+            <id>11</id>
+            <texture>#myfilms.Fanart</texture>
+			<animation effect="fade" time="250">visible</animation>
+			<animation effect="fade" time="250" delay="250">hidden</animation>
+            <!-- Do not modify the visibility for this component. It is handled by the plug-in -->
+        </control>
+		<control Style="Backdrop">
+            <description>fanart2 (for fading between items, only 1 image is displayed</description>
+            <type>image</type>
+            <id>21</id>
+            <texture>#myfilms.Fanart2</texture>
+			<animation effect="fade" time="250">visible</animation>
+			<animation effect="fade" time="250" delay="250">hidden</animation>
+            <!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+        </control>
+    </controls>
+</window>

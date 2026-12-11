@@ -1,0 +1,56 @@
+﻿<window>
+	<id>557316</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Dialog Bg">
+		<type>image</type>
+		<id>0</id>
+		<posY>190</posY>
+		<height>330</height>
+		<texture>dialog_background.png</texture>
+	</control>
+	<control Style="Dialog Text">
+		<type>group</type>
+		<description>group element</description>
+		<posY>300</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Text">
+            <description>dialog line 1</description>
+            <type>fadelabel</type>
+            <id>2</id>
+        </control>
+		<control Style="Dialog Text">
+            <description>dialog line 2</description>
+            <type>fadelabel</type>
+            <id>3</id>
+            <label>0</label>
+			<textcolor>#amped.text1nf.color</textcolor>
+        </control>
+		<control Style="Dialog Text">
+            <description>dialog line 3</description>
+            <type>fadelabel</type>
+            <id>4</id>
+            <label>0</label>
+			<textcolor>#amped.text1dim.color</textcolor>
+        </control>
+      </control>
+	</controls>
+</window>

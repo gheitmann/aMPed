@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>600</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Argus #(L(4))</define>
+    <define property="true">#header.hover:-</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+		<include condition="#(eq(#skin.tvguide.rows,' 8 lines'))">Argus_TvGuide.8lines.xml</include>
+		<include condition="#(eq(#skin.tvguide.rows,' 10 lines'))">Argus_TvGuide.10lines.xml</include>
+		<import>common.mediaoverlay.tvguide.xml</import>
+  </controls>
+</window>

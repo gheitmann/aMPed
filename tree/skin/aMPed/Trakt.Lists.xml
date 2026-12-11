@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87275</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:Trakt #Trakt.Translation.Lists.Label</define>
+    <define property="true">#header.hover:hover_trakt.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+	<define>#Fanart.1:#Trakt.TrendingShows.Fanart.1</define>
+    <define>#Fanart.2:#Trakt.TrendingShows.Fanart.2</define>
+    <define>#itemtext:#selectedindex/#Trakt.Items</define>
+    <define>#topitem:#Trakt.Items</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title">
+		<description>List Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.List.Name</label>
+        <visible>!string.equals(#Trakt.List.Name,N/A)</visible>
+	</control>
+	<control Style="View">
+		<description>Current User</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#Trakt.Lists.CurrentUser</label>
+	</control>
+	<control Style="Tagline">
+		<description>List Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.List.Privacy</label>
+        <visible>!string.equals(#Trakt.List.Privacy,N/A)</visible>
+	</control>
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+		<visible>facadeview.list|facadeview.album</visible>
+	</control>
+	<control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+		<type>facadeview</type>
+		<id>50</id>
+		<animation effect="fade" time="250" delay="0">WindowClose</animation>
+		<control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<textvisible3>yes</textvisible3>
+			<textcolor3>#amped.text2f.color</textcolor3>
+			<onleft>50</onleft>
+			<onright>4444</onright>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+		</control>
+		</control>   
+	  </control>
+	<control Style="Plot List">
+      <description>Description</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Trakt.List.Description</label>
+      <visible>Control.hasfocus(4444)+!string.equals(#Trakt.List.Description,N/A)+facadeview.list</visible>
+    </control>
+	<control Style="Thumb">
+		<description>Cover - List View - Backdrop - No Media</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+   <!--
+         *******************************************************************************
+   NOTE: *** DO NOT USE Animations in controls that use #mvCentral.Play.Started,true ***
+         *******************************************************************************
+   -->
+    <!-- ******** Pop next Video Box for mvCentral ********* -->
+	<control>
+		<description>Now Playing group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<visible>!window.isosdvisible+[string.equals(#mvCentral.Play.Started,true)|[player.paused+string.equals(#mvCentral.isPlaying,true)]]</visible>
+		<!-- <animation effect="slide" tween="quadratic" time="500" start="0,200" reversible="true">visiblechange</animation> -->
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>390</posY>
+			<height>330</height>
+			<texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control>
+			<description>MVC Hover</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>550</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>hover_mvCentral.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Ticker3">
+			<id>1</id>
+			<description>Now Playing Label</description>
+			<type>fadelabel</type>
+			<posX>100</posX>
+			<posY>585</posY>
+			<textcolor>#amped.text2nf.color</textcolor>            
+			<label>4540</label>
+			<font>font16</font>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Ticker3">
+			<id>1</id>
+			<description>Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>620</posY>
+			<font>font16</font>
+			<label>#Play.Current.mvVideo#(iif(neq(#Play.Current.Runtime,''),' - #Play.Current.Runtime #(L(2998))',''))</label>
+			<textcolor>#amped.textf.color</textcolor>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>660</posY>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#Play.Current.Rating</percentage>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Ticker2">
+			<id>1</id>
+			<description>Artist Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>675</posY>
+			<label>#(iif(neq(#Play.Current.mvArtist,''),'#Play.Current.mvArtist',''))#(iif(neq(#Play.Current.mvAlbum,''),' - #Play.Current.mvAlbum',''))</label>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Thumb">
+			<id>0</id>
+			<description>Artist Image</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
+			<border></border>
+            <animation effect="fade" start="100" end="0" time="250" delay="2500" condition="string.equals(#mvCentral.Play.Started,true)+!Player.ispause">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="2500" condition="string.equals(#mvCentral.Play.Started,true)+!Player.ispaused">conditional</animation>
+		</control>
+		<control Style="Thumb">
+			<id>0</id>
+			<description>Video Image</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Play.Current.Video.Thumb</texture>
+			<border></border>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#mvCentral.Play.Started,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="2500" condition="string.equals(#mvCentral.Play.Started,true)">conditional</animation>
+		</control>
+	</control>
+  </controls>
+</window>

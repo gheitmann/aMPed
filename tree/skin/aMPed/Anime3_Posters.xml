@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>6104</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+    <define property="true">#header.hover:hover_my anime.png</define>
+	<define>#header.label:Anime3 Posters</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<!-- :::::::::::::: INFO LABELS ::::::::::::::  -->
+        <control Style="Title">
+            <description>TITLE</description>
+            <type>textboxscrollup</type>
+            <id>640</id>
+            <label>#Anime3.Title</label>
+        </control>
+		<control Style="Tagline">
+			<description>Poster Source</description>
+            <type>textboxscrollup</type>
+			<id>0</id>
+			<posY>670</posY>
+			<label>Source: #Anime3.Posters.SelectedSource</label>
+            <visible>String.equals(#Anime3.Posters.SelectedSource)</visible>
+		</control>
+		<control>
+			<description>IsDisabled</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>635</posY>
+			<width>700</width>
+			<label>Is Disabled: #Anime3.Posters.SelectedPosterIsDisabled</label>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+        <control Style="Align Right">
+			<description>Default</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>635</posY>
+			<width>300</width>
+			<label>Is Default: #Anime3.Posters.SelectedPosterIsDefault</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="View">
+			<description>Current Cover Label</description>
+			<type>label</type>
+			<label>Current</label>
+			<id>0</id>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)</visible>
+		</control>
+		<control Style="Cover Icons">
+			<type>image</type>
+			<description>Cover on Fanart</description>
+			<id>0</id>
+			<texture>#Anime3.GroupSeriesPoster</texture>
+		</control>
+
+		<!--  ************** HIDDEN MENU *****************  -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Change Layout</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>915</onup>
+					<ondown>910</ondown>
+				</control>
+				<control Style="Link">
+					<description>Series Info</description>
+					<type>button</type>
+					<id>910</id>
+					<label>Series Info</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>2</onup>
+					<ondown>911</ondown>
+				</control>
+				<control Style="Link">
+					<description>Characters</description>
+					<type>button</type>
+					<id>911</id>
+					<label>Characters</label>
+					<onleft>801</onleft>
+					<onright>801</onright>
+					<onup>910</onup>
+					<ondown>912</ondown>
+				</control>
+				<control Style="Link">
+					<description>Relations</description>
+					<type>button</type>
+					<id>912</id>
+					<label>Relations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>911</onup>
+					<ondown>913</ondown>
+				</control>
+				<control Style="Link">
+					<description>Fanart</description>
+					<type>button</type>
+					<id>913</id>
+					<label>Fanart</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>912</onup>
+					<ondown>915</ondown>
+				</control>
+				<control Style="Link">
+					<description>Wide Banners</description>
+					<type>button</type>
+					<id>915</id>
+					<label>Wide Banners</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>913</onup>
+					<ondown>2</ondown>
+				</control>
+			</control>
+		</control>
+
+		<!-- :::::::::::::: THUMBNAILPANEL :::::::::::::: -->
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<id>28</id>
+			<layout>StackLayout</layout>
+			<posX>60</posX>
+			<posY>140</posY>
+			<control>
+				<description>composite control consisting of a thumbnail panel and filmstrip</description>
+				<type>facadeview</type>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+				<id>50</id>
+				<control Style="Cover Thumbs">
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<onleft>2</onleft>
+                    <onright>2</onright>
+					<keepaspectratio>yes</keepaspectratio>
+	         	 </control>
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<dimColor>90ffffff</dimColor>
+					<id>50</id>
+	          		<posY>310</posY>
+                    <scrollbarYOff>317</scrollbarYOff>
+					<onleft>2</onleft>
+                    <onright>2</onright>
+					<ondown>2</ondown>
+					<onup>2</onup>
+					<thumbAnimation effect="zoom" start="100,100" end="110,110" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="110,110" end="100,100" time="200">unfocus</thumbAnimation>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

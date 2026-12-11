@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2017</id>
+    <defaultcontrol>11</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Bg">
+            <type>image</type>
+            <id>0</id>
+            <posY>120</posY>
+            <height>490</height>
+            <texture>context_background.png</texture>
+        </control>
+		<control Style="Title Label">
+            <description>Heading text label</description>
+            <type>label</type>
+            <id>4</id>
+            <posY>145</posY>
+            <label></label>
+            <font>font16</font>
+        </control>
+		<control Style="Plot Icons">
+            <description>options listcontrol</description>
+            <type>listcontrol</type>
+            <id>3</id>
+            <posY>210</posY>
+            <height>250</height>
+            <ondown>11</ondown>
+        </control>
+      </control>
+	<control Style="Dialog Text">
+		<type>group</type>
+		<description>Button group</description>
+		<posY>430</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Skip new Recording</description>
+            <type>button</type>
+            <id>11</id>
+			<width>360</width>
+            <label>1110</label>
+            <onup>3</onup>
+            <ondown>12</ondown>
+        </control>
+        <control>
+            <description>Skip conflicting Recording</description>
+            <type>button</type>
+            <id>12</id>
+            <label>1111</label>
+			<width>360</width>
+            <onup>11</onup>
+            <ondown>13</ondown>
+        </control>
+        <control>
+            <description>Keep Conflict</description>
+            <type>button</type>
+            <id>13</id>
+            <label>1112</label>
+			<width>360</width>
+            <onup>12</onup>
+            <ondown>14</ondown>
+        </control>
+        <control>
+            <description>Skip conflicting Episode</description>
+            <type>button</type>
+            <id>14</id>
+            <label>1113</label>
+			<width>360</width>
+            <onup>13</onup>
+            <ondown>3</ondown>
+        </control>
+      </control>
+    </controls>
+</window>

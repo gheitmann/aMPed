@@ -1,0 +1,73 @@
+<window>
+	<controls>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+        <dimColor>ffffffff</dimColor>
+		<visible>!Control.IsVisible(1239)</visible>			
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+		  <type>image</type>
+		  <posX>390</posX>
+		  <posY>640</posY>
+		  <width>24</width>
+		  <height>24</height>
+		  <texture>MyAnime\Anime2_anidb.png</texture>
+		  <align>center</align>
+		  <visible>Control.IsVisible(3401)</visible>
+		</control>
+		<control>
+			<description>Genearl Queue Count</description>
+			<type>label</type>
+			<label>#Anime3.GeneralQueueCount</label>
+			<posX>430</posX>
+			<posY>635</posY>
+			<width>50</width>
+			<align>left</align>
+			<visible>Control.IsVisible(3401)</visible>			
+		</control>
+		<control>
+		  <type>image</type>
+		  <posX>480</posX>
+		  <posY>640</posY>
+		  <width>24</width>
+		  <height>24</height>
+		  <align>center</align>
+		  <texture>MyAnime\Anime2_hash.png</texture>
+		  <visible>Control.IsVisible(3402)</visible>
+		</control>
+		<control>
+			<description>Queue Count - Hasher</description>
+			<type>label</type>
+			<label>#Anime3.HasherQueueCount</label>
+			<posX>520</posX>
+			<posY>635</posY>
+			<width>50</width>
+			<align>left</align>
+			<visible>Control.IsVisible(3402)</visible>			
+		</control>
+		<control>
+		  <type>image</type>
+		  <posX>570</posX>
+		  <posY>640</posY>
+		  <width>24</width>
+		  <height>24</height>
+		  <align>center</align>
+		  <texture>MyAnime\Anime2_image.png</texture>
+		  <visible>Control.IsVisible(3403)</visible>
+		</control>
+		<control>
+			<description>Queue Count - Images</description>
+			<type>label</type>
+			<label>#Anime3.ImagesQueueCount</label>
+			<posX>610</posX>
+			<posY>635</posY>
+			<width>70</width>
+			<align>left</align>
+			<visible>Control.IsVisible(3403)</visible>			
+		</control>
+	  </control>
+	</controls>
+</window>

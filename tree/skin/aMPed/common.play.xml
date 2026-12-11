@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		<control Style="Background">
+			<id>1</id>
+            <description>Current Time Info</description>
+            <type>label</type>
+            <posY>20</posY>
+            <label>#time</label>
+			<textcolor>#amped.text2f.color</textcolor>
+            <align>center</align>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>[window.isosdvisible|player.paused|player.rewinding|player.forwarding]+!Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+    <!-- **************************** PAUSE, REWIND ETC. FOR NORMAL VIDEO OSD ********************************** -->
+		<control Style="Progress Image">
+            <description>pause image</description>
+            <type>image</type>
+			<id>16</id>
+            <texture>video-pause.png</texture>
+            <visible>player.paused</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>2x image</description>
+			<id>17</id>
+            <type>image</type>
+            <texture>video+2x.png</texture>
+            <visible>player.forwarding2x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>4x image</description>
+			<id>18</id>
+            <type>image</type>
+            <texture>video+4x.png</texture>
+            <visible>player.forwarding4x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>8x image</description>
+			<id>19</id>
+            <type>image</type>
+            <texture>video+8x.png</texture>
+            <visible>player.forwarding8x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>16x image</description>
+            <type>image</type>
+			<id>20</id>
+            <texture>video+16x.png</texture>
+            <visible>player.forwarding16x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>32x image</description>
+			<id>21</id>
+            <type>image</type>
+            <texture>video+32x.png</texture>
+            <visible>player.forwarding32x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>- 2x image</description>
+            <type>image</type>
+            <id>23</id>
+            <texture>video-2x.png</texture>
+            <visible>player.rewinding2x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>- 4x image</description>
+            <type>image</type>
+            <id>24</id>
+            <texture>video-4x.png</texture>
+            <visible>player.rewinding4x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>- 8x image</description>
+            <type>image</type>
+            <id>25</id>
+            <texture>video-8x.png</texture>
+            <visible>player.rewinding8x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>- 16x image</description>
+            <type>image</type>
+            <id>26</id>
+            <texture>video-16x.png</texture>
+            <visible>player.rewinding16x</visible>
+        </control>
+		<control Style="Progress Image">
+            <description>- 32x image</description>
+            <type>image</type>
+            <id>27</id>
+            <texture>video-32x.png</texture>
+            <visible>player.rewinding32x</visible>
+        </control>
+  </controls>
+</window>

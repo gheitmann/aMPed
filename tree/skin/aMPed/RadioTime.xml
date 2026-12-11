@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>25650</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:TuneIn</define>
+    <define property="true">#header.hover:hover_tunein.png</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount</define>
+    <define>#topitem:#itemcount</define>
+    <define property="true">#amped.backdrop.overlay:nolist</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Background">
+			<description>Background Overlay for Wall Thumbs</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>127</posY>
+            <height>504</height>
+            <dimColor>50ffffff</dimColor>
+            <texture>background.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+            <visible>[Control.isvisible(10101)+control.isvisible(10102)]+Control.hasfocus(50)+[facadeview.largeicons|facadeview.smallicons]</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+        </control>
+		<control Style="Title">
+			<description>Selected item Label</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<label>#selecteditem</label>
+		</control>
+		<control Style="Tagline">
+		  <description>meta label</description>
+			<type>textboxscrollup</type>
+		  <id>47</id>
+		  <label>#RadioTime.Selected.Subtext</label>
+		</control>
+		<control Style="Imagelist">
+			<id>81</id>
+			<description>existent rating2</description>
+			<type>imagelist</type>
+			<visible>no</visible>
+			<percentage>#RadioTime.Selected.Reliability</percentage>
+			<imagesToDraw>10</imagesToDraw>
+			<orientation>HORIZONTAL</orientation>
+			<align>left</align>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+			</subitems>
+			<visible>!string.equals(#RadioTime.Selected.Reliability,0)</visible>
+		</control>
+		<control>
+			<description>meta label</description>
+			<type>label</type>
+			<id>47</id>
+			<posX>30</posX>
+			<posY>635</posY>
+			<label>Playing: #RadioTime.Selected.NowPlaying</label>
+			<textcolor>#amped.text1dim.color</textcolor>
+			<visible>string.equals(#RadioTime.Selected.NowPlaying,true)</visible>
+		</control>
+		<control Style="Title3">
+			<description>Bit Rate</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>670</posY>
+		    <font>font14</font>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<label>#selecteditem2 kb</label>
+			<visible>string.equals(#selecteditem2)</visible>
+		</control>
+		<control Style="Title3">
+			<description>Format</description>
+			<type>textboxscrollup</type>
+			<id>47</id>
+			<posY>635</posY>
+			<font>font14</font>
+			<label>#RadioTime.Selected.Format</label>
+			<textcolor>#amped.textdim.color</textcolor>
+			<visible>string.equals(#RadioTime.Selected.Format)</visible>
+		</control>
+		<control Style="Menu">
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>4</defaultcontrol>
+		  <onexit>50</onexit>
+		  <control Style="Menu Group">
+			<description>group element</description>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+		   <control>
+			  <description>Search Button</description>
+			  <type>button</type>
+			  <id>5</id>
+			  <label>#RadioTime.Translation.Search.Label</label>
+			  <onright>50</onright>
+			  <onup>11</onup>
+			  <ondown>7</ondown>
+			</control>
+		   <control>
+			  <description>Search Button</description>
+			  <type>button</type>
+			  <id>7</id>
+			  <label>#RadioTime.Translation.SearchArtist.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>5</onup>
+			  <ondown>2</ondown>
+			</control>
+			<control>
+			  <description>Sort Button</description>
+			  <type>sortbutton</type>
+			  <id>2</id>
+			  <label></label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>7</onup>
+			  <ondown>3</ondown>
+			</control>
+			<control>
+			  <description>Change Layout</description>
+			  <type>button</type>
+			  <id>3</id>
+			  <label></label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>2</onup>
+			  <ondown>4</ondown>
+			</control>
+			<control>
+			  <description>Home</description>
+			  <type>button</type>
+			  <id>4</id>
+			  <label>#RadioTime.Translation.Home.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>3</onup>
+			  <ondown>8</ondown>
+			</control>
+			<control>
+			  <description>genres</description>
+			  <type>button</type>
+			  <id>8</id>
+			  <label>#RadioTime.Translation.Genres.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>4</onup>
+			  <ondown>6</ondown>
+			</control>
+			<control>
+			  <description>My Presets</description>
+			  <type>button</type>
+			  <id>6</id>
+			  <label>#RadioTime.Translation.Presets.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>8</onup>
+			  <ondown>9</ondown>
+			</control>
+			<control>
+			  <description>Now playing</description>
+			  <type>button</type>
+			  <id>9</id>
+			  <label>#RadioTime.Translation.NowPlaying.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>6</onup>
+			  <ondown>10</ondown>
+			</control>
+			<control>
+			  <description>Random</description>
+			  <type>button</type>
+			  <id>10</id>
+			  <label>#RadioTime.Translation.Random.Label</label>
+			  <onright>50</onright>
+			  <onup>9</onup>
+			  <ondown>11</ondown>
+			</control>
+			<control>
+			  <description>Fast Presets</description>
+			  <type>button</type>
+			  <id>11</id>
+			  <label>#RadioTime.Translation.FastPresets.Label</label>
+			  <onright>50</onright>
+			  <onleft>50</onleft>
+			  <onup>10</onup>
+			  <ondown>5</ondown>
+			</control>
+		  </control>
+		 </control>
+		<!-- Station Logo only one occurence supported -->
+		<control Style="Thumb Album">
+			<description>station logo</description>		
+	        <id>51</id>
+	        <type>image</type>
+			<texture flipY="true" diffuse="Thumb_Mask.png"></texture>
+			<border></border>
+			<visible>[facadeview.list+!control.isvisible(10101)]|[facadeview.list+control.isvisible(10101)+control.hasfocus(50)]</visible>
+	    </control>
+    <import>common.facade.radiowide.xml</import>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

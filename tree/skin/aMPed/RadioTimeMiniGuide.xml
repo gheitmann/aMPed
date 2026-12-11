@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>25651</id>
+  <defaultcontrol>35</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+`		<control Style="Background">
+            <type>image</type>
+            <id>0</id>
+            <texture>black.png</texture>
+            <height>720</height>
+			<centered>yes</centered>
+            <colordiffuse>60ffffff</colordiffuse>
+        </control>
+		<control Style="Dialog Bg">
+            <description>dialog background</description>
+            <type>image</type>
+            <id>0</id>
+            <posY>140</posY>
+            <height>420</height>
+            <texture>context_background.png</texture>
+        </control>
+		<control Style="Plot Icons">
+            <description>Heading text label</description>
+            <type>fadelabel</type>
+            <id>4</id>
+            <posY>165</posY>
+            <label>#(L(10105)) #time</label>
+			<font>font16</font>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<align>left</align>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="MiniGuide Right">
+            <description>groups spin control</description>
+            <type>spincontrol</type>
+            <id>36</id>
+            <posY>175</posY>
+			<width>22</width>
+			<height>22</height>
+            <showrange>no</showrange>
+            <orientation>horizontal</orientation>
+            <textureUp>arrow_round_right_nofocus.png</textureUp>
+            <textureDown>arrow_round_left_nofocus.png</textureDown>
+            <textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+            <textureDownFocus>arrow_round_left_focus.png</textureDownFocus>
+			<font>font16</font>
+			<textcolor>#amped.text2f.color</textcolor>
+            <ondown>37</ondown>
+            <onup>36</onup>
+            <onright>34</onright>
+            <onleft>36</onleft>
+			<align>right</align>
+        </control>
+		<control Style="Center">
+            <description>exit button</description>
+            <type>button</type>
+            <id>34</id>
+            <posY>535</posY>
+            <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+            <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <onleft>36</onleft>
+            <onright>34</onright>
+            <ondown>37</ondown>
+            <onup>34</onup>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>list to show channels without channel state logos</description>
+            <type>listcontrol</type>
+            <id>35</id>
+            <posY>225</posY>
+            <width>520</width>
+            <height>320</height>
+            <textureHeight>55</textureHeight>
+            <textvisible2>yes</textvisible2>
+            <textvisible3>yes</textvisible3>
+            <textXOff>5</textXOff>
+            <textYOff>21</textYOff>
+            <textXOff2>520</textXOff2>
+            <textYOff2>20</textYOff2>
+            <textXOff3>50</textXOff3>
+            <textYOff3>-2</textYOff3>
+            <IconXOff>10</IconXOff>
+            <IconYOff>8</IconYOff>
+            <PinIconXOff>520</PinIconXOff>
+            <PinIconYOff>1</PinIconYOff>
+            <PinIconWidth>47</PinIconWidth>
+            <PinIconHeight>52</PinIconHeight>
+            <itemWidth>30</itemWidth>
+            <itemHeight>30</itemHeight>
+            <spaceBetweenItems>2</spaceBetweenItems>
+            <scrollOffset>2</scrollOffset>
+            <onleft>36</onleft>
+            <onright>34</onright>
+        </control>
+		<control Style="Plot Icons">
+            <description>list to show channels with channel state logos</description>
+            <type>listcontrol</type>
+            <id>37</id>
+            <posY>225</posY>
+            <width>520</width>
+            <height>320</height>
+            <textvisible2>yes</textvisible2>
+            <textvisible3>yes</textvisible3>
+            <textXOff>5</textXOff>
+            <textYOff>20</textYOff>
+            <textXOff2>520</textXOff2>
+            <textYOff2>20</textYOff2>
+            <textXOff3>50</textXOff3>
+            <textYOff3>-2</textYOff3>
+            <IconXOff>8</IconXOff>
+            <IconYOff>10</IconYOff>
+            <PinIconXOff>520</PinIconXOff>
+            <PinIconYOff>1</PinIconYOff>
+            <PinIconWidth>47</PinIconWidth>
+            <PinIconHeight>52</PinIconHeight>
+            <itemWidth>35</itemWidth>
+            <itemHeight>35</itemHeight>
+            <spaceBetweenItems>2</spaceBetweenItems>
+            <scrollOffset>2</scrollOffset>
+            <textureHeight>55</textureHeight>
+            <keepaspectratio>no</keepaspectratio>
+            <onleft>36</onleft>
+            <onright>34</onright>
+        </control>
+	 </control>
+  </controls>
+</window>

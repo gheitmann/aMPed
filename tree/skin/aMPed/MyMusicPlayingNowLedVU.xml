@@ -1,0 +1,950 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>510</id>
+    <defaultcontrol>1141</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<vumeter>yes</vumeter>
+    <define>#header.label:4540</define>
+    <define property="true">#header.hover:hover_my music.png</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\backdrop_Music2.jpg</define>
+    <define>#usePlayFanart:Yes</define>
+    <define>#itemtext:-</define>
+    <define>#topitem:-</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+   <control>
+      <type>label</type>
+      <description>Dummy label to cause focus on top tracks / related tracks</description>
+      <id>888</id>
+      <posX>1158</posX>
+      <label>-</label>
+    </control>
+
+        <!-- Album Cover -->
+		<control Style="Thumb">
+            <type>image</type>
+            <description>album art image</description>
+            <id>112</id>
+            <texture>-</texture>
+			<visible>control.hasthumb(112)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+
+        <!-- Title (Artist, Album, Track. Rating) -->
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Song label</description>
+            <id>0</id>
+            <label>#Play.Current.Title</label>
+        </control>
+        <control Style="Title2">
+            <type>textboxscrollup</type>
+            <description>Album label (Year)</description>
+            <id>0</id>
+            <label>#Play.Current.Album#(iif(neq(#Play.Current.Year,''),' (#Play.Current.Year)',''))</label>
+         </control>
+		<control Style="Align Right">
+            <type>fadelabel</type>
+            <description>Song label</description>
+            <id>0</id>
+            <posY>130</posY>
+			<label>#(L(435)) #Play.Current.Track</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>string.equals(#Play.Current.Track)</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control Style="Title3">
+            <type>textboxscrollup</type>
+            <description>Artist label</description>
+            <id>0</id>
+            <label>#Play.Current.Artist</label>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <description>Current item rating</description>
+            <id>1337</id>
+            <subitems>
+                <subitem>starbad.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Play.Current.Rating</percentage>
+        </control>
+
+        <!-- Progress Bar  -->
+		<control Style="Progress PlayTime">
+            <type>progress</type>
+            <description>track progress</description>
+            <id>118</id>
+            <height>10</height>
+            <innerheight>6</innerheight>
+			<label>#percentage</label>
+			<visible>player.hasmedia</visible>
+            <colordiffuse>#amped.glass.color</colordiffuse>
+        </control>
+		<control Style="Progress PlayTime">
+            <description>Progress background</description>
+            <type>image</type>
+            <id>117</id>
+            <height>10</height>
+            <texture>osd_progress_background.png</texture>
+            <colordiffuse>#amped.button.color</colordiffuse>
+			<visible>player.hasmedia</visible>
+        </control>
+		<!-- <control Style="Progress PlayTime">
+            <type>label</type>
+            <description>track progress</description>
+            <id>0</id>
+            <label>#currentplaytime</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>4</shadowDistance>
+			<shadowColor>ff000000</shadowColor>
+			<visible>player.hasmedia</visible>
+        </control> -->
+		<control Style="Progress Right">
+            <type>label</type>
+            <description>PlayTime / track duration</description>
+            <id>1</id>
+			<posY>665</posY>
+            <height>30</height>
+            <label>#currentplaytime/#duration</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>4</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>player.hasmedia</visible>
+		</control>
+
+       <!-- Up Next -->
+		<control Style="Logo">
+			<description>music logo</description>
+			<type>image</type>
+			<overlay>yes</overlay>
+			<id>601</id>
+			<posX>30</posX>
+			<posY>575</posY>
+			<width>90</width>
+			<height>90</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<valign>bottom</valign>
+			<align>center</align>
+			<texture>#Play.Next.Thumb</texture>
+            <visible>!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		</control>
+        <control>
+            <type>label</type>
+            <description>Playing next label</description>
+            <id>1</id>
+            <posX>130</posX>
+            <posY>635</posY>
+            <label>4541</label>
+            <font>font14</font>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <visible>Player.hasmedia+Control.hasthumb(601)+!Control.hasfocus(4445)+!Control.hasfocus(4446)+!Control.hasfocus(4447)</visible>
+        </control>
+
+       <!-- Do Not remove Dummy controls - needed for grouping together -->
+        <control>
+            <type>fadelabel</type>
+            <description>Dummy for next track (do not remove)</description>
+            <id>121</id>
+            <posX>1225</posX>
+            <posY>1285</posY>
+            <width>380</width>
+            <label>#Play.Next.Title</label>
+        </control>
+        <control>
+            <type>fadelabel</type>
+            <description>Dummy for Next Artist</description>
+            <id>123</id>
+            <posX>1225</posX>
+            <posY>1169</posY>
+            <width>194</width>
+            <label>#Play.Next.Artist</label>
+            <align>left</align>
+            <textcolor>80ffffff</textcolor>
+        </control>
+        <control>
+            <type>label</type>
+            <description>Playing next label</description>
+            <id>20</id>
+            <posX>130</posX>
+            <posY>635</posY>
+            <label>4541</label>
+            <font>font14</font>
+            <label>209</label>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <visible>Player.hasmedia+Control.hasthumb(601)+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+
+       <!-- Must be ID 0 to work -->
+        <control>
+            <type>fadelabel</type>
+            <description>next artist label</description>
+            <id>0</id>
+            <posX>25</posX>
+            <posY>670</posY>
+            <width>480</width>
+            <label>#Play.Next.Artist - #Play.Next.Title</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+			<visible>string.equals(#Play.Next.Artist)+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>0
+        </control>
+		
+		<!--  Best Album Tracks -->
+			<control>
+				<type>fadelabel</type>
+				<description>best album tracks label</description>
+				<id>29</id>
+				<posX>40</posX>
+				<posY>200</posY>
+				<label>33030</label>
+				<textcolor>#amped.text3f.color</textcolor>
+				<shadowAngle>45</shadowAngle>
+				<shadowDistance>2</shadowDistance>
+				<shadowColor>#amped.shadow.color</shadowColor>
+                <visible>Control.hasfocus(166)|Control.hasfocus(155)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+			</control>
+			<control>
+				<type>listcontrol</type>
+				<description>list of best album tracks</description>
+				<id>166</id>
+				<posX>30</posX>
+				<posY>240</posY>
+				<width>330</width>
+				<height>160</height>
+				<onright>4445</onright>
+				<ondown>155</ondown>
+				<onleft>1141</onleft>
+				<onup>155</onup>
+				<textXOff>55</textXOff>
+				<image>-</image>
+				<textureUp>-</textureUp>
+				<textureDown>-</textureDown>
+				<textureUpFocus>-</textureUpFocus>
+				<textureDownFocus>-</textureDownFocus>
+				<textureFocus>led.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textureHeight>35</textureHeight>
+				<visible allowhiddenfocus="true">Control.hasfocus(166)|Control.hasfocus(155)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+			</control>
+		<!-- Tagged Tracks  -->
+			<control>
+				<type>fadelabel</type>
+				<description>Similar tracks label</description>
+				<id>1</id>
+				<posX>40</posX>
+				<posY>380</posY>
+				<label>Similar tracks</label>
+				<textcolor>#amped.text3f.color</textcolor>
+				<shadowAngle>45</shadowAngle>
+				<shadowDistance>2</shadowDistance>
+				<shadowColor>#amped.shadow.color</shadowColor>
+                <visible>Control.hasfocus(166)|Control.hasfocus(155)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+			</control>
+			<control>
+				<type>listcontrol</type>
+				<description>list of best tag tracks</description>
+				<id>155</id>
+				<onup>166</onup>
+				<onleft>1141</onleft>
+				<onright>4445</onright>
+				<ondown>166</ondown>
+				<posX>30</posX>
+				<posY>420</posY>
+				<width>330</width>
+				<height>160</height>
+				<textXOff>0</textXOff>
+				<image>-</image>
+				<textureUp>-</textureUp>
+				<textureNoFocus>-</textureNoFocus>
+				<textureDown>-</textureDown>
+				<textureUpFocus>-</textureUpFocus>
+				<textureDownFocus>-</textureDownFocus>
+				<textureFocus>led.png</textureFocus>
+				<visible allowhiddenfocus="true">Control.hasfocus(166)|Control.hasfocus(155)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+			</control>
+	<!-- Top Track Rating Stars -->
+		<control>
+			<description>Top Track Rating Starts group</description>
+			<type>group</type>
+			<visible>Control.hasfocus(166)|Control.hasfocus(155)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<control>
+			  <description>unknown rating1</description>
+			  <type>imagelist</type>
+			  <id>77</id>
+			  <posX>60</posX>
+			  <posY>250</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbad.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>unknown rating2</description>
+			  <type>imagelist</type>
+			  <id>78</id>
+			  <posX>60</posX>
+			  <posY>290</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbad.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>unknown rating3</description>
+			  <type>imagelist</type>
+			  <id>79</id>
+			  <posX>60</posX>
+			  <posY>330</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbad.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>existent rating1</description>
+			  <type>imagelist</type>
+			  <id>80</id>
+			  <posX>60</posX>
+			  <posY>250</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>existent rating2</description>
+			  <type>imagelist</type>
+			  <id>81</id>
+			  <posX>60</posX>
+			  <posY>290</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>existent rating3</description>
+			  <type>imagelist</type>
+			  <id>82</id>
+			  <posX>60</posX>
+			  <posY>330</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>known rating1</description>
+			  <type>imagelist</type>
+			  <id>83</id>
+			  <posX>60</posX>
+			  <posY>250</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbetter.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>known rating2</description>
+			  <type>imagelist</type>
+			  <id>84</id>
+			  <posX>60</posX>
+			  <posY>290</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbetter.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>known rating3</description>
+			  <type>imagelist</type>
+			  <id>85</id>
+			  <posX>60</posX>
+			  <posY>330</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>starbetter.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>famous rating1</description>
+			  <type>imagelist</type>
+			  <id>87</id>
+			  <posX>60</posX>
+			  <posY>250</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>famous rating2</description>
+			  <type>imagelist</type>
+			  <id>88</id>
+			  <posX>60</posX>
+			  <posY>290</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+			  <visible>no</visible>
+			</control>
+			<control>
+			  <description>famous rating3</description>
+			  <type>imagelist</type>
+			  <id>89</id>
+			  <posX>60</posX>
+			  <posY>330</posY>
+			  <width>142</width>
+			  <height>35</height>
+			  <textureWidth>10</textureWidth>
+			  <textureHeight>10</textureHeight>
+			  <subitems>
+				<subitem>greystar.png</subitem>
+				<subitem>stargood.png</subitem>
+			  </subitems>
+			  <orientation>horizontal</orientation>
+			  <align>left</align>
+			  <imagesToDraw>5</imagesToDraw>
+			  <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+			  <visible>no</visible>
+			</control>
+		</control>
+
+		<!-- Menu/Info button -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <textureFocus>Action_nofocus.png</textureFocus>
+            <defaultcontrol>1141</defaultcontrol>
+            <onexit>166</onexit>
+            <control>
+                <description>group element</description>
+                <type>group</type>
+                <posX>40</posX>
+                <posY>190</posY>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<width>230</width>
+                <visible>!Control.hasfocus(166)+!Control.hasfocus(155)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+			<control Style="Link">
+                <description>Playlist</description>
+                <type>button</type>
+                <id>1141</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>136</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>4447</onup>
+                <ondown>1144</ondown>
+                <hyperlink>500</hyperlink>
+            </control>
+			<control Style="Link">
+                <description>Settings</description>
+                <type>button</type>
+                <id>1144</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>5</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>1141</onup>
+                <ondown>1142</ondown>
+                <hyperlink>1013</hyperlink>
+            </control>
+			<control Style="Link">
+                <description>Lyrics</description>
+                <type>button</type>
+                <id>1142</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>Lyrics</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>1144</onup>
+                <ondown>1143</ondown>
+                <visible>plugin.isenabled(My Lyrics)</visible>
+                <hyperlink>90478</hyperlink>
+            </control>
+			<control Style="Link">
+                <description>Global Search Music</description>
+                <type>button</type>
+                <id>1143</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>137</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>1142</onup>
+                <ondown>66619</ondown>
+                <visible>plugin.isenabled(Search music)</visible>
+                <hyperlink>30885</hyperlink>
+            </control>
+			<control Style="Link">
+				<description>youtube.fm Related Artist videos</description>
+				<type>button</type>
+				<id>66619</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+				<hyperlink>29050</hyperlink>
+				<hyperlinkParameter>ARTISTVIDEOS:#Play.Current.Title</hyperlinkParameter>
+				<label>Youtube.fm</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+				<ondown>4445</ondown>
+				<onup>1143</onup>
+				<visible>plugin.isenabled(YouTube.fm)</visible>
+			</control>
+			<control>
+                <description>Artist Info</description>
+                <type>button</type>
+                <id>4445</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			    <colordiffuse>ffffffff</colordiffuse>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>484</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>66619</onup>
+                <ondown>4446</ondown>
+			    <colordiffuse>#amped.border.color</colordiffuse>
+            </control>
+			<control>
+                <description>Album Info</description>
+                <type>button</type>
+                <id>4446</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			    <colordiffuse>ffffffff</colordiffuse>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+                <label>483</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>4445</onup>
+                <ondown>4447</ondown>
+			    <colordiffuse>#amped.border.color</colordiffuse>
+            </control>
+			<control>
+                <description>Track Info</description>
+                <type>button</type>
+                <id>4447</id>
+				<textureFocus>MyFilms\ledon.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			    <colordiffuse>ffffffff</colordiffuse>
+				<textXOff>25</textXOff>
+				<textYOff>5</textYOff>
+				<width>230</width>
+				<height>33</height>
+				<label>#(string.rtrim(L(435),':'))</label>
+                <onleft>166</onleft>
+                <onright>166</onright>
+                <onup>4446</onup>
+                <ondown>1141</ondown>
+			    <colordiffuse>#amped.border.color</colordiffuse>
+            </control>
+          </control>
+        </control>
+
+		<!-- Artist Info -->
+		<control Style="Actors List BG">
+			<description>Artist Born Background (widescreen)</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>control.isvisible(10101)+string.equals(#Play.ArtistInfo.Born)+Control.hasfocus(4445)</visible>
+        </control>
+		<control Style="Actors List">
+			<description>Artist Born (widescreen))</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#(L(686)) #Play.ArtistInfo.Born</label>
+            <visible>control.isvisible(10101)+string.equals(#Play.ArtistInfo.Born)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Ticker4">
+			<description>Artist Born (4x3)</description>
+            <type>fadelabel</type>
+            <id>1</id>
+			<posY>450</posY>
+            <label>#(L(686)) #Play.ArtistInfo.Born</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <visible>!control.isvisible(10101)+string.equals(#Play.ArtistInfo.Born)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Play.ArtistInfo.Bio</label>
+            <visible>String.equals(#Play.ArtistInfo.Bio)+Control.hasfocus(4445)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(689)) #(L(394))</label>
+            <visible>!String.equals(#Play.ArtistInfo.Bio)+Control.hasfocus(4445)</visible>
+        </control>
+		
+        <!-- Artist Details Ticker -->
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#Play.ArtistInfo.YearsActive,''),'#Play.ArtistInfo.YearsActive | ',''))#(iif(neq(#Play.ArtistInfo.Genres,''),'#Play.ArtistInfo.Genres | ',''))#(iif(neq(#Play.ArtistInfo.Styles,''),'#Play.ArtistInfo.Styles | ',''))#(iif(neq(#Play.ArtistInfo.Instruments,''),'#Play.ArtistInfo.Instruments',''))</label>
+            <visible>Control.hasfocus(4445)+[string.equals(#Play.ArtistInfo.YearsActive)|string.equals(#Play.ArtistInfo.Genres)|string.equals(#Play.ArtistInfo.Tones)|string.equals(#Play.ArtistInfo.Styles)]</visible>
+        </control>
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<posY>670</posY>
+            <label>#(L(175)) #Play.ArtistInfo.Tones</label>
+			<textcolor>#amped.text1nf.color</textcolor>
+            <visible>Control.hasfocus(4445)+string.equals(#Play.ArtistInfo.Tones)</visible>
+        </control>
+		
+		<!-- Album Info
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>[string.equals(#Play.ArtistInfo.Bio)|string.equals(#Play.ArtistInfo.Born)]+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(931)) #Play.AlbumInfo.Rating</label>
+            <visible>string.equals(#Play.AlbumInfo.Rating)+Control.hasfocus(4446)</visible>
+        </control> -->
+        <control Style="Plot List">
+            <type>imagelist</type>
+            <description>Album Rating</description>
+            <id>1</id>
+			<posY>470</posY>
+            <subitems>
+                <subitem>starbad.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <imagesToDraw>10</imagesToDraw>
+			<width>200</width>
+			<height>12</height>
+			<textureWidth>12</textureWidth>
+			<textureHeight>12</textureHeight>
+            <percentage>#Play.AlbumInfo.Rating</percentage>
+            <visible>string.equals(#Play.AlbumInfo.Rating)+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Play.AlbumInfo.Review</label>
+            <visible>String.equals(#Play.AlbumInfo.Review)+Control.hasfocus(4446)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(183)) #(L(394))</label>
+            <visible>!String.equals(#Play.AlbumInfo.Review)+Control.hasfocus(4446)</visible>
+        </control>
+		
+        <!-- Album Details Ticker -->
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <label>#(iif(neq(#Play.AlbumInfo.Year,''),'#Play.AlbumInfo.Year | ' ,''))#(iif(neq(#Play.AlbumInfo.Rating ,''),string.format('{0}: {1} | ', L(931), #Play.AlbumInfo.Rating),''))#(iif(neq(#Play.AlbumInfo.Genre,''),'#Play.AlbumInfo.Genre | ',''))#(iif(neq(#Play.AlbumInfo.Styles,''),'#Play.AlbumInfo.Styles',''))</label>
+            <visible>Control.hasfocus(4446)+[string.equals(#Play.AlbumInfo.YearsActive)|string.equals(#Play.AlbumInfo.Genres)|string.equals(#Play.AlbumInfo.Tones)|string.equals(#Play.AlbumInfo.Styles)]</visible>
+        </control>
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<posY>670</posY>
+            <label>#(L(175)) #Play.AlbumInfo.Tones</label>
+			<textcolor>#amped.text1nf.color</textcolor>
+            <visible>Control.hasfocus(4446)+string.equals(#Play.AlbumInfo.Tones)</visible>
+        </control>
+		
+		<!-- Track Info -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>control.isvisible(10101)+string.equals(#Play.Current.Genre)+[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(174)) #Play.Current.Genre #(iif(neq(#Play.Current.Composer,''),'Composer: #Play.Current.Composer','')) #(iif(neq( #Play.Current.Conductor,''),'Conductor: #Play.Current.Conductor',''))</label>
+            <visible>control.isvisible(10101)+string.equals(#Play.Current.Genre)+[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+        <control Style="Ticker4">
+			<description>Genre (4x3)</description>
+            <type>fadelabel</type>
+            <id>1</id>
+			<posY>450</posY>
+            <label>#(L(174)) #Play.Current.Genre #(iif(neq(#Play.Current.Composer,''),'Composer: #Play.Current.Composer','')) #(iif(neq( #Play.Current.Conductor,''),'Conductor: #Play.Current.Conductor',''))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <visible>!control.isvisible(10101)+string.equals(#Play.Current.Genre)+[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>4448</id>
+			<label>#Play.Current.Lyrics</label>
+            <spinColor>#amped.text2dim.color</spinColor>
+            <visible>String.equals(#Play.Current.Lyrics)+[Control.hasfocus(4447)]</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>Lyrics #(L(394))</label>
+            <visible>!String.equals(#Play.Current.Lyrics)+[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+		
+        <!-- Track Details Ticker -->
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#Play.Current.BitRate,''),'#Play.Current.BitRate | ',''))#(iif(neq(#Play.Current.BitRateMode,''),'#Play.Current.BitRateMode | ',''))#(iif(neq(#Play.Current.BPM,''),'#Play.Current.BPM | ',''))#(iif(neq(#Play.Current.SampleRate,''),'#Play.Current.SampleRate | ',''))#(iif(neq(#Play.Current.FileType,''),'#Play.Current.FileType | ',''))#(iif(neq(#Play.Current.Codec,''),'#Play.Current.Codec | ',''))#(iif(neq(#Play.Current.Channels,''),string.format('{0} {1} | ', L(627), #Play.Current.Channels),''))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <visible>[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<posY>670</posY>
+            <label>#(iif(neq(#Play.Current.DateAdded,''),string.format('{0} {1} | ', L(1230), #Play.Current.DateAdded),''))#(iif(neq(#Play.Current.TimesPlayed,''),'Played: #Play.Current.TimesPlayedx | ',''))#(iif(neq(#Play.Current.DateLastPlayed,''),string.format('{0} {1} | ', L(1231), #Play.Current.DateLastPlayed),''))</label>
+			<textcolor>#amped.text1nf.color</textcolor>
+            <visible>[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+        </control>
+		
+	<!--  LED Vu Meter -->
+		<control>
+		  <type>image</type>
+		  <description>vu_background</description>
+		  <id>1</id>
+		  <posX>130</posX>
+		  <posY>580</posY>
+		  <width>175</width>
+		  <height>45</height>
+		  <texture>background_glass_menu_area.png</texture>
+		  <colordiffuse>#amped.border.color</colordiffuse>
+		  <visible>!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		 <control>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>140</posX>
+		  <posY>590</posY>
+		  <width>150</width>
+		  <height>15</height>
+		  <texture>VU aus led.png</texture>
+		  <visible>!Player.playing+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+		  <type>image</type>
+		  <id>999</id>
+		  <posX>140</posX>
+		  <posY>590</posY>
+		  <width>150</width>
+		  <height>15</height>
+		  <imagepath>Vumeter\LedVu</imagepath>
+		  <texture>#VUMeterL</texture>
+		  <colordiffuse>#amped.border.color</colordiffuse>
+		  <visible>Player.HasAudio + Player.playing+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		 <control>
+		  <type>image</type>
+		  <id>1</id>
+		  <posX>140</posX>
+		  <posY>600</posY>
+		  <width>150</width>
+		  <height>15</height>
+		  <texture>VU aus led.png</texture>
+		  <visible>!Player.playing+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+		  <type>image</type>
+		  <id>998</id>
+		  <posX>140</posX>
+		  <posY>600</posY>
+		  <width>150</width>
+		  <height>15</height>
+		  <imagepath>Vumeter\LedVu</imagepath>
+		  <texture>#VUMeterR</texture>
+		  <colordiffuse>#amped.border.color</colordiffuse>
+		  <visible>Player.HasAudio + Player.playing+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+    </controls>
+</window>

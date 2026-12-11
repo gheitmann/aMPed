@@ -1,0 +1,308 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <define>#Trakt.Movie.AddedDate:-</define>
+    <define>#Trakt.Movie.WatchedDate:-</define>
+  <controls>
+	<control Style="Title">
+		<description>Movie Title</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Title</label>
+      <visible>!string.equals(#Trakt.Movie.Title,)</visible>
+	</control>
+	<control Style="Imagelist">
+		<type>imagelist</type>
+		<id>1</id>
+		<subitems>
+			<subitem>starbad.png</subitem>
+			<subitem>stargood.png</subitem>
+		</subitems>
+		<percentage>#Trakt.Movie.RatingAdvanced</percentage>
+		<imagesToDraw>10</imagesToDraw>
+	</control>
+	<control Style="Tagline">
+		<description>Tagline</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Tagline</label>
+      <visible>!string.equals(#Trakt.Movie.Tagline,N/A)+Control.hasfocus(4444)</visible>
+	</control>
+	<control Style="Watched">
+      <description>Rating Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <height>25</height>
+	  <keepaspectratio>yes</keepaspectratio>
+      <texture>#Trakt.Movie.Ratings.Icon.png</texture>
+      <visible>!string.equals(#Trakt.Movie.Ratings.Votes,0)</visible>
+    </control>    
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+        <visible>!string.equals(#Trakt.Movie.Overview,)</visible>
+	</control>
+	<control Style="Info Down">
+		<type>image</type>
+		<description>Info Button button for Coverflow/Filmstrip</description>
+	</control>
+	<control Style="Cover">
+		<description>Cover - List Layout</description>
+		<type>image</type>
+		<id>60</id>
+		<texture>#selectedthumb</texture>
+        <visible>[facadeview.list|control.hasfocus(4444)]</visible>
+	</control>
+	<control Style="Cover Icons">
+		<description>Cover - Icons</description>
+		<type>image</type>
+		<id>60</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<control Style="Plot List">
+		<description>Plot (List)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Overview</label>
+      <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.filmstrip]</visible>
+	</control>
+	<control Style="Plot Icons">
+		<description>Plot (Icons)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Overview</label>
+        <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+	</control>
+	<control Style="Plot Media">
+		<description>Plot (Media Playing)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Overview</label>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+	</control>
+	<control Style="Ticker">
+		<description>Movies Ticker General</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Movie.Runtime,'0'),'#Trakt.Movie.Runtime mins | ',''))#(iif(neq(#Trakt.Movie.Year ,''),'#Trakt.Movie.Year | ',''))#(iif(neq(#Trakt.Movie.Certification ,'N/A'),'#Trakt.Movie.Certification | ',''))#(iif(neq(#Trakt.Movie.Released,''),'#Trakt.Translation.Released.Label: #Trakt.Movie.Released | ',''))#(iif(neq(#Trakt.Movie.Ratings.Votes ,'0'),'#Trakt.Translation.Rating.Label: #Trakt.Movie.Ratings.Percentage% (#Trakt.Movie.Ratings.LovedCount/#Trakt.Movie.Ratings.Votes) | ',''))#(iif(neq(#Trakt.Movie.Genres,''),'#Trakt.Movie.Genres | ',''))</label>
+		<visible>!string.equals(#Trakt.Movie.Runtime,)+!window.isvisible(87284)+!window.isvisible(87286)</visible>
+    </control>
+	<control Style="Ticker">
+		<description>Movies Watched Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Movie.Runtime,'0'),'#Trakt.Movie.Runtime mins | ',''))#(iif(neq(#Trakt.Movie.Year ,''),'#Trakt.Movie.Year | ',''))#(iif(neq(#Trakt.Movie.Certification ,'N/A'),'#Trakt.Movie.Certification | ',''))#(iif(neq(#Trakt.Movie.Released,''),'#Trakt.Translation.Released.Label: #Trakt.Movie.Released | ',''))#(iif(neq(#Trakt.Movie.WatchedDate,' '),'#Trakt.Translation.Watched.Label: #Trakt.Movie.WatchedDate | ',''))#(iif(neq(#Trakt.Movie.Ratings.Votes ,'0'),'#Trakt.Translation.Rating.Label: #Trakt.Movie.Ratings.Percentage% (#Trakt.Movie.Ratings.LovedCount/#Trakt.Movie.Ratings.Votes) | ',''))#(iif(neq(#Trakt.Movie.Genres,''),'#Trakt.Movie.Genres | ',''))</label>
+		<visible>!string.equals(#Trakt.Movie.Runtime,)+window.isvisible(87284)</visible>
+    </control>
+	<control Style="Ticker">
+		<description>Movies Added Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Movie.Runtime,'0'),'#Trakt.Movie.Runtime mins | ',''))#(iif(neq(#Trakt.Movie.Year ,''),'#Trakt.Movie.Year | ',''))#(iif(neq(#Trakt.Movie.Certification ,'N/A'),'#Trakt.Movie.Certification | ',''))#(iif(neq(#Trakt.Movie.Released,''),'#Trakt.Translation.Released.Label: #Trakt.Movie.Released | ',''))#(iif(neq(#Trakt.Movie.AddedDate,' '),'Added: #Trakt.Movie.AddedDate | ',''))#(iif(neq(#Trakt.Movie.Ratings.Votes ,'0'),'#Trakt.Translation.Rating.Label: #Trakt.Movie.Ratings.Percentage% (#Trakt.Movie.Ratings.LovedCount/#Trakt.Movie.Ratings.Votes) | ',''))#(iif(neq(#Trakt.Movie.Genres,''),'#Trakt.Movie.Genres | ',''))</label>
+		<visible>!string.equals(#Trakt.Movie.Runtime,)+window.isvisible(87286)</visible>
+    </control>
+	<control Style="Logos">
+		<description>Logos group</description>
+		<type>group</type>
+		<layout>StackLayout(5,Horizontal,true)</layout>
+		<visible>Control.IsVisible(50)</visible>
+        <control>
+          <description>Certification Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Ratings\#Trakt.Movie.Certification.png</texture>
+		  <visible>string.equals(#Trakt.Movie.Certification)</visible>
+        </control>
+        <control>
+          <description>Action Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\action.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,action)</visible>
+        </control>
+        <control>
+          <description>Adventure Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\adventure.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,adventure)</visible>
+        </control>
+        <control>
+          <description>Animation Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\animation.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,animation)</visible>
+        </control>
+        <control>
+          <description>Comedy Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\comedy.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,comedy)</visible>
+        </control>
+        <control>
+          <description>Crime Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\crime.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,crime)</visible>
+        </control>
+        <control>
+          <description>Documentary Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\documentary.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,documentary)</visible>
+        </control>
+        <control>
+          <description>Drama Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Drama.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Drama)</visible>
+        </control>
+        <control>
+          <description>Family Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Family.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Family)</visible>
+        </control>
+        <control>
+          <description>Fantasy Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Fantasy.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Fantasy)</visible>
+        </control>
+        <control>
+          <description>Film-noir Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Film-noir.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Noir)</visible>
+        </control>
+        <control>
+          <description>History Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\History.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,History)</visible>
+        </control>
+        <control>
+          <description>Horror Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Horror.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Horror)</visible>
+        </control>
+        <control>
+          <description>Music Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Music.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Music)</visible>
+        </control>
+        <control>
+          <description>Musical Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Musical.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Musical)</visible>
+        </control>
+        <control>
+          <description>Mystery Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Mystery.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Mystery)</visible>
+        </control>
+        <control>
+          <description>Romance Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Romance.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Romance)</visible>
+        </control>
+        <control>
+          <description>Science Fiction Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Science-Fiction.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Science Fiction)</visible>
+        </control>
+        <control>
+          <description>Sport Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Sport.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Sport)</visible>
+        </control>
+        <control>
+          <description>Suspense Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Thriller.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Suspense)|string.contains(#Trakt.Movie.Genres,Thriller)</visible>
+        </control>
+        <control>
+          <description>War Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\War.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,War)</visible>
+        </control>
+        <control>
+          <description>Western Logo</description>
+          <type>image</type>
+          <id>0</id>
+          <width>55</width>
+          <height>40</height>
+          <texture>Logos\Genres\Western.png</texture>
+		  <visible>string.contains(#Trakt.Movie.Genres,Western)</visible>
+        </control>
+    </control>
+  </controls>
+</window>

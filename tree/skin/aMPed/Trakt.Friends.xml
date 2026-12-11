@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87260</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:Trakt #Trakt.Translation.Friends.Label</define>
+    <define property="true">#header.hover:hover_trakt.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+	<define>#Fanart.1:#Trakt.Friends.Fanart.1</define>
+	<define>#Fanart.2:#Trakt.Friends.Fanart.2</define>
+    <define>#itemtext:#selectedindex/#Trakt.Items</define>
+    <define>#topitem:#Trakt.Items</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>    
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Trakt.Common.Fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Trakt.Common.Fanart.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		
+	<control Style="Title">
+		<description>Username</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#selecteditem</label>
+		<visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+	</control>
+	<control Style="Imagelist">
+		<type>imagelist</type>
+		<id>1</id>
+		<subitems>
+			<subitem>starbad.png</subitem>
+			<subitem>stargood.png</subitem>
+		</subitems>
+		<percentage>#Trakt.Movie.RatingAdvanced</percentage>
+		<imagesToDraw>10</imagesToDraw>
+	</control>
+	<control Style="Tagline">
+		<id>1</id>
+		<description>Full name</description>
+		<type>textboxscrollup</type>
+		<label>#Trakt.User.FullName</label>
+		<textcolor>#amped.textdim.color</textcolor>
+		<visible>string.equals(#Trakt.View.Level,Friends)</visible>
+	</control>
+	<control Style="View">
+		<description>Current User</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#Trakt.User.Username</label>
+		<visible>!string.equals(#Trakt.View.Level,Friends)+!Control.hasfocus(4444)</visible>
+	</control>
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+	</control>
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	  <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<textvisible3>yes</textvisible3>
+			<textcolor3>#amped.text2f.color</textcolor3>
+			<onleft>50</onleft>
+			<onright>4444</onright>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+        </control>
+      </control>
+    </control>		
+    
+	<control Style="Radio Logo">
+		<description>Friend Logo</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+        <visible>!string.equals(#Trakt.View.Level,WatchedHistory)</visible>
+	</control>
+	<control Style="Plot List">
+		<id>1</id>
+		<description>About</description>
+		<type>textboxscrollup</type>
+		<label>#Trakt.User.About</label>
+		<visible>!string.equals(#Trakt.View.Level,WatchedHistory)+Control.hasfocus(4444)</visible>
+	</control>
+		
+	<control Style="Ticker">
+		<description>Join Date | Location</description>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.User.JoinDate,''),'#Trakt.Translation.Joined.Label: #Trakt.User.JoinDate | ',''))#(iif(neq(#Trakt.User.Location,''),'#Trakt.Translation.Location.Label: #Trakt.User.Location | ',''))</label>
+		<type>fadelabel</type>
+		<visible>!string.equals(#Trakt.View.Level,WatchedHistory)+!string.equals(#Trakt.User.JoinDate,)</visible>
+    </control>
+    
+    <!-- Trakt Episodes -->
+	<control Style="Title">
+		<description>Show Title</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Show.Title</label>
+		<visible>string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
+	</control>
+	<control Style="Title2">
+		<id>1</id>
+		<description>Episode Title</description>
+		<type>textboxscrollup</type>
+		<label>#Trakt.Episode.Seasonx#Trakt.Episode.Number: #Trakt.Episode.Title</label>
+		<textcolor>#amped.textdim.color</textcolor>
+		<visible>!string.equals(#Trakt.Episode.Title,)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
+	</control>
+	<!-- Rating Icons -->
+	<control Style="Watched">
+      <description>Rating Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <height>25</height>
+	  <keepaspectratio>yes</keepaspectratio>
+      <texture>#Trakt.Episode.Ratings.Icon.png</texture>
+      <visible>!string.equals(#Trakt.Episode.Ratings.Votes,0)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
+    </control>
+	<control Style="Thumb">
+		<description>Cover</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+        <visible>string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
+	</control>
+	<control Style="Plot List">
+		<description>Episode Plot</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Episode.Overview</label>
+		<visible>!string.equals(#Trakt.Episode.Overview,)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)+Control.hasfocus(4444)</visible>
+    </control>
+	<control Style="Ticker">
+		<description>Episodes Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Show.Network,''),'#Trakt.Show.Network | ',''))#(iif(neq(#Trakt.Episode.Runtime,'0'),'#Trakt.Episode.Runtime | ',''))#(iif(neq(#Trakt.Show.Certification ,'N/A'),'#Trakt.Show.Certification | ',''))#(iif(neq(#Trakt.Show.AirTime,''),'#Trakt.Show.AirDay #Trakt.Show.AirTime | ',''))#(iif(neq(#Trakt.Episode.FirstAired ,''),'#Trakt.Translation.FirstAired.Label: #Trakt.Episode.FirstAired | ',''))</label>
+		<visible>!string.equals(#Trakt.Show.AirTime,)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,episode)</visible>
+	</control>
+	
+	<!-- Movies -->
+	<control Style="Title">
+		<description>Movie Title</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Title</label>
+		<visible>string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)</visible>
+	</control>
+	<control Style="Tagline">
+		<description>Tagline</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Movie.Tagline</label>
+      <visible>!string.equals(#Trakt.Movie.Tagline,N/A)+Control.hasfocus(4444)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)</visible>
+	</control>
+	<!-- Rating Icons -->
+	<control Style="Watched">
+      <description>Rating Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <height>25</height>
+	  <keepaspectratio>yes</keepaspectratio>
+      <texture>#Trakt.Movie.Ratings.Icon.png</texture>
+      <visible>!string.equals(#Trakt.Movie.Ratings.Votes,0)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)</visible>
+    </control>
+	<control Style="Cover">
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>60</id>
+      <texture>#selectedthumb</texture>
+      <visible>string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)</visible>
+    </control>
+	<control Style="Plot List">
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Trakt.Movie.Overview</label>
+      <visible>!string.equals(#Trakt.Movie.Overview,)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)+Control.hasfocus(4444)</visible>
+    </control>
+	<control Style="Ticker">
+		<description>Movies Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Movie.Runtime,'0'),'#Trakt.Movie.Runtime mins | ',''))#(iif(neq(#Trakt.Movie.Year ,''),'#Trakt.Movie.Year | ',''))#(iif(neq(#Trakt.Movie.Certification ,'N/A'),'#Trakt.Movie.Certification | ',''))#(iif(neq(#Trakt.Movie.Released,''),'#Trakt.Translation.Released.Label: #Trakt.Movie.Released | ',''))#(iif(neq(#Trakt.Movie.Genres,''),'#Trakt.Movie.Genres | ',''))</label>
+		<visible>!string.equals(#Trakt.Movie.Runtime,)+string.equals(#Trakt.View.Level,WatchedHistory)+string.equals(#Trakt.Selected.Type,movie)</visible>
+		<animation effect="fade" time="200" reversible="true">VisibleChange</animation>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>747</id>
+    <defaultcontrol>7</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:100746</define>
+    <define>#itemcount:#selectedindex/#itemcount Episodes</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <!-- <control>
+            <description>status</description>
+            <type>label</type>
+            <id>2</id>
+            <posX>250</posX>
+            <posY>70</posY>
+            <label>6035</label>
+            <font>font16</font>
+            <align>right</align>
+        </control> -->
+        <control Style="Backdrop Overlay">
+            <description>Background for Big List/Playlists</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>Control.isvisible(50)</visible>
+        </control>
+        <control Style="Title Label">
+            <description>Button Label</description>
+            <type>label</type>
+            <id>1</id>
+            <label>#highlightedbutton</label>
+            <visible>!Control.hasfocus(50)</visible>
+        </control>
+        <control Style="Title Label">
+            <description>Selected item Label</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+            <visible>Control.hasfocus(50)</visible>
+        </control>
+        <control Style="Album">
+            <description>listcontrol</description>
+            <type>listcontrol</type>
+            <id>50</id>
+            <onleft>7</onleft>
+            <onright>7</onright>
+        </control>
+        <control Style="Menu Group">
+			<type>group</type>
+			<layout>StackLayout</layout>
+			<description>group element</description>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		 <control>
+			<description>Search by Title</description>
+			<type>button</type>
+			<id>7</id>
+			<label>6032</label>
+			<onup>9</onup>
+			<ondown>8</ondown>
+			<onleft>50</onleft>
+			<onright>50</onright>
+		  </control>
+		<control>
+			<description>Search by keyword</description>
+			<type>button</type>
+			<id>8</id>
+			<label>6033</label>
+			<onup>7</onup>
+			<ondown>9</ondown>
+			<onleft>50</onleft>
+			<onright>50</onright>
+		  </control>
+		  <control>
+			<description>Search by genre</description>
+			<type>button</type>
+			<id>9</id>
+			<label>6034</label>
+			<onup>8</onup>
+			<ondown>7</ondown>
+			<onleft>50</onleft>
+			<onright>50</onright>
+		  </control>
+		</control>
+	  <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

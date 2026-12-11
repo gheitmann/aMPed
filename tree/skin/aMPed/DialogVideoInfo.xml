@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2003</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+	<define>#selecteditem:</define>
+	<define>#header.label:#currentmodule</define>
+    <define>#header.image:-</define>
+    <define property="true">#header.hover:hover_my videos.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #view</define>
+    <define>#topitem:#itemcount #view</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- Menu -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>11899</onexit>
+		<control Style="Menu Group">
+			<type>group</type>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<visible>[control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(5)|control.hasfocus(6)|control.hasfocus(7)|control.hasfocus(8)|control.hasfocus(26)]</visible>
+			<control>
+				<description>Play Button</description>
+				<type>button</type>
+				<id>2</id>
+				<label>208</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>11</onup>
+				<ondown>3</ondown>
+			</control>
+			<control>
+				<description>Plot</description>
+				<type>checkbutton</type>
+				<id>3</id>
+				<label>207</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>2</onup>
+				<ondown>4</ondown>
+			</control>
+			<control>
+				<description>Cast</description>
+				<type>checkbutton</type>
+				<id>4</id>
+				<label>206</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>3</onup>
+				<ondown>7</ondown>
+			</control>
+			<control>
+				<description>User review</description>
+				<type>checkbutton</type>
+				<id>7</id>
+				<label>183</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>4</onup>
+				<ondown>5</ondown>
+			</control>
+			<control>
+				<description>Refresh</description>
+				<type>button</type>
+				<id>5</id>
+				<label>184</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>7</onup>
+				<ondown>26</ondown>
+			</control>
+			<control>
+				<description>Rename Title Button</description>
+				<type>button</type>
+				<id>26</id>
+				<label>118</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>5</onup>
+				<ondown>6</ondown>
+			</control>
+			<control>
+				<description>Watched</description>
+				<type>checkbutton</type>
+				<id>6</id>
+				<label>1010</label>
+				<onleft>11899</onleft>
+				<onright>24</onright>
+				<onup>26</onup>
+				<ondown>2</ondown>
+			</control>
+		  </control>
+		</control>
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>11899</defaultcontrol>
+		<onexit>2</onexit>
+		<control Style="Menu Group">
+		<visible>[control.hasfocus(11899)|control.hasfocus(97270)|control.hasfocus(10)|control.hasfocus(11)]</visible>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<control Style="Link">
+				<description>Trailers</description>
+				<id>11899</id>
+				<type>button</type>
+				<label>#Trailers.Translation.Trailers.Label...</label>
+				<visible allowhiddenfocus="true">plugin.isenabled(Trailers)</visible>
+				<onup>11</onup>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<ondown>97270</ondown>
+			</control>
+			<control Style="Link">
+				<description>Trakt Context Menu</description>
+				<type>button</type>
+				<id>97270</id>
+				<label>Trakt...</label>
+				<onup>11899</onup>
+				<ondown>10</ondown>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<visible>plugin.isenabled(Trakt)</visible>
+			</control>
+		</control>
+		<control Style="Menu Group">
+			<type>group</type>
+			<dimColor>ffffffff</dimColor>
+			<visible>[control.hasfocus(11899)|control.hasfocus(97270)|control.hasfocus(10)|control.hasfocus(11)]</visible>
+        <control>
+            <description>image title:</description>
+            <type>label</type>
+            <id>30</id>
+            <posX>35</posX>
+            <posY>355</posY>
+            <label>734</label>
+        </control>
+        <control>
+            <description>spin control</description>
+            <type>spincontrol</type>
+            <id>10</id>
+            <posX>250</posX>
+            <posY>365</posY>
+            <align>right</align>
+            <onup>97270</onup>
+            <ondown>11</ondown>
+            <onleft>2</onleft>
+            <onright>11</onright>
+        </control>
+        <control>
+            <description>disc:</description>
+            <type>label</type>
+            <id>100</id>
+            <posX>35</posX>
+            <posY>1385</posY>
+            <label>427</label>
+        </control>
+        <control>
+            <description>disc select</description>
+            <type>spincontrol</type>
+            <id>11</id>
+            <posX>250</posX>
+            <posY>1395</posY>
+            <align>right</align>
+            <onup>10</onup>
+            <ondown>11899</ondown>
+            <onleft>10</onleft>
+			<onright>10</onright>
+            <textcolor>#amped.textf.color</textcolor>
+            <buddycontrolid>100</buddycontrolid>
+            <showrange>no</showrange>
+        </control>
+	  </control>
+	</control>
+		<control Style="Tagline">
+			<description>Last DB Update Value</description>
+			<id>0</id>
+			<type>textboxscrollup</type>
+			<label>#(L(1279))#lastupdate</label>
+		</control>
+
+	<!-- Title/Rating Stars -->
+        <control Style="Title">
+            <description>Movie Title value</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#title</label>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+                <subitem>starbad.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <percentage>#rating</percentage>
+            <imagesToDraw>10</imagesToDraw>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<!-- Watched Icons -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>UnWatched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlayunwatched.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+            <visible>string.equals(#iswatched,no)+string.equals(#director)</visible>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Watched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlaywatched.png</texture>
+			<colordiffuse>#amped.played.color</colordiffuse>
+            <visible>string.equals(#iswatched,yes)+string.equals(#director)</visible>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'0'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+            <textcolor>#amped.played.color</textcolor>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,yes)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Plot List">
+            <description>Plot value</description>
+            <type>textboxscrollup</type>
+            <id>20</id>
+            <label>#plot</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control Style="Plot List">
+            <description>Review value</description>
+            <type>textboxscrollup</type>
+            <id>23</id>
+            <label>#userreview</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control Style="Plot List">
+            <description>Biography value</description>
+            <type>textboxscrollup</type>
+            <id>20</id>
+            <label>#Actor.Biography</label>
+			<visible>facadeview.list+string.equals(#hideActorinfo, False)</visible>
+        </control>
+        
+		<!-- Cover -->
+        <control Style="Thumb">
+            <type>image</type>
+            <description>Cover Picture</description>
+            <id>21</id>
+            <texture>#thumb</texture>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+
+    <!-- ********** Actor /Director  Info (View Only In Actors View)  ********** -->
+        <control Style="Thumb Album">
+			<description>Actors/Cast Image</description>
+			<type>image</type>
+			<id>25</id>
+			<texture>#actorThumb</texture>
+			<visible>[Control.isvisible(24)+!control.isvisible(10101)]|[Control.hasfocus(24)+control.isvisible(10101)]</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="0" start="0,-250" end="0,-250" condition="control.hasfocus(24)+!control.isvisible(10101)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Album">
+			<description>Actors/Cast List</description>
+			<type>listcontrol</type>
+			<id>24</id>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<textvisible2>no</textvisible2>
+			<textvisible3>no</textvisible3>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+		</control>
+        <control Style="Plot List">
+            <description>Cast textarea (Old style for Non EN Scrapers)</description>
+            <type>textbox</type>
+            <id>22</id>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <onup>10</onup>
+            <ondown>10</ondown>
+            <spinPosX>370</spinPosX>
+            <spinPosY>640</spinPosY>
+            <label>#cast</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<!--  Logos -->
+		<control Style="Logos">
+			<description>Logos group</description>
+			<type>group</type>
+			<layout>StackLayout(0, Horizontal, true)</layout>
+            <control>
+                <description>Certification (MPAA) Logo</description>
+                <type>image</type>
+                <id>0</id>
+                <width>57</width>
+                <height>37</height>
+                <texture>logos\ratings\#mpaarating.png</texture>
+                <keepaspectratio>yes</keepaspectratio>
+            </control>
+			<control>
+			  <description>Video codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Video resolution</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoResolution.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Aspect ratio</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AspectRatio.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio channels</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioChannels.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Subtitles</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\subtitles.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			  <visible>string.equals(#HasSubtitles,True)</visible>
+			</control>
+		 </control>
+        <!-- Detail ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>| #(iif(neq(#runtime,''),'#runtime | ',''))#(iif(neq(#year,''),'#year | ',''))#(iif(neq(#mpaarating ,'unknown'),'#mpaarating | ',''))#(iif(neq(#strrating ,'0'),'#strrating | ',''))#(iif(neq(#votes,''),string.format('{0} {1} | ', L(205), #votes),''))#(iif(neq(#genre,''),'#genre | ',''))#(iif(neq(#country,'unknown'),'#country | ',''))#(iif(neq(#director,''),string.format('{0} {1} | ', L(199), #director),''))#(iif(neq(#credits,'unknown'),string.format('{0} {1} | ', L(200), #credits),''))#(iif(neq(#studios,'unknown'),string.format('{0} {1} | ', L(1274), #studios),''))#(iif(neq(#language,'unknown'),string.format('{0} {1} | ', L(1275), #language),''))</label>
+            <visible>string.equals(#hideinfo,False)</visible>
+        </control>
+    </controls>
+</window>

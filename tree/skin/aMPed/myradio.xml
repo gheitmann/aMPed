@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>30</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:665</define>
+    <define property="true">#header.hover:hover_my radio.png</define>
+    <define>#Play.Current.Album:-</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(812))</define>
+    <define>#topitem:#itemcount #(L(812))</define>
+    <define property="true">#amped.backdrop.overlay:nolist</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <!-- ********** Station Header **********-->
+		<control Style="View">
+            <description>Station Header - List View</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <label>812</label>
+            <visible>Control.HasFocus(50)+facadeview.list</visible>
+        </control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+                    <description>Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10</onup>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                </control>
+                <control>
+                    <description>Previous</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>210</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <action>15</action>
+                </control>
+                <control>
+                    <description>Next</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label>209</label>
+                    <onright>50</onright>
+                    <onup>6</onup>
+                    <action>14</action>
+                </control>
+                <control>
+                    <description>Radio Guide</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>533</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>9</ondown>
+                    <onup>7</onup>
+                    <hyperlink>762</hyperlink>
+                </control>
+				<control>
+					<description>Recorded Radio</description>
+					<type>button</type>
+					<id>9</id>
+					<label>914</label>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<onup>8</onup>
+					<ondown>10</ondown>
+					<hyperlink>763</hyperlink>
+				</control>
+				<control>
+					<description>Radio Search</description>
+					<type>button</type>
+					<id>10</id>
+					<label>137</label>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<onup>9</onup>
+					<ondown>2</ondown>
+					<hyperlink>8900</hyperlink>
+				</control>
+            </control>
+        </control>
+        <import>common.facade.radiowide.xml</import>
+
+		<control Style="Title">
+			<description>Selected item Label</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<label>#selecteditem</label>
+		</control>
+
+        <!-- Station Logos -->
+		<control Style="Thumb">
+			<description>Station Logo Album Layout (4x3))</description>		
+	        <id>204</id>		
+	        <type>image</type>		
+	        <texture>#selectedthumb</texture>	
+			<visible>facadeview.list+!control.isvisible(10101)</visible>
+	    </control>
+		<control Style="Cover Icons">
+			<description>Station Logo Album Layout (Widescreen)</description>		
+	        <id>205</id>		
+	        <type>image</type>		
+	        <posY>207</posY>		
+			<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+			<border></border>
+			<visible>facadeview.list+control.isvisible(10101)+control.hasfocus(50)</visible>
+	    </control>
+		<control Style="Icons Cover">
+			<description>Station Logo (Wall Icons Layout)</description>
+			<id>206</id>
+			<type>image</type>
+			<valign>middle</valign>
+			<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+			<border></border>
+		</control>
+	<import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

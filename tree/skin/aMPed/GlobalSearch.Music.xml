@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>30885</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Search Music</define>
+    <define property="true">#header.hover:hover_Search Music.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Blue Abstract.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<!-- <control>
+			<description>Update Global Search</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>25</posX>
+			<posY>85</posY> 
+			<width>30</width>
+            <height>30</height>
+            <texture>extension_update.png</texture>
+			<visible>string.equals(#mpei.fac44102_7190_4006_b7aa_60d0e7c17638.haveupdate,true)</visible>
+		</control> -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>0</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+                <visible>!Control.HasFocus(50)</visible>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Search Phrase Button</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>#GlobalSearch.Translation.SearchPhrase.Label</label>
+                    <onup>4</onup>
+                    <ondown>7</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+                <control>
+                    <description>Search History</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label>#GlobalSearch.Translation.SearchHistory.Label</label>
+                    <onup>2</onup>
+                    <ondown>6</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+                <control>
+                    <type>image</type>
+                    <description>Divider image</description>
+                    <id>999</id>
+                    <texture>hbar1.png</texture>
+                    <keepaspectratio>yes</keepaspectratio>
+                </control>
+                <control>
+                    <description>Search fields (Song, Album, Artist, etc.)</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>#GlobalSearch.Translation.SearchFields.Label</label>
+                    <ondown>10</ondown>
+                    <onup>7</onup>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control>
+					<type>button</type>
+					<description>Search Type</description>
+					<id>10</id>
+					<label>#GlobalSearch.Translation.SearchType.Label</label>
+                    <ondown>3</ondown>
+                    <onup>6</onup>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+				</control>
+                <control>
+                    <description>Case sensitivity</description>
+                    <type>checkbutton</type>
+                    <id>3</id>
+                    <label>#GlobalSearch.Translation.CaseSensitive.Label</label>
+                    <ondown>8</ondown>
+                    <onup>10</onup>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+                <control>
+                    <type>image</type>
+                    <description>Divider image</description>
+                    <id>999</id>
+                    <texture>hbar1.png</texture>
+                    <keepaspectratio>yes</keepaspectratio>
+                </control>
+				<control Style="Link">
+                    <description>Jump to (my) music</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>2</label>
+                    <hyperlink>501</hyperlink>
+                    <onup>3</onup>
+                    <ondown>9</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control Style="Link">
+                    <description>Jump to Playlist</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>4555</label>
+                    <hyperlink>500</hyperlink>
+                    <onup>8</onup>
+                    <ondown>4</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control Style="Link">
+                    <description>Jump to playing now</description>
+                    <type>button</type>
+                    <id>4</id>
+                    <label>4540</label>
+                    <hyperlink>510</hyperlink>
+                    <onup>9</onup>
+                    <ondown>2</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+					<visible>player.hasmedia</visible>
+                </control>
+				<!-- <control>
+					<description>MPEIUPDATE:fac44102-7190-4006-b7aa-60d0e7c17638</description>
+					<type>button</type>
+					<id>59</id>
+					<label>New version</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+					<onup>4</onup>
+					<ondown>2</ondown> 
+					<visible>string.equals(#mpei.fac44102_7190_4006_b7aa_60d0e7c17638.haveupdate,true)</visible>
+				</control> -->
+            </control>
+        </control>
+
+        <!-- Title and Data -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+        </control>
+		<control Style="Thumb Album">
+			<description>Thumb Image (Artist, Album, Video)</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#selectedthumb</texture>
+			<visible>!control.isvisible(10101)|[control.isvisible(10101)+control.hasfocus(50)]</visible>
+		</control>
+        <!-- <control>
+            <description>Startup Guide</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <posX>20</posX>
+            <posY>510</posY>
+            <width>340</width>
+            <font>font16</font>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <label>Press Left Arrow for Menu</label>
+            <visible>!string.equals(#selecteditem)</visible>
+            <animation effect="fade" time="450">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control> -->
+        <import>common.facade.radio.xml</import>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>1005</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:674</define>
+    <define property="true">#header.hover:hover_MP.png</define>
+    <define>#multiimagepath:Floral</define>
+    <define>#backdrop:animations\Floral\Lotus.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+	<import>common.time.xml</import>
+	<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>101005</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+		<texture>hover_watch menu.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+    <!--Thumb Settings -->
+	<control Style="SettingsL">
+      <description>buttons</description>
+      <type>group</type>
+	  <posY>150</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>bbffffff</dimColor>
+        <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>5</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <!--Music-->
+        <control Style="Title2">
+          <description>Music section label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>249</label>
+          <align>left</align>
+        </control>
+        <control Style="SettingsL">
+          <description>Create music thumb button</description>
+          <type>checkbutton</type>
+          <id>2</id>
+          <label>300150</label>
+          <onright>10</onright>
+          <onup>11</onup>
+        </control>
+        <control Style="SettingsL">
+          <description>Delete music thumbs button</description>
+          <type>button</type>
+          <id>3</id>
+          <label>300151</label>
+          <onright>10</onright>
+        </control>
+        <!--pictures-->
+        <control Style="Title2">
+          <description>Pictures section label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300152</label>
+          <align>left</align>
+        </control>
+        <control Style="SettingsL">
+          <description>Create pictures thumbs button</description>
+          <type>checkbutton</type>
+          <id>4</id>
+          <label>300153</label>
+          <onright>10</onright>
+        </control>
+        <control Style="SettingsL">
+          <description>Delete pictures thumbs button</description>
+          <type>button</type>
+          <id>5</id>
+          <label>300154</label>
+          <onright>10</onright>
+        </control>
+        <!--Videos-->
+        <control Style="Title2">
+          <description>Videos section label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300155</label>
+          <align>left</align>
+        </control>
+        <control Style="SettingsL">
+          <description>Create video thumbs button</description>
+          <type>checkbutton</type>
+          <id>6</id>
+          <label>300156</label>
+          <onright>10</onright>
+        </control>
+        <control Style="SettingsL">
+          <description>Leave a thumb button</description>
+          <type>checkbutton</type>
+          <id>7</id>
+          <label>300157</label>
+          <onright>10</onright>
+        </control>
+        <control Style="SettingsL">
+          <description>Delete video thumbs button</description>
+          <type>button</type>
+          <id>8</id>
+          <label>300158</label>
+          <onright>10</onright>
+        </control>
+        <control Style="SettingsL">
+          <description>Clear blacklisted thumbs button</description>
+          <type>button</type>
+          <id>20</id>
+          <label>300227</label>
+          <onright>10</onright>
+          <ondown>11</ondown>
+        </control>
+    </control>
+    <control Style="SettingsL">
+      <description>Videos section preview label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posY>595</posY>
+      <label>300159</label>
+      <textcolor>#amped.text2f.color</textcolor>
+    </control>
+	<control Style="SettingsL">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>635</posY>
+        <dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <layout>GridLayout(2, 2, 0, 0, 0)</layout>
+        <!--Videos Thumb columns rows-->
+        <control Style="View">
+          <description>Thumb columns/rows for videos</description>
+          <type>label</type>
+          <id>1</id>
+          <width>187</width>
+          <label>450</label>
+          <valign>top</valign>
+        </control>
+        <control Style="View">
+          <description>Rows label</description>
+          <type>label</type>
+          <id>1</id>
+          <width>187</width>
+          <label>300160</label>
+          <valign>middle</valign>
+        </control>
+        <control>
+          <description>Columns spincontrol</description>
+          <type>spincontrol</type>
+          <id>11</id>
+          <onup>20</onup>
+          <ondown>2</ondown>
+          <onright>12</onright>
+        </control>
+        <control>
+          <description>Rows spincontrol</description>
+          <type>spincontrol</type>
+          <id>12</id>
+          <onup>20</onup>
+          <ondown>2</ondown>
+          <onleft>11</onleft>
+          <onright>10</onright>
+        </control>
+    </control>
+
+    <!--Thumbs quality / appearance -->
+	<control Style="SettingsR">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>150</posY>
+        <dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(0,Vertical,true)</layout>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>5</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <control Style="Title2">
+          <description>Thumb quality spin label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300145</label>
+          <align>left</align>
+        </control>
+        <control>
+            <description>Thumb quality</description>
+            <type>spincontrol</type>
+            <id>10</id>
+            <onup>11</onup>
+            <ondown>12</ondown>
+            <onright>20</onright>
+        </control>
+    </control>
+    <!--Thumbs quality labels-->
+	 <!--<control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Thumb quality Detail ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#thumbResolution,''),'#(L(169)) #thumbResolution | ',''))#(iif(neq(#thumbCompositing,''),'#(L(300146)) #thumbCompositing | ',''))#(iif(neq(#thumbInterpolation,''),'#(L(300147)) #thumbInterpolation | ',''))#(iif(neq(#thumbSmoothing,''),'#(L(300148))  #thumbSmoothing | ',''))#(iif(neq(#thumbScreen,''),'#(L(300149)) #thumbScreen | ',''))</label>
+	</control>
+	 <control Style="Actors List BG">
+		<description>Actors Background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>20</posX>
+		<posY>240</posY>
+        <width>300</width>
+		<height>390</height>
+	</control> -->
+	<control Style="SettingsR">
+      <description>buttons</description>
+      <type>group</type>
+      <posY>220</posY>
+      <lineSpacing>0.8</lineSpacing>
+	  <dimColor>ffffffff</dimColor>
+      <layout>StackLayout(0, Vertical, True)</layout>
+	  <animation effect="zoom" time="5" end="92,92" condition="true">conditional</animation>
+        <control Style="View">
+          <description>Screen type label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300149</label>
+        </control>
+        <control Style="SettingsR">
+            <description>Screen value</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <label>   #thumbScreen</label>
+        </control>
+        <control Style="View">
+          <description>Resolution label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>169</label>
+        </control>
+        <control Style="SettingsR">
+          <description>Resolution value</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>  #thumbResolution</label>
+        </control>
+        <control Style="View">
+          <description>Compositing label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300146</label>
+        </control>
+        <control Style="SettingsR">
+          <description>Compositing value</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>  #thumbCompositing</label>
+        </control>
+        <control Style="View">
+          <description>Interpolation label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300147</label>
+        </control>
+        <control Style="SettingsR">
+          <description>Interpolation value</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>  #thumbInterpolation</label>
+        </control>
+        <control Style="View">
+          <description>Smoothing label</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>300148</label>
+        </control>
+        <control Style="SettingsR">
+          <description>Smoothing value</description>
+          <type>fadelabel</type>
+          <id>1</id>
+          <label>  #thumbSmoothing</label>
+        </control>
+    </control>
+	<import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

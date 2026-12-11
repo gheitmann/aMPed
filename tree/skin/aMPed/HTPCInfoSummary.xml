@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!-- *** TV Summary *** -->
+		<!-- *** TV Card Information *** -->
+		<control>
+			<description>TV</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>130</posY>
+			<width>40</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo/htpcinfo_tvcard.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>TV</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>80</posX>
+			<posY>130</posY>
+			<label>TV Cards</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>TVCard</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>130</posY>
+			<label>(#HTPCInfo.TVDeviceCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>130</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on #HTPCInfo.TVServerIPAddress</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>TVCard Signal Quality</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>160</posY>
+			<label>Signal Quality:</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Signal Quality Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>160</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice1SignalQuality</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>TVCard Signal Level</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>190</posY>
+			<label>Signal Level:</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Signal Level Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>190</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice1SignalLevel</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>TVCard 2</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>220</posY>
+			<label>Type:</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>220</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type), #HTPCInfo.TVDevice2Enabled on #HTPCInfo.TVServerIPAddress</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>TVCard Signal Quality</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>250</posY>
+			<label>Signal Quality:</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Signal Quality Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>250</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice2SignalQuality</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>TVCard Signal Level</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>280</posY>
+			<label>Signal Level:</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TVCard Signal Level Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>280</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice2SignalLevel</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+
+		<!-- *** Clients *** -->
+		<control>
+			<description>Clients Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>320</posY>
+			<width>40</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo/htpcinfo_client.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Clients</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>80</posX>
+			<posY>320</posY>
+			<label>Clients</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Client Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>320</posY>
+			<label>(#HTPCInfo.TVClientCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Client Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>320</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Client Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>350</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+
+		<!-- *** Codecs *** -->
+		<control>
+			<description>Codecs Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>385</posY>
+			<width>40</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo/htpcinfo_codec.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Codecs</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>80</posX>
+			<posY>385</posY>
+			<label>Codecs</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Codec Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>385</posY>
+			<label>(#HTPCInfo.CodecCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Codec Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>385</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Codec1Description (#HTPCInfo.Codec1Manufacturer) Version #HTPCInfo.Codec1Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Codec Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>415</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Codec2Description (#HTPCInfo.Codec2Manufacturer) Version #HTPCInfo.Codec2Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Codec Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>445</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Codec3Description (#HTPCInfo.Codec3Manufacturer) Version #HTPCInfo.Codec3Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Codec Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>475</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Codec4Description (#HTPCInfo.Codec4Manufacturer) Version #HTPCInfo.Codec4Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+
+		<!-- *** Sensor Informations *** -->
+		<control>
+			<description>Sensor</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>510</posY>
+			<width>40</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo/htpcinfo_sensor.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Sensor</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>80</posX>
+			<posY>510</posY>
+			<label>Sensors</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Temperature Sensors</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>510</posY>
+			<label>Tmp:</label>
+			<textcolor>ff808080</textcolor>
+            <align>right</align>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Temperature Sensors Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>510</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SensorTemperature0, #HTPCInfo.SensorTemperature1, #HTPCInfo.SensorTemperature2, #HTPCInfo.SensorTemperature3, #HTPCInfo.SensorTemperature4, #HTPCInfo.SensorTemperature5</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>Fan Sensors</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>540</posY>
+			<label>Fans:</label>
+			<textcolor>ff808080</textcolor>
+            <align>right</align>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Fan Sensors Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>540</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SensorFan0, #HTPCInfo.SensorFan1, #HTPCInfo.SensorFan2</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+		<control>
+			<description>Voltage Sensors</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>570</posY>
+			<label>Voltage:</label>
+			<textcolor>ff808080</textcolor>
+            <align>right</align>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Voltage Sensors Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>570</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SensorVoltage0, #HTPCInfo.SensorVoltage1, #HTPCInfo.SensorVoltage2</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+		</control>
+	</controls>
+</window>

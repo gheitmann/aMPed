@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>508</id>
+    <defaultcontrol>20</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Blue Abstract.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define>#amped.backdrop.overlay:textyes</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+        <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<control Style="Thumb">
+            <type>image</type>
+            <description>Album Art image</description>
+            <id>10</id>
+            <texture>-</texture>
+			<visible>yes</visible>
+        </control>
+		<control Style="Background">
+            <type>image</type>
+            <description>Amazon Logo image</description>
+            <id>30</id>
+            <posY>625</posY>
+			<height>40</height>
+            <texture>amazonlogo.png</texture>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<valign>bottom</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Align Right">
+            <type>label</type>
+            <description>Album Cover Art Label</description>
+            <id>11</id>
+            <posX>64</posX>
+            <posY>670</posY>
+            <label>4519</label>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control Style="Title3">
+            <type>label</type>
+            <description>No matches label</description>
+            <id>15</id>
+            <label>4516</label>
+			<align>center</align>
+        </control>
+        <control Style="Title Label">
+            <type>fadelabel</type>
+            <description>Artist value</description>
+            <id>12</id>
+            <label>-</label>
+        </control>
+        <control Style="Title2">
+            <type>fadelabel</type>
+            <description>Album value</description>
+            <id>13</id>
+            <label>-</label>
+			<align>center</align>
+        </control>
+		<control Style="Align Right">
+            <type>label</type>
+            <description>Release year value</description>
+            <id>14</id>
+            <posY>130</posY>
+            <label>-</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+        </control>
+		<control Style="Album">
+            <description>album view listcontrol</description>
+            <type>listcontrol</type>
+            <subtype>album</subtype>
+            <id>25</id>
+            <onleft>20</onleft>
+            <onright>20</onright>
+			<dimColor>00ffffff</dimColor>
+        </control>
+			<control Style="Menu Group">
+				<description>group element</description>
+				<type>group</type>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<dimColor>00ffffff</dimColor>
+				<control>
+					<type>button</type>
+					<description>Skip button</description>
+					<id>20</id>
+					<onleft>25</onleft>
+					<onright>25</onright>
+					<onup>21</onup>
+					<label>4520</label>
+				</control>
+				<control>
+					<type>button</type>
+					<description>Cancel button</description>
+					<id>21</id>
+					<onleft>25</onleft>
+					<onright>25</onright>
+					<ondown>20</ondown>
+					<label>222</label>
+				</control>
+			</control>
+    </controls>
+</window>

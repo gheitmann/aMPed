@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <visible>!Control.HasFocus(50)</visible>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control Style="Album">
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+					<textvisible2>no</textvisible2>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                </control>
+                <control Style="Album">
+                    <description>album view listcontrol</description>
+                    <type>listcontrol</type>
+                    <subtype>album</subtype>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                </control>
+                  <control Style="Wide Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <dimColor>10ffffff</dimColor>
+                    <disabledColor>10ffffff</disabledColor>
+                    <id>50</id>
+					<keepaspectratio>yes</keepaspectratio>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+                    <onup>2</onup>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                 </control>
+                <control>
+                    <description>playlist listcontrol</description>
+                    <type>playlistcontrol</type>
+                    <id>50</id>
+                    <height>410</height>
+                    <onleft>3</onleft>
+                    <onright>3</onright>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

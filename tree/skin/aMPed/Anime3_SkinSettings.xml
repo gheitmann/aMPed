@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+	<logos>
+		<bluray>Media\Logos\Mediainfo\BluRay.png</bluray>
+		<dvd>Media\Logos\Mediainfo\DVD.png</dvd>
+		<avc>Media\Logos\Mediainfo\AVC.png</avc>
+		<divx>Media\Logos\Mediainfo\DIVX.png</divx>
+		<xvid>Media\Logos\Mediainfo\XVID.png</xvid>
+		<mpeg2>Media\Logos\Mediainfo\MPEG VIDEO VERSION 2.png</mpeg2>
+		<res720p>Media\Logos\Mediainfo\720P.png</res720p>
+		<res1080p>Media\Logos\Mediainfo\1080P.png</res1080p>
+		<widescreen>Media\Logos\Mediainfo\widescreen.png</widescreen>
+		<fullscreen>Media\Logos\Mediainfo\fullscreen.png</fullscreen>
+	</logos>
+</settings>

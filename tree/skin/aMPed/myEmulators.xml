@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2497</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#plugin_title #emulator_title</define>
+    <define property="true">#header.hover:hover_myEmulators.png</define>
+    <define>#multiimagepath:Games</define>
+    <define>#itemtext:#selectedindex/#itemcount #emulator_title</define>
+    <define>#topitem:#itemcount #emulator_title</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">myEmulators.Fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">myEmulators.Fanart.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>myEmulators.dummy.xml</import>
+
+        <!-- Title and Data (List) -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>35</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+        </control>
+        <control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            <keepaspectratio>yes</keepaspectratio>
+			</subitems>
+			<percentage>#game_grade</percentage>
+			<imagesToDraw>10</imagesToDraw>
+			<visible>!string.equals(#emulator_title,)</visible>
+		</control>
+		
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow]+string.equals(#emulator_title)</visible>
+		</control>
+
+        <!-- MENU -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <onexit>20</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+                <description>group element</description>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <control>
+                    <description>Layout</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>14</onup>
+                    <ondown>11</ondown>
+                </control>
+                <control>
+                    <description>Most played button</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10</onup>
+                    <ondown>12</ondown>
+                </control>
+                <control>
+                    <description>Recently played button</description>
+                    <type>button</type>
+                    <id>12</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>11</onup>
+                    <ondown>13</ondown>
+                </control>
+                <control>
+                    <description>Top graded button</description>
+                    <type>button</type>
+                    <id>13</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>12</onup>
+                    <ondown>14</ondown>
+                </control>
+                <control>
+                    <description>More views button</description>
+                    <type>button</type>
+                    <id>14</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>13</onup>
+                    <ondown>10</ondown>
+                </control>
+            </control>
+        </control>
+
+        <!-- LIST OF EMULATOR AND ROMS -->
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <visible>Control.HasFocus(50)</visible>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="500">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control>
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <posX>30</posX>
+                    <onleft>12</onleft>
+                    <onright>4444</onright>
+                    <scrollOffset>5</scrollOffset>
+                </control>
+                <control Style="Cover Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <id>50</id>
+					<keepaspectratio>yes</keepaspectratio>
+                    <onleft>12</onleft>
+                    <onright>12</onright>
+                </control>
+                <control>
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <onleft>12</onleft>
+                    <onright>12</onright>
+                    <onup>12</onup>
+                    <ondown>4444</ondown>
+					<keepaspectratio>yes</keepaspectratio>
+                </control>
+                <control>
+					<description>Cover Flow</description>
+					<type>coverflow</type>
+					<id>0</id>
+					<keepaspectratio>yes</keepaspectratio>
+                    <onleft>12</onleft>
+                    <onright>12</onright>
+					<onup>12</onup>
+					<ondown>4444</ondown>
+				</control>
+            </control>
+        </control>
+
+        <!-- DESCRIPTION OF GAME -->
+      <!-- Plot -->
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>38</id>
+            <label>#game_description</label>
+            <visible>Control.hasfocus(4444)</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot IconsNo Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>38</id>
+            <label>#game_description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>38</id>
+            <label>#game_description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+       </control>
+
+        <!-- Picture - List View - No Media Playing -->
+		<control Style="Thumb">
+            <id>1</id>
+			<description>Game Type Thumb</description>
+            <type>image</type>
+            <texture>#coverpath</texture>
+            <visible>facadeview.list+!string.equals(#emulator_title)</visible>
+        </control>
+        <control Style="Cover">
+            <id>34</id>
+			<description>Game poster or flyer</description>
+            <type>image</type>
+            <texture>#coverpath</texture>
+            <visible>facadeview.list+!Control.hasfocus(4444)+string.equals(#emulator_title)+!string.equals(#coverpath,)</visible>
+        </control>
+		<control Style="Cover Icons">
+            <id>34</id>
+			<description>Game poster or flyer</description>
+            <type>image</type>
+            <texture>#coverpath</texture>
+        </control>
+        <control Style="Thumb">
+			<id>31</id>
+			<description>back cover</description>
+			<type>image</type>
+			<texture>#backcoverpath</texture>
+			<visible>Control.hasfocus(4444)+control.isvisible(1233)</visible>
+		</control>
+		<control Style="Cover Icons">
+			<id>32</id>
+			<height>120</height>
+			<posY>180</posY>
+			<description>title screenshot</description>
+			<type>image</type>
+			<texture>#titlescreenpath</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<visible>Control.hasfocus(4444)+control.isvisible(1233)</visible>
+		</control>
+        <control Style="Actors List BG">
+			<id>33</id>
+			<description>title screenshot</description>
+			<type>image</type>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
+            <keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>#ingamescreenpath</texture>
+			<visible>Control.hasfocus(4444)+control.isvisible(1233)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+        <control Style="Actors BG">
+			<id>33</id>
+			<description>title screenshot</description>
+			<type>image</type>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
+            <keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture>#ingamescreenpath</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(1233)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+
+      <!-- Detail ticker -->
+	  <control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Detail ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#game_yearmade,''),'#game_yearmade | ',''))#(iif(neq(#game_company,''),'#game_company | ',''))#(iif(neq(#game_genre,''),'#game_genre | ',''))</label>
+         <visible>string.equals(#game_yearmade)</visible>
+        </control>
+		<control>
+		  <description>Import Animation</description>
+		  <type>animation</type>
+		  <id>80</id>
+		  <posX>335</posX>
+		  <posY>1</posY>
+		  <width>48</width>
+		  <height>48</height>
+		  <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+		  <Duration>0:0:01.5</Duration>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <visible>no</visible>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

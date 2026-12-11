@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>3012</id>
+    <defaultcontrol>101</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:200041</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+
+	    <!-- Background Video Wallpaper Button -->
+		<!-- <control Style="Center">
+			<description>videowallpaper button</description>
+			<type>button</type>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<id>101</id>
+			<posY>650</posY>
+			<width>44</width>
+			<height>44</height>
+			<textureFocus>topbar_button_backgroundvideo.png</textureFocus>
+			<textureNoFocus>topbar_button_backgroundvideo_nofocus.png</textureNoFocus>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+			<label>595</label>
+			<textYOff>1000</textYOff>
+			<textvalign>bottom</textvalign>
+			<action>101</action>
+			<visible>Player.hasmedia</visible>
+		</control> -->
+		<control Style="Logo">
+            <description>Channel Logo</description>
+            <type>image</type>
+            <id>1</id>
+            <texture>#TV.View.thumb</texture>
+            <visible>control.isvisible(10101)</visible>
+		</control>
+
+		<control Style="Title Label">
+            <description>Channel name</description>
+            <type>fadelabel</type>
+            <id>2</id>
+            <label>#TV.TuningDetails.ChannelName</label>
+        </control>
+		<control Style="Slide 1">
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<control>
+				<description>Channel name</description>
+				<type>fadelabel</type>
+				<id>2</id>
+				<posX>30</posX>
+				<posY>150</posY>
+				<width>430</width>
+				<label>Channel name: #TV.TuningDetails.ChannelName</label>
+			</control>
+			<control>
+				<description>Provider name</description>
+				<type>fadelabel</type>
+				<id>3</id>
+				<posX>490</posX>
+				<posY>150</posY>
+				<width>430</width>
+				<label>Provider: #TV.TuningDetails.Provider</label>
+			</control>
+			<control>
+				<description>RTSP URL</description>
+				<type>fadelabel</type>
+				<id>4</id>
+				<posX>30</posX>
+				<posY>185</posY>
+				<width>430</width>
+				<label>RTSP URL: #TV.TuningDetails.RTSPURL</label>
+			</control>
+			<control>
+				<description>Band</description>
+				<type>fadelabel</type>
+				<id>5</id>
+				<posX>490</posX>
+				<posY>185</posY>
+				<width>430</width>
+				<label>Band: #TV.TuningDetails.Band</label>
+			</control>
+			<control>
+				<description>Band width</description>
+				<type>fadelabel</type>
+				<id>6</id>
+				<posX>30</posX>
+				<posY>220</posY>
+				<width>430</width>
+				<label>Band width: #TV.TuningDetails.BandWidth</label>
+			</control>
+			<control>
+				<description>Channel type</description>
+				<type>fadelabel</type>
+				<id>7</id>
+				<posX>490</posX>
+				<posY>220</posY>
+				<width>430</width>
+				<label>Channel type: #TV.TuningDetails.ChannelType</label>
+			</control>
+			<control>
+				<description>Country id</description>
+				<type>fadelabel</type>
+				<id>8</id>
+				<posX>30</posX>
+				<posY>255</posY>
+				<width>430</width>
+				<label>Country id: #TV.TuningDetails.CountryId</label>
+			</control>
+			<control>
+				<description>Free to air</description>
+				<type>fadelabel</type>
+				<id>9</id>
+				<posX>490</posX>
+				<posY>255</posY>
+				<width>430</width>
+				<label>Free or air?: #TV.TuningDetails.FreeToAir</label>
+			</control>
+			<control>
+				<description>Frequency</description>
+				<type>fadelabel</type>
+				<id>10</id>
+				<posX>30</posX>
+				<posY>290</posY>
+				<width>430</width>
+				<label>Frequency: #TV.TuningDetails.Frequency</label>
+			</control>
+			<control>
+				<description>InnerFecRate</description>
+				<type>fadelabel</type>
+				<id>11</id>
+				<posX>490</posX>
+				<posY>290</posY>
+				<width>430</width>
+				<label>Inner fec rate: #TV.TuningDetails.InnerFecRate</label>
+			</control>
+			<control>
+				<description>Modulation</description>
+				<type>fadelabel</type>
+				<id>12</id>
+				<posX>30</posX>
+				<posY>325</posY>
+				<width>430</width>
+				<label>Modulation: #TV.TuningDetails.Modulation</label>
+			</control>
+			<control>
+				<description>NetworkId</description>
+				<type>fadelabel</type>
+				<id>13</id>
+				<posX>490</posX>
+				<posY>325</posY>
+				<width>430</width>
+				<label>NetworkId: #TV.TuningDetails.NetworkId</label>
+			</control>
+			<control>
+				<description>PcrPid</description>
+				<type>fadelabel</type>
+				<id>14</id>
+				<posX>30</posX>
+				<posY>360</posY>
+				<width>430</width>
+				<label>PcrPid: #TV.TuningDetails.PcrPid</label>
+			</control>
+			<control>
+				<description>PmtPid</description>
+				<type>fadelabel</type>
+				<id>15</id>
+				<posX>490</posX>
+				<posY>360</posY>
+				<width>430</width>
+				<label>PmtPid: #TV.TuningDetails.PmtPid</label>
+			</control>
+			<control>
+				<description>AudioPid</description>
+				<type>fadelabel</type>
+				<id>16</id>
+				<posX>30</posX>
+				<posY>395</posY>
+				<width>430</width>
+				<label>AudioPid: #TV.TuningDetails.AudioPid</label>
+			</control>
+			<control>
+				<description>VideoPid</description>
+				<type>fadelabel</type>
+				<id>17</id>
+				<posX>490</posX>
+				<posY>395</posY>
+				<width>430</width>
+				<label>VideoPid: #TV.TuningDetails.VideoPid</label>
+			</control>
+			<control>
+				<description>Polarisation</description>
+				<type>fadelabel</type>
+				<id>18</id>
+				<posX>30</posX>
+				<posY>430</posY>
+				<width>430</width>
+				<label>Polarisation: #TV.TuningDetails.Polarisation</label>
+			</control>
+			<control>
+				<description>Service id</description>
+				<type>fadelabel</type>
+				<id>19</id>
+				<posX>490</posX>
+				<posY>430</posY>
+				<width>430</width>
+				<label>ServiceId: #TV.TuningDetails.ServiceId</label>
+			</control>
+			<control>
+				<description>Symbol rate</description>
+				<type>fadelabel</type>
+				<id>20</id>
+				<posX>30</posX>
+				<posY>465</posY>
+				<width>430</width>
+				<label>Symbol rate: #TV.TuningDetails.SymbolRate</label>
+			</control>
+			<control>
+				<description>TransportId</description>
+				<type>fadelabel</type>
+				<id>21</id>
+				<posX>490</posX>
+				<posY>465</posY>
+				<width>430</width>
+				<label>TransportId: #TV.TuningDetails.TransportId</label>
+			</control>
+			<control>
+				<description>Signal level</description>
+				<type>fadelabel</type>
+				<id>22</id>
+				<posX>30</posX>
+				<posY>500</posY>
+				<width>430</width>
+				<label>Signal level: #TV.TuningDetails.SignalLevel</label>
+			</control>
+			<control>
+				<description>Signal level progress bar</description>
+				<type>progress</type>
+				<id>23</id>
+				<posX>20</posX>
+				<posY>540</posY>
+				<width>400</width>
+				<height>12</height>
+				<innerheight>12</innerheight>
+				<label>#TV.TuningDetails.SignalLevel</label>
+				<visible>yes</visible>
+			</control>
+            <control>
+                <description>progress bar background</description>
+                <type>image</type>
+                <id>0</id>
+				<posX>25</posX>
+				<posY>536</posY>
+				<width>390</width>
+                <height>19</height>
+                <texture>osd_progress_background.png</texture>
+                <colordiffuse>#amped.button.color</colordiffuse>
+            </control>
+			<control>
+				<description>Signal Quality</description>
+				<type>fadelabel</type>
+				<id>24</id>
+				<posX>490</posX>
+				<posY>500</posY>
+				<width>430</width>
+				<label>Signal quality: #TV.TuningDetails.SignalQuality</label>
+			</control>
+			<control>
+				<description>Signal quality progress bar</description>
+				<type>progress</type>
+				<id>20</id>
+				<posX>480</posX>
+				<posY>540</posY>
+				<width>400</width>
+				<height>12</height>
+				<innerheight>12</innerheight>
+				<label>#TV.TuningDetails.SignalQuality</label>
+				<visible>yes</visible>
+			</control>
+            <control>
+                <description>progress bar background</description>
+                <type>image</type>
+                <id>0</id>
+				<posX>485</posX>
+				<posY>536</posY>
+				<width>390</width>
+                <height>19</height>
+                <texture>osd_progress_background.png</texture>
+                <colordiffuse>#amped.button.color</colordiffuse>
+            </control>
+			<control>
+				<description>Has CI Menu</description>
+				<type>fadelabel</type>
+				<id>26</id>
+				<posX>30</posX>
+				<posY>560</posY>
+				<width>430</width>
+				<label>CI Menu supported: #TV.TuningDetails.HasCiMenuSupport</label>
+				<textcolor>#amped.textf.color</textcolor>
+			</control>
+			<control>
+				<id>27</id>
+				<description>TS packets Transferred</description>
+				<type>fadelabel</type>
+				<posX>30</posX>
+				<posY>595</posY>
+				<width>430</width>
+				<textcolor>#amped.textf.color</textcolor>
+				<label>TS packets Transferred: #TV.TuningDetails.TSPacketsTransferred</label>
+			</control>
+			<control>
+				<id>28</id>
+				<description>Discontinuities</description>
+				<type>fadelabel</type>
+				<posX>490</posX>
+				<posY>595</posY>
+				<width>430</width>
+				<textcolor>#amped.textf.color</textcolor>
+				<label>Discontinuities: #TV.TuningDetails.Discontinuities</label>
+			</control>
+		 </control>
+    </controls>
+</window>

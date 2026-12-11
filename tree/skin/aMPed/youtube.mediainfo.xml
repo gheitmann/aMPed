@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>	
+	<controls>
+		<!-- Watched/Unwatched Icon -->
+		<control Style="Watched">
+			<description>Movie/File Status Icons group</description>
+			<type>group</type>
+			<width>450</width>
+			<layout>StackLayout(10,Horizontal,true)</layout>
+            <dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<control Style="Watched">
+				<type>image</type>
+				<description>UnWatched Icon</description>
+				<id>0</id>
+				<texture>MyFilms\overlayunwatched.png</texture>
+				<colordiffuse>ffffffff</colordiffuse>
+				<visible>!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)+[[window.isvisible(29050)+string.equals(#Youtube.fm.Curent.Video.IsWatched,false)]|[window.isvisible(29052)+string.equals(#Youtube.fm.NowPlaying.Video.IsWatched,false)]|[window.isvisible(29053)+string.equals(#Youtube.fm.Info.Video.IsWatched,false)]]</visible>
+			</control>
+			<control Style="Watched">
+				<type>image</type>
+				<description>Watched Icon</description>
+				<id>0</id>
+				<texture>MyFilms\overlaywatched.png</texture>
+				<colordiffuse>#amped.played.color</colordiffuse>
+				<visible>!string.equals(#selecteditem,..)+[window.isvisible(29050)+string.equals(#Youtube.fm.Curent.Video.IsWatched,true)]|[window.isvisible(29052)+string.equals(#Youtube.fm.NowPlaying.Video.IsWatched,true)]|[window.isvisible(29053)+string.equals(#Youtube.fm.Info.Video.IsWatched,true)]</visible>
+			</control>
+			<control Style="Watched">
+				<type>image</type>
+				<description>IsDownloaded Icon</description>
+				<id>0</id>
+				<texture>isupdate.png</texture>	  
+				<colordiffuse>ffffffff</colordiffuse>
+				<visible>!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)+[[window.isvisible(29050)+string.equals(#Youtube.fm.Curent.Video.IsDownloaded,true)]|[window.isvisible(29052)+string.equals(#Youtube.fm.NowPlaying.Video.IsDownloaded,true)]|[window.isvisible(29053)+string.equals(#Youtube.fm.Info.Video.IsDownloaded,true)]]</visible>
+			</control>
+		</control>
+		<!-- HD/SD Icons -->
+		<control Style="Watched">
+			<description>HD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<width>70</width>
+			<height>70</height>
+            <posY>100</posY>
+			<align>right</align>
+			<keepaspectratio>yes</keepaspectratio>            
+			<texture>logos\mediainfo\hd.png</texture>	  
+			<visible>!string.equals(#selecteditem,..)+[window.isvisible(29050)+string.equals(#Youtube.fm.Curent.Video.IsHD,true)]|[window.isvisible(29052)+string.equals(#Youtube.fm.NowPlaying.Video.IsHD,true)]|[window.isvisible(29053)+string.equals(#Youtube.fm.Info.Video.IsHD,true)]</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Watched">
+			<description>SD Logo</description>
+			<type>image</type>
+			<id>0</id>
+            <posY>100</posY>
+			<width>70</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>            
+			<texture>logos\mediainfo\sd.png</texture>	  
+			<visible>!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)+[[window.isvisible(29050)+string.equals(#Youtube.fm.Curent.Video.IsHD,false)]|[window.isvisible(29052)+string.equals(#Youtube.fm.NowPlaying.Video.IsHD,false)]|[window.isvisible(29053)+string.equals(#Youtube.fm.Info.Video.IsHD,false)]]</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		
+		<!-- Downloading Progress Main Window -->
+		<control Style="Plot List">
+			<description>Downloading Notfication Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>15</posX>
+			<posY>605</posY>
+			<width>25</width>
+			<valign>top</valign>
+			<keepaspectratio>yes</keepaspectratio>            
+			<texture>isupdate.png</texture>	  
+			<visible>window.isvisible(29050)+string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+			<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+		</control>
+		<control>
+			<description>Downloading Progress Bar</description>
+			<type>progress</type>
+			<id>118</id>
+			<posX>45</posX>
+			<posY>600</posY>
+			<width>306</width>
+			<height>36</height>            
+			<texturebg>osd_progress_background.png</texturebg>
+			<onlymidtexture>yes</onlymidtexture>
+			<midwidth>304</midwidth>
+			<midheight>32</midheight>
+			<midoffsetX>1</midoffsetX>
+			<midoffsetY>3</midoffsetY>
+			<midtexture>osd_progress_mid_red.png</midtexture>
+			<label>#Youtube.fm.Download.Progress</label>
+			<visible>window.isvisible(29050)+string.equals(#Youtube.fm.IsDownloading, true)</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+		</control>
+        <control>
+            <description>Downloading Video Title</description>
+            <type>fadelabel</type>
+            <id>0</id>
+			<posX>45</posX>
+            <posY>600</posY>
+            <width>300</width>
+            <textcolor>#amped.text2f.color</textcolor>           
+            <label>#Youtube.fm.Download.Item</label>	  
+            <visible>window.isvisible(29050)+string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+        </control>
+		
+		<!-- Downloading Progress Info Window -->
+        <control>
+            <description>Downloading Notfication Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>20</posX>
+            <posY>605</posY>
+            <width>25</width>
+            <keepaspectratio>yes</keepaspectratio>            
+            <texture>isupdate.png</texture>	  
+            <visible>window.isvisible(29053)+string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+			<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+        </control>
+        <control>
+            <description>Downloading Progress Bar</description>
+            <type>progress</type>
+            <id>118</id>
+            <posX>50</posX>
+            <posY>600</posY>
+            <width>306</width>
+            <height>36</height>            
+            <texturebg>osd_progress_background.png</texturebg>
+            <onlymidtexture>yes</onlymidtexture>
+            <midwidth>304</midwidth>
+            <midheight>32</midheight>
+            <midoffsetX>1</midoffsetX>
+            <midoffsetY>2</midoffsetY>
+			<midtexture>osd_progress_mid_red.png</midtexture>
+            <label>#Youtube.fm.Download.Progress</label>
+            <visible>window.isvisible(29053)+string.equals(#Youtube.fm.IsDownloading, true)</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+        </control>
+        <control>
+            <description>Downloading Video Title</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posX>50</posX>
+            <posY>600</posY>
+            <width>300</width>
+            <textcolor>#amped.text2f.color</textcolor>           
+            <label>#Youtube.fm.Download.Item</label>	  
+            <visible>window.isvisible(29053)+string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>	        
+        </control>         		                     
+
+	</controls>
+</window>

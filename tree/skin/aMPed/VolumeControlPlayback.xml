@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<!-- *** Volume Control Peak Channel 0 *** -->
+		<control>
+			<description>VolumeControl Peak Left Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>425</posX>
+			<posY>204</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDevicePeakChannel0Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Left Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>424</posX>
+			<posY>200</posY>
+			<width>53</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Channel 0 Text</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>120</posY>
+			<width>160</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>.9</lineSpacing>
+			<label>#VolumeControl.PlaybackDevicePeakChannel0Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Peak Channel 0 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>400</posX>
+			<posY>350</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDevicePeakChannel0Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Peak Channel 1 *** -->
+		<control>
+			<description>VolumeControl Peak Channel 1 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>425</posX>
+			<posY>444</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDevicePeakChannel1Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Channel 1 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>424</posX>
+			<posY>440</posY>
+			<width>53</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Peak Channel 1 Text</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>360</posY>
+			<width>160</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>.9</lineSpacing>
+			<label>#VolumeControl.PlaybackDevicePeakChannel1Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Peak Right Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>400</posX>
+			<posY>590</posY>
+			<width>100</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#VolumeControl.PlaybackDevicePeakChannel1Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 0 *** -->
+		<control>
+			<description>VolumeControl Level Channel 0 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>550</posX>
+			<posY>204</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel0Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 0 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>548</posX>
+			<posY>200</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 0 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>495</posX>
+			<posY>150</posY>
+			<width>160</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#VolumeControl.PlaybackDeviceChannel0Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel 0 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>525</posX>
+			<posY>170</posY>
+			<width>100</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel0State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel0 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>530</posX>
+			<posY>350</posY>
+			<width>100</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#VolumeControl.PlaybackDeviceChannel0Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 1 *** -->
+		<control>
+			<description>VolumeControl Level Channel 1 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>550</posX>
+			<posY>444</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel1Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 1 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>548</posX>
+			<posY>440</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 1 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>495</posX>
+			<posY>390</posY>
+			<width>160</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#VolumeControl.PlaybackDeviceChannel1Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel 1 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>525</posX>
+			<posY>410</posY>
+			<width>100</width>
+			<align>center</align>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel1State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 1 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>530</posX>
+			<posY>590</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel1Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 2 *** -->
+		<control>
+			<description>VolumeControl Level Channel 2 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>682</posX>
+			<posY>204</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel2Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 2 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>680</posX>
+			<posY>200</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 2 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>627</posX>
+			<posY>150</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel2Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 2 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>657</posX>
+			<posY>170</posY>
+			<width>100</width>
+			<align>center</align>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel2State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 2 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>662</posX>
+			<posY>350</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel2Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 3 *** -->
+		<control>
+			<description>VolumeControl Level Channel 3 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>682</posX>
+			<posY>444</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel3Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 3 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>680</posX>
+			<posY>440</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 3 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>627</posX>
+			<posY>390</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel3Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel 3 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>657</posX>
+			<posY>410</posY>
+			<width>100</width>
+			<align>center</align>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel3State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 3 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>662</posX>
+			<posY>590</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel3Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 4 *** -->
+		<control>
+			<description>VolumeControl Level Channel 4 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>807</posX>
+			<posY>204</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel4Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 4 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>805</posX>
+			<posY>200</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel4 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>752</posX>
+			<posY>150</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel4Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel 4 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>782</posX>
+			<posY>170</posY>
+			<width>100</width>
+			<align>center</align>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel4State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 4 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>787</posX>
+			<posY>350</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel4Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Volume Control Level Channel 5 *** -->
+		<control>
+			<description>VolumeControl Level Channel 5 Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>807</posX>
+			<posY>444</posY>
+			<width>50</width>
+			<height>150</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#VolumeControl.PlaybackDeviceChannel5Image</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 5 Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>805</posX>
+			<posY>440</posY>
+			<width>54</width>
+			<height>158</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>background_glass_menu_area.png</texture>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 5 Text</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>752</posX>
+			<posY>390</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel5Label</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Mute Channel 5 State</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>782</posX>
+			<posY>410</posY>
+			<width>100</width>
+			<align>center</align>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#VolumeControl.PlaybackDeviceChannel5State</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+		<control>
+			<description>VolumeControl Level Channel 5 Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>787</posX>
+			<posY>590</posY>
+			<width>100</width>
+			<align>center</align>
+			<label>#VolumeControl.PlaybackDeviceChannel5Level</label>
+			<visible>string.equals(#VolumeControl.DeviceType,Playback)+string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)</visible>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+		</control>
+	  </control>
+	</controls>
+</window>

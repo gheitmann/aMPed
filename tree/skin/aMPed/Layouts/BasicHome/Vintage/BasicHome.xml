@@ -1,0 +1,459 @@
+<?xml version="1.0" standalone="yes"?>
+<window>
+  <id>35</id>
+  <defaultcontrol>4</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <define>#header.label:</define>
+  <define property="true">#header.hover:</define>
+  <define property="true">#weatherid:4</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define>#useRandomGamesUserFanart:Yes</define>
+  <define>#useRandomMoviesUserFanart:Yes</define>
+  <define>#useRandomMoviesScraperFanart:Yes</define>
+  <define>#useRandomMovingPicturesFanart:Yes</define>
+  <define>#useRandomMusicUserFanart:Yes</define>
+  <define>#useRandomMusicScraperFanart:Yes</define>
+  <define>#useRandomPicturesUserFanart:Yes</define>
+  <define>#useRandomPluginsUserFanart:Yes</define>
+  <define>#useRandomTVSeriesFanart:Yes</define>
+  <define>#useRandomTVUserFanart:Yes</define>
+  <define>#useRandomScoreCenterUserFanart:Yes</define>
+  <controls>
+    <!-- Vintage-->
+    <settings>
+      <version>2.0</version>
+      <reserved>yes</reserved>
+    </settings>
+    <control>
+      <description>Dummy Control for Vintage BH Layout</description>
+      <type>label</type>
+      <id>10105</id>
+      <posX>180</posX>
+      <posY>1505</posY>
+      <label>True</label>
+      <visible>Control.hastext(10105)</visible>
+    </control>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <!-- Fanart Handler  Dummy Controls -->
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919297</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919298</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <!-- BACKDROPS -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop350000</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>aMPed</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>yes</visible>
+    </control>
+    <!-- Weather Backdrop -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop1111</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>animations\weather\#WorldWeather.TodayIconNumber.jpg</texture>
+      <visible>[plugin.isenabled(InfoService)|plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+Control.hasfocus(1111)</visible>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Overlay Top">
+      <description>Overlay Top</description>
+      <id>0</id>
+      <type>image</type>
+      <texture>overlay_top.png</texture>
+      <visible>yes</visible>
+    </control>
+    <!-- BIG TEXT -->
+    <control Style="Title Label">
+      <description>Big text</description>
+      <type>label</type>
+      <id>200</id>
+      <posY>310</posY>
+      <label>#highlightedbutton</label>
+      <textcolor>#amped.textdiff.color</textcolor>
+      <font>font22</font>
+      <visible>!Control.HasFocus(1111)</visible>
+      <animation effect="fade" time="500" reversible="true">visiblechange</animation>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <!-- BUTTONS -->
+    <control>
+      <description>Button group</description>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <control Style="BH Button 2">
+        <description>Button2</description>
+        <type>button</type>
+        <id>2</id>
+        <textureFocus>basic_button_focus.png</textureFocus>
+        <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
+        <hyperlink>88884</hyperlink>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <hover>
+        </hover>
+        <hoverX>233</hoverX>
+        <hoverY>270</hoverY>
+        <hoverWidth>255</hoverWidth>
+        <hoverHeight>255</hoverHeight>
+        <label>Extra</label>
+        <textcolor>00ffffff</textcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <onleft>6</onleft>
+        <onright>3</onright>
+        <onup>59</onup>
+        <ondown>1111</ondown>
+        <colordiffuse>ffffffff</colordiffuse>
+        <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+      </control>
+      <control Style="BH Button 2">
+        <description>Button2 FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>Control.HasFocus(2)</visible>
+        <colordiffuse>#amped.button.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
+        <animation effect="zoom" start="100,100" end="105,105" time="500" condition="true" pulse="true">conditional</animation>
+      </control>
+      <control Style="BH Button 2">
+        <description>Button2 NO FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>!Control.HasFocus(2)</visible>
+        <colordiffuse>#amped.bar.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
+      </control>
+      <control Style="BH Button 2">
+        <description>Button2 HOVER</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">hover_extra menu.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+      <control Style="BH Button 3">
+        <description>Button3</description>
+        <type>button</type>
+        <id>3</id>
+        <textureFocus>basic_button_focus.png</textureFocus>
+        <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <hyperlink>88885</hyperlink>
+        <hover>
+        </hover>
+        <hoverX>233</hoverX>
+        <hoverY>270</hoverY>
+        <hoverWidth>255</hoverWidth>
+        <hoverHeight>255</hoverHeight>
+        <label>News</label>
+        <textcolor>00ffffff</textcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <onleft>2</onleft>
+        <onright>4</onright>
+        <onup>59</onup>
+        <ondown>1111</ondown>
+        <colordiffuse>ffffffff</colordiffuse>
+        <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+      </control>
+      <control Style="BH Button 3">
+        <description>Button3 FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>Control.HasFocus(3)</visible>
+        <colordiffuse>#amped.button.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
+        <animation effect="zoom" start="100,100" end="105,105" time="500" condition="true" pulse="true">conditional</animation>
+      </control>
+      <control Style="BH Button 3">
+        <description>Button3 NO FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>!Control.HasFocus(3)</visible>
+        <colordiffuse>#amped.bar.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
+      </control>
+      <control Style="BH Button 3">
+        <description>Button3 HOVER</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <height>141</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">hover_my news.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+      <control Style="BH Button 4">
+        <description>Button4</description>
+        <type>button</type>
+        <id>4</id>
+        <textureFocus>basic_button_focus.png</textureFocus>
+        <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
+        <posY>150</posY>
+        <width>150</width>
+        <height>150</height>
+        <hyperlink>88883</hyperlink>
+        <hover>
+        </hover>
+        <hoverX>233</hoverX>
+        <hoverY>270</hoverY>
+        <hoverWidth>255</hoverWidth>
+        <hoverHeight>255</hoverHeight>
+        <label>Watch</label>
+        <textcolor>00ffffff</textcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <onleft>3</onleft>
+        <onright>5</onright>
+        <onup>59</onup>
+        <ondown>1111</ondown>
+        <colordiffuse>ffffffff</colordiffuse>
+        <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+      </control>
+      <control Style="BH Button 4">
+        <description>Button4 FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>150</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>Control.HasFocus(4)</visible>
+        <colordiffuse>#amped.button.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
+        <animation effect="zoom" start="100,100" end="105,105" time="500" condition="true" pulse="true">conditional</animation>
+      </control>
+      <control Style="BH Button 4">
+        <description>Button4 NO FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>150</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>!Control.HasFocus(4)</visible>
+        <colordiffuse>#amped.bar.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
+      </control>
+      <control Style="BH Button 4">
+        <description>Button4 HOVER</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>150</posY>
+        <width>150</width>
+        <height>150</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">hover_watch menu.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+      <control Style="BH Button 5">
+        <description>Button5</description>
+        <type>button</type>
+        <id>5</id>
+        <textureFocus>basic_button_focus.png</textureFocus>
+        <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <hyperlink>8888</hyperlink>
+        <hover>
+        </hover>
+        <hoverX>233</hoverX>
+        <hoverY>270</hoverY>
+        <hoverWidth>255</hoverWidth>
+        <hoverHeight>255</hoverHeight>
+        <label>Music</label>
+        <textcolor>00ffffff</textcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <keepaspectratio>no</keepaspectratio>
+        <onleft>4</onleft>
+        <onright>6</onright>
+        <onup>59</onup>
+        <ondown>1111</ondown>
+        <colordiffuse>ffffffff</colordiffuse>
+        <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+      </control>
+      <control Style="BH Button 5">
+        <description>Button5 FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>Control.HasFocus(5)</visible>
+        <colordiffuse>#amped.button.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
+        <animation effect="zoom" start="100,100" end="105,105" time="500" condition="true" pulse="true">conditional</animation>
+      </control>
+      <control Style="BH Button 5">
+        <description>Button5 NO FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>!Control.HasFocus(5)</visible>
+        <colordiffuse>#amped.bar.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
+      </control>
+      <control Style="BH Button 5">
+        <description>Button5 HOVER</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>170</posY>
+        <width>150</width>
+        <height>150</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">hover_my music.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+      <control Style="BH Button 6">
+        <description>Button6</description>
+        <type>button</type>
+        <id>6</id>
+        <textureFocus>basic_button_focus.png</textureFocus>
+        <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <hyperlink>88886</hyperlink>
+        <hover>
+        </hover>
+        <hoverX>233</hoverX>
+        <hoverY>270</hoverY>
+        <hoverWidth>255</hoverWidth>
+        <hoverHeight>255</hoverHeight>
+        <label>System</label>
+        <textcolor>00ffffff</textcolor>
+        <textcolorNoFocus>00ffffff</textcolorNoFocus>
+        <onleft>5</onleft>
+        <onright>2</onright>
+        <onup>59</onup>
+        <ondown>1111</ondown>
+        <colordiffuse>ffffffff</colordiffuse>
+        <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+      </control>
+      <control Style="BH Button 6">
+        <description>Button6 FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>Control.HasFocus(6)</visible>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
+        <colordiffuse>#amped.button.color</colordiffuse>
+        <animation effect="zoom" start="100,100" end="105,105" time="500" condition="true" pulse="true">conditional</animation>
+      </control>
+      <control Style="BH Button 6">
+        <description>Button6 NO FOCUS</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <visible>!Control.HasFocus(6)</visible>
+        <colordiffuse>#amped.bar.color</colordiffuse>
+        <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
+      </control>
+      <control Style="BH Button 6">
+        <description>Button6 HOVER</description>
+        <type>image</type>
+        <id>0</id>
+        <posY>190</posY>
+        <width>150</width>
+        <height>150</height>
+        <texture flipY="true" diffuse="Thumb_Mask.png">hover_my programs.png</texture>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+      </control>
+    </control>
+    <control>
+      <description>Startup Guide</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>55</posX>
+      <posY>590</posY>
+      <width>595</width>
+      <font>font14</font>
+      <textcolor>#amped.text3dim.color</textcolor>
+      <label>400</label>
+	  <shadowAngle>45</shadowAngle>
+	  <shadowDistance>3</shadowDistance>
+	  <shadowColor>#amped.shadow.color</shadowColor>
+      <visible>plugin.isenabled(InfoService)+[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+!Control.HasFocus(1111)</visible>
+      <animation effect="fade" time="450">VisibleChange</animation>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <description>Down Arrow</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>595</posY>
+      <width>20</width>
+      <height>25</height>
+      <texture>page_down_focus.png</texture>
+      <colordiffuse>#amped.text3dim.color</colordiffuse>
+      <visible>plugin.isenabled(InfoService)+[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+!Control.HasFocus(1111)</visible>
+      <animation effect="fade" time="450">Visible</animation>
+      <animation effect="fade" time="450">Hidden</animation>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <import>common.window.home.xml</import>
+    <import>common.weather.xml</import>
+    <import>BasicHomeInfoRecentlyAdded.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

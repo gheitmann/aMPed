@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2001</id>
+    <defaultcontrol>5</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:170</define>
+    <define>#header.image:-</define>
+    <define property="true">#header.hover:hover_my music.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemcount:-</define>
+    <define>#itemtext:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <control Style="Backdrop Overlay">
+            <description>Background for Text</description>
+            <type>image</type>
+            <visible>!facadeview.smallicons+!facadeview.largeicons+!facadeview.album</visible>
+        </control>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title">
+            <description>Album value</description>
+            <type>label</type>
+            <id>0</id>
+            <label>#AlbumInfo.Title</label>
+            <align>center</align>
+        </control>
+        <control>
+            <description>Artist</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>170</posY>
+            <label>171</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Date of Release</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>200</posY>
+            <label>201</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Rating</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>230</posY>
+            <label>173</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Genre</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>260</posY>
+            <label>174</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Tones</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>290</posY>
+            <label>175</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Styles</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>200</posX>
+            <posY>320</posY>
+            <label>176</label>
+            <align>right</align>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<control Style="Plot Icons">
+            <description>Artist value</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posY>170</posY>
+            <textcolor>#amped.textf.color</textcolor>
+            <label>#AlbumInfo.Artist</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Date of Release value</description>
+            <type>fadelabel</type>
+            <id>22</id>
+            <posY>200</posY>
+            <textcolor>#amped.textf.color</textcolor>
+            <label>#AlbumInfo.Year</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Rating value</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posY>230</posY>
+            <label>#AlbumInfo.Rating</label>
+            <textcolor>#amped.textf.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Genre value</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posY>260</posY>
+            <label>#AlbumInfo.Genre</label>
+            <textcolor>#amped.textdim.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Tones value</description>
+            <type>fadelabel</type>
+            <id>25</id>
+            <posY>290</posY>
+            <label>#AlbumInfo.Tones</label>
+            <textcolor>#amped.textdim.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Styles value</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posY>320</posY>
+            <label>#AlbumInfo.Styles</label>
+            <textcolor>#amped.textdim.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Review</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <posY>370</posY>
+            <height>260</height>
+            <label>#AlbumInfo.Review</label>
+            <visible>skin.hassetting(#AlbumInfo.ShowTracks)</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Plot Icons">
+            <description>Review</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <posY>370</posY>
+            <height>260</height>
+            <label>#AlbumInfo.Tracks</label>
+            <visible>!skin.hassetting(#AlbumInfo.ShowTracks)</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	  </control>
+        <control>
+            <description>Tracks/Review</description>
+            <type>button</type>
+            <id>5</id>
+            <posX>50</posX>
+            <posY>370</posY>
+            <width>230</width>
+			<textalign>center</textalign>
+            <label>#(L(183))/#(L(182))</label>
+            <onclick>#(skin.togglesetting('#AlbumInfo.ShowTracks'))</onclick>
+            <onleft>5</onleft>
+            <onright>5</onright>
+            <onup>6</onup>
+            <ondown>6</ondown>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>Refresh</description>
+            <type>button</type>
+            <id>6</id>
+            <posX>50</posX>
+            <posY>406</posY>
+            <width>230</width>
+			<textalign>center</textalign>
+            <label>184</label>
+            <onleft>6</onleft>
+            <onright>6</onright>
+            <onup>5</onup>
+            <ondown>5</ondown>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Thumb">
+            <description>Album Art</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>50</posX>
+            <posY>450</posY>
+            <texture>#AlbumInfo.Thumb</texture>
+        </control>
+    </controls>
+</window>

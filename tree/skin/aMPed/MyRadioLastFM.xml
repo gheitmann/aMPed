@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>7890</id>
+    <defaultcontrol>123</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_LastFmRadio.png</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\backdrop_Music2.jpg</define>
+    <define>#usePlayFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+         <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<!-- Artist Image (Leave animations so it won't slide on playback)-->
+		<control Style="Thumb">
+            <type>image</type>
+            <description>Artist image</description>
+            <id>112</id>
+			<visible>control.hasthumb(112)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+            <id>4444</id>
+			<visible>yes</visible>
+			<onup>123</onup>
+			<ondown>123</ondown>
+			<onleft>123</onleft>
+			<onright>123</onright>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>10</defaultcontrol>
+            <id>51</id>
+            <onexit>123</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <posY>190</posY>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<visible>!Control.hasfocus(123)+!Control.hasfocus(4444)</visible>
+                <control>
+                    <description>start a stream</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>34001</label>
+                    <posX>20</posX>
+                    <posY>120</posY>
+                    <onleft>123</onleft>
+                    <onright>123</onright>
+                    <onup>107</onup>
+                    <ondown>15</ondown>
+                </control>
+                <control>
+                    <description>choose artist</description>
+                    <type>button</type>
+                    <id>15</id>
+                    <label>Artists</label>
+                    <onleft>123</onleft>
+                    <onright>123</onright>
+                    <onup>10</onup>
+                    <ondown>20</ondown>
+                </control>
+                <control>
+                    <description>choose tag</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>Tags</label>
+                    <onleft>123</onleft>
+                    <onright>123</onright>
+                    <onup>15</onup>
+                   <ondown>30</ondown>
+                </control>
+                <control>
+                   <description>choose friend</description>
+                   <type>button</type>
+                   <id>30</id>
+                   <label>Friends</label>
+                   <onleft>123</onleft>
+                   <onright>123</onright>
+                   <onup>20</onup>
+                   <ondown>35</ondown>
+                </control>
+                <control>
+                   <description>toggle submit mode</description>
+                   <type>checkbutton</type>
+                   <id>35</id>
+                   <label>33000</label>
+                   <onleft>123</onleft>
+                   <onright>123</onright>
+                   <onup>30</onup>
+                   <ondown>40</ondown>
+                   <visible>true</visible>
+               </control>
+               <control>
+                   <description>toggle discovery mode</description>
+                   <type>checkbutton</type>
+                   <id>40</id>
+                   <label>34013</label>
+                   <onright>123</onright>
+                   <onup>35</onup>
+                   <ondown>107</ondown>
+                   <visible>false</visible>
+                </control>
+				<control Style="Link">
+                    <description>My Lyrics</description>
+                    <type>button</type>
+                    <id>107</id>
+                    <label>Lyrics</label>
+                    <onleft>123</onleft>
+                    <onright>123</onright>
+                    <onup>40</onup>
+                    <ondown>10</ondown>
+                    <hyperlink>90478</hyperlink>
+                    <visible>plugin.isenabled(My Lyrics)</visible>
+                </control>
+              </control>
+            </control>
+
+        <!-- Title (Artist, Album, Track. Rating) -->
+
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Artist label</description>
+            <id>0</id>
+            <label>#Play.Current.Title</label>
+        </control>
+        <control Style="Title2">
+            <type>textboxscrollup</type>
+            <description>Album label (Year)</description>
+            <id>0</id>
+            <label>#Play.Current.Album#(iif(neq(#Play.Current.Year,''),' (#Play.Current.Year)',''))</label>
+         </control>
+        <control Style="Title3">
+            <type>textboxscrollup</type>
+            <description>Artist label</description>
+            <id>0</id>
+            <label>#Play.Current.Artist</label>
+        </control>
+		<control Style="Ticker5">
+            <type>fadelabel</type>
+            <description>Current Stream Label</description>
+            <id>0</id>
+            <posY>590</posY>
+            <font>font14</font>
+            <label>#Play.Current.Lastfm.CurrentStream</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!control.isvisible(10101)</visible>
+        </control>
+		<control Style="Title3">
+            <type>textboxscrollup</type>
+            <description>Current Stream Label</description>
+            <id>0</id>
+            <posY>590</posY>
+            <font>font14</font>
+            <label>#Play.Current.Lastfm.CurrentStream</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>control.isvisible(10101)</visible>
+        </control>
+
+        <!-- Progress Bar  -->
+		<control Style="Progress PlayTime">
+            <description>Progress background</description>
+            <type>image</type>
+            <id>117</id>
+            <height>41</height>
+            <texture>osd_progress_background.png</texture>
+            <colordiffuse>ff00FFFF</colordiffuse>
+			<visible>player.hasmedia</visible>
+        </control>
+		<control Style="Progress PlayTime">
+            <type>progress</type>
+            <description>track progress</description>
+            <id>118</id>
+            <height>10</height>
+            <innerheight>6</innerheight>
+			<label>#percentage</label>
+			<visible>player.hasmedia</visible>
+            <colordiffuse>ff00FFFF</colordiffuse>
+        </control>
+		<control Style="Progress Right">
+            <type>label</type>
+            <description>PlayTime / track duration</description>
+            <id>1</id>
+			<posY>665</posY>
+            <height>30</height>
+            <label>#currentplaytime/#duration</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>4</shadowDistance>
+			<shadowColor>ff000000</shadowColor>
+			<visible>player.hasmedia</visible>
+		</control>
+        <control>
+           <type>label</type>
+           <description>similar hint</description>
+           <id>443</id>
+           <posX>20</posX>
+           <posY>635</posY>
+           <label>34039</label>
+           <textcolor>#amped.text2dim.color</textcolor>
+           <visible>control.hastext(444)+player.hasmedia</visible>
+        </control>
+		<control Style="Ticker5">
+            <type>fadelabel</type>
+            <description>Similar artists box</description>
+            <id>444</id>
+            <posY>635</posY>
+            <height>30</height>
+            <font>font14</font>
+            <textcolor>ccffffff</textcolor>
+            <label>#Play.Current.Lastfm.SimilarArtists</label>
+            <visible>player.hasmedia</visible>
+        </control>
+        <control>
+           <type>label</type>
+           <description>tag hint</description>
+           <id>332</id>
+           <posX>20</posX>
+           <posY>670</posY>
+           <label>34041</label>
+           <textcolor>#amped.text2dim.color</textcolor>
+           <visible>control.hastext(333)+player.hasmedia</visible>
+        </control>
+		<control Style="Ticker5">
+            <type>fadelabel</type>
+            <description>Track tags box</description>
+            <id>333</id>
+            <posY>670</posY>
+            <height>30</height>
+            <font>font14</font>
+            <textcolor>ccffffff</textcolor>
+            <label>#Play.Current.Lastfm.TrackTags</label>
+            <visible>player.hasmedia</visible>
+        </control>
+		<control Style="Logo">
+			<description>music logo</description>
+			<type>image</type>
+			<overlay>yes</overlay>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>450</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<valign>bottom</valign>
+			<align>center</align>
+			<texture>#selectedthumb</texture>
+            <visible>!Control.hasfocus(4445)+!Control.hasfocus(4446)+!Control.hasfocus(4447)</visible>
+		</control>
+        <control>
+            <type>listcontrol</type>
+            <description>current playlist control</description>
+            <id>123</id>
+            <posY>200</posY>
+            <height>410</height>
+            <onleft>10</onleft>
+            <onright>4444</onright>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+        </control>
+		<control Style="Guide">
+			<description>Startup Guide</description>
+			<type>label</type>
+			<id>0</id>
+			<label>&gt; for List</label>
+			<visible>!control.hasfocus(123)+!control.hasfocus(4444)</visible>
+			<animation effect="slide" time="0" end="-50,0" condition="!control.isvisible(10101)">conditional</animation>
+			<animation effect="slide" time="500" start="-300,0">visible</animation>
+			<animation effect="slide" time="500" end="-300,0">hidden</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Guide">
+			<description>Startup Guide</description>
+			<type>label</type>
+			<id>0</id>
+			<label>&lt; for Menu</label>
+			<visible>control.hasfocus(123)</visible>
+			<animation effect="slide" time="0" end="-50,0" condition="!control.isvisible(10101)">conditional</animation>
+			<animation effect="slide" time="500" start="-300,0">visible</animation>
+			<animation effect="slide" time="500" end="-300,0">hidden</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			</control>
+    </controls>
+</window>

@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87260</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:Trakt #Trakt.Translation.Shouts.Label</define>
+    <define property="true">#header.hover:hover_trakt.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+	<define>#Fanart.1:#Trakt.Shout.Fanart</define>
+    <define>#Fanart.2:#Trakt.Shout.Fanart</define>
+    <define>#itemtext:#selectedindex/#Trakt.Items</define>
+    <define>#topitem:#Trakt.Items</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+    <import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Trakt.Common.Fanart.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Trakt.Common.Fanart.xml</include>
+    <import>common.window.backdrop.overlays.xml</import>
+    <control Style="Backdrop Overlay Bottom">
+        <description>Bottom Overlay for Details</description>
+        <id>0</id>
+        <type>image</type>
+        <visible>string.equals(#Trakt.Shout.Text)</visible>
+    </control>
+		
+	<control Style="Title">
+		<description>Selected item Label</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.Shout.CurrentItem</label>
+	</control>
+	<control Style="Tagline">
+		<description>Tagline</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#(iif(eq(#Trakt.User.FullName,''),'#Trakt.User.Username','#Trakt.User.FullName | '))#(iif(eq(#Trakt.User.Location,''),'#Trakt.User.Location','#Trakt.User.Location'))</label>
+        <visible>!string.equals(#Trakt.User.JoinDate,)</visible>
+	</control>
+	<control Style="Imagelist">
+		<type>imagelist</type>
+		<id>1</id>
+		<subitems>
+			<subitem>starbad.png</subitem>
+			<subitem>stargood.png</subitem>
+		</subitems>
+		<percentage>#Trakt.Shout.UserAdvancedRating</percentage>
+		<imagesToDraw>10</imagesToDraw>
+	</control>
+	<control Style="Watched">
+      <description>Love Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <height>25</height>
+	  <keepaspectratio>yes</keepaspectratio>
+      <texture>#Trakt.Shout.UserRating.png</texture>
+      <visible>!string.equals(#Trakt.Shout.UserRating,false)</visible>
+    </control>    
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>4</defaultcontrol>
+		<onexit>50</onexit>
+		<control Style="Menu Group">
+			<type>group</type>
+			<description>group element</description>
+			<animation effect="fade" time="200" delay="300">windowopen</animation>
+			<layout>StackLayout(0, Vertical)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="250" start="-300,0">visible</animation>
+			<animation effect="slide" time="250" end="-300,0">hidden</animation>
+			<control>
+				<description>Next Episode</description>
+				<type>button</type>
+				<id>3</id>
+				<label>209</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>2</onup>
+				<ondown>4</ondown>
+			</control>
+			<control>
+				<description>Previous Episode</description>
+				<type>button</type>
+				<id>4</id>
+				<label>210</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>3</onup>
+				<ondown>2</ondown>
+			</control>
+			<control>
+				<description>Toggle Hide Spoilers</description>
+				<type>checkbutton</type>
+				<id>2</id>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>4</onup>
+				<ondown>3</ondown>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+			</control>
+		</control>
+	</control>
+
+    <!-- Facade -->
+	<control>
+	  <description>group element</description>
+	  <type>group</type>
+	  <animation effect="fade" time="150">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	  <control>
+		<type>facadeview</type>
+		<id>50</id>
+		<control>
+		  <description>listcontrol</description>
+		  <type>listcontrol</type>
+		  <id>50</id>
+          <height>300</height>
+		  <spaceBetweenItems>2</spaceBetweenItems>
+		  <onleft>2</onleft>
+		  <onright>2</onright>
+		  <animation effect="fade" time="250">Focus</animation>
+		  <animation effect="fade" time="250">UnFocus</animation>
+		</control>
+	  </control>
+	</control>
+	<control Style="Radio Logo">
+		<description>Cover - List View - Backdrop - No Media</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<control Style="Plot List">
+		<description>Plot (List)</description>
+		<type>textboxscrollup</type>
+		<id>1831</id>
+		<label>#Trakt.Shout.Text</label>
+	</control>
+	<control Style="Ticker">
+		<description>Episodes Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.Shout.Inserted,''),'#Trakt.Shout.Inserted | ',''))#(iif(neq(#Trakt.Shout.Likes,''),'#Trakt.Translation.Likes.Label #Trakt.Shout.Likes | ',''))#(iif(neq(#Trakt.Shout.Replies,''),'#Trakt.Translation.Replies.Label #Trakt.Shout.Replies | ',''))</label>
+		<visible>!string.equals(#Trakt.Shout.Inserted,)</visible>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

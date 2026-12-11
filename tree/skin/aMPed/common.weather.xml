@@ -1,0 +1,374 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+        <control Style="Backdrop Overlay">
+		<description>Fanart Overlay Bottom</description>
+		<id>0</id>
+		<type>image</type>
+		<texture>overlay_bottom.png</texture>
+		<visible>Control.HasFocus(1111)+[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+	</control>
+	<!-- Widescreen Weather Provider and Refresh Date/Time -->
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>Control.HasFocus(1111)+[Plugin.IsEnabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+		<animation effect="slide" time="0" start="0,30" end="0,30" condition="!control.isvisible(10101)">conditional</animation>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	
+		<!-- <control Style="Tagline">
+			<description>Current Weather Provider</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>10</posY>
+			<label>#WorldWeather.Provider (#WorldWeather.TranslationCurrentCondition)</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+		</control>
+		<control Style="Title3">
+			<description>Forecast Weather Provider</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>40</posY>
+			<label>#WorldWeather.ForecastProvider (#WorldWeather.TranslationForecastCondition - #WorldWeather.ForecastDayCount #(L(3015)))</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+		</control> -->
+		<control Style="Background">
+			<description>provider Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>50</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastProviderImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<colordiffuse>ffffffff</colordiffuse>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Tagline">
+			<description>Refresh Date/Time</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>50</posY>
+			<textcolor>90ffffff</textcolor>
+			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<visible>!string.equals(#WorldWeather.RefreshDate,)</visible>
+			<animation effect="zoom" start="100,100" end="90,90" time="0" condition="true">conditional</animation>
+		</control>
+	</control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>[plugin.isenabled(World Weather Lite)|[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]]+Control.HasFocus(1111)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="fade" time="200" delay="250">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+
+		<control Style="Title Label">
+			<description>Big text</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>310</posY>
+			<label>#WorldWeather.Location</label>
+			<textcolor>#amped.textdim.color</textcolor>
+		</control>
+		<!-- Current Weather -->
+		<control Style="BH Button 2">
+			<description>Current</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>365</posY>
+			<width>180</width>
+			<align>center</align>
+			<label>#(string.rtrim(L(143),':'))</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 2">
+			<description>Temperature</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>415</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.TodayTemperature</label>
+			<textcolor>#amped.textf.color</textcolor>
+		</control>
+		<control Style="BH Button 2">
+			<description>Weather image</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>445</posY>
+			<width>150</width>
+			<height>64</height>
+			<texture>#WorldWeather.TodayIconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		</control>
+		<control Style="BH Button 2">
+			<description>Current provider logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>510</posY>
+			<align>center</align>
+			<height>30</height>
+			<width>150</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ProviderImage</texture>
+		</control>
+		<control Style="BH Button 2">
+			<description>Condition</description>
+			<type>textbox</type>
+			<id>1</id>
+			<posY>520</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#WorldWeather.TodayCondition</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<lineSpacing>0.75</lineSpacing>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+		</control>
+		
+		<!--Forecast 1 Weather -->
+		<control Style="BH Button 3">
+		  <description>Forecast 1</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>365</posY>
+			<width>180</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay0Day</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Temperature Max</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>415</posY>
+			<width>150</width>
+			<align>center</align>
+			<textcolor>#amped.textf.color</textcolor>
+			<label>#WorldWeather.ForecastDay0High</label>
+		</control>
+		<control Style="BH Button 3">
+		  <description>Weather image</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>445</posY>
+			<width>150</width>
+			<height>64</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastDay0IconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control Style="BH Button 3">
+			<description>Temperature Min</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>510</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay0Low</label>
+			<textcolor>bbdddddd</textcolor>
+		</control>
+		<control Style="BH Button 3">
+			<description>Condition</description>
+			<type>textbox</type>
+			<id>1</id>
+			<posY>520</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#WorldWeather.ForecastDay0Condition</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<lineSpacing>0.75</lineSpacing>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+		</control>
+		<!--Forecast 2 Weather-->
+		<control Style="BH Button 4">
+			<description>Forecast 2</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>365</posY>
+			<width>180</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay1Day</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Temperature Max</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>415</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay1High</label>
+			<textcolor>#amped.textf.color</textcolor>
+		</control>
+		<control Style="BH Button 4">
+			<description>Weather image</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>445</posY>
+			<width>150</width>
+			<height>64</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastDay1IconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control Style="BH Button 4">
+			<description>Temperature Min</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>510</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay1Low</label>
+			<textcolor>bbdddddd</textcolor>
+		</control>
+		<control Style="BH Button 4">
+			<description>Condition</description>
+			<type>textbox</type>
+			<id>1</id>
+			<posY>520</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#WorldWeather.ForecastDay1Condition</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<lineSpacing>0.75</lineSpacing>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+		</control>
+		<!--Forecast 3 Weather-->
+		<control Style="BH Button 5">
+			<description>Forecast 3</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>365</posY>
+			<width>180</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay2Day</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Temperature Max</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>415</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay2High</label>
+			<textcolor>#amped.textf.color</textcolor>
+		</control>
+		<control Style="BH Button 5">
+			<description>Weather image</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>445</posY>
+			<width>150</width>
+			<height>64</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastDay2IconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control Style="BH Button 5">
+			<description>Temperature Min</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>510</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay2Low</label>
+			<textcolor>bbdddddd</textcolor>
+		</control>
+		<control Style="BH Button 5">
+			<description>Condition</description>
+			<type>textbox</type>
+			<id>1</id>
+			<posY>520</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<label>#WorldWeather.ForecastDay2Condition</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<lineSpacing>0.75</lineSpacing>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+		</control>
+		<!--Forecast 4 Weather-->
+		<control Style="BH Button 6">
+			<description>Forecast 4</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>365</posY>
+			<width>180</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay3Day</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Temperature Max</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>415</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay3High</label>
+			<textcolor>#amped.textf.color</textcolor>
+		</control>
+		<control Style="BH Button 6">
+			<description>Weather image</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>445</posY>
+			<width>150</width>
+			<height>64</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastDay3IconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control Style="BH Button 6">
+			<description>Temperature Min</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>510</posY>
+			<width>150</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay3Low</label>
+			<textcolor>bbdddddd</textcolor>
+		</control>
+		<control Style="BH Button 6">
+			<description>Condition</description>
+			<type>textbox</type>
+			<id>1</id>
+			<posY>520</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<align>center</align>
+			<label>#WorldWeather.ForecastDay3Condition</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<lineSpacing>0.75</lineSpacing>
+			<animation effect="slide" time="0" start="-20,0" end="-20,0" condition="true">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+		</control>
+    </control>
+  </controls>
+</window>

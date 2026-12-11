@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>16002</id>
+  <defaultcontrol>1</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>true</disabletopbar>
+  <controls>
+	<control Style="Background">
+      <description>background image</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>background.png</texture>
+	  <keepaspectratio>no</keepaspectratio>
+	  <colordiffuse>#amped.bg.color</colordiffuse>
+    </control>
+		<control>
+			<description>Back button</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>20</posX>
+			<posY>27</posY>
+			<width>24</width>
+			<height>24</height>
+			<label>-</label>
+			<textureFocus>arrow_round_left_focus.png</textureFocus>
+			<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+			<onright>3</onright>
+			<onleft>8</onleft>
+			<ondown>2</ondown>
+			<onup>2</onup>
+		</control>
+		<control>
+			<description>Forward button</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>50</posX>
+			<posY>27</posY>
+			<label>-</label>
+			<width>24</width>
+			<height>24</height>
+			<textureFocus>arrow_round_right_focus.png</textureFocus>
+			<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+			<onright>4</onright>
+			<onleft>2</onleft>
+			<ondown>3</ondown>
+			<onup>3</onup>
+		</control>
+		<control>
+			<description>Refresh button</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>80</posX>
+			<posY>27</posY>
+			<width>24</width>
+			<height>24</height>
+			<label>-</label>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+			<onright>5</onright>
+			<onleft>3</onleft>
+			<ondown>4</ondown>
+			<onup>4</onup>
+		</control>
+		<control>
+			<description>Stop button</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>110</posX>
+			<posY>27</posY>
+			<width>24</width>
+			<height>24</height>
+			<label>-</label>
+			<textureFocus>stop_enabled.png</textureFocus>
+			<textureNoFocus>stop_disabled.png</textureNoFocus>
+			<onright>6</onright>
+			<onleft>4</onleft>
+			<ondown>5</ondown>
+			<onup>5</onup>
+		</control>
+		<control>
+			<description>Home button</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>140</posX>
+			<posY>27</posY>
+			<width>24</width>
+			<height>24</height>
+			<label>-</label>
+			<textureFocus>topbar_button_backgroundvideo.png</textureFocus>
+			<textureNoFocus>topbar_button_backgroundvideo_nofocus.png</textureNoFocus>
+			<onright>8</onright>
+			<onleft>5</onleft>
+			<ondown>6</ondown>
+			<onup>6</onup>
+		</control>
+        <control Style="Ticker2">
+			<description>URL button</description>
+			<type>button</type>
+			<id>8</id>
+			<posX>180</posX>
+			<posY>24</posY>
+			<label>-</label>
+			<textureFocus>menu_list_focus.png</textureFocus>
+			<textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+			<onright>2</onright>
+			<onleft>6</onleft>
+			<ondown>8</ondown>
+			<onup>8</onup>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>185</posX>
+			<posY>27</posY>
+			<width>24</width>
+			<height>24</height>
+			<texture>#webbrowser.icon</texture>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Ticker2">
+			<description>URL label</description>
+			<type>fadelabel</type>
+			<id>11</id>
+			<posX>215</posX>
+			<posY>25</posY>
+			<width>480</width>
+			<label>#webbrowser.link</label>
+			<align>left</align>
+			<textcolor>#amped.textf.color</textcolor>
+			<wrapString> : : : </wrapString>
+		</control>
+		<control>
+			<description>Status label</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>7</posX>
+			<posY>545</posY>
+			<width>480</width>
+			<label>#(L(126)): #webbrowser.status</label>
+			<align>left</align>
+            <visible>string.equals(#webbrowser.zoom)</visible>
+		</control>
+        <control Style="Align Right">
+			<description>Link id label</description>
+			<type>fadelabel</type>
+			<id>9</id>
+			<posY>545</posY>
+			<label>#(L(216)): #webbrowser.zoom</label>
+			<align>right</align>
+			<wrapString> : : : </wrapString>
+            <visible>string.equals(#webbrowser.zoom)</visible>
+		</control>
+  </controls>
+</window>

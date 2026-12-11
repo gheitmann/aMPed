@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>47286</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define>#header.label: #Rockstar.PluginName #Rockstar.CurrentModule</define>
+	<define property="true">#header.hover:hover_rockstar.png</define>
+	<define>#play1:#fanarthandler.music.backdrop1.play</define>
+	<define>#play2:#fanarthandler.music.backdrop2.play</define>
+	<define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+	<define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+	<define>#multiimagepath:Music</define>
+	<define>#backdrop:animations\Music\backdrop_Music2.jpg</define>
+	<define>#usePlayFanart:Yes</define>
+	<define>#useSelectedFanart:Yes</define>
+	<define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+	<define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+    <import>common.window.backdrop.overlays.xml</import>
+    <control Style="Title">
+		<type>textboxscrollup</type>
+		<description>track label</description>
+		<id>0</id>
+		<label>#Rockstar.SelectedTrack.TrackName</label>
+		<visible>!Control.HasFocus(223)</visible>
+    </control>
+    <control Style="Title2">
+		<id>0</id>
+		<description>Album Name</description>
+		<type>textboxscrollup</type>
+		<label>#Rockstar.SelectedTrack.AlbumName #(iif(neq(#Rockstar.SelectedTrack.AlbumYear,''),'(#Rockstar.SelectedTrack.AlbumYear)',''))</label>
+		<visible>!Control.HasFocus(223)+string.equals(#Rockstar.SelectedTrack.AlbumName)</visible>
+    </control>
+    <control Style="Title3">
+		<id>0</id>
+		<description>Artist Name</description>
+		<type>textboxscrollup</type>
+		<label>#Rockstar.SelectedTrack.ArtistName</label>
+		<visible>!Control.HasFocus(223)</visible>
+    </control>
+	<control Style="Thumb Album">
+		<type>image</type>
+		<description>album art image - List Layout</description>
+		<id>10</id>
+		<texture>missing_coverart_music.png</texture>
+		<visible>!control.hasfocus(223)+[[!control.isvisible(10101)]|[control.isvisible(10101)+[control.hasfocus(300)|control.hasfocus(200)]]]</visible>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-250" condition="Player.hasmedia+!control.isvisible(10101)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control Style="Thumb">
+		<type>image</type>
+		<description>album art image - List View no Backdrop </description>
+		<id>15</id>
+		<texture>#Play.Current.Thumb</texture>
+		<visible>Player.hasmedia</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+    <control Style="Info">
+        <type>button</type>
+        <description>Info Button</description>
+		<id>223</id>
+        <onup>200</onup>
+        <ondown>300</ondown>
+        <onleft>200</onleft>
+        <onright>300</onright>
+		<visible>Player.hasmedia</visible>
+    </control>
+	<control Style="Menu">
+      <description>action menu</description>
+      <type>actiongroup</type>
+      <defaultcontrol>2</defaultcontrol>
+	  <control Style="Menu Group">
+        <description>button group</description>
+        <type>group</type>
+        <layout>StackLayout(0,Vertical,true)</layout>
+		<posY>210</posY>
+        <visible>[control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(20)|control.hasfocus(32)|control.hasfocus(30)|control.hasfocus(40)]+!Control.HasFocus(223)</visible>
+        <control>
+          <id>2</id>
+          <description>Search Music</description>
+          <type>button</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>40</onup>
+          <ondown>3</ondown>
+          <label>Search Music</label>
+        </control>
+        <control>
+          <id>3</id>
+          <description>Default Playlist</description>
+          <type>button</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>2</onup>
+          <ondown>4</ondown>
+          <label>Default Playlist</label>
+        </control>
+        <control>
+          <id>4</id>
+          <description>Playlists</description>
+          <type>button</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>3</onup>
+          <ondown>20</ondown>
+          <label>Playlists</label>
+        </control>
+        <control>
+          <id>20</id>
+          <description>Popular Songs</description>
+          <type>button</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>4</onup>
+          <ondown>32</ondown>
+          <label>Popular Songs</label>
+        </control>
+        <control>
+          <id>32</id>
+          <description>Shuffle on/off button</description>
+          <type>checkbutton</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>20</onup>
+          <ondown>30</ondown>
+          <label>Shuffle</label>
+        </control>
+        <control>
+          <id>30</id>
+          <description>Repeat on/off button</description>
+          <type>checkbutton</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>32</onup>
+          <ondown>40</ondown>
+          <label>Repeat</label>
+        </control>
+        <control>
+          <id>40</id>
+          <description>Settings button</description>
+          <type>button</type>
+          <onleft>223</onleft>
+          <onright>200</onright>
+          <onup>30</onup>
+          <ondown>2</ondown>
+          <label>5</label>
+        </control>
+      </control>
+    </control>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+	<control Style="Playlist Left">
+        <id>300</id>
+        <description>Playlist</description>
+        <type>playlistcontrol</type>
+		<posY>210</posY>
+		<height>420</height>
+        <textXOff2>0</textXOff2>
+        <onleft>2</onleft>
+        <onright>223</onright>
+		<visible allowhiddenfocus="true">Control.hasfocus(300)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+    <!--Don't remove animation or Playlists won't display on windowOpen -->
+		<animation effect="fade" time="0">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+      </control>
+    <control Style="Album">
+        <id>200</id>
+        <description>Track listing</description>
+        <type>listcontrol</type>
+		<posY>210</posY>
+		<height>420</height>
+        <onleft>2</onleft>
+        <onright>223</onright>
+		<visible allowhiddenfocus="true">Control.hasfocus(200)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+      </control>
+    </control>
+    <!--NowPlaying labels-->
+    <control Style="Title">
+      <type>textboxscrollup</type>
+      <description>track label</description>
+      <id>999</id>
+      <label>#Play.Current.Title</label>
+	  <visible>Player.hasmedia+Control.HasFocus(223)</visible>
+    </control>
+    <control Style="Title2">
+      <id>0</id>
+      <description>Album Name</description>
+      <type>textboxscrollup</type>
+      <label>#Play.Current.Album</label>
+	  <visible>Player.hasmedia+Control.HasFocus(223)</visible>
+    </control>
+    <control Style="Title3">
+      <id>0</id>
+      <description>Artist Name</description>
+      <type>textboxscrollup</type>
+      <label>#Play.Current.Artist</label>
+	  <visible>Player.hasmedia+Control.HasFocus(223)</visible>
+    </control>
+	<!-- Progress Bar  -->
+	<control Style="Progress PlayTime">
+		<type>progress</type>
+		<description>track progress</description>
+		<id>118</id>
+		<height>10</height>
+		<innerheight>6</innerheight>
+		<label>#percentage</label>
+		<visible>player.hasmedia</visible>
+        <colordiffuse>#amped.glass.color</colordiffuse>
+	</control>
+	<control Style="Progress PlayTime">
+		<description>Progress background</description>
+		<type>image</type>
+		<id>117</id>
+		<height>10</height>
+		<texture>osd_progress_background.png</texture>
+        <colordiffuse>#amped.button.color</colordiffuse>
+		<visible>player.hasmedia</visible>
+	</control>
+	<control Style="Progress Right">
+		<type>label</type>
+		<description>PlayTime / track duration</description>
+		<id>1</id>
+		<posY>665</posY>
+		<height>30</height>
+		<label>#currentplaytime#(iif(neq(#duration,''),'/#duration',''))</label>
+		<textcolor>#amped.textf.color</textcolor>
+		<shadowAngle>45</shadowAngle>
+		<shadowDistance>4</shadowDistance>
+        <shadowColor>#amped.shadow.color</shadowColor>
+		<visible>player.hasmedia</visible>
+	</control>
+  </controls>
+</window>

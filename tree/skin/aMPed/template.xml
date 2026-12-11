@@ -1,0 +1,380 @@
+<?xml version="1.0" standalone="yes"?>
+<templates>
+    <!--DO NOT MODIFY-->
+  <version value = "2.0">
+	<name>Vintage</name>
+    <groupnode>
+      <control>
+        <type>group</type>
+        <description>group</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible></visible>
+      </control>
+    </groupnode>
+    <buttonnode>
+      <control Style="Home Button">
+        <description>Button</description>
+        <type>button</type>
+        <id></id>
+        <posY></posY>
+        <label></label>
+        <hover></hover>
+        <onleft></onleft>
+        <onright></onright>
+        <onup></onup>
+        <ondown></ondown>
+      </control>
+    </buttonnode>
+    <headernode>
+      <control Style="Header">
+        <description>Header</description>
+        <type>label</type>
+        <id>0</id>
+        <label></label>
+        <visible></visible>
+      </control>
+    </headernode>
+    <!-- BACKDROPS -->
+    <fanartnode>
+      <control Style="Backdrop Wide">
+        <description>Fanart1</description>
+        <id>0</id>
+        <type>image</type>
+        <texture>#fanarthandler.#VALUE.backdrop1.any</texture>
+        <visible>Control.isvisible(91919297)+[</visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)+!control.isvisible(10105)">conditional</animation>
+        <animation effect="fade" start="0" end="100" time="1000" delay="80">Visible</animation>
+        <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+      </control>
+      <control Style="Backdrop Wide">
+        <description>Fanart2</description>
+        <id>0</id>
+        <type>image</type>
+        <texture>#fanarthandler.#VALUE.backdrop2.any</texture>
+        <visible>Control.isvisible(91919298)+[</visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)+!control.isvisible(10105)">conditional</animation>
+        <animation effect="fade" start="0" end="100" time="1000" delay="80">Visible</animation>
+        <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+      </control>
+    </fanartnode>
+    <multiimagenode>
+      <control Style="Backdrop Wide">
+        <description>Backdrop</description>
+        <type>multiimage</type>
+        <id>0</id>
+        <imagepath></imagepath>
+        <timeperimage>20000</timeperimage>
+        <fadetime>1000</fadetime>
+        <loop>yes</loop>
+        <randomize>true</randomize>
+        <visible></visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+      </control>
+    </multiimagenode>
+    <singlenode>
+      <control Style="Backdrop Wide">
+        <description>SingleBackdrop</description>
+        <type>image</type>
+        <id>0</id>
+        <texture></texture>
+        <visible></visible>
+        <animation effect="fade" time="900">Visiblechange</animation>
+      </control>
+    </singlenode>
+  </version>
+  <version value = "3.0">
+	<name>revaMPed</name>
+    <groupnode>
+      <control>
+        <type>group</type>
+        <description>group</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible></visible>
+      </control>
+    </groupnode>
+    <buttonnode>
+      <control Style="Home Button">
+        <description>Button</description>
+        <type>button</type>
+        <id></id>
+        <posY></posY>
+        <label></label>
+        <hover overlay="">menu_list_nofocus.png</hover>
+        <onleft></onleft>
+        <onright></onright>
+        <onup></onup>
+        <ondown></ondown>
+      </control>
+    </buttonnode>
+    <headernode>
+      <control Style="Header">
+        <description>Header</description>
+        <type>label</type>
+        <id>0</id>
+        <label></label>
+        <visible></visible>
+      </control>
+    </headernode>
+    <!-- BACKDROPS -->
+    <fanartnode>
+	  <control Style="Backdrop Wide">
+        <description>Fanart1</description>
+        <id>0</id>
+        <type>image</type>
+        <texture>#fanarthandler.#VALUE.backdrop1.any</texture>
+        <visible>Control.isvisible(91919297)+[</visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="fade" start="0" end="100" time="1000" delay="80">Visible</animation>
+        <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+      </control>
+	  <control Style="Backdrop Wide">
+        <description>Fanart2</description>
+        <id>0</id>
+        <type>image</type>
+        <texture>#fanarthandler.#VALUE.backdrop2.any</texture>
+        <visible>Control.isvisible(91919298)+[</visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="fade" start="0" end="100" time="1000" delay="80">Visible</animation>
+        <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+      </control>
+    </fanartnode>
+    <multiimagenode>
+	  <control Style="Backdrop Wide">
+        <description>Backdrop</description>
+        <type>multiimage</type>
+        <id>0</id>
+        <imagepath></imagepath>
+        <timeperimage>20000</timeperimage>
+        <fadetime>1000</fadetime>
+        <loop>yes</loop>
+        <randomize>true</randomize>
+        <visible></visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+      </control>
+    </multiimagenode>
+    <singlenode>
+	  <control Style="Backdrop Wide">
+        <description>SingleBackdrop</description>
+        <type>image</type>
+        <id>0</id>
+        <texture></texture>
+        <visible></visible>
+        <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+        <animation effect="fade" time="900">Visiblechange</animation>
+      </control>
+    </singlenode>
+  </version>
+  <values>
+    <posY>190</posY>
+    <incrementY>50</incrementY>
+    <mcolor>a9d0f7</mcolor>
+    <color>ffffff</color>
+    <fanartvalues>
+      <value Name = "Games">games.userdef</value>
+      <value Name = "Movies">movie.scraper</value>
+      <value Name = "Movies (User)">movie.userdef</value>
+      <value Name = "Moving Pictures">movingpicture</value>
+      <value Name = "Music">music.scraper</value>
+      <value Name = "Music (User)">music.userdef</value>
+      <value Name = "Pictures">picture.userdef</value>
+      <value Name = "Plugins">plugins.userdef</value>
+      <value Name = "TV">tv.userdef</value>
+      <value Name = "TV Series">tvseries</value>
+      <value Name = "Score Center">scorecenter.userdef</value>
+    </fanartvalues>
+  </values>
+	<lmh>
+		<values>
+			<tvseries hyperlinks="9811"/>
+			<movpics hyperlinks="96742"/>
+			<recordings hyperlinks="603,1"/>
+			<music hyperlinks="501,8888,30,25650,7890,30885,45678,880,6622,90478,15634330,29050,47286,112011"/>
+			<pictures hyperlinks="2"/>
+			<myfilms hyperlinks="7986"/>
+			<videos hyperlinks="6,25"/>
+			</values>
+		<Main>
+			<skeleton>
+				<window>
+					<controls>
+						<!-- LATEST MEDIA (RECENTLY ADDED) For Home and Basic Home -->
+						<control>
+							<description>Recently Added Tickers</description>
+							<type>group</type>
+							<dimColor>ffffffff</dimColor>
+							<visible>plugin.isenabled(Latest Media Handler)|string.equals(#myvideos.latest2.enabled,true)</visible>
+
+							<!-- Common Ticker when no other ticker present -->
+							<control Style="Ticker2">
+							  <description>TVSeries/Moving Pictures/MyFilms updates</description>
+							  <type>fadelabel</type>
+							  <id>98760</id>
+							  <label>#(iif(and(neq(#latestMediaHandler.tvseries.latest.enabled,'false'), neq(#latestMediaHandler.tvseries.latest1.serieName,'')),'TV Series: #latestMediaHandler.tvseries.latest1.serieName #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName | #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName | #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName | ',''))#(iif(and(neq(#latestMediaHandler.movingpicture.latest.enabled,'false'), neq(#latestMediaHandler.movingpicture.latest1.title,'')),'Movies: #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year) | #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year) | #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year) | ',''))#(iif(and(neq(#latestMediaHandler.myfilms.latest.enabled,'false'), neq(#latestMediaHandler.myfilms.latest1.title,'')),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year) | #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year) | #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year) | ',''))</label>
+							  <visible>plugin.isenabled(Latest Media Handler)+![Control.isvisible(98761)|Control.isvisible(98762)|Control.isvisible(98763)|Control.isvisible(98764)|Control.isvisible(98765)|Control.isvisible(98766)|Control.isvisible(98767)|Control.isvisible(98768)|Control.isvisible(98769)]</visible>
+							</control>
+						</control>
+					</controls>
+				</window>
+			</skeleton>
+			<tvseries>
+				<control Style="Ticker2">
+					<description>TVSeries updates</description>
+					<type>fadelabel</type>
+					<id>98761</id>
+					<label>#(iif(neq(#latestMediaHandler.tvseries.latest1.serieName,''),'#(L(1300)): #latestMediaHandler.tvseries.latest1.serieName - #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest2.serieName,''),'| #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest3.serieName,''),'| #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,True)</visible>
+				</control>
+			</tvseries>
+			<movpics>
+				<control Style="Ticker2">
+					<description>Moving Pictures updates</description>
+					<type>fadelabel</type>
+					<id>98762</id>
+					<label>#(iif(neq(#latestMediaHandler.movingpicture.latest1.title,''),'#(L(342)): #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest2.title,''),'| #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest3.title ,''),'| #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(Moving Pictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,True)</visible>
+				</control>
+			</movpics>
+			<recordings>
+				<control Style="Ticker2">
+					<description>TV Recordings updates</description>
+					<type>fadelabel</type>
+					<id>98763</id>
+					<label>#(iif(neq(#latestMediaHandler.tvrecordings.latest1.title,''),'#(L(604)): #latestMediaHandler.tvrecordings.latest1.title (#latestMediaHandler.tvrecordings.latest1.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest2.title,''),'| #latestMediaHandler.tvrecordings.latest2.title (#latestMediaHandler.tvrecordings.latest2.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest3.title ,''),'| #latestMediaHandler.tvrecordings.latest3.title (#latestMediaHandler.tvrecordings.latest3.dateAdded)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,True)</visible>
+				</control>
+			</recordings>
+			<music>
+				<control Style="Ticker2">
+					<description>Music updates</description>
+					<type>fadelabel</type>
+					<id>98764</id>
+					<label>#(L(2)): #latestMediaHandler.music.latest1.artist - #latestMediaHandler.music.latest1.album  | #latestMediaHandler.music.latest2.artist - #latestMediaHandler.music.latest2.album | #latestMediaHandler.music.latest3.artist - #latestMediaHandler.music.latest3.album</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.music.latest.enabled,True)</visible>
+				</control>
+			</music>
+			<pictures>
+				<control Style="Ticker2">
+					<description>Pictures updates</description>
+					<type>fadelabel</type>
+					<id>98765</id>
+					<label>#(L(1)): #latestMediaHandler.picture.latest1.title  | #latestMediaHandler.picture.latest2.title | #latestMediaHandler.picture.latest3.title</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.picture.latest.enabled,True)</visible>
+				</control>
+			</pictures>
+			<myfilms>
+				<control Style="Ticker2">
+					<description>My Films updates</description>
+					<type>fadelabel</type>
+					<id>98766</id>
+					<label>#(iif(neq(#latestMediaHandler.myfilms.latest1.title,''),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest2.title,''),'| #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest3.title ,''),'| #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)</visible>
+				</control>
+			</myfilms>
+			<videos>
+				<control Style="Ticker2">
+					<description>Videos updates</description>
+					<type>fadelabel</type>
+					<id>98767</id>
+					<label>#(iif(neq(#latestMediaHandler.myvideos.latest1.title,''),'#(L(3)): #latestMediaHandler.myvideos.latest1.title (#latestMediaHandler.myvideos.latest1.year)',''))#(iif(neq(#latestMediaHandler.myvideos.latest2.title,''),'| #latestMediaHandler.myvideos.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myvideos.latest3.title ,''),'| #latestMediaHandler.myvideos.latest3.title (#latestMediaHandler.myvideos.latest3.year)',''))</label>
+					<visible>string.equals(#myvideos.latest1.enabled,true)</visible>
+				</control>
+			</videos>
+		</Main>
+		<Sub>
+			<skeleton>
+				<window>
+					<controls>
+						<control>
+							<description>Recently Added Tickers</description>
+							<type>group</type>
+							<dimColor>ffffffff</dimColor>
+							<visible>plugin.isenabled(Latest Media Handler)</visible>
+							<animation effect="fade" time="200">WindowOpen</animation>
+							<animation effect="fade" time="200">WindowClose</animation>
+							<!-- Common Ticker when no other ticker present -->
+							<control Style="Ticker2">
+							    <description>TVSeries/Moving Pictures/MyFilms updates</description>
+								<type>fadelabel</type>
+								<id>98770</id>
+								<label>#(iif(and(neq(#latestMediaHandler.tvseries.latest.enabled,'false'), neq(#latestMediaHandler.tvseries.latest1.serieName,'')),'TV Series: #latestMediaHandler.tvseries.latest1.serieName #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName | #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName | #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName | ',''))#(iif(and(neq(#latestMediaHandler.movingpicture.latest.enabled,'false'), neq(#latestMediaHandler.movingpicture.latest1.title,'')),'Movies: #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year) | #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year) | #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year) | ',''))#(iif(and(neq(#latestMediaHandler.myfilms.latest.enabled,'false'), neq(#latestMediaHandler.myfilms.latest1.title,'')),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year) | #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year) | #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year) | ',''))</label>
+								<visible>plugin.isenabled(Latest Media Handler)+!Control.isvisible(98771)+!Control.isvisible(98772)+!Control.isvisible(98773)+!Control.isvisible(98774)+!Control.isvisible(98775)+!Control.isvisible(98776)+!Control.isvisible(98777)</visible>
+							</control>
+						</control>
+					</controls>
+				</window>
+			</skeleton>
+			<tvseries>
+				<control Style="Ticker2">
+					<description>TVSeries updates</description>
+					<type>fadelabel</type>
+					<id>98771</id>
+					<label>#(iif(neq(#latestMediaHandler.tvseries.latest1.serieName,''),'#(L(1300)): #latestMediaHandler.tvseries.latest1.serieName - #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest2.serieName,''),'| #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest3.serieName,''),'| #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,True)</visible>
+				</control>
+			</tvseries>
+			<movpics>
+				<control Style="Ticker2">
+					<description>Moving Pictures updates</description>
+					<type>fadelabel</type>
+					<id>98772</id>
+					<label>#(iif(neq(#latestMediaHandler.movingpicture.latest1.title,''),'#(L(342)): #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest2.title,''),'| #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest3.title ,''),'| #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(Moving Pictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,True)</visible>
+				</control>
+			</movpics>
+			<recordings>
+				<control Style="Ticker2">
+					<description>TV Recordings updates</description>
+					<type>fadelabel</type>
+					<id>98773</id>
+					<label>#(iif(neq(#latestMediaHandler.tvrecordings.latest1.title,''),'#(L(604)): #latestMediaHandler.tvrecordings.latest1.title (#latestMediaHandler.tvrecordings.latest1.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest2.title,''),'| #latestMediaHandler.tvrecordings.latest2.title (#latestMediaHandler.tvrecordings.latest2.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest3.title ,''),'| #latestMediaHandler.tvrecordings.latest3.title (#latestMediaHandler.tvrecordings.latest3.dateAdded)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,True)</visible>
+				</control>
+			</recordings>
+			<music>
+				<control Style="Ticker2">
+					<description>Music updates</description>
+					<type>fadelabel</type>
+					<id>98774</id>
+					<label>#(L(2)): #latestMediaHandler.music.latest1.artist - #latestMediaHandler.music.latest1.album  | #latestMediaHandler.music.latest2.artist - #latestMediaHandler.music.latest2.album | #latestMediaHandler.music.latest3.artist - #latestMediaHandler.music.latest3.album</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.music.latest.enabled,True)</visible>
+				</control>
+			</music>
+			<pictures>
+				<control Style="Ticker2">
+					<description>Pictures updates</description>
+					<type>fadelabel</type>
+					<id>98775</id>
+					<label>#(L(1)): #latestMediaHandler.picture.latest1.title | #latestMediaHandler.picture.latest2.title | #latestMediaHandler.picture.latest3.title</label>
+					<visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.picture.latest.enabled,True)</visible>
+				</control>
+			</pictures>
+			<myfilms>
+				<control Style="Ticker2">
+					<description>My Films updates</description>
+					<type>fadelabel</type>
+					<id>98776</id>
+					<label>#(iif(neq(#latestMediaHandler.myfilms.latest1.title,''),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest2.title,''),'| #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest3.title ,''),'| #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year)',''))</label>
+					<visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)</visible>
+				</control>
+			</myfilms>
+			<videos>
+				<control Style="Ticker2">
+					<description>Videos updates</description>
+					<type>fadelabel</type>
+					<id>98777</id>
+					<label>#(iif(neq(#latestMediaHandler.myvideos.latest1.title,''),'#(L(3)): #latestMediaHandler.myvideos.latest1.title (#latestMediaHandler.myvideos.latest1.year)',''))#(iif(neq(#latestMediaHandler.myvideos.latest2.title,''),'| #latestMediaHandler.myvideos.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myvideos.latest3.title ,''),'| #latestMediaHandler.myvideos.latest3.title (#latestMediaHandler.myvideos.latest3.year)',''))</label>
+					<visible>string.equals(#myvideos.latest1.enabled,true)</visible>
+				</control>
+			</videos>
+		</Sub>
+	</lmh>
+</templates>

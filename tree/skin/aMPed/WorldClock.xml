@@ -1,0 +1,704 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7978</id>
+	<defaultcontrol>70</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:World Clock</define>
+	<define>#header.hover:hover_worldclock.png</define>
+    <define>#fanart:animations\news\backdrop_world.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <animation effect="fade" time="250">WindowOpen</animation>
+  <animation effect="fade" time="250">WindowClose</animation>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <control Style="Background">
+			<description>Backdrop for fanart layout</description>
+            <id>0</id>
+            <type>image</type>
+			<posY>127</posY>
+			<height>504</height>
+            <texture>animations\news\backdrop_world.jpg</texture>
+			<centered>yes</centered>
+			<keepaspectratio>no</keepaspectratio>
+			<visible>!control.isvisible(10103)</visible>
+            <colordiffuse>40ffffff</colordiffuse>
+        </control>
+        <control Style="Backdrop Wide">
+			<description>Backdrop for Wide fanart layout</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>animations\news\backdrop_world.jpg</texture>
+			<centered>yes</centered>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>control.isvisible(10103)</visible>
+            <colordiffuse>40ffffff</colordiffuse>
+        </control>
+
+		<!-- *** Main Clock *** -->
+		<control Style="Title">
+			<description>Main Clock Description</description>
+			<type>label</type>
+			<id>90</id>
+			<align>center</align>
+			<label>#WorldClock.MainClockDescription</label>
+		</control>
+		<control Style="Tagline">
+			<description>Main Clock DateTime</description>
+			<type>label</type>
+			<id>80</id>
+			<label>#WorldClock.MainClockDateTime, Week #WorldClock.MainClockWeekNumber</label>
+			<align>center</align>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock</description>
+			<type>image</type>
+			<id>50</id>
+			<posY>170</posY>
+			<width>180</width>
+			<height>180</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock indicator</description>
+			<type>image</type>
+			<id>60</id>
+			<posY>325</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock button</description>
+			<type>button</type>
+			<id>70</id>
+			<posY>325</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>71</onleft>
+			<onright>75</onright>
+			<onup>73</onup>
+			<ondown>73</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+			<label>-</label>
+		    <animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Sunrise Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>200</posY>
+			<align>right</align>
+			<label>Sunrise: #WorldClock.MainClockSunriseTime</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockSunriseTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="-30,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Sunset Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>230</posY>
+			<align>right</align>
+			<label>Sunset: #WorldClock.MainClockSunsetTime</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockSunsetTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="-30,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Sun Cumulation Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>260</posY>
+			<align>right</align>
+			<label>Sun peak: #WorldClock.MainClockSunCulminationTime</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockSunCulminationTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="-30,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Sunset Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>200</posY>
+			<label>#WorldClock.MainClockMoonriseTime :Moonrise</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockMoonriseTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="180,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Sunset Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>230</posY>
+			<label>#WorldClock.MainClockMoonsetTime :Moonset</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockMoonsetTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="180,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Main Clock Moon Cumulation Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>260</posY>
+			<label>#WorldClock.MainClockMoonCulminationTime :Moon peak</label>
+			<textcolor>ddB0C4DE</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!string.equals(#WorldClock.MainClockMoonCulminationTime,)</visible>
+		    <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="0" end="180,0" condition="true">conditional</animation>
+		</control>
+		<control Style="Title3">
+			<description>Main Clock Moon Phase</description>
+			<type>label</type>
+			<id>93</id>
+			<posY>360</posY>
+			<align>center</align>
+			<label>Moon: #WorldClock.MainClockMoonPhase</label>
+			<visible>!string.equals(#WorldClock.MainClockMoonPhase,)</visible>
+		</control>
+
+		<!-- *** Additional Clock 1 *** -->
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 Description</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock1Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1</description>
+			<type>image</type>
+			<id>51</id>
+			<posY>500</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 indicator</description>
+			<type>image</type>
+			<id>61</id>
+			<posY>590</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 button</description>
+			<type>button</type>
+			<id>71</id>
+			<posY>590</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>75</onleft>
+			<onright>72</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 DateTime</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock1DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Additional Clock 2 *** -->
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 Description</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>425</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock2Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2</description>
+			<type>image</type>
+			<id>52</id>
+			<posY>465</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 indicator</description>
+			<type>image</type>
+			<id>62</id>
+			<posY>555</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 button</description>
+			<type>button</type>
+			<id>72</id>
+			<posY>555</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>71</onleft>
+			<onright>73</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 DateTime</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock2DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Additional Clock 3 *** -->
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 Description</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock3Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3</description>
+			<type>image</type>
+			<id>53</id>
+			<posY>500</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 indicator</description>
+			<type>image</type>
+			<id>63</id>
+			<posY>590</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 button</description>
+			<type>button</type>
+			<id>73</id>
+			<posY>590</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>72</onleft>
+			<onright>74</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 DateTime</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock3DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Additional Clock 4 *** -->
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 Description</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>425</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock4Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4</description>
+			<type>image</type>
+			<id>54</id>
+			<posY>465</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 indicator</description>
+			<type>image</type>
+			<id>64</id>
+			<posY>555</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 button</description>
+			<type>button</type>
+			<id>74</id>
+			<posY>555</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>73</onleft>
+			<onright>75</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 DateTime</description>
+			<id>0</id>
+			<type>textbox</type>
+			<posY>600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock4DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Additional Clock 5 *** -->
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 Description</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock5Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5</description>
+			<type>image</type>
+			<id>55</id>
+			<posY>500</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 indicator</description>
+			<type>image</type>
+			<id>65</id>
+			<posY>590</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 button</description>
+			<type>button</type>
+			<id>75</id>
+			<posY>590</posY>
+			<width>26</width>
+			<height>26</height>
+			<onleft>74</onleft>
+			<onright>71</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 DateTime</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posY>600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock5DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+
+		<!-- *** Additional Clock 6 *** -->
+		<control Style="BH Button 4">
+			<description>Additional Clock 6</description>
+			<type>image</type>
+			<id>56</id>
+			<posY>1530</posY>
+			<width>120</width>
+			<height>120</height>
+			<texture>-</texture>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 6 indicator</description>
+			<type>image</type>
+			<id>66</id>
+			<posY>1530</posY>
+			<width>28</width>
+			<height>28</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>-</texture>
+			<animation effect="slide" time="0" end="90,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 6 button</description>
+			<type>button</type>
+			<id>76</id>
+			<posY>1530</posY>
+			<width>25</width>
+			<height>26</height>
+			<onleft>75</onleft>
+			<onright>70</onright>
+			<onup>70</onup>
+			<ondown>70</ondown>
+            <colordiffuse>ffffffff</colordiffuse>
+			<textureFocus>nav_refresh_focus.png</textureFocus>
+			<textureNoFocus>nav_refresh_nofocus.png</textureNoFocus>
+		</control>
+        <!-- Compatibility Controls Offscreen -->
+		<control Style="Tagline">
+			<description>Additional Clock 6 DateTime</description>
+			<type>label</type>
+			<id>86</id>
+			<posY>1670</posY>
+			<textalign>center</textalign>
+			<lineSpacing>.9</lineSpacing>
+			<label>#WorldClock.AdditionalClock6DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+		</control>
+		<control Style="Tagline">
+			<description>Additional Clock 6 Description</description>
+			<type>label</type>
+			<id>96</id>
+			<posY>1635</posY>
+			<label>#WorldClock.AdditionalClock6Description</label>
+            <textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 Description</description>
+			<type>label</type>
+			<id>91</id>
+			<posY>1460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock1Description</label>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 2">
+			<description>Additional Clock 1 DateTime</description>
+			<type>label</type>
+			<id>81</id>
+			<posY>1600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock1DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 Description</description>
+			<type>label</type>
+			<id>92</id>
+			<posY>1425</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock2Description</label>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 3">
+			<description>Additional Clock 2 DateTime</description>
+			<type>label</type>
+			<id>82</id>
+			<posY>1600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock2DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 Description</description>
+			<type>label</type>
+			<id>93</id>
+			<posY>1460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock3Description</label>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 4">
+			<description>Additional Clock 3 DateTime</description>
+			<type>label</type>
+			<id>83</id>
+			<posY>1600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock3DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 Description</description>
+			<type>label</type>
+			<id>94</id>
+			<posY>1425</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock4Description</label>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 5">
+			<description>Additional Clock 4 DateTime</description>
+			<id>84</id>
+			<type>label</type>
+			<posY>1600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock4DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 Description</description>
+			<type>label</type>
+			<id>95</id>
+			<posY>1460</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock5Description</label>
+			<animation effect="slide" time="0" end="-20,0" condition="true">conditional</animation>
+		</control>
+		<control Style="BH Button 6">
+			<description>Additional Clock 5 DateTime</description>
+			<type>label</type>
+			<id>85</id>
+			<posY>1600</posY>
+			<width>180</width>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<label>#WorldClock.AdditionalClock5DateTime</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+		</control>
+	</controls>
+</window>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4757</id>
+	  <defaultcontrol>50</defaultcontrol>
+	  <allowoverlay>yes</allowoverlay>
+      <define>#header.label:#OnlineVideos.HomeScreenName</define>
+	  <define property="true">#header.hover:hover_onlinevideos.png</define>
+	  <define>#multiimagepath:Video</define>
+	  <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+      <define>#itemtext:#selectedindex/#itemcount #OnlineVideos.state</define>
+      <define>#topitem:#itemcount #OnlineVideos.state</define>
+      <define property="true">#amped.backdrop.overlay:-</define>
+	  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backslide">
+            <description>Menu Background</description>
+			<type>image</type>
+            <width>600</width>
+            <visible>Control.Hasfocus(50)+![control.isvisible(10101)+control.isvisible(10102)]</visible>
+        <import>common.window.backdrop.overlays.xml</import>
+		</control>
+        <control>
+            <description>Site Logo</description>
+            <id>500</id>
+            <type>image</type>
+            <posX>20</posX>
+            <posY>130</posY>
+            <width>150</width>
+            <height>50</height>
+            <texture>#OnlineVideos.HeaderImage</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control>
+		  <description>listcontrol</description>
+		  <type>listcontrol</type>
+		  <id>50</id>
+		  <onleft>508</onleft>
+		  <onright>508</onright>
+		  <textXOff>5</textXOff>
+		  <PinIconWidth>25</PinIconWidth>
+		  <PinIconHeight>25</PinIconHeight>
+		  <animation effect="fade" time="250">Focus</animation>
+		  <animation effect="fade" time="250">UnFocus</animation>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#selecteditem#(iif(neq(#selecteditem2,''),' (#selecteditem2)',''))</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#OnlineVideos.Translation.Creator.Label: #OnlineVideos.owner</label>
+            <visible>string.equals(#OnlineVideos.owner)</visible>
+		  <animation effect="fade" time="200">WindowOpen</animation>
+		  <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control Style="Thumb">
+            <description>Thumb - List View - Backdrop</description>
+            <id>500</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+            <visible>!Control.isvisible(51)</visible>
+        </control>
+        <control Style="Ticker">
+            <description>Description</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <label>#(iif(neq(#OnlineVideos.desc ,''),'#OnlineVideos.desc',''))</label>
+            <visible>!Control.IsVisible(51)+string.equals(#OnlineVideos.desc)+!string.equals(#OnlineVideos.desc,None)</visible>
+        </control>
+  
+    <!-- *** HIDDEN MENU *** -->
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>508</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout</layout>
+                <visible>!Control.HasFocus(50)+!Control.IsVisible(51)</visible>
+			  <control>
+				<type>selectbutton</type>          
+				<description>filter button</description>
+				<id>503</id>
+			    <onleft>50</onleft>
+				<onright>50</onright>
+				<onup>508</onup>
+				<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.State.Label</label>
+				<visible>!Control.HasFocus(50)</visible>
+			  </control>
+			  <control>
+				<type>selectbutton</type>
+				<description>filter button for Creator</description>
+				<id>506</id>
+			    <onleft>50</onleft>
+				<onright>50</onright>
+				<onup>503</onup>
+				<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Creator.Label</label>        
+				<visible>!Control.HasFocus(50)</visible>
+			  </control>
+			  <control>
+				<type>selectbutton</type>
+				<description>filter button for Language</description>
+				<id>507</id>
+			    <onleft>50</onleft>
+				<onright>50</onright>
+				<onup>506</onup>
+				<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Language.Label</label>
+				<visible>!Control.HasFocus(50)</visible>
+			  </control>
+			  <control>
+				<type>selectbutton</type>
+				<description>Order By</description>
+				<id>504</id>
+			    <onleft>50</onleft>
+				<onright>50</onright>
+				<onup>507</onup>
+				<ondown>508</ondown>
+				<label>#OnlineVideos.Translation.SortOptions.Label</label>
+				<visible>!Control.HasFocus(50)</visible>
+			  </control>   
+			   <control>
+				<type>button</type>
+				<description>full update button</description>
+				<id>508</id>
+			    <onleft>50</onleft>
+				<onright>50</onright>
+				<onup>504</onup>          
+				<ondown>503</ondown>
+				<label>#OnlineVideos.Translation.FullUpdate.Label</label>
+				<visible allowhiddenfocus="true">!Control.HasFocus(50)</visible>
+			  </control>         
+			</control>    
+		</control> 
+	</controls>
+</window>

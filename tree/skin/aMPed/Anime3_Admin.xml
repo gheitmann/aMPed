@@ -1,0 +1,336 @@
+﻿<window>
+    <id>6102</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define property="true">#header.hover:hover_my anime.png</define>
+    <define>#header.label:Anime3 Utilities</define>
+    <define>#multiimagepath:Plugins</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+		<!-- Import Dummy controls to handle visibility -->
+		<import>Anime3_Dummy.xml</import>
+		
+		<!-- Specific Dummy controls to handle visibility -->
+		<control>
+		  <type>label</type>
+		  <description>Dummy Label showing server status groups</description>
+		  <id>3511</id>
+		  <posX>-50</posX>
+		  <posY>-50</posY>
+		  <width>0</width>
+		  <visible>false</visible>
+		</control>
+		<control>
+		  <type>label</type>
+		  <description>Dummy Label showing unlinked files</description>
+		  <id>3512</id>
+		  <posX>-50</posX>
+		  <posY>-50</posY>
+		  <width>0</width>
+		  <visible>false</visible>
+		</control>
+
+		<control Style="Title Label">
+            <type>label</type>
+			<id>0</id>
+            <label>#Anime3.Utilities.CurrentView</label>
+			<align>center</align>
+        </control>
+        <!--  <control Style="Title2">
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>Version: #Anime3.VersionNumber (DB: #Anime3.DBVersionNumber)</label>
+        </control>  -->
+
+		<!--  ************** HIDDEN MENU *****************  -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>12</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+				<description>button group</description>
+				<type>group</type>
+				<posY>170</posY>
+                <layout>StackLayout(0,Vertical,true)</layout>
+				<visible>!Control.HasFocus(50)</visible>
+				<control>
+					<type>button</type>
+					<id>101</id>
+					<label>Server Status</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>925</onup>
+					<ondown>102</ondown>
+				</control>
+				<control>
+					<type>button</type>
+					<id>102</id>
+					<label>Unlinked Files</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>101</onup>
+					<ondown>6</ondown>
+				</control>
+				<control>
+					<description>Run Import</description>
+					<type>button</type>
+					<id>6</id>
+					<label>Run Import</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>102</onup>
+					<ondown>7</ondown>
+				</control>
+				<control>
+					<description>Import CD/DVD</description>
+					<type>button</type>
+					<id>7</id>
+					<label>Re-scan Unlinked Files</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>6</onup>
+					<ondown>8</ondown>
+				</control>
+				<control>
+					<description>More</description>
+					<type>button</type>
+					<id>8</id>
+					<label>More...</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>7</onup>
+					<ondown>920</ondown>
+				</control>
+				<control Style="Link">
+					<description>Continue Watching...</description>
+					<type>button</type>
+					<id>920</id>
+					<label>Continue Watching...</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>8</onup>
+					<ondown>922</ondown>
+				</control>
+				<control Style="Link">
+					<description>Calendar</description>
+					<type>button</type>
+					<id>922</id>
+					<label>Calendar</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>920</onup>
+					<ondown>923</ondown>
+				</control>
+				<control Style="Link">
+					<description>Downloads</description>
+					<type>button</type>
+					<id>923</id>
+					<label>Downloads</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>922</onup>
+					<ondown>925</ondown>
+				</control>
+				<control Style="Link">
+					<description>Recommendations</description>
+					<type>button</type>
+					<id>925</id>
+					<label>Recommendations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>923</onup>
+					<ondown>101</ondown>
+				</control>
+			</control>
+		</control>
+
+        <!-- UNLINKED FILES VIEW  -->
+		<!--  ************** List Facade *****************  -->
+		<control>
+			<id>50</id>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
+			<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Album">
+				<description>Text List</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<posY>190</posY>
+				<width>840</width>
+				<height>360</height>
+				<scrollOffset>3</scrollOffset>
+				<onleft>101</onleft>
+				<onright>101</onright>
+			</control>
+		</control>
+		<control Style="Plot List">
+			<description>Folder</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>530</posY>
+			<width>800</width>
+			<label>Folder: #Anime3.Utilities.UnlinkedFile.Folder</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
+		</control>
+		<control Style="Plot List">
+			<description>File Name</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>560</posY>
+			<width>800</width>
+			<label>Filename: #Anime3.Utilities.UnlinkedFile.FileName</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
+		</control>
+		<control Style="Plot List">
+			<description>File Size</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>590</posY>
+			<width>800</width>
+			<label>Filesize: #Anime3.Utilities.UnlinkedFile.Size | On Disk: #Anime3.Utilities.UnlinkedFile.FileExists</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
+		</control>
+		<control Style="Plot List">
+			<description>Unlinked Files Count</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>635</posY>
+			<width>800</width>
+			<label>Unlinked: #selectedindex/#Anime3.Utilities.UnlinkedFilesCount Files</label>
+			<visible>Control.IsVisible(3512)</visible>
+		</control>
+
+        <!-- SERVER STATUS VIEW  -->
+	  <control>
+		<description>Server Status Group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<visible>Control.IsVisible(3511)</visible>
+		<animation effect="slide" time="5" end="85,0" condition="Control.isvisible(10101)+Control.isvisible(10103)">conditional</animation>
+		<animation effect="slide" time="5" end="165,0" condition="Control.isvisible(10101)+Control.isvisible(10102)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<control>
+				<description>AniDB icon</description>
+				<type>image</type>
+				<posX>30</posX>
+				<posY>545</posY>
+				<width>30</width>
+				<height>30</height>
+				<texture>MyAnime\Anime2_anidb.png</texture>
+				<align>center</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>General Queue</description>
+				<id>1</id>
+				<posX>300</posX>
+				<posY>540</posY>
+				<width>250</width>
+				<label>General Queue:</label>
+				<textcolor>#amped.text2nf.color</textcolor>
+				<align>right</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>General Queue</description>
+				<id>1</id>
+				<posX>310</posX>
+				<posY>540</posY>
+				<width>800</width>
+				<label>#Anime3.Utilities.Status.GeneralQueueCount | #Anime3.Utilities.Status.GeneralQueueRunning | #Anime3.Utilities.Status.GeneralQueueState</label>
+			</control>
+			<control>
+				<description>Hasher icon</description>
+				<type>image</type>
+				<posX>30</posX>
+				<posY>575</posY>
+				<width>30</width>
+				<height>30</height>
+				<texture>MyAnime\Anime2_hash.png</texture>
+				<align>center</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>Hasher Queue</description>
+				<id>1</id>
+				<posX>300</posX>
+				<posY>570</posY>
+				<width>250</width>
+				<label>Hasher Queue:</label>
+				<textcolor>#amped.text2nf.color</textcolor>
+				<align>right</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>Hasher Queue</description>
+				<id>1</id>
+				<posX>310</posX>
+				<posY>570</posY>
+				<width>800</width>
+				<label>#Anime3.Utilities.Status.HasherQueueCount | #Anime3.Utilities.Status.HasherQueueRunning | #Anime3.Utilities.Status.HasherQueueState</label>
+			</control>
+			<control>
+				<description>Images icon</description>
+				<type>image</type>
+				<posX>30</posX>
+				<posY>605</posY>
+				<width>30</width>
+				<height>30</height>
+				<texture>MyAnime\Anime2_image.png</texture>
+				<align>center</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>Image Queue</description>
+				<id>1</id>
+				<posX>300</posX>
+				<posY>600</posY>
+				<width>250</width>
+				<label>Images Queue:</label>
+				<textcolor>#amped.text2nf.color</textcolor>
+				<align>right</align>
+			</control>
+			<control>
+				<type>fadelabel</type>
+				<description>Image Queue</description>
+				<id>1</id>
+				<posX>310</posX>
+				<posY>600</posY>
+				<width>800</width>
+				<label>#Anime3.Utilities.Status.ImagesQueueCount | #Anime3.Utilities.Status.ImagesQueueRunning | #Anime3.Utilities.Status.ImagesQueueState</label>
+			</control>
+		</control>
+		<!--  ************** OTHER STATUS *****************
+	  <control Style="Ticker">
+			<type>label</type>
+			<id>1</id>
+			<label>Import: #Anime3.Utilities.ImportProgress</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>string.equals(#Anime3.Utilities.ImportProgress)</visible>
+		</control>
+	  <control Style="Ticker">
+			<type>label</type>
+			<id>1</id>
+			<label>Misc: #Anime3.Utilities.MiscProgress</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>string.equals(#Anime3.Utilities.MiscProgress)</visible>
+		</control>  -->
+	<import>common.mediaoverlay.xml</import>
+	</controls>
+</window>

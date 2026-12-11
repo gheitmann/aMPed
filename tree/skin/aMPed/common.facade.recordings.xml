@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <controls>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <visible>Control.HasFocus(50)</visible>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control>
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+                    <height>350</height>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                    <scrollOffset>3</scrollOffset>
+                    <PinIconXOff>0</PinIconXOff>
+                </control>
+                <control Style="Album">
+                    <description>album view listcontrol</description>
+                    <type>listcontrol</type>
+                    <subtype>album</subtype>
+                    <id>50</id>
+                    <font2>font12</font2>
+                    <onleft>2</onleft>
+                    <onright>4444</onright>
+                </control>
+                <control>
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+					<keepaspectratio>yes</keepaspectratio>
+                </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+					<onup>2</onup>
+					<ondown>4444</ondown>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+					<keepaspectratio>yes</keepaspectratio>
+					<thumbs mask="Picturethumbmask.png"></thumbs>
+					<keepaspectratio>yes</keepaspectratio>
+					<showFrame>no</showFrame>
+                </control>
+                <control>
+					<description>Cover Flow</description>
+					<type>coverflow</type>
+					<id>50</id>
+					<onup>2</onup>
+					<ondown>4444</ondown>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+				</control>
+            </control>
+        </control>
+    </controls>
+</window>

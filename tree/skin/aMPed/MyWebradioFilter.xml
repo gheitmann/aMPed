@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>5672</id>
+	<defaultcontrol>5</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:WebRadio #(L(1957))</define>
+    <define property="true">#header.hover:hover_my Streamradio.png</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+	<define>#usePlayFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+
+
+    <control Style="Title Label">
+        <type>fadelabel</type>
+        <id>1</id>
+        <label>230</label>
+    </control>
+    <control Style="Tagline">
+        <description>Station Count</description>
+        <type>textboxscrollup</type>
+        <id>301</id>
+        <posY>670</posY>
+        <label>#streams.count #(L(666))</label>
+    </control>
+
+<!--    *************************************************************************************  -->
+<!--    *******************************      Buttons     ************************************  -->
+<!--    *************************************************************************************  -->
+    <control Style="Menu">
+        <type>actiongroup</type>
+        <description>action menu</description>
+        <defaultcontrol>5</defaultcontrol>
+        <onexit>201</onexit>
+        <control Style="Menu Group">
+            <description>group element</description>
+            <type>group</type>
+            <posY>130</posY>
+            <dimColor>bbffffff</dimColor>
+            <onright>201</onright>
+            <layout>StackLayout(0, Vertical, true)</layout>
+            <visible>Control.isvisible(10101)|Control.hasfocus(5)|Control.hasfocus(7)|Control.hasfocus(8)</visible>
+            <control Style="Title2">
+              <description>Actions label</description>
+              <type>label</type>
+              <id>1</id>
+              <label>498</label>
+              <textcolor>#amped.text3nf.color</textcolor>
+            </control>
+            <control>
+                <description>Select Filter</description>
+                <type>button</type>
+                <id>5</id>
+                <label>424</label>
+                <onleft>204</onleft>
+                <onright>201</onright>
+                <onup>8</onup>
+                <ondown>7</ondown>
+            </control>			
+            <control>
+                <description>Clear</description>
+                <type>button</type>
+                <id>7</id>
+                <label>805</label>
+                <onleft>204</onleft>
+                <onright>201</onright>
+                <onup>5</onup>
+                <ondown>8</ondown>
+            </control>		
+            <control>
+                <description>Save</description>
+                <type>button</type>
+                <id>8</id>
+                <label>190</label>
+                <onleft>204</onleft>
+                <onright>201</onright>
+                <onup>7</onup>
+                <ondown>5</ondown>
+            </control>
+        </control>
+	</control>	
+	
+<!--    *************************************************************************************  -->
+<!--    ********************************     Filter     *************************************  -->
+<!--    *************************************************************************************  -->
+		<include condition="#(eq(#amped.screensize,'16x9'))">MyWebradioFilter.16x9.xml</include>
+		<include condition="#(eq(#amped.screensize,'4x3'))">MyWebradioFilter.4x3.xml</include>
+  </controls>
+</window>

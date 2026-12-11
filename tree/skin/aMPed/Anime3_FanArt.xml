@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>6103</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label:Anime3 Fanart</define>
+	<define property="true">#header.hover:hover_my anime.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+		<control>
+			<type>label</type>
+			<description>Dummy Label for fullscreen preview</description>
+			<id>1400</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>620</width>
+			<textcolor>d4d2d2</textcolor>
+			<font>font14</font>
+			<label>
+			</label>
+			<visible>true</visible>
+			<!-- to make a control visible only when Fullscreen preview is on do this: <visible>Control.IsVisible(1400)</visible> -->
+			<!-- to make a control invisible when Fullscreen preview is off do this: <visible>!Control.IsVisible(1400)</visible> -->
+		</control>
+	
+		<!-- :::::::::::::: BACKGROUNDS ::::::::::::::  -->
+        <control Style="Backdrop">
+			<description>preview</description>
+			<id>4560</id>
+			<type>image</type>
+			<texture>#Anime3.FanArt.SelectedPreview</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+			<keepaspectratio>no</keepaspectratio>
+            <visible>!Control.isvisible(10103)</visible>
+		</control>
+		<control Style="Backdrop Wide">
+            <description>preview</description>
+            <id>4560</id>
+            <type>image</type>
+			<texture>#Anime3.FanArt.SelectedPreview</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+            <keepaspectratio>no</keepaspectratio>
+            <visible>Control.isvisible(10103)</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+		<control Style="Cover Icons">
+			<type>image</type>
+			<description>Cover on icons view</description>
+			<id>1</id>
+			<texture>#Anime3.GroupSeriesPoster</texture>
+			<visible>Control.isvisible(10102)+Control.isvisible(10101)+facadeview.filmstrip+Window.isvisible(6003)+Control.hasfocus(50)</visible>
+		</control>
+
+        <!-- :::::::::::::: INFO LABELS :::::::::::::: -->
+        <control Style="Title">
+            <description>TITLE</description>
+            <type>textboxscrollup</type>
+            <id>640</id>
+            <label>#Anime3.Title</label>
+        </control>
+        <control Style="Tagline">
+            <description>FanArt Resolution</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+			<posY>635</posY>
+            <textcolor>#amped.textdim.color</textcolor>
+            <label>#Anime3.FanArt.SelectedFanartResolution</label>
+            <visible>Control.IsVisible(1400)</visible>
+        </control>
+		<control Style="Tagline">
+            <description>Fanart Source</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <posY>670</posY>
+            <font>font16</font>
+            <label>#Anime3.FanArt.Source</label>
+            <visible>Control.IsVisible(1400)</visible>
+            <visible>String.equals(#Anime3.Fanart.Source)</visible>
+        </control>
+		<control>
+			<description>Disabled</description>
+			<type>label</type>
+			<label>Disabled: #Anime3.FanArt.SelectedFanartIsDisabled</label>
+			<id>0</id>
+			<posX>28</posX>
+			<posY>650</posY>
+			<width>300</width>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Align Right">
+			<description>Default</description>
+			<type>label</type>
+			<label>Default: #Anime3.FanArt.SelectedFanartIsDefault</label>
+			<id>0</id>
+			<posY>650</posY>
+			<width>300</width>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--  ************** HIDDEN MENU *****************  -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Change Layout</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>915</onup>
+					<ondown>910</ondown>
+				</control>
+				<control Style="Link">
+					<description>Series Info</description>
+					<type>button</type>
+					<id>910</id>
+					<label>Series Info</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>2</onup>
+					<ondown>911</ondown>
+				</control>
+				<control Style="Link">
+					<description>Characters</description>
+					<type>button</type>
+					<id>911</id>
+					<label>Characters</label>
+					<onleft>801</onleft>
+					<onright>801</onright>
+					<onup>910</onup>
+					<ondown>912</ondown>
+				</control>
+				<control Style="Link">
+					<description>Relations</description>
+					<type>button</type>
+					<id>912</id>
+					<label>Relations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>911</onup>
+					<ondown>914</ondown>
+				</control>
+				<control Style="Link">
+					<description>Posters</description>
+					<type>button</type>
+					<id>914</id>
+					<label>Posters</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>912</onup>
+					<ondown>915</ondown>
+				</control>
+				<control Style="Link">
+					<description>Wide Banners</description>
+					<type>button</type>
+					<id>915</id>
+					<label>Wide Banners</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>914</onup>
+					<ondown>2</ondown>
+				</control>
+			</control>
+		</control>
+
+        <!-- :::::::::::::: FACADE :::::::::::::: -->
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <id>28</id>
+            <visible>Control.HasFocus(50)</visible>
+            <layout>StackLayout</layout>
+            <posX>50</posX>
+            <posY>90</posY>
+			<control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control Style="Wide Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <posX>50</posX>
+                    <posY>180</posY>
+					<width>310</width>
+					<height>450</height>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                    <onup>2</onup>
+                 </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <dimColor>90ffffff</dimColor>
+                    <id>50</id>
+                    <posY>520</posY>
+					<itemHeight>96</itemHeight>
+					<textureHeight>90</textureHeight>
+					<thumbHeight>84</thumbHeight>
+                    <onup>2</onup>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                    <thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+                    <InfoImage flipY="true" diffuse="Thumb_Mask.png"></InfoImage>
+                    <thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+                    <thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+                    <textYOff>505</textYOff>
+                    <scrollbarYOff>105</scrollbarYOff>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4758</id>
+  <defaultcontrol>13</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>true</disabletopbar>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <control Style="Background">
+            <description>osd top overlay</description>
+            <type>image</type>
+            <id>111</id>
+            <height>150</height>
+            <texture>overlay_top.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Background">
+            <description>progress bar background</description>
+            <type>image</type>
+            <id>104</id>
+            <posY>2</posY>
+            <height>20</height>
+            <texture>osd_progress_background.png</texture>
+			<colordiffuse>#amped.button.color</colordiffuse>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Background">
+            <description>TV Progress Bar</description>
+            <type>tvprogress</type>
+            <id>105</id>
+            <posY>8</posY>
+            <height>10</height>
+            <toptexture>osd_progress_indicator.png</toptexture>
+            <TextureOffsetY>16</TextureOffsetY>
+            <bottomtexture></bottomtexture>
+            <texturetick>-</texturetick>
+            <lefttexture>-</lefttexture>
+            <midtexture>-</midtexture>
+            <righttexture>-</righttexture>
+            <logotexture>-</logotexture>
+            <fillbackgroundtexture>-</fillbackgroundtexture>
+            <fillbgxoff>0</fillbgxoff>
+            <fillbgyoff>0</fillbgyoff>
+            <filltexture1>osd_progress_mid.png</filltexture1>
+            <filltexture2>osd_progress_mid_red.png</filltexture2>
+            <filltexture3>osd_progress_mid_orange.png</filltexture3>
+            <fillheight>8</fillheight>
+            <label>#percentage</label>
+            <label1>#percentage</label1>
+            <label2>#TV.Record.percent3</label2>
+            <startlabel />
+            <endlabel />
+            <toplabel />
+            <textcolor>#amped.textf.color</textcolor>
+		    <visible>[window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)]+!window.isvisible(602)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control>
+            <description>Start Time Info</description>
+			<id>101</id>
+            <type>label</type>
+            <posX>20</posX>
+            <posY>20</posY>
+			<height>35</height>
+            <label>#currentplaytime</label>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Align Right">
+            <description>End Time Info</description>
+			<id>102</id>
+            <type>label</type>
+            <posY>20</posY>
+			<height>35</height>
+            <label>#currentremaining</label>
+            <align>right</align>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <!-- END OF these elements need condition visibility for OSD IS VISIBLE -->
+		<control Style="Background">
+            <description>row 1 label</description>
+            <type>label</type>
+            <id>10</id>
+            <posY>20</posY>
+			<height>35</height>
+            <label>-</label>
+            <align>center</align>
+            <font>font14</font>
+            <textcolor>white</textcolor>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+		<control Style="Background">
+            <description>row 2 label</description>
+            <type>label</type>
+            <id>11</id>
+            <posY>80</posY>
+			<height>35</height>
+            <label>-</label>
+            <font>font14</font>
+            <align>center</align>
+            <textcolor>black</textcolor>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+		<control Style="Background">
+            <description>row 3 label</description>
+            <type>label</type>
+            <id>12</id>
+            <posY>140</posY>
+			<height>35</height>
+            <label>-</label>
+            <font>font14</font>
+            <textcolor>black</textcolor>
+            <align>center</align>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <control>
+            <type>image</type>
+            <id>502</id>
+            <posX>526</posX>
+            <posY>96</posY>
+            <texture>video.action.forbidden.png</texture>
+            <colorkey>0</colorkey>
+            <colordiffuse>White</colordiffuse>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <!-- common volume gfx -->
+        <control>
+            <type>image</type>
+            <id>500</id>
+            <posX>130</posX>
+            <posY>60</posY>
+			<width>25</width>
+			<height>25</height>
+            <texture>volume.states.mute.png</texture>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <control>
+            <type>volumebar</type>
+            <id>501</id>
+            <posX>20</posX>
+            <posY>65</posY>
+            <align>left</align>
+            <height>16</height>
+            <imageHeight>3</imageHeight>
+            <texture>volume.states.png</texture>
+            <colordiffuse>White</colordiffuse>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <import>common.play.xml</import>
+    </controls>
+</window>

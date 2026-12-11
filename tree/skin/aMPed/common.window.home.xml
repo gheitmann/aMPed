@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+		<control Style="Backslide">
+			<description>Menu Background</description>
+			<type>image</type>
+			<width>475</width>
+		    <visible>![control.isvisible(10101)|control.isvisible(10103)]+[[window.isvisible(0)|window.isvisible(34)]|[window.isvisible(35)+!control.isvisible(10105)+!control.hasfocus(1111)]]</visible>
+		</control>
+		<control Style="Backslide">
+		  <description>Menu Background</description>
+		  <type>image</type>
+		  <width>475</width>
+		  <visible>control.isvisible(10103)+[[window.isvisible(0)|window.isvisible(34)]|[window.isvisible(35)+!control.isvisible(10105)+!control.hasfocus(1111)]]</visible>
+		</control>
+		<control Style="Vbar Left">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+            <visible>[control.isvisible(10101)+!control.isvisible(10103)]+[Window.IsVisible(0)|Window.IsVisible(34)|[Window.IsVisible(35)+!Control.isvisible(10105)]]</visible>
+        </control>
+		<control Style="Vbar Right">
+            <description>Right Vertical Line</description>
+            <type>image</type>
+            <visible>[control.isvisible(10101)+!control.isvisible(10103)]+[Window.IsVisible(0)|Window.IsVisible(34)|[Window.IsVisible(35)+!Control.isvisible(10105)]]</visible>
+        </control>
+		<control Style="Backdrop Overlay Top">
+			<description>Overlay Top</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>overlay_top.png</texture>
+			<visible>!control.isvisible(10103)+[window.isvisible(35)+!control.isvisible(10105)]|[window.isvisible(34)|window.isvisible(0)]</visible>
+		</control>
+		<control Style="Backdrop Overlay Top">
+			<description>Overlay Top</description>
+			<id>0</id>
+			<type>image</type>
+			<height>350</height>
+			<texture>overlay_top.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <visible>control.isvisible(10105)+window.isvisible(35)+Control.HasFocus(1111)+[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
+		</control>
+		<control Style="Backdrop Overlay Top">
+			<description>Overlay Top</description>
+			<id>0</id>
+			<type>image</type>
+			<height>250</height>
+			<texture>overlay_top.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+			<visible>control.isvisible(10103)+[window.isvisible(35)+!control.isvisible(10105)]|[window.isvisible(34)|window.isvisible(0)]</visible>
+		</control>
+		<control Style="Background">
+			<description>Bottom Bar</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>623</posY>
+			<height>115</height>
+			<texture>bottom_bar.png</texture>
+			<colordiffuse>#amped.bar.color</colordiffuse>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		<control Style="Background">
+			<description>Bottom Bar</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>623</posY>
+			<height>115</height>
+			<texture>bottom_bar_glass.png</texture>
+			<colordiffuse>#amped.glass.color</colordiffuse>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+        <control Style="aMPed logo">
+            <description>aMPed Logo</description>
+            <type>image</type>
+            <id>1</id>
+            <texture>aMPed.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>#amped.text2f.color</colordiffuse>
+            <visible>string.equals(#skin.amped.logo,true)+[Window.IsVisible(0)|Window.IsVisible(34)|[Window.IsVisible(35)+!Control.isvisible(10105)]]</visible>
+			<animation effect="slide" time="0" end="0,-65" condition="!control.isvisible(10103)+Control.isvisible(10105)">conditional</animation>
+			<animation effect="slide" time="0" end="0,-50" condition="[Control.isvisible(10103)|Control.isvisible(10105)]">conditional</animation>
+			<animation effect="fade" start="0" end="90" time="4000" delay="5000" condition="true" pulse="true">conditional</animation>
+			<animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="900,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+			<animation effect="slide" time="0" end="0,10" condition="window.isvisible(3002)">conditional</animation>
+        </control>
+        <control Style="aMPed logo">
+            <description>aMPed Logo</description>
+            <type>image</type>
+            <id>1</id>
+            <texture>aMPed.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>#amped.button.color</colordiffuse>
+            <visible>string.equals(#skin.amped.logo,true)+[Window.IsVisible(0)|Window.IsVisible(34)|[Window.IsVisible(35)+!Control.isvisible(10105)]]</visible>
+			<animation effect="slide" time="0" end="0,-65" condition="!control.isvisible(10103)+Control.isvisible(10105)">conditional</animation>
+			<animation effect="slide" time="0" end="0,-50" condition="[Control.isvisible(10103)|Control.isvisible(10105)]">conditional</animation>
+			<animation effect="fade" start="0" end="90" time="5000" condition="true" pulse="true">conditional</animation>
+			<animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="900,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+			<animation effect="slide" time="0" end="0,10" condition="window.isvisible(3002)">conditional</animation>
+        </control>
+        <control Style="aMPed logo">
+            <description>aMPed Logo</description>
+            <type>image</type>
+            <id>1</id>
+            <texture>aMPed.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>#amped.textdiff.color</colordiffuse>
+            <visible>string.equals(#skin.amped.logo,true)+[Window.IsVisible(0)|Window.IsVisible(34)|[Window.IsVisible(35)+!Control.isvisible(10105)]]</visible>
+			<animation effect="slide" time="0" end="0,-65" condition="!control.isvisible(10103)+Control.isvisible(10105)">conditional</animation>
+			<animation effect="slide" time="0" end="0,-50" condition="[Control.isvisible(10103)|Control.isvisible(10105)]">conditional</animation>
+			<animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="900,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+			<animation effect="slide" time="0" end="0,10" condition="window.isvisible(3002)">conditional</animation>
+        </control>
+        <!-- MPEI Update Available -->
+        <control>
+			<description>Extension Update Available - revaMPed/Touch</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>88</posY> 
+			<width>30</width>
+            <height>30</height>
+			<texture>extension_update.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<colordiffuse>ffffffff</colordiffuse>
+		    <visible>!string.equals(#mpei.updates,)+plugin.isenabled(Extensions)+!Window.IsVisible(0)+!Window.IsVisible(34)+!control.isvisible(10105)</visible>
+            <animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Extension Update Available - Vintage</description>
+			<type>button</type>
+			<id>60</id>
+			<posX>40</posX>
+			<posY>90</posY>
+			<width>30</width>
+			<height>30</height>
+			<textureFocus>extension_update.png</textureFocus>
+			<textureNoFocus>extension_update.png</textureNoFocus>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<hyperlink>801</hyperlink>
+			<hyperlinkParameter>view:updates</hyperlinkParameter>
+			<onleft>2</onleft>
+			<onright>6</onright>
+			<onup>17</onup>
+			<ondown>4</ondown>
+			<label>14015</label>
+			<colordiffuse>ffffffff</colordiffuse>
+		    <visible>!string.equals(#mpei.updates,)+plugin.isenabled(Extensions)+!Window.IsVisible(0)+!Window.IsVisible(34)+control.isvisible(10105)</visible>
+			<animation effect="zoom" start="100,100" end="120,120" time="250" condition="Control.hasfocus(60)" pulse="true">conditional</animation>
+			<animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+		</control>
+        <!-- MP Logo when InfoService not enabled-->
+        <control>
+            <description>MP Logo</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>0</posX>
+            <texture>mediaportaltext.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>FFFFFFFF</colordiffuse>
+            <visible>!Plugin.IsEnabled(World Weather Lite)+!Plugin.IsEnabled(World Weather)+!Plugin.IsEnabled(yrWeather)</visible>
+            <animation effect="slide" start="-320,0" end="-15,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="-15,0" end="-320,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+        </control>
+
+        <!-- InfoService Feed -->
+        <control>
+            <description>Infoservice Feed Image</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>30</posX>
+            <posY>650</posY>
+            <width>54</width>
+            <height>54</height>
+            <texture>#infoservice.feed.img</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <zoom>no</zoom>
+            <colordiffuse>aaffffff</colordiffuse>
+            <visible>[plugin.isenabled(InfoService)|Plugin.IsEnabled(World Weather Lite)|plugin.isenabled(World Weather)|Plugin.IsEnabled(yrWeather)]</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control>
+            <description>InfoService Frame Focus</description>
+            <type>button</type>
+            <id>1111</id>
+            <posX>20</posX>
+            <posY>648</posY>
+            <width>75</width>
+            <height>55</height>
+            <onleft>#weatherid</onleft>
+            <onright>#weatherid</onright>
+            <onup>#weatherid</onup>
+            <hyperlink>16001</hyperlink>
+            <textureFocus>-</textureFocus>
+            <textureNoFocus></textureNoFocus>
+            <visible>[plugin.isenabled(InfoService)|Plugin.IsEnabled(World Weather Lite)|plugin.isenabled(World Weather)|Plugin.IsEnabled(yrWeather)]</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control>
+			<description>RSS Button Highlight</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1</posX>
+			<posY>632</posY>
+			<width>70</width>
+			<height>42</height>
+			<texture>Animations\Buttnf.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>#amped.border.color</colordiffuse>
+			<visible>control.hasfocus(1111)+plugin.isenabled(InfoService)</visible>
+			<animation effect="rotate" start="0" end="-30" time="4000" condition="Control.hasfocus(1111)" pulse="true">conditional</animation>
+			<animation effect="fade" start="100" end="80" time="5000" condition="Control.hasfocus(1111)" pulse="true">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control Style="Ticker3">
+            <description>RSS items</description>
+            <type>fadelabel</type>
+            <id>89564</id>
+            <posX>102</posX>
+            <posY>670</posY>
+            <height>54</height>
+            <font>font16</font>
+            <textcolor>#amped.text1dim.color</textcolor>
+            <label>#infoservice.feed.titles</label>
+			<scrollStartDelaySec>5</scrollStartDelaySec>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <visible>Plugin.IsEnabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+        </control>
+		
+		<!-- Latest Media (New) Icon-->
+        <control>
+            <description>NewIcon</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>100</posX> 
+			<posY>640</posY> 
+			<width>28</width> 
+			<height>28</height> 
+            <texture>New_Icon.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>#amped.border.color</colordiffuse>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <visible>plugin.isenabled(Latest Media Handler)+!Player.hasmedia</visible>
+        </control>
+
+        <!-- Twitter -->
+		<control>
+			<description>Twitter Button</description> 
+			<type>button</type> 
+			<id>1112</id> 
+			<posX>100</posX> 
+			<posY>640</posY> 
+			<width>28</width> 
+			<height>28</height> 
+			<onup>1111</onup> 
+			<ondown>1111</ondown> 
+			<hyperlink>16003</hyperlink> 
+			<textureFocus>InfoService/defaultTwitter.png</textureFocus> 
+			<textureNoFocus>InfoService/defaultTwitter.png</textureNoFocus> 
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.twitter.enabled, true)+!plugin.isenabled(Latest Media Handler)+!Player.hasmedia</visible> 
+		</control>
+
+        <control Style="Ticker2">
+            <description>Twitter items</description>
+            <type>fadelabel</type>
+            <id>89564</id>
+            <label>#infoservice.twitter.messages</label>
+            <visible>Plugin.IsEnabled(InfoService)+string.equals(#infoservice.twitter.enabled, true)+!Control.hasfocus(1111)+!plugin.isenabled(Latest Media Handler)</visible>
+        </control>
+		
+        <!-- World Weather -->
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>25</posX>
+            <posY>15</posY>
+            <width>64</width>
+            <height>64</height>
+            <texture>#WorldWeather.TodayIconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <align>left</align>
+            <animation effect="slide" start="-350,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-350,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+            <visible>[Plugin.IsEnabled(World Weather Lite)|Plugin.IsEnabled(World Weather)]+string.equals(#WorldWeather.Location)+!Plugin.IsEnabled(yrWeather)</visible>
+        </control>
+        <control>
+            <description>Location</description>
+            <type>fadelabel</type>
+            <id>89562</id>
+            <posX>100</posX>
+            <posY>10</posY>
+            <width>550</width>
+            <align>left</align>
+            <font>font16</font>
+            <label>#WorldWeather.Location</label>
+            <textcolor>#amped.text1nf.color</textcolor>
+            <animation effect="slide" start="-400,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-400,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+            <visible>[Plugin.IsEnabled(World Weather Lite)|Plugin.IsEnabled(World Weather)]+string.equals(#WorldWeather.Location)+!Plugin.IsEnabled(yrWeather)</visible>
+        </control>
+        <control>
+            <description>Temperature | Conditions</description>
+            <type>label</type>
+            <id>89563</id>
+            <posX>100</posX>
+            <posY>45</posY>
+            <width>400</width>
+            <height>34</height>
+            <align>left</align>
+            <font>font14</font>
+            <textcolor>#amped.textdim.color</textcolor>
+            <label>#WorldWeather.TodayTemperature | #WorldWeather.TodayCondition</label>
+            <animation effect="slide" start="-400,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-400,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+            <visible>[Plugin.IsEnabled(World Weather Lite)|Plugin.IsEnabled(World Weather)]+string.equals(#WorldWeather.Location)+!Plugin.IsEnabled(yrWeather)</visible>
+        </control>
+		
+        <!-- yr Weather -->
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>25</posX>
+            <posY>15</posY>
+            <width>64</width>
+            <height>64</height>
+            <texture>#yrWeather.selectedLocation.weatherIcon</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <align>left</align>
+            <animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+            <visible>Plugin.IsEnabled(yrWeather)+string.equals(#yrWeather.selectedLocation.location)</visible>
+        </control>
+		<control>
+			<description>yrweather location/temp</description>
+			<type>group</type>
+			<posX>100</posX>
+			<posY>10</posY>
+			<width>550</width>
+			<align>left</align>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+			<dimColor>ffffffff</dimColor>
+			<control>
+				<description>Location</description>
+				<type>fadelabel</type>
+				<id>89562</id>
+				<font>font16</font>
+				<label>#yrWeather.selectedLocation.location</label>
+				<textcolor>#amped.text1nf.color</textcolor>
+				<visible>Plugin.IsEnabled(yrWeather)</visible>
+			</control>
+			<control>
+				<description>Temperature and Condition</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>100</posX>
+				<posY>45</posY>
+				<width>400</width>
+				<align>left</align>
+				<font>font14</font>
+				<textcolor>#amped.textdim.color</textcolor>
+				<label>#yrWeather.selectedLocation.temperature | #yrWeather.selectedLocation.weatherDescription</label>
+				<visible>Plugin.IsEnabled(yrWeather)+string.equals(#yrWeather.selectedLocation.location)</visible>
+			</control>
+        </control>
+        <!-- Fanart Scraper Visibility -->
+        <control>
+            <description>DUMMY CONTROL FOR FANART HANDLER IS SCRAPING VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919280</id>
+            <posY>0</posY>
+            <width>1</width>
+            <visible>no</visible>
+        </control>
+        <control>
+            <description>FH Icon</description>
+            <type>image</type>
+            <id>89561</id>
+			<posX>40</posX>
+			<posY>88</posY> 
+            <width>30</width>
+            <height>30</height>
+            <texture>FanartHandler_Icon.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+            <visible>Plugin.IsEnabled(Fanart Handler)+control.isvisible(91919280)</visible>
+        </control>
+        <control Style="Background">
+            <description>Fanart scraping</description>
+            <type>label</type>
+            <id>0</id>
+			<posX>100</posX>
+            <posY>85</posY>
+            <label>#fanarthandler.scraper.percent.completed %</label>
+            <align>left</align>
+            <font>font14</font>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <visible>control.isvisible(91919280)</visible>
+            <animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-300,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+        </control>
+        <control>
+			<description>Startup Guide (Basic Home)</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>600</posY>
+			<width>595</width>
+			<font>font14</font>
+			<textcolor>#amped.text3dim.color</textcolor>
+			<label>#(L(9))</label>
+			<visible>plugin.isenabled(InfoService)+Control.HasFocus(1111)+!Window.IsVisible(0)+!Window.IsVisible(34)</visible>
+			<animation effect="fade" time="450">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+    </controls>
+</window>

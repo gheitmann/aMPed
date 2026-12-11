@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>29051</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Youtube.fm #(L(136))</define>
+    <define property="true">#header.hover:hover_youtube.fm.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_Music1.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <!-- ********** MENU ********** -->
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+                    <description>Change Layout</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>100</label>
+                    <onright>50</onright>
+                    <onup>27</onup>
+                    <ondown>20</ondown>
+                </control>
+                <control>
+                    <description>Shuffle button</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>191</label>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>30</ondown>
+                </control>
+                <control>
+                    <description>Repeat on/off button</description>
+                    <type>checkbutton</type>
+                    <id>30</id>
+                    <label>486</label>
+                    <onright>50</onright>
+                    <onup>20</onup>
+                    <ondown>10</ondown>
+                </control>
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>983</label>
+                    <onright>50</onright>
+                    <onup>30</onup>
+                    <ondown>21</ondown>
+                </control>
+                <control>
+                    <description>Save button</description>
+                    <type>button</type>
+                    <id>21</id>
+                    <label>190</label>
+                    <onright>50</onright>
+                    <onup>10</onup>
+                    <ondown>22</ondown>
+                </control>
+                <control>
+                    <description>Clear button</description>
+                    <type>button</type>
+                    <id>22</id>
+                    <label>192</label>
+                    <onright>50</onright>
+                    <onup>21</onup>
+                    <ondown>26</ondown>
+                </control>
+                <!--       <control>
+        <description>Play button</description>
+        <type>button</type>
+        <id>23</id>
+        <label>208</label>
+        <onright>50</onright>
+        <visible>false</visible>
+      </control> -->
+                <control>
+                    <description>Now playing</description>
+                    <type>button</type>
+                    <id>26</id>
+                    <label>4540</label>
+                    <onright>50</onright>
+                    <onup>22</onup>
+                    <ondown>28</ondown>
+                </control>
+                <control>
+                    <description>scrobble mode button</description>
+                    <type>button</type>
+                    <id>28</id>
+                    <label>33001</label>
+                    <onright>50</onright>
+                    <onup>26</onup>
+                    <ondown>27</ondown>
+                    <visible>plugin.isenabled(LastFMScrobbler)</visible>
+                </control>
+                <control>
+                    <description>scrobble on/off button</description>
+                    <type>checkbutton</type>
+                    <id>27</id>
+                    <label>33000</label>
+                    <onright>50</onright>
+                    <onup>28</onup>
+                    <ondown>2</ondown>
+                </control>
+            </control>
+        </control>
+        <import>youtube.facade.xml</import>
+        <!-- Album Cover -->
+		<control Style="Cover Icons">
+            <type>image</type>
+            <description>album art image - PlayList Media Playing </description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+        <!-- Title and Data (List) -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+            <textcolor>#amped.textf.color</textcolor>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		    <visible>![facadeview.smallicons|facadeview.largeicons|facadeview.playlist]</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Artist Info</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Youtube.fm.Curent.Video.Summary</label>
+            <visible>!facadeview.filmstrip+!facadeview.coverflow+!Player.hasmedia</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Artist Info</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Youtube.fm.Curent.Video.Summary</label>
+            <visible>[facadeview.filmstrip|facadeview.coverflow]+!Control.hasfocus(50)+!Player.hasmedia</visible>
+        </control>
+        <control Style="Plot Media">
+			<description>Track Desc (Playlist/Icons Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Youtube.fm.Curent.Video.Summary</label>
+            <visible>!facadeview.filmstrip+!facadeview.coverflow+Player.hasmedia</visible>
+        </control>
+        <control Style="Plot Media">
+			<description>Track Desc (Filmstrip/Coverflow Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Youtube.fm.Curent.Video.Summary</label>
+            <visible>[facadeview.filmstrip|facadeview.coverflow]+!Control.hasfocus(50)+Player.hasmedia</visible>
+        </control>
+	<!-- Detail ticker -->
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<description>Detail ticker</description>
+			<id>1</id>
+			<label>#(iif(neq(#Youtube.fm.Curent.Video.Duration,' '),'#Youtube.fm.Curent.Video.Duration',''))#(iif(neq(#Youtube.fm.Curent.Video.PublishDate,' '),' | #Youtube.fm.Curent.Video.PublishDate',''))#(iif(neq(#Youtube.fm.Curent.Video.Autor,' '),' | #Youtube.fm.Curent.Video.Autor',''))#(iif(neq(#Youtube.fm.Curent.Video.ViewCount,' '),' | #Youtube.fm.Translation.ViewCount.Label: #Youtube.fm.Curent.Video.ViewCount',''))#(iif(neq(#Youtube.fm.Curent.Video.FavoriteCount,' '),' | #Youtube.fm.Translation.FavoriteCount.Label: #Youtube.fm.Curent.Video.FavoriteCount',''))</label>
+			<visible>!string.equals(#Youtube.fm.Curent.Video.Duration,)</visible>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

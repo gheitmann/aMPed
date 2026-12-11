@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<!-- <control Style="Title3">
+		<description>Weather provided by</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<posY>590</posY>
+		<label>#WorldWeather.TranslationProvider #WorldWeather.HourForecastProvider</label>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>  -->
+	<control Style="Background">
+		<description>Hour Forecast provider Logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posY>145</posY>
+		<height>40</height>
+		<align>center</align>
+		<texture>#WorldWeather.HourForecastProviderImage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<colordiffuse>ccffffff</colordiffuse>
+		<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+
+	<!-- Icon Labels (hour forecast) -->
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+		<animation effect="slide" time="5" end="50,0" condition="Control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+			<description>Temp Icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>15</posX>
+			<posY>320</posY>
+			<width>220</width>
+			<height>48</height>
+			<texture>yr.no\temperature.png</texture>
+			<centered>no</centered>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Precip Icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>15</posX>
+			<posY>500</posY>
+			<width>220</width>
+			<height>48</height>
+			<texture>yr.no\precipitation.png</texture>
+			<centered>no</centered>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Wind Icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>15</posX>
+			<posY>560</posY>
+			<width>220</width>
+			<height>48</height>
+			<texture>yr.no\wind.png</texture>
+			<centered>no</centered>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+	</control>
+
+	<!--  **********  Forecast by Hour - 1-6 hours  **********  -->
+		<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+        <visible>!Control.hasfocus(797704)+string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+		<animation effect="slide" time="5" end="70,0" condition="Control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200" delay="250">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		
+		<!--  **********  Hour 1 **********  -->
+		<control>
+			<description>Date Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour0StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour0StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour0Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour0IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>306</id>
+			<posX>50</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour0Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour0Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour0Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour0WindSpeed #WorldWeather.ForecastHour0WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 2 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour1StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour1StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour1Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour1IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour1Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour1Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour1Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour1WindSpeed #WorldWeather.ForecastHour1WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 3 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour2StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour2StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour2Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour2IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour2Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour2Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour2Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour2WindSpeed #WorldWeather.ForecastHour2WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 4 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour3StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour3StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour3Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour3IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour3Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour3Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour3Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour3WindSpeed #WorldWeather.ForecastHour3WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+
+		<!--  **********  Hour 5 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour4StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour4StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour4Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour4IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour4Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour4Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour4Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour4WindSpeed #WorldWeather.ForecastHour4WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+
+		<!--  **********  Hour 6 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour5StartDate</label>
+			<align>center</align>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour5StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour5Temperature</label>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour5IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour5Condition</label>
+			<textalign>center</textalign>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour5Precipitation</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<align>center</align>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour5Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour5WindSpeed #WorldWeather.ForecastHour5WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+      </control>
+
+	  <!--  **********  Forecast by Hour - 7-12 hours **********  -->
+		<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+        <visible>Control.hasfocus(797704)+string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+		<animation effect="slide" time="5" end="72,0" condition="Control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200" delay="250">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		
+		<!--  **********  Hour 7 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour6StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour6StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour6Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour6IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>306</id>
+			<posX>50</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour6Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour6Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour6Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>50</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour6WindSpeed #WorldWeather.ForecastHour6WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 8 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour7StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour7StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour7Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour7IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour7Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour7Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour7Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>220</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour7WindSpeed #WorldWeather.ForecastHour7WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 9 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour8StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour8StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour8Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour8IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour8Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour8Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour8Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>390</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour8WindSpeed #WorldWeather.ForecastHour8WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+		
+		<!--  **********  Hour 10 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour9StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour9StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour9Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour9IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour9Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour9Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour9Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>560</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour9WindSpeed #WorldWeather.ForecastHour9WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+
+		<!--  **********  Hour 11 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour10StartDate</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour10StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour10Temperature</label>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour10IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour10Condition</label>
+			<textalign>center</textalign>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour10Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour10Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>730</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour10WindSpeed #WorldWeather.ForecastHour10WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+		</control>
+
+		<!--  **********  Hour 12 **********  -->
+		<control>
+			<description>Day Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>260</posY>
+			<width>160</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour11StartDate</label>
+			<align>center</align>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Time Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>292</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour11StartTime</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<align>center</align>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Temperature Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>335</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour11Temperature</label>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Icon Image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>365</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<texture>#WorldWeather.ForecastHour11IconImage</texture>
+            <colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Condition Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>435</posY>
+			<font>font12</font>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastHour11Condition</label>
+			<textalign>center</textalign>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Preciptation Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>500</posY>
+			<width>160</width>
+			<label>#WorldWeather.ForecastHour11Precipitation</label>
+			<align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Humidity Value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>530</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour11Humidity</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Wind Value</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>900</posX>
+            <posY>560</posY>
+			<width>150</width>
+			<font>font12</font>
+			<label>#WorldWeather.ForecastHour11WindSpeed #WorldWeather.ForecastHour11WindDirection</label>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+			<textalign>center</textalign>
+			<textcolor>90dddddd</textcolor>
+			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+      </control>
+    </controls>
+</window>

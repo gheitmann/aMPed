@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>1016</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:5</define>
+    <define property="true">#header.hover:hover_MP.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+	<import>common.time.xml</import>
+	<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>128</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+		<texture>hover_settings.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control> 
+	<control Style="SettingsL">
+      <description>buttons</description>
+      <type>group</type>
+      <posY>150</posY>
+      <dimColor>ffffffff</dimColor>
+      <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <layout>StackLayout(0, Vertical, True)</layout>
+      <dimColor>bbffffff</dimColor>
+      <visible allowhiddenfocus="true">control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+      <control>
+        <description>Spacer</description>
+        <type>label</type>
+        <id>1</id>
+        <height>50</height>
+        <label>-</label>
+        <textcolor>#amped.text2f.color</textcolor>
+        <font>font18</font>
+      </control>
+      <control>
+        <description>General MP Settings</description>
+        <type>button</type>
+        <id>2</id>
+        <label>300080</label>
+        <onup>7</onup>
+        <onright>2</onright>
+      </control>
+      <control>
+        <description>Startup settings</description>
+        <type>button</type>
+        <id>3</id>
+        <label>300081</label>
+        <onright>3</onright>
+      </control>
+      <control>
+        <description>Resume settings</description>
+        <type>button</type>
+        <id>4</id>
+        <label>300082</label>
+        <onright>4</onright>
+      </control>
+      <control>
+        <description>Volume settings</description>
+        <type>button</type>
+        <id>5</id>
+        <label>101007</label>
+        <onright>5</onright>
+      </control>
+      <control>
+        <description>RefreshRate settings</description>
+        <type>button</type>
+        <id>6</id>
+        <label>300083</label>
+        <onright>6</onright>
+      </control>
+      <control>
+        <description>Autoplay</description>
+        <type>button</type>
+        <id>7</id>
+        <label>713</label>
+        <onright>7</onright>
+        <ondown>2</ondown>
+      </control>
+    </control>
+	<import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

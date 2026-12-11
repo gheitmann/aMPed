@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2019</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <dimColor>ffffffff</dimColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control Style="Dialog Bg">
+        <type>image</type>
+        <id>0</id>
+        <posY>300</posY>
+        <height>320</height>
+        <texture>dialog_schedule_rec.png</texture>
+      </control>
+      <control Style="Dialog Text">
+        <description>dialog Heading</description>
+        <type>fadelabel</type>
+        <id>1</id>
+        <posY>335</posY>
+        <label>0</label>
+		<font>font16</font>
+		<align>center</align>
+      </control>
+      <control Style="Dialog Left">
+        <description>logo</description>
+        <type>image</type>
+        <id>12</id>
+        <posY>390</posY>
+        <width>70</width>
+        <height>70</height>
+        <texture>-</texture>
+		<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+        <colordiffuse>FFFFFFFF</colordiffuse>
+        <keepaspectratio>yes</keepaspectratio>
+		<align>left</align>
+      </control>
+    </control>
+    <control Style="Dialog Narrow">
+      <type>group</type>
+      <description>group element</description>
+      <posY>390</posY>
+      <layout>StackLayout(0,Vertical,true)</layout>
+      <dimColor>ffffffff</dimColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control Style="Dialog Text">
+        <description>dialog line 1</description>
+        <type>fadelabel</type>
+        <id>2</id>
+		<font>font16</font>
+        <textcolor>#amped.textf.color</textcolor>
+      </control>
+      <control Style="Dialog Text">
+        <description>dialog line 2</description>
+        <type>fadelabel</type>
+        <id>3</id>
+        <label>0</label>
+        <textcolor>#amped.text1nf.color</textcolor>
+      </control>
+      <control Style="Dialog Text">
+        <description>dialog line 3</description>
+        <type>fadelabel</type>
+        <id>4</id>
+        <label>0</label>
+        <textcolor>90ffffff</textcolor>
+      </control>
+      <control Style="Dialog Right">
+        <description>dialog line 4</description>
+        <type>fadelabel</type>
+        <id>5</id>
+        <label>0</label>
+        <textcolor>#amped.textdiff.color</textcolor>
+      </control>
+    </control>
+    <control Style="Center">
+      <type>group</type>
+      <description>group element</description>
+      <width>450</width>
+      <posY>540</posY>
+      <layout>StackLayout(10,Horizontal,true)</layout>
+      <dimColor>ffffffff</dimColor>
+      <control>
+        <description>Yes button</description>
+        <type>button</type>
+        <id>11</id>
+        <label>107</label>
+        <width>115</width>
+        <textalign>center</textalign>
+        <textYOff>-1</textYOff>
+        <onleft>10</onleft>
+        <onright>10</onright>
+        <onup>11</onup>
+        <ondown>11</ondown>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>No button</description>
+        <type>button</type>
+        <id>10</id>
+        <label>106</label>
+        <width>115</width>
+        <textalign>center</textalign>
+        <textYOff>-1</textYOff>
+        <onleft>11</onleft>
+        <onright>11</onright>
+        <onup>10</onup>
+        <ondown>10</ondown>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+  </controls>
+</window>

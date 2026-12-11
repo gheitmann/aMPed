@@ -1,0 +1,212 @@
+﻿<window>
+	<id>6107</id>
+	<defaultcontrol>81</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define property="true">#header.hover:hover_my anime.png</define>
+	<define>#header.label:Anime3 Relations</define>
+	<define>#multiimagepath:Video</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+	<define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+
+	<control>
+	  <type>label</type>
+	  <description>Does the anime have any relations</description>
+	  <id>1301</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>5</width>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Does series info exist for selected relation</description>
+	  <id>1302</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>5</width>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Does files exist for selected relation</description>
+	  <id>1303</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>5</width>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	</control>
+
+	<!--  ************** HIDDEN MENU *****************  -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>910</defaultcontrol>
+		<onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>button group</description>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!control.hasfocus(50)</visible>
+			<control Style="Link">
+				<description>Series Info</description>
+				<type>button</type>
+				<id>910</id>
+				<label>Series Info</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>915</onup>
+				<ondown>911</ondown>
+			</control>
+			<control Style="Link">
+				<description>Characters</description>
+				<type>button</type>
+				<id>911</id>
+				<label>Characters</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>910</onup>
+				<ondown>913</ondown>
+			</control>
+			<control Style="Link">
+				<description>Fanart</description>
+				<type>button</type>
+				<id>913</id>
+				<label>Fanart</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>911</onup>
+				<ondown>914</ondown>
+			</control>
+			<control Style="Link">
+				<description>Posters</description>
+				<type>button</type>
+				<id>914</id>
+				<label>Posters</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>913</onup>
+				<ondown>915</ondown>
+			</control>
+			<control Style="Link">
+				<description>Wide Banners</description>
+				<type>button</type>
+				<id>915</id>
+				<label>Wide Banners</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>914</onup>
+				<ondown>910</ondown>
+			</control>
+		</control>
+	</control>
+
+	<!--  ************** FACADE *****************  -->
+		<control>
+		  <description>composite control</description>
+		  <type>facadeview</type>
+		  <id>50</id>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<animation effect="fade" time="250">visiblechange</animation>
+		<control>
+			<description>Filmstrip view</description>
+			<type>filmstrip</type>
+			<scrollOffset>2</scrollOffset>
+			<id>50</id>
+			<onup>910</onup>
+			<ondown>910</ondown>
+			<onleft>910</onleft>
+			<onright>910</onright>
+			<thumbAnimation effect="zoom" start="100,100" end="110,110" time="200">focus</thumbAnimation>
+			<thumbAnimation effect="zoom" start="110,110" end="100,100" time="200">unfocus</thumbAnimation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+		  </control>
+		</control>
+		
+	<!--  ************** Main ANIME *****************  -->
+		<control Style="Title">
+			<description>Title</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#Anime3.Related.Main.Title</label>
+		    <visible>!Control.IsVisible(1301)</visible>
+		</control>
+		<control Style="Tagline">
+			<description>No Relations found</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>No relations found</label>
+		    <visible>!Control.IsVisible(1301)</visible>
+		</control>
+		<control Style="Title">
+			<description>Title</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#Anime3.Related.Title</label>
+		    <visible>Control.IsVisible(1301)</visible>
+		</control>
+		<control Style="Title2">
+			<type>textboxscrollup</type>
+			<description>Year</description>
+			<id>0</id>
+			<label>#Anime3.Related.Relationship</label>
+		    <visible>Control.IsVisible(1301)</visible>
+		</control>
+		<control Style="Title3">
+			<type>textboxscrollup</type>
+			<description>Year</description>
+			<id>0</id>
+			<label>Aired: #Anime3.Related.Year</label>
+		    <visible>Control.IsVisible(1301)</visible>
+		</control>
+        <control Style="Actors BG">
+            <description>Genres Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>Control.IsVisible(1301)+string.equals(#Anime3.Related.GenreShort)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Genres</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Anime3.Related.GenreShort</label>
+			<visible>Control.IsVisible(1301)</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Related Anime Description</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+		    <visible>Control.IsVisible(1301)</visible>
+            <label>#Anime3.Related.Description</label>
+        </control>
+
+		<control Style="Count">
+		  <description>Status</description>
+		  <type>fadelabel</type>
+		  <id>1</id>
+		  <label>#Anime3.Related.Status</label>
+		  <visible>Control.IsVisible(1301)</visible>
+		</control>
+  </controls>
+</window>

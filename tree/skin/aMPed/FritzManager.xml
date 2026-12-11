@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>464554871</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:FritzBox Manager</define>
+	<define>#header.hover:hover_FritzBox.png</define>
+	<define>#fanart:animations\News\backdrop_mynews.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text nolist</define>
+  <controls>
+		<import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+        </control>
+
+        <!-- Sliding Menu -->
+		<control Style="Menu">
+			<type>actiongroup</type>
+			<onexit>50</onexit>
+			<defaultcontrol>2</defaultcontrol>
+			<control Style="Menu Group">
+				<description>Group element</description>
+				<type>group</type>
+				<visible>!Control.HasFocus(50)</visible>
+				<layout>StackLayout(0, Vertical, true)</layout>
+				<control>
+				  <id>2</id>
+				  <description>View as</description>
+				  <type>button</type>
+				  <onright>50</onright>
+				  <onup>9</onup>
+				  <label>100</label>
+				</control>
+				<control>
+				  <id>3</id>
+				  <description>Sort</description>
+				  <type>sortbutton</type>
+				  <onright>50</onright>
+				  <ondown>4</ondown>
+				</control>
+				<control>
+				  <id>4</id>
+				  <description>Mode</description>
+				  <type>button</type>
+				  <onright>50</onright>
+				  <ondown>9</ondown>
+				  <label>Mode</label>
+				</control>
+				<control>
+				  <id>9</id>
+				  <description>Update list</description>
+				  <type>button</type>
+				  <onright>50</onright>
+				  <ondown>2</ondown>
+				  <label>Update</label>
+				</control>
+			  </control>
+			</control>
+		<!-- Facade -->
+        <control>
+            <type>group</type>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+				<id>50</id>
+				<visible>control.hasfocus(50)</visible>
+				<animation effect="fade" time="250">visible</animation>
+				<animation effect="fade" time="250">hidden</animation>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<control>
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <onleft>4</onleft>
+                    <onright>4</onright>
+                </control>
+                <control Style="Album">
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+					<textXOff>10</textXOff>
+					<IconYOff>4</IconYOff>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                </control>
+            </control>
+        </control>
+		<control Style="Thumb Album">
+			<description>Contact picture for List layout</description>
+			<id>500</id>
+			<type>image</type>
+			<texture>#selectedthumb</texture>
+            <visible>control.hasfocus(50)+facadeview.list</visible>
+		</control>
+        <control Style="Cover Icons">
+			<description>Contact picture for Icons layout</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>#selectedthumb</texture>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

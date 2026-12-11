@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>801</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>no</rememberLastFocusedControl>
+	<define>#header.label:#MPE.View.Name</define>
+	<define>#header.image:-</define>
+	<define property="true">#header.hover:hover_Extensions.png</define>
+	<define>#multiimagepath:Plugins</define>
+	<define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+	<define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+	<define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	<control Style="Logos">
+		<description>MP Repo Icons group</description>
+		<type>group</type>
+		<layout>StackLayout(2,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.contains(#MPE.View.Name,Website</visible>
+        <control>
+            <type>image</type>
+			<width>100</width>
+			<height>25</height>
+		    <visible>string.equals(#MPE.Selected.JustAded,true)</visible>
+            <texture>status_new.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+			<width>85</width>
+			<height>25</height>
+			<visible>string.equals(#MPE.Selected.Popular,true)</visible>			
+            <texture>status_popular.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+			<width>145</width>
+			<height>25</height>
+			<visible>string.equals(#MPE.Selected.DeveloperPick,true)</visible>
+            <texture>status_editorpick.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+        </control>
+	</control>
+		<control Style="Watched">
+            <type>image</type>
+			<width>30</width>
+			<valign>top</valign>
+            <description>Update Image</description>
+            <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+            <texture>extension_update.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <!-- Title -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Title2">
+			<description>Selected Version - Date</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#MPE.Selected.Version#(iif(neq(#MPE.Selected.ReleaseDate,''),' - #MPE.Selected.ReleaseDate',''))</label>
+			<visible>!string.equals(#MPE.Selected.Version,)</visible>
+        </control>
+
+        <!-- Menu -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<textureNoFocus>info.png</textureNoFocus>
+			<visible>facadeview.list</visible>
+		</control>
+		<control Style="Menu">
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>2</defaultcontrol>
+		  <onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>group element</description>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+			<control>
+			  <description>Layout</description>
+			  <type>button</type>
+			  <id>2</id>
+			  <label>100</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>9</onup>
+			  <ondown>3</ondown> 
+			</control>
+			<control>
+			  <description>Sort</description>
+			  <type>sortbutton</type>
+			  <id>3</id>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>2</onup>
+			  <ondown>6</ondown> 
+			</control>
+			<control>
+			  <description>Views</description>
+			  <type>button</type>
+			  <id>6</id>
+			  <label>14002</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>3</onup>
+			  <ondown>5</ondown> 
+			</control>
+			<control>
+			  <description>Restart</description>
+			  <type>button</type>
+			  <id>5</id>
+			  <label>#MPEI.Translation.Restart.Label</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>6</onup>
+			  <ondown>8</ondown> 
+			</control>
+			<control>
+			  <description>Update all</description>
+			  <type>button</type>
+			  <id>8</id>
+			  <label>#MPEI.Translation.UpdateAll.Label</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>5</onup>
+			  <ondown>9</ondown> 
+			  <visible>string.contains(#mpei.updates,.::.)</visible>
+			</control>
+			<control>
+			  <id>9</id>
+			  <description>MPEIUPDATE:a6afa4d6-4fd8-4607-8878-5911db044fd7</description>
+			  <type>button</type>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <label>#MPEI.Translation.DownloadUpdates.Label</label>
+			  <onright>50</onright>
+			  <onup>8</onup>
+			  <ondown>2</ondown> 
+			</control>
+		  </control>
+		</control>
+        <!-- Logo - List View -->
+        <control Style="Thumb">
+            <type>image</type>
+            <description>Thumb/Icon/logo</description>
+            <id>1</id>
+            <texture>#selectedthumb</texture>
+            <visible>facadeview.list</visible>
+        </control>
+        <!-- Icons View -->
+        <control Style="Cover Icons">
+            <type>image</type>
+			<description>Thumb for Icons layout) </description>
+            <id>0</id>
+            <texture>#selectedthumb</texture>
+        </control>
+        <control Style="Plot List">
+            <description>Description - List</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Description</label>
+            <visible>Control.hasfocus(4444)+facadeview.list</visible>
+        </control>
+		<control Style="Plot Media">
+			<description>Description - Icons</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#MPE.Selected.Description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+		</control>
+        <control Style="Plot Icons">
+            <description>Plot (Icons)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+            <animation effect="fade" start="0" end="100" time="500">Visiblechange</animation>
+       </control>
+		<!-- Author Lists-->
+        <control Style="Actors List BG">
+            <description>Author Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#MPE.Selected.Author,)+string.equals(#selectedindex)+Control.hasfocus(4444)+facadeview.list</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Author</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Author</label>
+            <visible>!string.equals(#MPE.Selected.Author,)+string.equals(#selectedindex)+Control.hasfocus(4444)+facadeview.list</visible>
+        </control>
+		<!-- Author Icons -->
+        <control Style="Actors BG">
+            <description>Author Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#MPE.Selected.Author,)+string.equals(#selectedindex)+[facadeview.smallicons|facadeview.largeicons]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Author Icons</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Author</label>
+            <visible>!string.equals(#MPE.Selected.Author,)+[facadeview.smallicons|facadeview.largeicons]</visible>
+        </control>
+		<control Style="Ticker5">
+			<type>fadelabel</type>
+			<description>Detail ticker</description>
+			<id>1</id>
+			<posY>635</posY>
+			<label>#mpei.updates</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<scrollStartDelaySec>5</scrollStartDelaySec>
+			<visible>!string.equals(#MPE.View.Name,#MPEI.Translation.MPOnlineExtensions.Label)</visible>
+		</control>
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<description>Detail ticker</description>
+			<id>1</id>
+			<label>#mpei.newextensions</label>
+		</control>
+    <import>common.facade.music.xml</import>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

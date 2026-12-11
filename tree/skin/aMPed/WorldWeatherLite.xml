@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>79770</id>
+	<defaultcontrol>44442</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <define>#header.label:400</define>
+    <define property="true">#WorldWeather.View:Condition</define>
+    <define property="true">#WorldWeather.ConditionView:Normal</define>
+    <define>#selecteditem:-</define>
+    <define>#fanart:animations\weather\#WorldWeather.TodayIconNumber.jpg</define>
+    <define>#backdrop:animations\Weather\na.jpg</define>
+    <define property="true">#header.hover:hover_my weather.png</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+	<controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <import>common.time.xml</import>
+		<import>WorldWeatherNormalCondition.xml</import>
+		<control Style="Vbar Left">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+			<visible>[[control.isvisible(10101)+control.isvisible(10102)]|[control.isvisible(10106)+!control.isvisible(10103)]]+!facadeview.filmstrip+!facadeview.coverflow</visible>
+        </control>
+		<control Style="Vbar Right">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+			<visible>[[control.isvisible(10101)+control.isvisible(10102)]|[control.isvisible(10106)+!control.isvisible(10103)]]+!facadeview.filmstrip+!facadeview.coverflow</visible>
+        </control>
+		<!-- *** Location *** -->
+		<control Style="Title">
+			<description>location label</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#WorldWeather.Location</label>
+		</control>
+		<!-- *** Provider Info *** -->
+		<!-- <control Style="Tagline">
+			<description>Current Weather Provider</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#WorldWeather.Provider (#WorldWeather.TranslationCurrentCondition)</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>![[control.hasfocus(2)|control.hasfocus(3)]+!Control.isvisible(10101)]]</visible>
+		</control>
+		<control Style="Title3">
+			<description>Forecast Weather Provider</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#WorldWeather.ForecastProvider (#WorldWeather.TranslationForecastCondition - #WorldWeather.ForecastDayCount #(L(3015)))</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>![[control.hasfocus(2)|control.hasfocus(3)]+!Control.isvisible(10101)]]</visible>
+		</control> -->
+		<control Style="Background">
+			<description>provider Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>130</posY>
+			<height>50</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastProviderImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<colordiffuse>ffffffff</colordiffuse>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<!-- <control Style="Tagline">
+			<description>Icon Number</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+            <posY>600</posY>
+			<label>#WorldWeather.TodayIconNumber #WorldWeather.TodayIconDescription</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control> -->
+
+		<!-- *** Refresh Info *** -->
+		<control Style="Tagline">
+			<description>Last Refresh</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>180</posY>
+			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<visible>![[control.hasfocus(2)|control.hasfocus(3)]+!Control.isvisible(10101)]]</visible>
+		</control>
+
+		<!-- <control Style="View">
+			<description>Refresh Date/Time</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>220</posY>
+			<label>#(L(1279))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<shadowColor>00083556</shadowColor>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="View">
+			<description>Refresh Date/Time</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>250</posY>
+			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<textcolor>90ffffff</textcolor>
+			<shadowColor>00083556</shadowColor>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control> -->
+
+
+		<!-- *** Buttons *** -->
+		<control Style="Menu">
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<textureFocus>Action_focus.png</textureFocus>
+			<textureNoFocus>Action_nofocus.png</textureNoFocus>
+			<onexit>44442</onexit>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Menu Group">
+				<type>group</type>
+				<description>group element</description>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<posY>140</posY>
+				<visible>control.hasfocus(2)|control.hasfocus(3)|Control.isvisible(10101)</visible>
+				<control>
+					<description>Location</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Location</label>
+					<onleft>44442</onleft>
+					<onright>44442</onright>
+					<onup>3</onup>
+					<ondown>3</ondown>
+				</control>
+				<control>
+					<description>Refresh</description>
+					<type>button</type>
+					<id>3</id>
+					<label>184</label>
+					<onleft>44442</onleft>
+					<onright>44442</onright>
+					<onup>2</onup>
+					<ondown>2</ondown>
+				</control>
+			</control>
+        </control>
+
+		<!-- *** Current Details Ticker *** -->
+		<control Style="Ticker">
+			<description>Current Details</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>635</posY>
+			<label>#(iif(neq(#WorldWeather.TodayWind,''),'#WorldWeather.TranslationWind: #WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection',''))#(iif(neq(#WorldWeather.TodayPressure,' '),' | #WorldWeather.TranslationPressure: #WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayPrecipitation,' '),' | #WorldWeather.TranslationPrecipitation: #WorldWeather.TodayPrecipitation',''))#(iif(neq(#WorldWeather.TodayHumidity,''),' | #WorldWeather.TranslationHumidity: #WorldWeather.TodayHumidity',''))#(iif(neq(#WorldWeather.TodayDewPoint,''),' | #WorldWeather.TranslationDewPoint: #WorldWeather.TodayDewPoint',''))#(iif(neq(#WorldWeather.TodayVisibility,' '),' | #WorldWeather.TranslationVisibility: #WorldWeather.TodayVisibility',''))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+	
+		<!-- *** Location Details *** -->
+		<control Style="Ticker">
+			<description>Location Details</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<label>#(iif(neq(#WorldWeather.LocationPostalCode,''),'#WorldWeather.LocationPostalCode',''))#(iif(neq(#WorldWeather.LocationCityCode,' '),' | #WorldWeather.LocationCityCode',''))#(iif(neq(#WorldWeather.LocationCoordinates,' '),' | #WorldWeather.LocationCoordinates',''))#(iif(neq(#WorldWeather.LocationDaylightDescription,' '),' | #WorldWeather.LocationDaylightDescription',''))#(iif(neq(#WorldWeather.LocationDaylightStart,' '),' | DST: #WorldWeather.LocationDaylightStart - #WorldWeather.LocationDaylightEnd',''))#(iif(neq(#WorldWeather.LocationTimezoneDescription,' '),' | #WorldWeather.LocationTimezoneDescription',''))</label>
+		</control>
+
+		<!-- *** Dummy for Menu *** -->
+        <control>
+            <description>Dummy for Location button</description>
+            <type>button</type>
+            <id>44442</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>550</posY>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <onup>2</onup>
+            <ondown>2</ondown>
+			<visible>!control.isvisible(10101)+Plugin.IsEnabled(World Weather Lite)</visible>
+        </control>
+	</controls>
+</window>

@@ -1,0 +1,485 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>6116</id>
+  <defaultcontrol>801</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define property="true">#header.hover:hover_my anime.png</define>
+	<define>#header.label:Anime3 Random</define>
+	<define>#multiimagepath:Video</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+    <define>#fanart:#Anime3.Random.Episode.Image</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import> 
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>[string.equals(#Anime3.Random.Series.Description)|string.equals(#Anime3.Random.Episode.Overview)]</visible>
+        </control>
+	<!-- ***** DUMMY CONTROLS FOR VISIBILITY ****** -->
+    <control>
+      <type>label</type>
+      <description>Random Series</description>
+      <id>1551</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	<control>
+      <type>label</type>
+      <description>Random Episode</description>
+      <id>1552</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	<control>
+      <type>label</type>
+      <description>No Data</description>
+      <id>1553</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>true</visible>
+    </control>
+		
+     <!-- ************************** TOP BAR ***********************************-->	
+	<control Style="View">
+	  <type>label</type>
+	  <description>Random Label</description>
+	  <id>0</id>
+	  <label>Series</label>
+	  <visible>Control.IsVisible(1551)</visible>
+	</control>
+	<control Style="View">
+	  <type>label</type>
+	  <description>Random Label</description>
+	  <id>0</id>
+	  <label>Episode</label>
+	  <visible>Control.IsVisible(1552)</visible>
+	</control>
+     <!-- ***** STATUS ***** -->	
+	<control Style="Ticker">
+	  <description>Status</description>
+	  <type>label</type>
+	  <id>0</id>
+	  <label>#Anime3.Random.Status</label>
+	  <visible>Control.IsVisible(1553)</visible>
+	</control>
+	
+
+	<!--  ************** HIDDEN MENU *****************  -->
+	
+	<control Style="Menu">
+	  <type>actiongroup</type>
+	  <description>action menu</description>
+	  <defaultcontrol>901</defaultcontrol>
+	  <onexit>801</onexit>
+	  <control Style="Menu Group">
+		<description>group element</description>
+		<type>group</type>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<visible>!Control.HasFocus(801)+!Control.HasFocus(802)+!Control.HasFocus(803)+!Control.HasFocus(804)+!Control.HasFocus(805)+!Control.HasFocus(806)+!Control.HasFocus(807)+!Control.HasFocus(808)+!Control.HasFocus(810)+!Control.HasFocus(821)+!Control.HasFocus(822)+!Control.HasFocus(823)+!Control.HasFocus(824)+!Control.HasFocus(825)+!Control.HasFocus(826)</visible>
+		<control>
+			<description>Random Series</description>
+			<type>button</type>
+			<id>901</id>
+			<label>Random Series</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>925</onup>
+			<ondown>902</ondown>
+		</control>
+		<control>
+			<description>Random Episode</description>
+			<type>button</type>
+			<id>902</id>
+			<label>Random Episode</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>901</onup>
+			<ondown>920</ondown>
+		</control>
+	    <control Style="Link">
+			<description>Continue Watching</description>
+			<type>button</type>
+			<id>920</id>
+			<label>Continue Watching</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>902</onup>
+			<ondown>921</ondown>
+		</control>
+	    <control Style="Link">
+			<description>Utilities</description>
+			<type>button</type>
+			<id>921</id>
+			<label>Utilities</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>920</onup>
+			<ondown>922</ondown>
+		</control>
+	    <control Style="Link">
+			<description>Calendar</description>
+			<type>button</type>
+			<id>922</id>
+			<label>Calendar</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>921</onup>
+			<ondown>923</ondown>
+		</control>
+	    <control Style="Link">
+			<description>Downloads</description>
+			<type>button</type>
+			<id>923</id>
+			<label>Downloads</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>922</onup>
+			<ondown>925</ondown>
+		</control>
+	    <control Style="Link">
+			<description>Recommendations</description>
+			<type>button</type>
+			<id>925</id>
+			<label>Recommendations</label>
+			<onleft>801</onleft>
+			<onright>801</onright>
+			<onup>923</onup>
+			<ondown>901</ondown>
+	  </control>
+	 </control>
+	</control>
+	
+	
+    <!-- ******  SELECTED SERIES POSTER  ****** -->
+	
+	<control Style="Thumb">
+	  <description>Cover Art</description>
+	  <type>image</type>
+	  <id>60</id>
+	  <texture>#Anime3.Random.Series.Poster</texture>
+	  <visible>[Control.IsVisible(1551)|Control.IsVisible(1552)]+!Control.IsVisible(1553)</visible>
+	</control>
+	
+	 <!--  ************** SELECTED SERIES - for series *****************  -->
+	 
+	<control Style="Title">
+      <description>Series Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Random.Series.Title</label>
+      <visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+    </control>
+	
+	<control Style="Ticker">
+		<description>Series Episodes Watched Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>#(iif(neq(#Anime3.Random.Series.EpisodesWatched,'0'),'Last Watched: #Anime3.Random.Series.LastWatched | ',''))#(iif(neq(#Anime3.Random.Series.EpisodesWatched,'0'),'Episodes Watched: #Anime3.Random.Series.EpisodesWatched | ',''))#(iif(neq(#Anime3.Random.Series.EpisodesUnwatched,''),'Episodes Unwatched: #Anime3.Random.Series.EpisodesUnwatched',''))</label>
+        <visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+	</control> 
+	<control Style="Plot Media">
+	  <description>Episode Plot</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+	  <label>#Anime3.Random.Series.Description</label>
+	</control>
+	
+	<!--  ************** SELECTED SERIES - for episode *****************  -->
+	<control Style="Title">
+      <description>Series Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Random.Series.Title</label>
+      <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+    </control>
+	<!--  <control Style="Ticker3">
+		<description>Series watched Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>#(iif(neq(#Anime3.Random.Series.EpisodesWatched,'0'),'Last Watched: #Anime3.Random.Series.LastWatched',''))</label>
+        <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+	</control>  -->
+	<control Style="Title2">
+      <description>Episode Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Random.Episode.Title</label>
+      <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+    </control>
+	<control Style="Thumb">
+		<description>Big Episode Thumb</description>
+		<type>image</type>
+		<id>67</id>
+		<posX>35</posX>
+		<posY>455</posY>
+		<width>300</width>
+		<height>180</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>
+		<texture>#Anime3.Random.Episode.Image</texture>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)+control.isvisible(10101)</visible>
+	</control>
+	<control Style="Plot Media">
+	  <description>Episode Plot</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <label>#Anime3.Random.Episode.Overview</label>
+	  <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+	</control>
+	<control Style="Logos">
+	  <type>image</type>
+	  <description>Logos</description>
+	  <id>66</id>
+	  <height>32</height>
+	  <texture>#Anime3.Random.Episode.Logos</texture>
+	  <keepaspectratio>yes</keepaspectratio>
+	  <spaceBetweenItems>2</spaceBetweenItems>
+	  <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+	</control>
+	<control Style="Ticker">
+		<description>Episode Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>#(iif(neq(#Anime3.Random.Episode.RunTime,''),'#Anime3.Random.Episode.RunTime mn | ',''))#(iif(neq(#Anime3.Random.Episode.AirDate,''),'Aired: #Anime3.Random.Episode.AirDate | ',''))#(iif(neq(#Anime3.Random.Episode.FileInfo,''),#Anime3.Random.Episode.FileInfo,''))#(iif(neq(#Anime3.Random.Series.EpisodesWatched,'0'),' | Last Watched: #Anime3.Random.Series.LastWatched',''))</label>
+        <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+	</control>
+	
+	
+	<!--  ************** TOOL BAR - Shared *****************  -->
+    <control Style="Ticker3">
+      <description>Filter Details</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <label>#Anime3.Random.CombinedFilterDetails</label>
+       <visible>[Control.IsVisible(1551)|Control.IsVisible(1552)]+!Control.IsVisible(1553)</visible>
+    </control>
+	<control>
+		<description>Try Again</description>
+		<type>button</type>
+		<id>801</id>
+		<posY>180</posY>
+		<label>Try Again</label>
+		<onleft>901</onleft>
+		<onright>901</onright>
+		<visible allowhiddenfocus="true">!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+        <animation effect="zoom" start="100,100" end="105,105" time="100">focus</animation>
+        <animation effect="zoom" start="105,105" end="100,100" time="300">unfocus</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+	<control>
+		<type>image</type>
+		<posX>290</posX>
+		<posY>185</posY>
+		<width>24</width>
+		<height>24</height>
+		<texture>MyAnime/anime3_dice.png</texture>
+		<visible>!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="slide" time="0" end="-30,0" condition="!control.isvisible(10101)+!control.isvisible(10106)">conditional</animation>
+		<animation effect="slide" time="0" end="-40,0" condition="!control.isvisible(10101)+control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+	<!--  ************** TOOL BAR - Episode *****************  -->
+	  <control Style="Menu Group">
+		<description>group element</description>
+		<type>group</type>
+		<posY>220</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<visible allowhiddenfocus="true">Control.IsVisible(1552)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<control>
+			<description>Watched</description>
+			<type>checkbutton</type>
+			<id>821</id>
+			<label>Watched</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>801</onup>
+			<ondown>822</ondown>
+		</control>
+		<control>
+			<description>Unwatched</description>
+			<type>checkbutton</type>
+			<id>822</id>
+			<label>Unwatched</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>821</onup>
+			<ondown>823</ondown>
+		</control>
+		<control>
+			<description>Add Category</description>
+			<type>button</type>
+			<id>823</id>
+			<label>Add Category</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>822</onup>
+			<ondown>824</ondown>
+		</control>
+		<control>
+			<description>Clear Categories</description>
+			<type>button</type>
+			<id>824</id>
+			<label>Clear Categories</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>823</onup>
+			<ondown>826</ondown>
+		</control>
+		<control>
+			<description>Category All/Any</description>
+			<type>button</type>
+			<id>826</id>
+			<label>Categories: #Anime3.Random.Episode.CategoryType</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>824</onup>
+			<ondown>825</ondown>
+		</control>
+		<control>
+			<description>Play Episode</description>
+			<type>button</type>
+			<id>825</id>
+			<label>Play Episode</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>826</onup>
+			<ondown>801</ondown>
+		</control>
+	  </control>
+	
+	<control Style="Actors">
+	  <description>Episode Categories</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+	  <label>#Anime3.Random.Episode.Categories</label>
+	</control>
+	
+	<!--  ************** TOOL BAR - Series *****************  -->
+	
+	  <control Style="Menu Group">
+		<description>group element</description>
+		<type>group</type>
+		<posY>220</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<visible allowhiddenfocus="true">Control.IsVisible(1551)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<control>
+			<description>Fully Watched</description>
+			<type>checkbutton</type>
+			<id>802</id>
+			<label>Fully Watched</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>801</onup>
+			<ondown>803</ondown>
+		</control>
+		<control>
+			<description>Unwatched</description>
+			<type>checkbutton</type>
+			<id>803</id>
+			<label>Unwatched</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>802</onup>
+			<ondown>804</ondown>
+		</control>
+		<control>
+			<description>Partially Watched</description>
+			<type>checkbutton</type>
+			<id>804</id>
+			<label>Partially Watched</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>803</onup>
+			<ondown>805</ondown>
+		</control>
+		<control>
+			<description>Complete Only</description>
+			<type>checkbutton</type>
+			<id>805</id>
+			<label>Complete Only</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>804</onup>
+			<ondown>806</ondown>
+		</control>
+		<control>
+			<description>Add Category</description>
+			<type>button</type>
+			<id>806</id>
+			<label>Add Category</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>805</onup>
+			<ondown>807</ondown>
+		</control>
+		<control>
+			<description>Clear Categories</description>
+			<type>button</type>
+			<id>807</id>
+			<label>Clear Categories</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>806</onup>
+			<ondown>808</ondown>
+		</control>
+		<control>
+			<description>Category All/Any</description>
+			  <type>button</type>
+			<id>808</id>
+			<label>Categories: #Anime3.Random.Series.CategoryType</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>807</onup>
+			<ondown>810</ondown>
+		</control>
+		<control>
+			<description>View Episode List</description>
+			<type>button</type>
+			<id>810</id>
+			<label>View Episode List</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>808</onup>
+			<ondown>801</ondown>
+		</control>
+	</control>
+	<control Style="Actors">
+	  <description>Series Categories</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+	  <label>#Anime3.Random.Series.Categories</label>
+	</control>
+  </controls>
+</window>

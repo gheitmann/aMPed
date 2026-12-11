@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Dialog Bg">
+		<type>image</type>
+		<id>0</id>
+		<posY>190</posY>
+		<height>330</height>
+		<texture>dialog_background.png</texture>
+	</control>
+    <control Style="Dialog Left">
+		<description>dialog Heading</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>0</label>
+		<posY>220</posY>
+		<height>35</height>
+		<font>font16</font>
+		<align>left</align>
+		<textcolor>#amped.textf.color</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Dialog Text">
+		<type>group</type>
+		<description>group element</description>
+		<posY>300</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Text">
+            <description>dialog line 1</description>
+            <type>fadelabel</type>
+            <id>2</id>
+        </control>
+		<control Style="Dialog Text">
+            <description>dialog line 2</description>
+            <type>fadelabel</type>
+            <id>3</id>
+            <label>0</label>
+			<textcolor>#amped.text1nf.color</textcolor>
+        </control>
+		<control Style="Dialog Text">
+            <description>dialog line 3</description>
+            <type>fadelabel</type>
+            <id>4</id>
+            <label>0</label>
+			<textcolor>#amped.text1dim.color</textcolor>
+        </control>
+		<control Style="Dialog Text">
+            <description>dialog line 4</description>
+            <type>fadelabel</type>
+            <id>5</id>
+            <label>0</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+        </control>
+      </control>
+    </controls>
+</window>

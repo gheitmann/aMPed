@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87281</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:Trakt #Trakt.Translation.Seasons.Label</define>
+    <define property="true">#header.hover:hover_trakt.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+	<define>#fanart:#Trakt.Show.Fanart</define>
+    <define>#itemtext:#selectedindex/#Trakt.Items</define>
+    <define>#topitem:#Trakt.Items</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>    
+    <import>aMPed.colors.xml</import>
+    <import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+    <import>common.window.backdrop.overlays.xml</import>
+    <import>Trakt.Common.Facade.xml</import>
+
+	<control Style="Title2">
+		<id>1</id>
+		<description>Season/Specials Title</description>
+		<type>textboxscrollup</type>
+		<label>#selecteditem</label>
+		<textcolor>#amped.textdim.color</textcolor>
+		<visible>!string.equals(#Trakt.Show.Title,)</visible>
+	</control>
+    
+	<!-- Hidden Menu -->
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+		<visible>facadeview.list|facadeview.album</visible>
+	</control>
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<visible>!Control.HasFocus(50)</visible>
+		<control Style="Menu Group">
+			<type>group</type>
+			<description>group element</description>
+			<layout>StackLayout</layout>
+			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+			<control>
+				<description>Change Layout</description>
+				<type>button</type>
+				<id>2</id>
+				<label>-</label>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+		</control>
+	</control>
+    <import>Trakt.Common.Properties.Shows.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,278 @@
+<window>
+	<id>30</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:Argus #(L(665))</define>
+    <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+	<define property="true">#header.hover:hover_Argus.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+	<control Style="Title">
+		<description>Channel Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<posY>35</posY>
+		<label>#Radio.View.channel</label>
+	</control>
+	<control Style="Title2">
+		<description>Program Title</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<posY>80</posY>
+		<label>#Radio.View.title</label>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+	<control>
+      <type>group</type>
+	  <layout>StackLayout(2,Vertical,true)</layout>
+      <description>group element</description>
+	  <animation effect="fade" time="200">WindowOpen</animation>
+	  <animation effect="fade" time="200">WindowClose</animation>
+      <posX>30</posX>
+      <posY>150</posY>
+      <control>
+        <description>Radio Guide</description>
+        <type>button</type>
+        <id>2</id>
+        <label>Radio Guide</label>
+        <onup>8</onup>
+        <ondown>3</ondown>
+      </control>
+      <control>
+        <description>Search Radio Guide</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Search</label>
+        <onup>2</onup>
+        <ondown>4</ondown>
+      </control>
+      <control>
+        <description>Recordings</description>
+        <type>button</type>
+        <id>4</id>
+        <label>Recorded Radio</label>
+        <onup>3</onup>
+        <ondown>5</ondown>
+      </control>
+      <control>
+        <description>Channel button</description>
+        <type>button</type>
+        <id>5</id>
+        <label>602</label>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <onright>99</onright>
+      </control>
+      <control>
+        <description>Radio On/Off button</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <disabledcolor>#60ffffff</disabledcolor>
+        <label>707</label>
+        <onup>5</onup>
+        <ondown>7</ondown>
+        <onright>99</onright>
+      </control>
+      <control>
+        <description>UpcomingPrograms</description>
+        <type>button</type>
+        <id>7</id>
+        <label>Upcoming</label>
+        <onup>6</onup>
+        <ondown>8</ondown>
+      </control>
+      <control>
+        <description>ActiveRecordings</description>
+        <type>button</type>
+        <id>8</id>
+        <label>Active Recordings</label>
+        <onup>7</onup>
+        <ondown>2</ondown>
+      </control>
+	  </control>
+      <!--<control>
+        <description>Schedules</description>
+        <type>button</type>
+        <id>6</id>
+        <label>Schedules</label>
+        <onup>5</onup>
+        <ondown>2</ondown>
+      </control>-->
+	<control Style="TV Background">
+      <description>TV background</description>
+      <type>image</type>
+      <id>1</id>
+	  <colordiffuse>aaffffff</colordiffuse>
+      <texture>tv_background.png</texture>
+    </control>
+	<control Style="TV Window">
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+    </control>
+	<control Style="TV Multiimage">
+		<description>Multiimage Backdrop</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<imagepath>Music</imagepath>
+		<timeperimage>10000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>
+		<visible>!Player.hasmedia</visible>
+	</control>
+	<control Style="TV Home">
+		<description>Description</description>
+		<type>textboxscrollup</type>
+		<id>15</id>
+		<width>550</width>
+		<seperator>_________________________</seperator>
+		<label>#Radio.View.description</label>
+	</control>
+	<control Style="TV Window">
+		<description>Progress background</description>
+		<type>image</type>
+		<id>1</id>
+		<posY>473</posY>
+		<height>25</height>
+		<texture>osd_progress_background.png</texture>
+    </control>
+	<control Style="TV Window">
+		<description>progress bar</description>
+		<type>progress</type>
+		<id>20</id>
+		<posY>474</posY>
+		<height>25</height>
+		<label>#Radio.View.Percentage</label>
+		<visible>yes</visible>
+    </control>
+
+	<!-- On Now -->
+	<control>
+		<description>On Now Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>150</posX>
+		<posY>600</posY>
+		<width>590</width>
+		<align>left</align>
+		<label>10105</label>
+		<font>font14</font>
+		<textcolor>#amped.text2f.color</textcolor>
+		<shadowAngle>45</shadowAngle>
+		<shadowDistance>2</shadowDistance>
+		<shadowColor>#amped.shadow.color</shadowColor>
+	</control>
+	<control Style="Logo">
+		<description>Channel Logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>34</posX>
+		<posY>610</posY>
+		<width>90</width>
+		<height>90</height>
+		<texture>#Radio.View.thumb</texture>
+    </control>
+	<control>
+		<description>Program Title</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>150</posX>
+		<posY>640</posY>
+		<width>490</width>
+		<label>#Radio.View.title</label>
+	</control>
+	<control>
+		<description>Program Time</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>150</posX>
+		<posY>675</posY>
+		<width>350</width>
+		<textcolor>#amped.text2f.color</textcolor>
+		<label>#Radio.View.start - #Radio.View.stop</label>
+	</control>
+
+	<!-- On Next -->
+	<control>
+		<description>Next Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>1130</posX>
+		<posY>600</posY>
+		<width>590</width>
+		<align>right</align>
+		<label>209</label>
+		<font>font14</font>
+		<textcolor>#amped.text2f.color</textcolor>
+		<shadowAngle>45</shadowAngle>
+		<shadowDistance>2</shadowDistance>
+		<shadowColor>#amped.shadow.color</shadowColor>
+		<visible>Control.isvisible(10101)</visible>
+	</control>
+	<control Style="Logo">
+		<description>Next Logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posY>610</posY>
+		<height>90</height>
+		<texture>#Radio.View.thumb</texture>
+		<visible>Control.isvisible(10101)</visible>
+	</control>
+	<control>
+		<description>Next Program Title</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>1130</posX>
+		<posY>640</posY>
+		<width>490</width>
+		<align>right</align>
+		<font>font14</font>
+		<label>#Radio.Next.title</label>
+		<visible>Control.isvisible(10101)</visible>
+	</control>
+	<control>
+		<description>Program Time</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>1130</posX>
+		<posY>675</posY>
+		<width>350</width>
+		<align>right</align>
+		<textcolor>#amped.text2f.color</textcolor>
+		<label>#Radio.Next.start-#Radio.Next.stop</label>
+		<visible>Control.isvisible(10101)</visible>
+	</control>
+    <!-- <control>
+		<description>Channel label</description>
+		<type>label</type>
+		<id>13</id>
+		<posX>120</posX>
+		<posY>430</posY>
+		<label>602</label>
+		<textcolor>#amped.text2f.color</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control> -->
+    <control>
+		<description>record pin</description>
+		<type>image</type>
+		<id>24</id>
+		<posX>260</posX>
+		<posY>425</posY>
+		<texture>tvguide_record_button.png</texture>
+		<visible>no</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>

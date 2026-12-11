@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!-- *** Graphic Devices *** -->
+		<control>
+			<description>Devices Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>160</posY>
+			<width>40</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo/htpcinfo_device.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Devices</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>130</posY>
+			<label>Devices</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<control>
+			<description>Graphic Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>130</posY>
+			<label>GFX (#HTPCInfo.DisplayDeviceCount):</label>
+			<textcolor>ff808080</textcolor>
+            <align>right</align>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Graphic Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>130</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.DisplayDevice1Description (Driver version #HTPCInfo.DisplayDevice1DriverVersion)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+
+		<!-- *** TV Devices *** -->
+		<control>
+			<description>TV Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>165</posY>
+			<label>TV (#HTPCInfo.TVDeviceCount):</label>
+			<textcolor>ff808080</textcolor>
+            <align>right</align>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>TV device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>165</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on TVServer #HTPCInfo.TVServerIPAddress</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>TV device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>195</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type), #HTPCInfo.TVDevice2Enabled</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>TV device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>225</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.TVDevice3Name (#HTPCInfo.TVDevice3Type), #HTPCInfo.TVDevice3Enabled</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+
+		<!-- *** Keyboard Devices *** -->
+		<control>
+			<description>Keyboard Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>260</posY>
+			<label>Keyboard (#HTPCInfo.KeyboardDeviceCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Keyboard Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>260</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.KeyboardDevice1Name</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+
+		<!-- *** Pointing Devices *** -->
+		<control>
+			<description>Pointing Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>295</posY>
+			<label>Pointing (#HTPCInfo.PointingDeviceCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Pointing Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>295</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.PointingDevice1Name (#HTPCInfo.PointingDevice1Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <!-- <control Style="Plot Icons">
+			<description>Pointing Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>265</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.PointingDevice2Name (#HTPCInfo.PointingDevice2Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Pointing Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>290</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.PointingDevice3Name (#HTPCInfo.PointingDevice3Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.PointingDevice3Name)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Pointing Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>315</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.PointingDevice4Name (#HTPCInfo.PointingDevice4Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.PointingDevice4Name,True)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control> -->
+
+		<!-- *** Sound Devices *** -->
+		<control>
+			<description>Sound Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>330</posY>
+			<label>Sound (#HTPCInfo.SoundDeviceCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Sound Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>330</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SoundDevice1Name (#HTPCInfo.SoundDevice1Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Sound Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>360</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SoundDevice2Name (#HTPCInfo.SoundDevice2Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SoundDevice2Name)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <!-- <control Style="Plot Icons">
+			<description>Sound Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>395</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.SoundDevice3Name (#HTPCInfo.SoundDevice3Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SoundDevice3Name)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control> -->
+
+		<!-- *** Network Devices *** -->
+		<control>
+			<description>Network Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>395</posY>
+			<label>Network (#HTPCInfo.NetworkDeviceCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Network Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>395</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.NetworkDevice1Description (#HTPCInfo.NetworkDevice1Manufacturer) #HTPCInfo.NetworkDevice1Type</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Network Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>425</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.NetworkDevice2Description (#HTPCInfo.NetworkDevice2Manufacturer) #HTPCInfo.NetworkDevice2Type</label>
+			<visible>string.equals(#HTPCInfo.NetworkDevice2Description)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <!-- <control Style="Plot Icons">
+			<description>Network Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>370</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.NetworkDevice3Description (#HTPCInfo.NetworkDevice3Manufacturer) #HTPCInfo.NetworkDevice3Type</label>
+			<visible>string.equals(#HTPCInfo.NetworkDevice3Description)+string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control> -->
+
+		<!-- *** Drive Devices *** -->
+		<control>
+			<description>Drive Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>460</posY>
+			<label>HDD (#HTPCInfo.DriveCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Drive Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>460</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Drive1Model, Interface #HTPCInfo.Drive1InterfaceType, Format #HTPCInfo.Drive1Type, #HTPCInfo.Drive1PartitionCount partition(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Drive Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>490</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Drive2Model, Interface #HTPCInfo.Drive2InterfaceType, Format #HTPCInfo.Drive2Type, #HTPCInfo.Drive2PartitionCount partition(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Drive Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>520</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.Drive3Model, Interface #HTPCInfo.Drive3InterfaceType, #HTPCInfo.Drive3PartitionCount partition(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+		
+		<!-- *** Optical Drive *** -->
+		<control>
+			<description>Optical Drive Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>555</posY>
+			<label>Optical Drives (#HTPCInfo.OpticalDriveCount):</label>
+            <align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Optical Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>555</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.OpticalDrive1Description (#HTPCInfo.OpticalDrive1Type)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+        <control Style="Plot Icons">
+			<description>Optical Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>585</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.OpticalDrive2Description (#HTPCInfo.OpticalDrive2Type)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+		</control>
+
+	</controls>
+</window>

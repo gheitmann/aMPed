@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9002</id>
+  <defaultcontrol>40</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:109000</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define property="true">#header.hover:hover_settings.png</define>
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <define>#multiimagepath:Canada</define>
+  <define>#backdrop:animations\Plugins\Montreal.jpg</define>
+  <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>9105</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+        <texture>hover_myEmulators.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="0" end="25,0" condition="control.isvisible(10101)">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+    <control Style="SettingsL">
+        <description>buttons</description>
+        <type>group</type>
+        <posY>150</posY>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>bbffffff</dimColor>
+        <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <control>
+            <description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+	  <control Style="SettingsL">
+        <description>Blank Display with Video</description>
+        <type>checkbutton</type>
+        <id>40</id>
+        <label>9116</label>
+        <onright>40</onright>
+        <onup>44</onup>
+      </control>
+	  <control Style="SettingsL">
+        <description>Enable Display Actions</description>
+        <type>checkbutton</type>
+        <id>41</id>
+        <label>9117</label>
+        <onright>41</onright>
+      </control>
+	  <control Style="SettingsL">
+        <description>Action Display Time</description>
+        <type>selectbutton</type>
+        <id>42</id>
+        <label>9118</label>
+        <onright>42</onright>
+      </control>
+	  <control Style="SettingsL">
+        <description>Blank Display on Idle</description>
+        <type>checkbutton</type>
+        <id>43</id>
+        <label>9119</label>
+        <onright>43</onright>
+      </control>
+	  <control Style="SettingsL">
+        <description>Idle Delay</description>
+        <type>selectbutton</type>
+        <id>44</id>
+        <width>225</width>
+        <label>9120</label>
+        <onright>44</onright>
+        <ondown>40</ondown>
+      </control>
+    </control>
+    <import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

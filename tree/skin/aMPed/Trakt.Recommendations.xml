@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87261</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>no</rememberLastFocusedControl>
+    <define>#currentmodule:Trakt #Trakt.Translation.Recommendations.Label</define>
+    <define>#selecteditem:#highlightedbutton</define>
+    <define>#header.label:Trakt</define>
+    <define property="true">#header.hover:hover_trakt.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#itemtext:#selectedindex/#Trakt.Items</define>
+    <define>#topitem:#Trakt.Items</define>
+    <define>#defaultcontrol:2</define>
+    <define>#defaultcontrol.onleft:9993</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>Trakt.Common.xml</import>
+		
+	<control Style="Title Label">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#Trakt.Translation.Recommendations.Label</label>
+	</control>
+	<control Style="Menu Group">
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <layout>StackLayout</layout>
+	  <dimColor>00ffffff</dimColor>
+      <control>
+        <type>button</type>
+        <description>Recommended Movies</description>
+        <id>2</id>
+        <label>#Trakt.Translation.Movies.Label</label>
+		<hyperlink>87263</hyperlink>
+        <onup>3</onup>
+        <ondown>3</ondown>
+        <onleft>#defaultcontrol.onleft</onleft>
+      </control>
+      <control>
+        <description>Recommended TV Shows</description>
+        <type>button</type>
+        <id>3</id>
+        <label>#Trakt.Translation.TVShows.Label</label>
+		<hyperlink>87262</hyperlink>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>2</onup>
+        <ondown>2</ondown>
+      </control>      
+    </control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

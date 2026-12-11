@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>3011</id>
+    <defaultcontrol>8</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Bg">
+            <description>background image</description>
+            <type>image</type>
+            <id>0</id>
+            <texture>dialog_background.png</texture>
+            <height>260</height>
+            <posY>170</posY>
+        </control>
+		<control Style="Center">
+            <description>exit button</description>
+            <type>button</type>
+            <id>2</id>
+            <posY>405</posY>
+            <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+            <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+            <label>-</label>
+            <ondown>6</ondown>
+            <onup>34</onup>
+        </control>
+		<control Style="Title Label">
+            <description>Heading text label</description>
+            <type>label</type>
+            <id>4</id>
+			<posY>195</posY>
+			<height>35</height>
+            <label>11000</label>
+			<font>font16</font>
+        </control>
+		<control Style="Tagline">
+            <description>Capture device text label</description>
+            <type>label</type>
+            <id>5</id>
+            <posY>225</posY>
+        </control>
+	</control>
+	<control Style="Dialog Narrow">
+		<type>group</type>
+		<description>Channel group</description>
+		<posY>250</posY>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Crop label top</description>
+            <type>label</type>
+            <id>6</id>
+			<width>150</width>
+            <label>11001</label>
+			<height>20</height>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control>
+            <description>Cropselect top</description>
+            <type>spincontrol</type>
+            <id>8</id>
+			<width>25</width>
+			<height>25</height>
+            <onup>20</onup>
+            <ondown>12</ondown>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <align>right</align>
+        </control>
+	</control>
+	<control Style="Dialog Narrow">
+		<type>group</type>
+		<description>Channel group</description>
+		<posY>280</posY>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Crop label bottom</description>
+            <type>label</type>
+            <id>10</id>
+			<width>150</width>
+			<height>20</height>
+            <label>11002</label>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control>
+            <description>Cropselect bottom</description>
+            <type>spincontrol</type>
+            <id>12</id>
+			<width>25</width>
+			<height>25</height>
+            <onup>8</onup>
+            <ondown>16</ondown>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <align>right</align>
+        </control>
+	</control>
+	<control Style="Dialog Narrow">
+		<type>group</type>
+		<description>Channel group</description>
+		<posY>330</posY>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Crop label left</description>
+            <type>label</type>
+            <id>14</id>
+			<width>150</width>
+			<height>20</height>
+            <label>11003</label>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control>
+            <description>Cropselect left</description>
+            <type>spincontrol</type>
+            <id>16</id>
+			<width>25</width>
+			<height>25</height>
+            <onup>12</onup>
+            <ondown>20</ondown>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <align>right</align>
+        </control>
+	</control>
+	<control Style="Dialog Narrow">
+		<type>group</type>
+		<description>Channel group</description>
+		<posY>360</posY>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Crop label right</description>
+            <type>label</type>
+            <id>18</id>
+			<width>150</width>
+			<height>25</height>
+            <label>11004</label>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control>
+            <description>Cropselect right</description>
+            <type>spincontrol</type>
+            <id>20</id>
+			<width>25</width>
+			<height>25</height>
+            <onup>16</onup>
+            <ondown>8</ondown>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <align>right</align>
+        </control>
+	</control>
+    </controls>
+</window>

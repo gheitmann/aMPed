@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view
+-->
+<window>
+    <controls>
+    <control>      
+       <type>facadeview</type>
+       <id>51</id>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+       <control>
+            <description>Categories List</description>
+            <type>listcontrol</type>
+            <id>51</id>
+            <onleft>51</onleft>
+            <onright>51</onright>
+       </control>
+    </control>
+    <control>
+       <description>group element</description>
+       <type>group</type>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+            <control>
+                <description>Movie List</description>
+                <type>listcontrol</type>
+                <id>50</id>
+                <onleft>3</onleft>
+                <onright>4444</onright>
+            </control>
+            <control Style="Cover Thumbs">
+                <description>Thumbnail Panel</description>
+                <type>thumbnailpanel</type>
+                <id>50</id>
+                <onleft>3</onleft>
+                <onright>3</onright>
+            </control>
+			<control>
+                <description>Filmstrip view</description>
+                <type>filmstrip</type>
+                <id>50</id>
+				<onup>3</onup>
+				<onleft>3</onleft>
+				<onright>3</onright>
+                <ondown>4444</ondown>
+            </control>
+            <control>
+				<description>Cover Flow</description>
+				<type>coverflow</type>
+				<id>50</id>
+				<selectedCard>9</selectedCard>
+				<onup>3</onup>
+				<onleft>3</onleft>
+				<onright>3</onright>
+                <ondown>4444</ondown>
+			</control>
+        </control>
+      </control>
+	<!-- Movie Count -->
+        <control Style="Count">
+			<type>label</type>
+			<id>0</id>
+			<label>#MovingPictures.general.filteredmoviecount #MovingPictures.Translation.Movies.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+    </controls>
+</window>

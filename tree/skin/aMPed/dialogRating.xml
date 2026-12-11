@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2013</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Bg">
+            <type>image</type>
+            <id>0</id>
+            <posY>220</posY>
+            <height>270</height>
+            <texture>dialog_background.png</texture>
+        </control>
+		<control Style="Title Label">
+            <description>dialog Heading</description>
+            <type>label</type>
+            <id>2</id>
+            <posY>250</posY>
+			<height>35</height>
+            <label>934</label>
+            <font>font16</font>
+            <textcolor>#amped.textf.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+        </control>
+		<control Style="Background">
+            <description>Rating label</description>
+            <type>label</type>
+            <id>3</id>
+            <posY>290</posY>
+            <label>204</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<align>center</align>
+        </control>
+		<control Style="Background">
+			<description>Title</description>
+			<type>label</type>
+			<id>4</id>
+			<posY>370</posY>
+			<label>204</label>
+			<align>center</align>
+		</control>
+		<control Style="Center">
+            <description>OK button</description>
+            <type>button</type>
+            <id>12</id>
+            <posY>465</posY>
+            <textYOff>7</textYOff>
+            <textureFocus>dialogue_ok_focus.png</textureFocus>
+            <textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+            <label>-</label>
+            <onleft>15</onleft>
+            <onright>13</onright>
+            <onup>13</onup>
+            <ondown>10</ondown>
+        </control>
+      </control>
+	  <control Style="Imagelist">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>420</posY>
+        <width>390</width>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(48,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <control>
+            <description>previous item</description>
+            <type>button</type>
+            <id>15</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_left_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>12</onleft>
+            <onright>14</onright>
+            <onup>10</onup>
+            <ondown>12</ondown>
+        </control>
+        <control>
+            <description>Play</description>
+            <type>button</type>
+            <id>14</id>
+            <width>26</width>
+            <height>27</height>
+			<textureFocus>play_enabled.png</textureFocus>
+			<textureNoFocus>play_disabled.png</textureNoFocus>
+            <label>-</label>
+            <font>-</font>
+            <onleft>15</onleft>
+            <onright>13</onright>
+            <onup>10</onup>
+            <ondown>12</ondown>
+        </control>
+        <control>
+            <description>next item</description>
+            <type>button</type>
+            <id>13</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_right_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>14</onleft>
+            <onright>12</onright>
+            <onup>10</onup>
+            <ondown>12</ondown>
+        </control>
+      </control>
+	  <control Style="Imagelist">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>335</posY>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(0,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <control>
+            <description>left button</description>
+            <type>button</type>
+            <id>11</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_left_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>11</onleft>
+            <onright>10</onright>
+            <onup>13</onup>
+            <ondown>13</ondown>
+        </control>
+        <control>
+            <type>image</type>
+            <id>100</id>
+            <width>18</width>
+            <height>18</height>
+            <texture>stargood.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+            <id>101</id>
+            <width>18</width>
+            <height>18</height>
+            <texture>stargood.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+            <id>102</id>
+            <width>18</width>
+            <height>18</height>
+            <texture>stargood.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+            <id>103</id>
+            <width>18</width>
+            <height>18</height>
+            <texture>stargood.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <type>image</type>
+            <id>104</id>
+            <width>18</width>
+            <height>18</height>
+            <texture>stargood.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+            <description>right button</description>
+            <type>button</type>
+            <id>10</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_right_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>11</onleft>
+            <onright>10</onright>
+            <onup>13</onup>
+            <ondown>13</ondown>
+        </control>
+      </control>
+    </controls>
+</window>

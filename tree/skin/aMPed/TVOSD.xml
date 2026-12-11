@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>3003</id>
+    <defaultcontrol>213</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#currentplaytime:#TV.View.start</define>
+    <define>#currentremaining:#TV.View.stop</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control>
+		<description>Dummy Control for Widescreen</description>
+		<type>label</type>
+		<id>10101</id>
+		<posX>180</posX>
+        <posY>1690</posY>
+        <label>#amped.screensize</label>
+        <visible>string.equals(#amped.screensize,16x9)</visible>
+	</control>
+    <control>
+        <description>Dummy Control for True 4x3</description>
+        <type>label</type>
+        <id>10106</id>
+        <posX>180</posX>
+        <posY>1690</posY>
+        <label>#amped.screensize</label>
+        <visible>string.equals(#amped.screensize,True 4x3)</visible>
+    </control>
+	<control Style="Background">
+		<description>background</description>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>300</posY>
+		<height>430</height>
+		<texture>overlay_bottom.png</texture>
+		<colordiffuse>#amped.overlay.color</colordiffuse>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="250">windowopen</animation>
+	</control>
+	<control Style="Background">
+		<description>background</description>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>300</posY>
+		<height>430</height>
+		<texture>overlay_bottom.png</texture>
+		<colordiffuse>#amped.overlay.color</colordiffuse>
+		<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="250">windowopen</animation>
+	</control>
+		<control Style="Logo">
+            <description>Channel Logo</description>
+			<id>1</id>
+            <type>image</type>
+            <posX>30</posX>
+            <posY>560</posY>
+			<width>160</width>
+            <texture>#TV.View.thumb</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="View">
+            <description>Channel Name</description>
+			<id>1</id>
+            <type>label</type>
+            <posX>1</posX>
+            <posY>675</posY>
+			<width>280</width>
+            <label>#TV.View.channel</label>
+			<align>center</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>40</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
+        </control>
+        <control>
+            <description>Duration</description>
+            <type>fadelabel</type>
+            <id>1</id>
+			<posX>55</posX>
+			<posY>520</posY>
+			<width>125</width>
+			<label>#duration</label>
+			<align>center</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>40</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+        <control>
+            <description>rec logo</description>
+            <type>image</type>
+            <id>39</id>
+			<posX>175</posX>
+			<posY>590</posY>
+			<height>30</height>
+            <texture>rec.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control>
+			<description>Genre Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>20</posX>
+			<posY>515</posY>
+			<width>70</width>
+			<height>110</height>
+            <texture>Logos\Genres\#TV.View.genre.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="OSD Title">
+            <description>On tv NOW</description>
+            <id>36</id>
+            <type>textbox</type>
+			<animation effect="slide" time="250" end="0,-40" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Title3">
+            <description>Recorded time</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>645</posY>
+            <label>#TV.RecordedTV.Time</label>
+            <textcolor>#amped.text2nf.color</textcolor>
+			<visible>!control.hastext(37)+[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+			<animation effect="slide" time="250" end="0,50" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="90,90" condition="true">conditional</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="OSD Plot">
+            <description>Description</description>
+            <type>textboxscrollup</type>
+            <id>38</id>
+            <posY>570</posY>
+            <label>#TV.View.description</label>
+			<visible>[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+			<animation effect="slide" time="250" end="0,-35" condition="Control.hasfocus(1237)">conditional</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="OSD Title">
+            <description>On tv NEXT</description>
+            <id>37</id>
+            <type>textbox</type>
+            <posY>640</posY>
+            <textcolor>#amped.text2f.color</textcolor>
+			<visible>[Control.HasFocus(213)|Control.HasFocus(1237)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+			<animation effect="slide" time="250" end="0,35" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+        </control>
+        <control Style="Tagline">
+            <description>Genre</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <posY>675</posY>
+            <label>#TV.View.genre</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>!control.hastext(37)+Control.hasfocus(1237)+string.equals(#TV.View.genre)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="slide" time="250" end="0,60" condition="!Control.hasfocus(1237)">conditional</animation>
+			<animation effect="slide" time="0" end="10,0" condition="!Control.isvisible(10101)+!control.isvisible(10106)">conditional</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+		<control Style="Thumb">
+            <description>Video Thumb/Cover</description>
+            <type>image</type>
+            <id>0</id>
+            <posY>510</posY>
+		<!-- Set width/height not zoom as initial zoom does not work -->
+			<width>160</width>
+			<height>190</height>
+            <texture>#Play.Current.Thumb</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>![control.isvisible(304)+!control.isvisible(10101)]</visible>
+			<animation effect="slide" time="0" end="35,0" condition="!control.isvisible(10101)">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="OSD Plot Expanded">
+            <description>Plot Expanded</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#TV.View.description</label>
+			<visible>Control.hasfocus(1237)</visible>
+			<animation effect="slide" time="250" end="0,35" condition="!Control.hasfocus(1237)">conditional</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Background">
+            <description>TV Progress Bar</description>
+            <type>tvprogress</type>
+            <id>1</id>
+            <posY>1030</posY>
+            <height>10</height>
+            <toptexture>osd_progress_indicator.png</toptexture>
+            <TextureOffsetY>16</TextureOffsetY>
+            <bottomtexture>-</bottomtexture>
+            <texturetick>-</texturetick>
+            <lefttexture>-</lefttexture>
+            <midtexture>-</midtexture>
+            <righttexture>-</righttexture>
+            <logotexture>-</logotexture>
+            <fillbackgroundtexture>-</fillbackgroundtexture>
+            <fillbgxoff>0</fillbgxoff>
+            <fillbgyoff>0</fillbgyoff>
+            <filltexture1>osd_progress_mid.png</filltexture1>
+            <filltexture2>osd_progress_mid_red.png</filltexture2>
+            <filltexture3>osd_progress_mid_orange.png</filltexture3>
+			<markertexture>hbar.png</markertexture>
+            <fillheight>8</fillheight>
+            <label>#TV.Record.percent1</label>
+            <label1>#TV.Record.percent2</label1>
+            <label2>#TV.Record.percent3</label2>
+			<labelmarkerstarts>#TV.Record.jumppoints</labelmarkerstarts>
+			<labelmarkerends>#TV.Record.chapters</labelmarkerends>
+            <startlabel />
+            <endlabel />
+            <toplabel />
+            <textcolor>#amped.textf.color</textcolor>
+        </control>
+    <!-- NOT DISPLAYED OR Offscreen - required controls -->
+        <control>
+            <description>Program Button Up</description>
+            <type>button</type>
+            <id>33</id>
+            <posX>195</posX>
+            <posY>413</posY>
+            <width>20</width>
+            <height>20</height>
+            <textureFocus>arrow_round_left_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <onleft>214</onleft>
+            <onright>34</onright>
+            <onup>33</onup>
+            <ondown>32</ondown>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control>
+            <description>Program Button Down</description>
+            <type>button</type>
+            <id>34</id>
+            <posX>570</posX>
+            <posY>413</posY>
+            <width>20</width>
+            <height>20</height>
+            <textureFocus>arrow_round_right_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <onleft>33</onleft>
+            <onright>34</onright>
+            <onup>34</onup>
+            <ondown>31</ondown>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control>
+            <description>Channel Button Up</description>
+            <type>button</type>
+            <id>31</id>
+            <posX>620</posX>
+            <posY>520</posY>
+            <width>20</width>
+            <height>20</height>
+            <textureFocus>arrow_round_up_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_up_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <onleft>32</onleft>
+            <onright>31</onright>
+            <onup>34</onup>
+            <ondown>31</ondown>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control>
+            <description>Channel Button Down</description>
+            <type>button</type>
+            <id>32</id>
+            <posX>570</posX>
+            <posY>520</posY>
+            <width>20</width>
+            <height>20</height>
+            <textureFocus>arrow_round_down_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_down_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <onleft>214</onleft>
+            <onright>31</onright>
+            <onup>33</onup>
+            <ondown>32</ondown>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control>
+            <description>Current channel</description>
+            <type>label</type>
+            <id>35</id>
+            <posX>570</posX>
+            <posY>505</posY>
+            <width>90</width>
+            <label>-</label>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+    <import>common.osd.buttons.xml</import>
+    </controls>
+</window>

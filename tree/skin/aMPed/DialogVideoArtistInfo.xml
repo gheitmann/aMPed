@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>614</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<define>#selecteditem:</define>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my videos.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:</define>
+    <define>#topitem:</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <control Style="Title">
+            <description>Actor Name</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.Name</label>
+        </control>
+         <control Style="Tagline">
+            <description>Actor Movie Title</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.MovieTitle</label>
+            <visible>!string.equals(#Actor.MovieTitle,)</visible>
+        </control>
+		<control Style="Menu Group">
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>[control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(4755)|control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <control>
+                <description>Biography</description>
+                <type>checkbutton</type>
+                <id>3</id>
+                <label>1011</label>
+                <onleft>3</onleft>
+                <onright>3</onright>
+                <onup>4755</onup>
+                <ondown>4</ondown>
+            </control>
+            <control>
+                <description>Movies</description>
+                <type>checkbutton</type>
+                <id>4</id>
+                <label>342</label>
+                <onleft>24</onleft>
+                <onright>24</onright>
+                <onup>3</onup>
+                <ondown>4755</ondown>
+            </control>
+			<control>
+				<description>IMDb Trailer Button (Online Videos)</description>
+				<type>button</type>
+				<id>4755</id>
+				<label>IMDb Trailers</label>
+				<hyperlink>4755</hyperlink>
+				<hyperlinkParameter>site:IMDb Movie Trailers|search:#(iif(neq(#imdbnumber,''),#imdbnumber,#title))|return:Locked</hyperlinkParameter>
+				<onup>4</onup>
+				<ondown>3</ondown>
+				<onleft>24</onleft>
+				<onright>24</onright>
+				<visible>plugin.isenabled(OnlineVideos)+control.isvisible(24)</visible>
+			</control>
+        </control>
+        <control Style="Plot List">
+            <description>Biography value</description>
+            <type>textboxscrollup</type>
+            <id>20</id>
+            <label>#Actor.Biography</label>
+        </control>
+        <control Style="Thumb Album">
+			<description>Actors/Cast Image</description>
+			<type>image</type>
+			<id>21</id>
+			<texture>#Thumb</texture>
+            <visible>string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="0" start="0,100" end="0,100" condition="control.isvisible(10101)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>#(iif(neq(#Actor.DateOfBirth,''),string.format('{0} {1} - {2}', L(686), #Actor.DateOfBirth, #Actor.PlaceOfBirth),''))#(iif(neq(#Actor.DateOfDeath,''),string.format('{0} {1} - {2}', L(1277), #Actor.DateOfDeath, #Actor.PlaceOfDeath),''))</label>
+            <visible>string.equals(#hideinfo,False)</visible>
+        </control>
+
+		<!-- Actor Movie Info-->
+        <control Style="Album">
+			<description>Actor Movie List</description>
+			<type>listcontrol</type>
+			<id>24</id>
+			<height>360</height>
+			<onleft>4</onleft>
+			<onright>4</onright>
+			<textvisible2>no</textvisible2>
+			<textvisible3>no</textvisible3>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+		</control>
+        <!-- <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Actor.MovieExtraDetails)+control.isvisible(24)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.MovieExtraDetails</label>
+			<visible>control.isvisible(24)</visible>
+        </control> -->
+		<!-- Cover -->
+        <control Style="Cover">
+            <type>image</type>
+            <description>Movie Cover</description>
+            <id>25</id>
+            <texture>#Actor.MovieImage</texture>
+        </control>
+        <control Style="Plot List">
+            <description>Biography value</description>
+            <type>textboxscrollup</type>
+            <id>26</id>
+			<label>#Actor.MoviePlot</label>
+        </control>
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>#(iif(neq(#imdbnumber,''),'IMDb: #imdbnumber | ',''))#(iif(neq(#Actor.MovieExtraDetails,''),'#Actor.MovieExtraDetails',''))</label>
+			<visible>control.isvisible(24)</visible>
+        </control>
+    </controls>
+</window>

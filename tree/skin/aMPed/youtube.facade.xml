@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control>
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+					<posY>170</posY>
+                    <onleft>2</onleft>
+                    <onright>4444</onright>
+                </control>
+                <control Style="Album">
+                    <description>album view listcontrol</description>
+                    <type>listcontrol</type>
+                    <subtype>album</subtype>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>4444</onright>
+                </control>
+                  <control Style="Wide Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+					<keepaspectratio>yes</keepaspectratio>
+                </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+                    <onup>2</onup>
+                    <onleft>2</onleft>
+					<onright>2</onright>
+					<ondown>4444</ondown>
+                 </control>
+				<control Style="Square Coverflow">
+					<description>Cover Flow</description>
+					<type>coverflow</type>
+					<id>50</id>
+					<onup>2</onup>
+					<onleft>2</onleft>
+					<onright>2</onright>
+					<ondown>4444</ondown>
+					<animation effect="fade" time="250">Focus</animation>
+					<animation effect="fade" time="250">UnFocus</animation>
+				</control>
+                <control>
+                    <description>playlist listcontrol</description>
+                    <type>playlistcontrol</type>
+                    <id>50</id>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

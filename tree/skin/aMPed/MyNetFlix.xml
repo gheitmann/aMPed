@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>10099</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:#currentmodule</define>
+	<define property="true">#header.hover:hover_NetFlix.png</define>
+    <define>#fanart:#detailBackground</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <!-- Title -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <!-- View 
+		<control>
+		  <description>Instant Queue</description>
+		  <type>fadelabel</type>
+		  <id>1</id>
+		  <posX>30</posX>
+		  <posY>110</posY>
+          <label>Instant Queue</label>
+		  <visible>facadeview.list+Control.hasfocus(50)+string.equals(#instantvideo,True)</visible>
+		</control> -->
+        <!-- Rating Stars -->
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#starrating</percentage>
+			<visible>!string.equals(#movierated,)</visible>
+        </control>
+
+        <!-- Details/Info Button
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>facadeview.list</visible>
+		</control> -->
+        <!-- Menu -->
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<visible>!Control.isvisible(1001)</visible>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+				<layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.isvisible(1001)</visible>
+				<control>
+				  <description>Netflix Top Picks</description>
+				  <type>button</type>
+				  <id>18</id>
+				  <label>NetFlix Top Picks</label>
+				  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>11</onup>
+				  <ondown>2</ondown>
+				</control>
+				<control>
+				  <description>View DVD Queue</description>
+				  <type>button</type>
+				  <id>2</id>
+				  <label>DVD Queue</label>
+				  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>18</onup>
+				  <ondown>3</ondown>
+				</control>
+				<control>
+				  <description>View Instant Queue</description>
+				  <type>button</type>
+				  <id>3</id>
+				  <label>Instant Queue</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>2</onup>
+				  <ondown>5</ondown>
+				</control>
+				<control>
+				  <description>View Movies At Home</description>
+				  <type>button</type>
+				  <id>5</id>
+				  <label>DVD's At Home</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>3</onup>
+				  <ondown>6</ondown>
+				  <height>40</height>
+				</control>
+				<control>
+				  <description>View History</description>
+				  <type>button</type>
+				  <id>6</id>
+				  <label>Rental History</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>5</onup>
+				  <ondown>7</ondown>
+				</control>
+				<control>
+				  <description>Recommendations</description>
+				  <type>button</type>
+				  <id>7</id>
+				  <label>Recommendations</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>6</onup>
+				  <ondown>12</ondown>
+				</control>
+				<control>
+				  <description>Ratings</description>
+				  <type>button</type>
+				  <id>12</id>
+				  <label>My Ratings</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>7</onup>
+				  <ondown>4</ondown>
+				</control>
+				<control>
+				  <description>Search</description>
+				  <type>button</type>
+				  <id>4</id>
+				  <label>Search</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>12</onup>
+				  <ondown>8</ondown>
+				</control>
+				<control>
+				  <description>New Releases</description>
+				  <type>button</type>
+				  <id>8</id>
+				  <label>New Releases</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>4</onup>
+				  <ondown>10</ondown>
+				</control>
+				<control>
+				  <description>Upcoming Releases</description>
+				  <type>button</type>
+				  <id>10</id>
+				  <label>Upcoming Releases</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>8</onup>
+				  <ondown>11</ondown>
+				</control>
+				<control>
+				  <description>Switch View</description>
+				  <type>button</type>
+				  <id>11</id>
+				  <label>Switch View</label>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>10</onup>
+				  <ondown>18</ondown>
+				</control>
+			  </control>
+			</control>
+		<!-- off screen buttons -->
+				<control>
+				  <description>Sort Button</description>
+				  <type>sortbutton</type>
+				  <id>14</id>
+				  <posX>2005</posX>
+				  <posY>1505</posY>
+				  <label></label>
+				  <textXOff>30</textXOff>
+				  <onright>50</onright>
+				  <onleft>50</onleft>
+				  <onup>2</onup>
+				  <ondown>3</ondown>
+				</control>
+				<control>
+				  <description>Sort Button</description>
+				  <type>sortbutton</type>
+				  <id>9</id>
+				  <posX>2005</posX>
+				  <posY>1535</posY>
+				  <label></label>
+				  <textXOff>30</textXOff>
+				  <onleft>50</onleft>
+				  <onup>3</onup>
+				  <ondown>5</ondown>
+				</control>
+
+		<!-- Thumb/Cover Image - List View -->
+		<control Style="Cover">
+            <description>Cover - List View - No Backdrop - No Media</description>
+            <type>image</type>
+            <id>63</id>
+            <texture>#detailcover</texture>
+			<visible>Control.isvisible(1001)|facadeview.list</visible>
+        </control>
+		<control Style="Cover Icons">
+            <description>Cover - List View - No Backdrop - No Media</description>
+            <type>image</type>
+            <id>63</id>
+            <texture>#detailcover</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)+!Control.isvisible(1001)</visible>
+        </control>
+
+    <import>MyNetFlix.facade.xml</import>
+	
+	<control Style="Logos">
+		<description>Logos group</description>
+		<type>group</type>
+		<layout>StackLayout(2,Horizontal,true)</layout>
+		<control>
+			<type>image</type>
+			<description>DVD Logo</description>
+			<id>0</id>
+			<width>55</width>
+			<keepaspectratio>yes</keepaspectratio>
+		    <texture>logos/dvd.png</texture>
+			<visible>string.equals(#dvdvideo,True)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<description>BluRayLogo</description>
+			<id>0</id>
+			<width>55</width>
+			<keepaspectratio>yes</keepaspectratio>
+		    <texture>logos/BluRay.png</texture>
+			<visible>string.equals(#blurayvideo,True)</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<description>Instant View Logo</description>
+			<id>0</id>
+			<width>55</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>netflix\InstantView.png</texture>
+			<visible>string.equals(#instantvideo,True)</visible>
+		</control>
+	</control>
+
+    <!-- <control>
+      <description>Moviecount</description>
+      <type>label</type>
+      <label>#movieof/#moviecount Movies</label>
+      <id>0</id>
+      <posX>675</posX>
+      <posY>510</posY>
+      <align>right</align>
+      <textcolor>6aa5cb</textcolor>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+    <control>
+      <description>Moviecount</description>
+      <type>label</type>
+      <label>#movieof/#moviecount Movies</label>
+      <id>0</id>
+      <posX>310</posX>
+      <posY>545</posY>
+      <width>100</width>
+      <align>center</align>
+      <textcolor>ffffff</textcolor>
+      <visible>[facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control> -->
+        <control Style="Count">
+		  <description>Moviecount</description>
+		  <type>label</type>
+		  <label>#movieof/#moviecount Movies</label>
+		  <id>0</id>
+		  <visible>!string.equals(#movie,)</visible>
+		</control>
+        <!-- Detail ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>| #(iif(neq(#movieruntime,''),'#movieruntime | ',''))#(iif(neq(#movieyear,''),'#movieyear | ',''))#(iif(neq(#movierated,''),'#movierated | ',''))#(iif(neq(#availability,''),'#availability | ',''))</label>
+            <visible>Control.hasfocus(50)+Control.IsVisible(50)+string.equals(#movieruntime)+!Control.isvisible(1001)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+        </control>
+		<control Style="Ticker">
+			<description>UserName</description>
+			<type>label</type>
+			<id>0</id>
+			<label>User: #username | Preference: #preference</label>
+			<textcolor>#amped.textdiff.color</textcolor>
+			<visible>!Control.hasfocus(50)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>    
+    <import>MyNetFlixDetails.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>29055</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<control>
+		<description>Dummy Control for Widescreen</description>
+		<type>label</type>
+		<id>10101</id>
+		<posX>180</posX>
+        <posY>1690</posY>
+        <label>#amped.screensize</label>
+        <visible>string.equals(#amped.screensize,16x9)</visible>
+	</control>
+        <control Style="Background">
+            <description>background</description>
+            <type>image</type>
+            <posX>0</posX>
+			<posY>300</posY>
+			<height>430</height>
+            <texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>300</posY>
+			<height>430</height>
+			<texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+			<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="Thumb">
+            <description>Artist Image</description>
+            <type>image</type>
+            <id>102</id>
+			<posY>510</posY>
+			<width>200</width>
+			<height>200</height>
+            <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Artist.Image</texture>
+			<border></border>
+            <centered>yes</centered>
+			<visible>![control.isvisible(304)+!control.isvisible(10101)]</visible>
+			<animation effect="slide" time="0" end="15,0" condition="!control.isvisible(10101)">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+	<control>
+		<description>OSD Info Group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">windowopen</animation>
+		<control Style="OSD Title">
+			<description>Artist / Video Title</description>
+            <id>36</id>
+            <type>textboxscrollup</type>
+            <posY>560</posY>
+            <label>#Play.Current.Title</label>
+			<animation effect="slide" time="250" end="0,-60" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <posY>605</posY>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+            <visible>string.equals(#Youtube.fm.NowPlaying.Video.Rating)</visible>
+			<animation effect="slide" time="250" end="0,-60" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+			<animation effect="slide" time="0" end="15,0" condition="!control.isvisible(10101)">conditional</animation>
+        </control>
+		<control Style="OSD Plot">
+			<description>Detail ticker</description>
+            <type>textboxscrollup</type>
+			<id>1</id>
+            <posY>590</posY>
+			<label>#(iif(neq(#Youtube.fm.NowPlaying.Video.PublishDate,' '),'#Youtube.fm.NowPlaying.Video.PublishDate | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.Autor,' '),'#Youtube.fm.NowPlaying.Video.Autor | ',''))</label>
+			<textalign>center</textalign>
+			<visible>!Control.isvisible(700)+!Control.isvisible(800)+!Control.isvisible(500)</visible>
+			<animation effect="slide" time="250" end="0,-60" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>118</id>
+			<description>Next Video Title / Artist Title Value</description>
+            <type>textboxscrollup</type>
+			<posY>625</posY>
+			<label>#Youtube.fm.Next.Artist.Name - #Youtube.fm.Next.Video.Title</label>
+            <textcolor>#amped.text2nf.color</textcolor>
+			<visible>[control.hasfocus(213)|control.hasfocus(1237)]+!string.equals(#Youtube.fm.Next.Video.Title,)</visible>
+			<animation effect="slide" time="250" end="0,50" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+		</control>    
+	</control>
+		<control>
+            <description>Runtime</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <posX>70</posX>
+            <posY>520</posY>
+			<width>160</width>
+			<label>#Youtube.fm.NowPlaying.Video.Duration #(L(2998))</label>
+			<align>left</align>
+			<textcolor>#amped.textdim.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>string.equals(#Youtube.fm.NowPlaying.Video.Duration)+!Control.hasfocus(1237)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+		<!-- <control>
+			<id>172</id>
+			<description>Playing Next Label</description>
+			<type>fadelabel</type>
+			<posX>90</posX>
+            <posY>675</posY>
+			<width>75</width>
+			<label>209</label>
+            <align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>            
+		</control> -->
+        <control Style="Thumb">
+            <description>Video Image</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>30</posX>
+            <posY>520</posY>
+			<width>160</width>
+			<height>190</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Video.Image</texture>
+			<border></border>
+			<visible>[string.equals(#Youtube.fm.NowPlaying.Video.FanArt,)|[!string.equals(#Youtube.fm.NowPlaying.Video.FanArt,)+!control.hasfocus(1237)]]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Thumb">
+            <description>Video Fanart</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>30</posX>
+            <posY>520</posY>
+			<width>160</width>
+			<height>190</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Video.FanArt</texture>
+			<border></border>
+			<visible>[!string.equals(#Youtube.fm.NowPlaying.Video.Image)|[string.equals(#Youtube.fm.NowPlaying.Video.Image)+control.hasfocus(1237)]]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+    <!-- ***************  EXPANDING OSD EXTRA INFO   *************** -->
+		<control Style="MVC OSD Plot">
+            <description>Plot</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Play.Current.Plot</label>
+			<visible>Control.hasfocus(1237)</visible>
+			<animation effect="fade" time="250" delay="200">visible</animation>
+			<animation effect="fade" time="250">hidden</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+    <!-- ***************   Logo / Media Info   *************** -->
+		<control>
+			<description>Youtube.fm Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>505</posY>
+			<width>70</width>
+			<height>110</height>
+			<texture>#header.hover</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+		</control>     
+	<control Style="Dialog Text">
+		<description>Logos group</description>
+		<type>group</type>
+		<posY>55</posY>
+		<layout>StackLayout(2,Horizontal,true)</layout>
+		<dimColor>ddffffff</dimColor>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="250">windowopen</animation>
+		<control>
+			<description>HD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<width>58</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>                   
+			<texture>Logos\hd.png</texture>
+			<visible>string.equals(#Youtube.fm.NowPlaying.Video.IsHD,True)</visible>      	        
+		</control>
+		<control>
+			<description>SD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<width>58</width>
+			<height>40</height>
+			<keepaspectratio>yes</keepaspectratio>                  
+			<texture>Logos\sd.png</texture>	  
+			<visible>!string.equals(#Youtube.fm.NowPlaying.Video.IsHD,True)</visible>      	        
+		</control>
+		<control>
+			<description>IsDownloaded Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<width>28</width>
+			<keepaspectratio>yes</keepaspectratio>                            
+			<texture>isupdate.png</texture>
+			<valign>middle</valign>
+`			<animation effect="fade" time="70" reversible="false">visible</animation>	        
+		</control>
+		<control>
+			<description>Downloading Notification Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<width>28</width>
+			<keepaspectratio>yes</keepaspectratio>                            
+			<texture>isupdate.png</texture>
+			<valign>middle</valign>
+			<visible>string.equals(#Youtube.fm.IsDownloading, true)</visible>              
+			<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+		</control>
+	</control>                  
+    <import>common.osd.buttons.xml</import>
+	</controls>
+</window>

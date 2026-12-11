@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87272</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define>#currentmodule:Trakt #Trakt.Translation.AccountSetup.Label</define>
+	<define>#selecteditem:#highlightedbutton</define>
+	<define>#header.label:Trakt #Trakt.Translation.AccountSetup.Label</define>
+	<define property="true">#header.hover:hover_trakt.png</define>
+	<define>#multiimagepath:Plugins</define>
+	<define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+	<define>#itemtext:#selectedindex/#Trakt.Items</define>
+	<define>#topitem:#Trakt.Items</define>
+	<define>#defaultcontrol:2</define>
+	<define>#defaultcontrol.onleft:9996</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>Trakt.Common.xml</import>
+	<control Style="Title Label">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#selecteditem</label>
+	</control>
+	<control Style="Menu Group">
+      <type>group</type>
+      <description>group element</description>
+	  <layout>StackLayout(0,Vertical,true)</layout>
+	  <dimColor>00ffffff</dimColor>
+      <visible>!string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+      <control>
+        <type>button</type>
+        <description>Create New Account</description>
+        <id>2</id>
+        <label>#Trakt.Translation.CreateNewAccount.Label</label>
+        <onup>4</onup>
+		<ondown>3</ondown>
+        <onleft>#defaultcontrol.onleft</onleft>
+      </control>
+      <control>
+        <description>Login to Existing Account</description>
+        <type>button</type>
+        <id>3</id>
+        <label>#Trakt.Translation.LoginExistingAccount.Label</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>2</onup>
+		<ondown>4</ondown>
+      </control>
+      <control>
+        <description>Disconnect Current Account</description>
+        <type>button</type>
+        <id>4</id>
+        <label></label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>3</onup>
+        <ondown>2</ondown>
+      </control>
+    </control>
+    <import>Trakt.AccountDialog.xml</import>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

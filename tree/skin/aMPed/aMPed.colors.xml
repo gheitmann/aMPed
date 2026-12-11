@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- ********* THEME COLOR TIPS ********* 
+1. 	Generally use no more than 3 main colors with variations of lightness or saturation. 
+	Most aMPed textures are semi transparent to allow you to blend colors for different effects.
+2.	aMPed uses Hex values in the format #AARRGGBB (e.g. #90FFFFFF )
+	This is the ONLY format that works consistently in all cases in MP.
+		AA = Alpha channel hex value (transparency) ff=255, dd=221, cc=204 60=96
+		RR = red hex value
+		GG = green hex value
+		BB = blue hex value
+	***************************************  -->
+	
+<!-- ********* aMPed Theme *********  -->
+<!-- ********* GFX COLORS - using colordiffuse ********* -->
+<!-- solid background/overlays, top overlays, media overlays, virtual kbd bg, topbar bg etc. -->
+    <define>#amped.bg.color:ff00324B</define> 		<!-- dark teal blue -->
+<!-- Top/Bottom  bar overlay, Vintage BH buttons nf -->
+    <define>#amped.bar.color:dd1F2A3F</define>		<!-- Darker blue with touch of green -->
+<!-- Top/Bottom bar glass overlay, progess bars (doesn't work on progress bars yet) -->
+    <define>#amped.glass.color:60006E78</define>	<!-- Dark blue -->
+<!-- Focused Menu buttons/List Item, keybd key, media overlay, progress bar overlay/background -->
+    <define>#amped.button.color:dd006E78</define>	<!-- Teal blue -->
+<!-- Image borders, vertical lines, text box bg (e.g. actors), highlight color for arrows, scrollbars, pressed key in kbd  -->
+    <define>#amped.border.color:ccB0C4DE</define>	<!-- light steel blue -->
+<!-- Dialog background, disabled key in kbd - bg is transparent so use alpha ff-->
+	<define>#amped.dialog.color:ff789EB2</define>	<!-- gray blue -->
+<!-- Text background/overlay - Desc, Text, Menus, OSD, Layout backgrounds (List, Playlist, Icons, Filmstrip, Coverflow -->
+	<define>#amped.overlay.color:ff000C19</define>	<!-- Blue Black -->
+	
+<!-- ********* TEXT COLORS - f=focused, nf=not focused diff=diffused ********* -->
+    <!-- white -->
+    <define>#amped.textf.color:ffffffff</define> 	<!-- Main Titles/focused text -->
+    <define>#amped.textnf.color:ccffffff</define> 	<!-- textcolorNoFocus (unfocused text) label3 -->
+    <define>#amped.textdim.color:99ffffff</define> 	<!-- Title 3/OSD text, Date, Temp -->
+	<define>#amped.textdiff.color:77ffffff</define> <!-- Header, hor lines, sys info text -->
+    <!-- off white -->
+    <define>#amped.text1f.color:ffdddddd</define> 	<!-- default text -->
+    <define>#amped.text1nf.color:ccdddddd</define> 	<!-- Tickers, Time, Weather Location, coverflow cardback text -->
+    <define>#amped.text1dim.color:99dddddd</define>	<!-- RSS tickers -->
+    <!-- light sky blue -->
+    <define>#amped.text2f.color:ff87CEFA</define> 	<!-- Main Alt color - Title2 ODS Titles, selected color in lists, label2 some taglines -->
+    <define>#amped.text2nf.color:cc87CEFA</define> 	<!-- Labels, Menu Link items, Tagline TV Guide Desc-->
+	<define>#amped.text2dim.color:9987CEFA</define>	<!-- Tickers 2/4/5, actors/artist text, BH Header, Home nf -->
+    <!-- cadet blue -->
+    <define>#amped.text3f.color:ff5F9EA0</define> 	<!-- label3 in lists, some labels -->
+    <define>#amped.text3nf.color:cc5F9EA0</define> 	<!-- View, Count, label3 nf-->
+    <define>#amped.text3dim.color:775F9EA0</define> <!-- Guide text e.g. on Basic Home -->
+
+	<define>#amped.shadow.color:ff00324B</define> 	<!-- dark blue (same as bg) -->
+    <define>#amped.played.color:ffDEB887</define> 	<!-- burlywood -->
+    <define>#amped.remote.color:ff808080</define> 	<!-- gray - usually offline items - varies by plugin -->
+    <define>#amped.download.color:ff89B7E5</define>	<!-- sky blue -  use varies by plugin -->
+</window>

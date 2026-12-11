@@ -1,0 +1,1395 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>35</id>
+  <defaultcontrol>350400</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#header.label:</define>
+  <define property="true">#header.hover:</define>
+  <define property="true">#weatherid:350140</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define>#useRandomGamesUserFanart:Yes</define>
+  <define>#useRandomMoviesUserFanart:Yes</define>
+  <define>#useRandomMoviesScraperFanart:Yes</define>
+  <define>#useRandomMovingPicturesFanart:Yes</define>
+  <define>#useRandomMusicUserFanart:Yes</define>
+  <define>#useRandomMusicScraperFanart:Yes</define>
+  <define>#useRandomPicturesUserFanart:Yes</define>
+  <define>#useRandomPluginsUserFanart:Yes</define>
+  <define>#useRandomTVSeriesFanart:Yes</define>
+  <define>#useRandomTVUserFanart:Yes</define>
+  <define>#useRandomScoreCenterUserFanart:Yes</define>
+  <controls>
+    <!-- Touch -->
+    <settings>
+      <version>3.0</version>
+      <reserved>yes</reserved>
+    </settings>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <!-- Fanart Handler  Dummy Controls -->
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919297</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919298</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <!-- BACKDROPS -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop350000</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>aMPed</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.HasFocus(350100)|Control.HasFocus(350200)|Control.HasFocus(350300)|Control.HasFocus(350400)|Control.HasFocus(350500)|Control.HasFocus(350600)|Control.HasFocus(350700)|Control.HasFocus(35000)|Control.HasFocus(35001)|Control.HasFocus(35002)|Control.HasFocus(35003)|Control.HasFocus(35004)|Control.HasFocus(35005)|Control.HasFocus(35006)</visible>
+	  <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+	  <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350100</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>News</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350200</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>Music</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350300</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Music</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350400</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>TV</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350500</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Video</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350600</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Games</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350670</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Games</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350671)|Control.hasfocus(350672)|Control.hasfocus(350673)|Control.hasfocus(350674)|Control.hasfocus(350675)|Control.hasfocus(350676)|Control.hasfocus(350677)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350700</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Canada</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350750</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Plugins</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350751)|Control.hasfocus(350752)|Control.hasfocus(350753)|Control.hasfocus(350754)|Control.hasfocus(350755)|Control.hasfocus(350756)|Control.hasfocus(350757)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <!-- Weather Backdrop -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop1111</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>animations\weather\#WorldWeather.TodayIconNumber.jpg</texture>
+      <visible>[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]+Control.hasfocus(1111)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <import>common.window.home.xml</import>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu00</description>
+      <defaultcontrol>35001</defaultcontrol>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>45</buttonwidth>
+      <buttonheight>576</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <colordiffuse>ffffffff</colordiffuse>
+      <width>300</width>
+      <height>576</height>
+      <dimColor>70ffffff</dimColor>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)</visible>
+        <animation effect="fade" time="500">visiblechange</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Skin Settings</description>
+          <type>button</type>
+          <id>35007</id>
+          <hyperlink>705</hyperlink>
+          <posY>190</posY>
+          <label>300120</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <font>font18</font>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35005</onup>
+          <ondown>35006</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>MPEI Updates</description>
+          <type>button</type>
+          <id>35006</id>
+          <hyperlink>801</hyperlink>
+          <hyperlinkParameter>view:updates</hyperlinkParameter>
+          <posY>240</posY>
+          <label>14015</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35007</onup>
+          <ondown>35000</ondown>
+          <visible>!string.equals(#mpei.updates,)+plugin.isenabled(Extensions)</visible>
+        </control>
+        <control Style="Home Button">
+          <description>Extensions</description>
+          <type>button</type>
+          <id>35000</id>
+          <hyperlink>801</hyperlink>
+          <posY>240</posY>
+          <label>14001</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35006</onup>
+          <ondown>35001</ondown>
+          <visible>!string.equals(#mpei.updates)+plugin.isenabled(Extensions)</visible>
+        </control>
+        <control Style="Home Button">
+          <description>Settings</description>
+          <type>button</type>
+          <id>35001</id>
+          <posY>290</posY>
+          <label>5</label>
+          <hyperlink>4</hyperlink>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35000</onup>
+          <ondown>35002</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Close</description>
+          <type>button</type>
+          <id>35002</id>
+          <posY>340</posY>
+          <label>4517</label>
+          <action>97</action>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35001</onup>
+          <ondown>35003</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Shutdown</description>
+          <type>button</type>
+          <id>35003</id>
+          <posY>390</posY>
+          <label>1030</label>
+          <action>99</action>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35002</onup>
+          <ondown>35004</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Fullscreen</description>
+          <type>button</type>
+          <id>35004</id>
+          <posY>440</posY>
+          <label>595</label>
+          <action>18</action>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35003</onup>
+          <ondown>35005</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Home</description>
+          <type>button</type>
+          <id>35005</id>
+          <posY>490</posY>
+          <label>2143</label>
+          <action>115</action>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35004</onup>
+          <ondown>35007</ondown>
+        </control>
+      </control>
+      <!-- ACTION MENU -->
+      <control Style="Header">
+        <description>Header00</description>
+        <type>label</type>
+        <id>0</id>
+        <label>498</label>
+        <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)</visible>
+      </control>
+    </control>
+    <!-- MAIN MENU BUTTONS -->
+    <control>
+      <type>actiongroup</type>
+      <description>action menu 350000</description>
+      <defaultcontrol>350400</defaultcontrol>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>40</buttonwidth>
+      <buttonheight>720</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <colordiffuse>ffffffff</colordiffuse>
+      <width>300</width>
+      <height>720</height>
+      <dimColor>70ffffff</dimColor>
+      <control>
+        <type>group</type>
+        <description>group 350000</description>
+        <visible>Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350100</description>
+          <type>button</type>
+          <id>350100</id>
+          <posY>190</posY>
+          <label>Games</label>
+          <hyperlink>888811</hyperlink>
+          <hover overlay="hover_my news.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350100</onright>
+          <onup>350700</onup>
+          <ondown>350200</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350200</description>
+          <type>button</type>
+          <id>350200</id>
+          <posY>240</posY>
+          <label>News</label>
+          <hyperlink>88885</hyperlink>
+          <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350200</onright>
+          <onup>350100</onup>
+          <ondown>350300</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350300</description>
+          <type>button</type>
+          <id>350300</id>
+          <posY>290</posY>
+          <label>Music</label>
+          <hyperlink>8888</hyperlink>
+          <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>35002</onleft>
+          <onright>350300</onright>
+          <onup>350200</onup>
+          <ondown>350400</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350400</description>
+          <type>button</type>
+          <id>350400</id>
+          <posY>340</posY>
+          <label>aMPed</label>
+          <hyperlink>88887</hyperlink>
+          <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350400</onright>
+          <onup>350300</onup>
+          <ondown>350500</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350500</description>
+          <type>button</type>
+          <id>350500</id>
+          <posY>390</posY>
+          <label>Watch</label>
+          <hyperlink>88883</hyperlink>
+          <hover overlay="hover_my videos.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350500</onright>
+          <onup>350400</onup>
+          <ondown>350600</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350600</description>
+          <type>button</type>
+          <id>350600</id>
+          <posY>440</posY>
+          <label>System</label>
+          <hyperlink>88886</hyperlink>
+          <hover overlay="hover_my pictures.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350600</onright>
+          <onup>350500</onup>
+          <ondown>350700</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350700</description>
+          <type>button</type>
+          <id>350700</id>
+          <posY>490</posY>
+          <label>Extra</label>
+          <hyperlink>88884</hyperlink>
+          <hover overlay="hover_my plugins.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350700</onright>
+          <onup>350600</onup>
+          <ondown>350100</ondown>
+        </control>
+      </control>
+      <!-- DO NOT MOVE THIS HEADER CONTROL OR HOVERS WILL DISPLAY ON TOP OF THE MEDIA OVERLAYS -->
+      <control Style="Header">
+        <description>Header 35000</description>
+        <type>label</type>
+        <id>0</id>
+        <label>2143</label>
+        <visible>Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)</visible>
+      </control>
+      <!-- SUBMENUS -->
+      <!-- SUBMENU1 -->
+      <control Style="Header">
+        <description>Header 350100</description>
+        <type>label</type>
+        <id>0</id>
+        <label>Games</label>
+        <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350100</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+      </control>
+      <!-- SUBMENU2 -->
+      <control Style="Header">
+        <description>Header 350200</description>
+        <type>label</type>
+        <id>0</id>
+        <label>News</label>
+        <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350200</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+      </control>
+      <!-- SUBMENU3 -->
+      <control Style="Header">
+        <description>Header 350300</description>
+        <type>label</type>
+        <id>0</id>
+        <label>Music</label>
+        <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350300</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+      </control>
+      <!-- SUBMENU4 -->
+      <control Style="Header">
+        <description>Header 350400</description>
+        <type>label</type>
+        <id>0</id>
+        <label>aMPed</label>
+        <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350400</description>
+        <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+      </control>
+      <!-- SUBMENU5 -->
+      <control Style="Header">
+        <description>Header 350500</description>
+        <type>label</type>
+        <id>0</id>
+        <label>Watch</label>
+        <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350500</description>
+        <posX>110</posX>
+        <posY>190</posY>
+        <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+      </control>
+      <!-- SUBMENU6 -->
+      <control Style="Header">
+        <description>Header 350600</description>
+        <type>label</type>
+        <id>0</id>
+        <label>System</label>
+        <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350600</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+      </control>
+      <!-- SUBMENU7 -->
+      <control Style="Header">
+        <description>Header 350700</description>
+        <type>label</type>
+        <id>0</id>
+        <label>Extra</label>
+        <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350700</description>
+        <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350110</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350111)|Control.hasfocus(350112)|Control.hasfocus(350113)|Control.hasfocus(350114)|Control.hasfocus(350115)|Control.hasfocus(350116)|Control.hasfocus(350117)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350110</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350111)|Control.hasfocus(350112)|Control.hasfocus(350113)|Control.hasfocus(350114)|Control.hasfocus(350115)|Control.hasfocus(350116)|Control.hasfocus(350117)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350120</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350121)|Control.hasfocus(350122)|Control.hasfocus(350123)|Control.hasfocus(350124)|Control.hasfocus(350125)|Control.hasfocus(350126)|Control.hasfocus(350127)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350120</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350121)|Control.hasfocus(350122)|Control.hasfocus(350123)|Control.hasfocus(350124)|Control.hasfocus(350125)|Control.hasfocus(350126)|Control.hasfocus(350127)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350130</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350131)|Control.hasfocus(350132)|Control.hasfocus(350133)|Control.hasfocus(350134)|Control.hasfocus(350135)|Control.hasfocus(350136)|Control.hasfocus(350137)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350130</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350131)|Control.hasfocus(350132)|Control.hasfocus(350133)|Control.hasfocus(350134)|Control.hasfocus(350135)|Control.hasfocus(350136)|Control.hasfocus(350137)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350140</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350141)|Control.hasfocus(350142)|Control.hasfocus(350143)|Control.hasfocus(350144)|Control.hasfocus(350145)|Control.hasfocus(350146)|Control.hasfocus(350147)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350140</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350141)|Control.hasfocus(350142)|Control.hasfocus(350143)|Control.hasfocus(350144)|Control.hasfocus(350145)|Control.hasfocus(350146)|Control.hasfocus(350147)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350150</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350151)|Control.hasfocus(350152)|Control.hasfocus(350153)|Control.hasfocus(350154)|Control.hasfocus(350155)|Control.hasfocus(350156)|Control.hasfocus(350157)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350150</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350151)|Control.hasfocus(350152)|Control.hasfocus(350153)|Control.hasfocus(350154)|Control.hasfocus(350155)|Control.hasfocus(350156)|Control.hasfocus(350157)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350160</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350161)|Control.hasfocus(350162)|Control.hasfocus(350163)|Control.hasfocus(350164)|Control.hasfocus(350165)|Control.hasfocus(350166)|Control.hasfocus(350167)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350160</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350161)|Control.hasfocus(350162)|Control.hasfocus(350163)|Control.hasfocus(350164)|Control.hasfocus(350165)|Control.hasfocus(350166)|Control.hasfocus(350167)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350170</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350171)|Control.hasfocus(350172)|Control.hasfocus(350173)|Control.hasfocus(350174)|Control.hasfocus(350175)|Control.hasfocus(350176)|Control.hasfocus(350177)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350170</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350171)|Control.hasfocus(350172)|Control.hasfocus(350173)|Control.hasfocus(350174)|Control.hasfocus(350175)|Control.hasfocus(350176)|Control.hasfocus(350177)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350210</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350211)|Control.hasfocus(350212)|Control.hasfocus(350213)|Control.hasfocus(350214)|Control.hasfocus(350215)|Control.hasfocus(350216)|Control.hasfocus(350217)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350210</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350211)|Control.hasfocus(350212)|Control.hasfocus(350213)|Control.hasfocus(350214)|Control.hasfocus(350215)|Control.hasfocus(350216)|Control.hasfocus(350217)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350220</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350221)|Control.hasfocus(350222)|Control.hasfocus(350223)|Control.hasfocus(350224)|Control.hasfocus(350225)|Control.hasfocus(350226)|Control.hasfocus(350227)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350220</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350221)|Control.hasfocus(350222)|Control.hasfocus(350223)|Control.hasfocus(350224)|Control.hasfocus(350225)|Control.hasfocus(350226)|Control.hasfocus(350227)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350230</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350231)|Control.hasfocus(350232)|Control.hasfocus(350233)|Control.hasfocus(350234)|Control.hasfocus(350235)|Control.hasfocus(350236)|Control.hasfocus(350237)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350230</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350231)|Control.hasfocus(350232)|Control.hasfocus(350233)|Control.hasfocus(350234)|Control.hasfocus(350235)|Control.hasfocus(350236)|Control.hasfocus(350237)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350240</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350241)|Control.hasfocus(350242)|Control.hasfocus(350243)|Control.hasfocus(350244)|Control.hasfocus(350245)|Control.hasfocus(350246)|Control.hasfocus(350247)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350240</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350241)|Control.hasfocus(350242)|Control.hasfocus(350243)|Control.hasfocus(350244)|Control.hasfocus(350245)|Control.hasfocus(350246)|Control.hasfocus(350247)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350250</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350251)|Control.hasfocus(350252)|Control.hasfocus(350253)|Control.hasfocus(350254)|Control.hasfocus(350255)|Control.hasfocus(350256)|Control.hasfocus(350257)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350250</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350251)|Control.hasfocus(350252)|Control.hasfocus(350253)|Control.hasfocus(350254)|Control.hasfocus(350255)|Control.hasfocus(350256)|Control.hasfocus(350257)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350260</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350261)|Control.hasfocus(350262)|Control.hasfocus(350263)|Control.hasfocus(350264)|Control.hasfocus(350265)|Control.hasfocus(350266)|Control.hasfocus(350267)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350260</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350261)|Control.hasfocus(350262)|Control.hasfocus(350263)|Control.hasfocus(350264)|Control.hasfocus(350265)|Control.hasfocus(350266)|Control.hasfocus(350267)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350270</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350271)|Control.hasfocus(350272)|Control.hasfocus(350273)|Control.hasfocus(350274)|Control.hasfocus(350275)|Control.hasfocus(350276)|Control.hasfocus(350277)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350270</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350271)|Control.hasfocus(350272)|Control.hasfocus(350273)|Control.hasfocus(350274)|Control.hasfocus(350275)|Control.hasfocus(350276)|Control.hasfocus(350277)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350310</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350311)|Control.hasfocus(350312)|Control.hasfocus(350313)|Control.hasfocus(350314)|Control.hasfocus(350315)|Control.hasfocus(350316)|Control.hasfocus(350317)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350310</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350311)|Control.hasfocus(350312)|Control.hasfocus(350313)|Control.hasfocus(350314)|Control.hasfocus(350315)|Control.hasfocus(350316)|Control.hasfocus(350317)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350320</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350321)|Control.hasfocus(350322)|Control.hasfocus(350323)|Control.hasfocus(350324)|Control.hasfocus(350325)|Control.hasfocus(350326)|Control.hasfocus(350327)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350320</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350321)|Control.hasfocus(350322)|Control.hasfocus(350323)|Control.hasfocus(350324)|Control.hasfocus(350325)|Control.hasfocus(350326)|Control.hasfocus(350327)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350330</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350331)|Control.hasfocus(350332)|Control.hasfocus(350333)|Control.hasfocus(350334)|Control.hasfocus(350335)|Control.hasfocus(350336)|Control.hasfocus(350337)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350330</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350331)|Control.hasfocus(350332)|Control.hasfocus(350333)|Control.hasfocus(350334)|Control.hasfocus(350335)|Control.hasfocus(350336)|Control.hasfocus(350337)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350340</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350341)|Control.hasfocus(350342)|Control.hasfocus(350343)|Control.hasfocus(350344)|Control.hasfocus(350345)|Control.hasfocus(350346)|Control.hasfocus(350347)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350340</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350341)|Control.hasfocus(350342)|Control.hasfocus(350343)|Control.hasfocus(350344)|Control.hasfocus(350345)|Control.hasfocus(350346)|Control.hasfocus(350347)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350350</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350351)|Control.hasfocus(350352)|Control.hasfocus(350353)|Control.hasfocus(350354)|Control.hasfocus(350355)|Control.hasfocus(350356)|Control.hasfocus(350357)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350350</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350351)|Control.hasfocus(350352)|Control.hasfocus(350353)|Control.hasfocus(350354)|Control.hasfocus(350355)|Control.hasfocus(350356)|Control.hasfocus(350357)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350360</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350361)|Control.hasfocus(350362)|Control.hasfocus(350363)|Control.hasfocus(350364)|Control.hasfocus(350365)|Control.hasfocus(350366)|Control.hasfocus(350367)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350360</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350361)|Control.hasfocus(350362)|Control.hasfocus(350363)|Control.hasfocus(350364)|Control.hasfocus(350365)|Control.hasfocus(350366)|Control.hasfocus(350367)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350370</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350371)|Control.hasfocus(350372)|Control.hasfocus(350373)|Control.hasfocus(350374)|Control.hasfocus(350375)|Control.hasfocus(350376)|Control.hasfocus(350377)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350370</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350371)|Control.hasfocus(350372)|Control.hasfocus(350373)|Control.hasfocus(350374)|Control.hasfocus(350375)|Control.hasfocus(350376)|Control.hasfocus(350377)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350410</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350411)|Control.hasfocus(350412)|Control.hasfocus(350413)|Control.hasfocus(350414)|Control.hasfocus(350415)|Control.hasfocus(350416)|Control.hasfocus(350417)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350410</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350411)|Control.hasfocus(350412)|Control.hasfocus(350413)|Control.hasfocus(350414)|Control.hasfocus(350415)|Control.hasfocus(350416)|Control.hasfocus(350417)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350420</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350421)|Control.hasfocus(350422)|Control.hasfocus(350423)|Control.hasfocus(350424)|Control.hasfocus(350425)|Control.hasfocus(350426)|Control.hasfocus(350427)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350420</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350421)|Control.hasfocus(350422)|Control.hasfocus(350423)|Control.hasfocus(350424)|Control.hasfocus(350425)|Control.hasfocus(350426)|Control.hasfocus(350427)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350430</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350431)|Control.hasfocus(350432)|Control.hasfocus(350433)|Control.hasfocus(350434)|Control.hasfocus(350435)|Control.hasfocus(350436)|Control.hasfocus(350437)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350430</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350431)|Control.hasfocus(350432)|Control.hasfocus(350433)|Control.hasfocus(350434)|Control.hasfocus(350435)|Control.hasfocus(350436)|Control.hasfocus(350437)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350440</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350441)|Control.hasfocus(350442)|Control.hasfocus(350443)|Control.hasfocus(350444)|Control.hasfocus(350445)|Control.hasfocus(350446)|Control.hasfocus(350447)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350440</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350441)|Control.hasfocus(350442)|Control.hasfocus(350443)|Control.hasfocus(350444)|Control.hasfocus(350445)|Control.hasfocus(350446)|Control.hasfocus(350447)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350450</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350451)|Control.hasfocus(350452)|Control.hasfocus(350453)|Control.hasfocus(350454)|Control.hasfocus(350455)|Control.hasfocus(350456)|Control.hasfocus(350457)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350450</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350451)|Control.hasfocus(350452)|Control.hasfocus(350453)|Control.hasfocus(350454)|Control.hasfocus(350455)|Control.hasfocus(350456)|Control.hasfocus(350457)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350460</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350461)|Control.hasfocus(350462)|Control.hasfocus(350463)|Control.hasfocus(350464)|Control.hasfocus(350465)|Control.hasfocus(350466)|Control.hasfocus(350467)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350460</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350461)|Control.hasfocus(350462)|Control.hasfocus(350463)|Control.hasfocus(350464)|Control.hasfocus(350465)|Control.hasfocus(350466)|Control.hasfocus(350467)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350470</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350471)|Control.hasfocus(350472)|Control.hasfocus(350473)|Control.hasfocus(350474)|Control.hasfocus(350475)|Control.hasfocus(350476)|Control.hasfocus(350477)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350470</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350471)|Control.hasfocus(350472)|Control.hasfocus(350473)|Control.hasfocus(350474)|Control.hasfocus(350475)|Control.hasfocus(350476)|Control.hasfocus(350477)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350510</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350511)|Control.hasfocus(350512)|Control.hasfocus(350513)|Control.hasfocus(350514)|Control.hasfocus(350515)|Control.hasfocus(350516)|Control.hasfocus(350517)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350510</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350511)|Control.hasfocus(350512)|Control.hasfocus(350513)|Control.hasfocus(350514)|Control.hasfocus(350515)|Control.hasfocus(350516)|Control.hasfocus(350517)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350520</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350521)|Control.hasfocus(350522)|Control.hasfocus(350523)|Control.hasfocus(350524)|Control.hasfocus(350525)|Control.hasfocus(350526)|Control.hasfocus(350527)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350520</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350521)|Control.hasfocus(350522)|Control.hasfocus(350523)|Control.hasfocus(350524)|Control.hasfocus(350525)|Control.hasfocus(350526)|Control.hasfocus(350527)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350530</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350531)|Control.hasfocus(350532)|Control.hasfocus(350533)|Control.hasfocus(350534)|Control.hasfocus(350535)|Control.hasfocus(350536)|Control.hasfocus(350537)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350530</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350531)|Control.hasfocus(350532)|Control.hasfocus(350533)|Control.hasfocus(350534)|Control.hasfocus(350535)|Control.hasfocus(350536)|Control.hasfocus(350537)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350540</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350541)|Control.hasfocus(350542)|Control.hasfocus(350543)|Control.hasfocus(350544)|Control.hasfocus(350545)|Control.hasfocus(350546)|Control.hasfocus(350547)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350540</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350541)|Control.hasfocus(350542)|Control.hasfocus(350543)|Control.hasfocus(350544)|Control.hasfocus(350545)|Control.hasfocus(350546)|Control.hasfocus(350547)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350550</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350551)|Control.hasfocus(350552)|Control.hasfocus(350553)|Control.hasfocus(350554)|Control.hasfocus(350555)|Control.hasfocus(350556)|Control.hasfocus(350557)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350550</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350551)|Control.hasfocus(350552)|Control.hasfocus(350553)|Control.hasfocus(350554)|Control.hasfocus(350555)|Control.hasfocus(350556)|Control.hasfocus(350557)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350560</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350561)|Control.hasfocus(350562)|Control.hasfocus(350563)|Control.hasfocus(350564)|Control.hasfocus(350565)|Control.hasfocus(350566)|Control.hasfocus(350567)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350560</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350561)|Control.hasfocus(350562)|Control.hasfocus(350563)|Control.hasfocus(350564)|Control.hasfocus(350565)|Control.hasfocus(350566)|Control.hasfocus(350567)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350570</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350571)|Control.hasfocus(350572)|Control.hasfocus(350573)|Control.hasfocus(350574)|Control.hasfocus(350575)|Control.hasfocus(350576)|Control.hasfocus(350577)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350570</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350571)|Control.hasfocus(350572)|Control.hasfocus(350573)|Control.hasfocus(350574)|Control.hasfocus(350575)|Control.hasfocus(350576)|Control.hasfocus(350577)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350610</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350611)|Control.hasfocus(350612)|Control.hasfocus(350613)|Control.hasfocus(350614)|Control.hasfocus(350615)|Control.hasfocus(350616)|Control.hasfocus(350617)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350610</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350611)|Control.hasfocus(350612)|Control.hasfocus(350613)|Control.hasfocus(350614)|Control.hasfocus(350615)|Control.hasfocus(350616)|Control.hasfocus(350617)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350620</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350621)|Control.hasfocus(350622)|Control.hasfocus(350623)|Control.hasfocus(350624)|Control.hasfocus(350625)|Control.hasfocus(350626)|Control.hasfocus(350627)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350620</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350621)|Control.hasfocus(350622)|Control.hasfocus(350623)|Control.hasfocus(350624)|Control.hasfocus(350625)|Control.hasfocus(350626)|Control.hasfocus(350627)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350630</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350631)|Control.hasfocus(350632)|Control.hasfocus(350633)|Control.hasfocus(350634)|Control.hasfocus(350635)|Control.hasfocus(350636)|Control.hasfocus(350637)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350630</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350631)|Control.hasfocus(350632)|Control.hasfocus(350633)|Control.hasfocus(350634)|Control.hasfocus(350635)|Control.hasfocus(350636)|Control.hasfocus(350637)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350640</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350641)|Control.hasfocus(350642)|Control.hasfocus(350643)|Control.hasfocus(350644)|Control.hasfocus(350645)|Control.hasfocus(350646)|Control.hasfocus(350647)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350640</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350641)|Control.hasfocus(350642)|Control.hasfocus(350643)|Control.hasfocus(350644)|Control.hasfocus(350645)|Control.hasfocus(350646)|Control.hasfocus(350647)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350650</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350651)|Control.hasfocus(350652)|Control.hasfocus(350653)|Control.hasfocus(350654)|Control.hasfocus(350655)|Control.hasfocus(350656)|Control.hasfocus(350657)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350650</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350651)|Control.hasfocus(350652)|Control.hasfocus(350653)|Control.hasfocus(350654)|Control.hasfocus(350655)|Control.hasfocus(350656)|Control.hasfocus(350657)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350660</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350661)|Control.hasfocus(350662)|Control.hasfocus(350663)|Control.hasfocus(350664)|Control.hasfocus(350665)|Control.hasfocus(350666)|Control.hasfocus(350667)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350660</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350661)|Control.hasfocus(350662)|Control.hasfocus(350663)|Control.hasfocus(350664)|Control.hasfocus(350665)|Control.hasfocus(350666)|Control.hasfocus(350667)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350670</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350671)|Control.hasfocus(350672)|Control.hasfocus(350673)|Control.hasfocus(350674)|Control.hasfocus(350675)|Control.hasfocus(350676)|Control.hasfocus(350677)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350670</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350671)|Control.hasfocus(350672)|Control.hasfocus(350673)|Control.hasfocus(350674)|Control.hasfocus(350675)|Control.hasfocus(350676)|Control.hasfocus(350677)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350710</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350711)|Control.hasfocus(350712)|Control.hasfocus(350713)|Control.hasfocus(350714)|Control.hasfocus(350715)|Control.hasfocus(350716)|Control.hasfocus(350717)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350710</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350711)|Control.hasfocus(350712)|Control.hasfocus(350713)|Control.hasfocus(350714)|Control.hasfocus(350715)|Control.hasfocus(350716)|Control.hasfocus(350717)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350720</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350721)|Control.hasfocus(350722)|Control.hasfocus(350723)|Control.hasfocus(350724)|Control.hasfocus(350725)|Control.hasfocus(350726)|Control.hasfocus(350727)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350720</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350721)|Control.hasfocus(350722)|Control.hasfocus(350723)|Control.hasfocus(350724)|Control.hasfocus(350725)|Control.hasfocus(350726)|Control.hasfocus(350727)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350730</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350731)|Control.hasfocus(350732)|Control.hasfocus(350733)|Control.hasfocus(350734)|Control.hasfocus(350735)|Control.hasfocus(350736)|Control.hasfocus(350737)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350730</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350731)|Control.hasfocus(350732)|Control.hasfocus(350733)|Control.hasfocus(350734)|Control.hasfocus(350735)|Control.hasfocus(350736)|Control.hasfocus(350737)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350740</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350741)|Control.hasfocus(350742)|Control.hasfocus(350743)|Control.hasfocus(350744)|Control.hasfocus(350745)|Control.hasfocus(350746)|Control.hasfocus(350747)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350740</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350741)|Control.hasfocus(350742)|Control.hasfocus(350743)|Control.hasfocus(350744)|Control.hasfocus(350745)|Control.hasfocus(350746)|Control.hasfocus(350747)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350750</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350751)|Control.hasfocus(350752)|Control.hasfocus(350753)|Control.hasfocus(350754)|Control.hasfocus(350755)|Control.hasfocus(350756)|Control.hasfocus(350757)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350750</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350751)|Control.hasfocus(350752)|Control.hasfocus(350753)|Control.hasfocus(350754)|Control.hasfocus(350755)|Control.hasfocus(350756)|Control.hasfocus(350757)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350760</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350761)|Control.hasfocus(350762)|Control.hasfocus(350763)|Control.hasfocus(350764)|Control.hasfocus(350765)|Control.hasfocus(350766)|Control.hasfocus(350767)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350760</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350761)|Control.hasfocus(350762)|Control.hasfocus(350763)|Control.hasfocus(350764)|Control.hasfocus(350765)|Control.hasfocus(350766)|Control.hasfocus(350767)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350770</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350771)|Control.hasfocus(350772)|Control.hasfocus(350773)|Control.hasfocus(350774)|Control.hasfocus(350775)|Control.hasfocus(350776)|Control.hasfocus(350777)</visible>
+      </control>
+      <control Style="Header">
+        <description>Header 350770</description>
+        <type>label</type>
+        <id>0</id>
+        <label>
+        </label>
+        <visible>Control.hasfocus(350771)|Control.hasfocus(350772)|Control.hasfocus(350773)|Control.hasfocus(350774)|Control.hasfocus(350775)|Control.hasfocus(350776)|Control.hasfocus(350777)</visible>
+      </control>
+    </control>
+    <!-- Navigation Guide Text -->
+    <control Style="Guide">
+      <description>Guide - Action Menu - Home | Menu</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>&lt;- #(L(2143)) | #(L(924)) -&gt;</label>
+      <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Main Menu - Actions</description>
+      <type>fadelabel</type>
+      <id>1234560</id>
+      <label>&lt;- #(L(498))</label>
+      <visible>!Control.isvisible(1234561)+!Control.isvisible(1234564)+!control.hasfocus(1111)+[Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Main Menu - Sub Menu - Actions | Menu</description>
+      <type>fadelabel</type>
+      <id>1234561</id>
+      <label>&lt;- #(L(498)) | #(L(924)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Sub Menu - Prev</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>&lt;- #(L(210))</label>
+      <visible>!control.isvisible(1234561)+!control.isvisible(1234562)+!control.isvisible(1234563)+!control.hasfocus(1111)+![Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)|Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Sub Menu - Prev | Next</description>
+      <type>fadelabel</type>
+      <id>1234562</id>
+      <label>&lt;- #(L(210)) | #(L(209)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Weather - Prev | Weather</description>
+      <type>label</type>
+      <id>1234563</id>
+      <label>&lt;- #(L(210)) | #(L(400)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Weather - 5 Day Forecast - Home Menu</description>
+      <type>fadelabel</type>
+      <id>1234564</id>
+      <label>&lt;- #(L(498)) | #(L(400)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <import>common.time.xml</import>
+    <import>common.weather1.xml</import>
+    <import>BasicHomeInfoRecentlyAdded.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

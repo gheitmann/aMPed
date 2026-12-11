@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>156778</id>
+  <defaultcontrol>1</defaultcontrol>
+	<define property="true">#header.hover:hover_Opera Mobile Launcher.png</define>
+	<define>#header.label:Opera Mobile Launcher</define>
+    <allowoverlay>no</allowoverlay>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+	<control Style="Background">
+      <type>label</type>
+      <label>Press Back to leave this window.</label>
+      <id>0</id>
+      <posY>200</posY>
+      <align>center</align>
+    </control>
+	<control Style="Background">
+      <type>label</type>
+      <label>Opera Mobile is probably closed.</label>
+      <id>0</id>
+      <posY>230</posY>
+      <align>center</align>
+    </control>
+	<control Style="Background">
+      <type>label</type>
+      <label>This screen will only show when</label>
+      <id>0</id>
+      <posY>290</posY>
+      <align>center</align>
+    </control>
+	<control Style="Background">
+      <type>label</type>
+      <label>you have button forwarding enabled</label>
+      <id>0</id>
+      <posY>320</posY>
+      <align>center</align>
+    </control>
+	<control Style="Background">
+      <type>label</type>
+      <label>Key forwarded: #keypressed</label>
+      <id>0</id>
+      <posY>380</posY>
+      <align>center</align>
+    </control>
+  </controls>
+</window>

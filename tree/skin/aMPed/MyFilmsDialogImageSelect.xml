@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7997</id>
+  <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+				<description>background image</description>
+				<type>image</type>
+				<id>0</id>
+				<posY>190</posY>
+				<height>385</height>
+				<texture>context_background.png</texture>
+			</control>
+			<control Style="Title Label">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>4</id>
+				<label>181</label>
+				<posY>215</posY>
+				<height>35</height>
+				<font>font16</font>
+                <animation effect="zoom" time="5" end="90,90" condition="string.equals(#amped.fontsize,18pt)+!control.isvisible(10101)">conditional</animation>
+			</control>
+			<control Style="Dialog List">
+				<description>options listcontrol</description>
+				<type>listcontrol</type>
+				<id>3</id>
+                <width>300</width>
+				<IconXOff>-30</IconXOff>
+                <itemWidth>20</itemWidth>
+				<onleft>2</onleft>
+				<onright>2</onright>
+			</control>
+        </control>
+		<control Style="Trakt Thumbs Right">
+            <description>current active main cover</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>270</posY>
+            <width>180</width>
+            <height>270</height>
+            <visible>true</visible>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <zoom>yes</zoom>
+            <border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
+            <texture>#myfilms.dialogimageselect.selectedthumb</texture>
+            <animation effect="slide" end="-105,0" time="0" condition="control.isvisible(10101)">conditional</animation>
+            <animation effect="slide" end="25,0" time="0" condition="!control.isvisible(10101)">conditional</animation>
+            <animation effect="slide" end="30,0" time="0" condition="control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Center">
+			<description>Exit button</description>
+			<type>button</type>
+			<id>2</id>
+			<posY>545</posY>
+			<textureFocus>dialogue_shutdown_focus.png</textureFocus>
+			<textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<onleft>666</onleft>
+			<onright>35</onright>
+			<onup>3</onup>
+			<ondown>3</ondown>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+			<animation effect="zoom" start="100,100" end="115,115" time="100">focus</animation>
+			<animation effect="zoom" start="115,115" end="100,100" time="300">unfocus</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+    </controls>
+</window>

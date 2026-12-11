@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+	<!-- ********* MY FILMS MOVIE THUMBS *********  -->
+        <control Style="Backdrop Overlay">
+            <description>Background Overlay</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>Control.hasfocus(10100)</visible>
+        </control>
+        <control>
+            <description>Movie Thumb Background</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>619</posX>
+            <posY>245</posY>
+            <width>321</width>
+            <height>150</height>
+            <texture>Picture_cover.png</texture>
+            <colordiffuse>#amped.border.color</colordiffuse>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10001)</visible>
+            <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control>
+            <description>Movie Thumb</description>
+            <type>multiimage</type>
+            <id>1002</id>
+            <posX>623</posX>
+            <posY>248</posY>
+            <width>308</width>
+            <height>144</height>
+            <keepaspectratio>no</keepaspectratio>
+            <imagepath></imagepath>
+            <timeperimage>3000</timeperimage>
+            <fadetime>1000</fadetime>
+            <loop>yes</loop>
+            <randomize>true</randomize>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10001)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+          <description>Movie Thumbs - composite control consisting of a list control and a thumbnail panel</description>
+          <type>facadeview</type>
+          <id>51</id>
+          <control Style="Wall Thumbs">
+            <description>Thumbnail Panel</description>
+            <type>thumbnailpanel</type>
+            <posX>50</posX>
+            <width>900</width>
+            <posY>240</posY>
+            <height>480</height>
+            <itemWidthBig>220</itemWidthBig>
+            <itemHeightBig>98</itemHeightBig>
+            <textureWidthBig>220</textureWidthBig>
+            <textureHeightBig>98</textureHeightBig>
+            <thumbWidthBig>214</thumbWidthBig>
+            <thumbHeightBig>96</thumbHeightBig>
+            <textureMask>Picturethumbmask.png</textureMask>
+            <keepaspectratio>yes</keepaspectratio>
+            <showFrame>no</showFrame>
+            <onleft>10099</onleft>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10100)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+          </control>
+        </control>
+    </controls>
+</window>

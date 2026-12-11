@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>101</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+        <import>common.dialog.xml</import>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Left">
+            <description>progress control</description>
+            <type>progress</type>
+            <id>20</id>
+            <posY>465</posY>
+			<height>20</height>
+			<innerheight>12</innerheight>
+            <label>#percentage</label>
+        </control>
+		<control Style="Dialog Left">
+            <type>image</type>
+            <id>100</id>
+            <posY>465</posY>
+			<height>20</height>
+            <texture>osd_progress_background.png</texture>
+            <colordiffuse>#amped.button.color</colordiffuse>
+        </control>
+		<control Style="Center">
+            <description>Cancel button</description>
+            <type>button</type>
+            <id>10</id>
+            <posY>495</posY>
+            <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+            <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+            <label>-</label>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+            <onleft>10</onleft>
+            <onright>10</onright>
+            <onup>10</onup>
+            <ondown>10</ondown>
+        </control>
+	  </control>
+    </controls>
+</window>

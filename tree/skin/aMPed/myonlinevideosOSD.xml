@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4759</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control>
+		<description>Dummy Control for Widescreen</description>
+		<type>label</type>
+		<id>10101</id>
+		<posX>180</posX>
+        <posY>1690</posY>
+        <label>#amped.screensize</label>
+        <visible>string.equals(#amped.screensize,16x9)</visible>
+	</control>
+        <control Style="Background">
+            <description>background</description>
+            <type>image</type>
+            <posX>0</posX>
+			<posY>300</posY>
+			<height>430</height>
+            <texture>overlay_bottom.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>300</posY>
+			<height>430</height>
+			<texture>overlay_bottom.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+			<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="Thumb">
+            <description>Video Thumb</description>
+            <type>image</type>
+            <id>102</id>
+            <posY>510</posY>
+			<width>200</width>
+			<height>200</height>
+			<texture mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
+			<border></border>
+            <keepaspectratio>yes</keepaspectratio>
+			<valign>middle</valign>
+			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]+!string.equals(#OnlineVideos.state, details)+![string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Thumb">
+            <description>Video Thumb</description>
+            <type>image</type>
+            <id>102</id>
+            <posY>510</posY>
+			<width>200</width>
+			<height>200</height>
+            <texture mask="Picturethumbmask.png">#OnlineVideos.Details.Poster</texture>
+			<border></border>
+            <keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]+string.equals(#OnlineVideos.state, details)+[string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+	<control>
+		<description>OSD Info Group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">windowopen</animation>
+		<animation effect="slide" time="250" end="0,-30" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
+		<control Style="OSD Title">
+            <description>Video Title</description>
+            <id>36</id>
+            <type>textboxscrollup</type>
+            <label>#Play.Current.Title#(iif(neq(#Play.Current.Year,''),' (#Play.Current.Year)',''))</label>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <posY>575</posY>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Play.Current.Rating</percentage>
+			<visible>[Control.HasFocus(213)|Control.HasFocus(1237)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+			<animation effect="slide" time="0" end="30,0" condition="true">conditional</animation>
+        </control>
+        <control Style="OSD Plot">
+            <description>Plot</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Play.Current.Plot</label>
+			<visible>!string.equals(#OnlineVideos.state, details)+![string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="OSD Plot">
+            <description>Plot</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Play.Current.Plot</label>
+			<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+	</control>
+    <!-- EXPAMDNED OSD DATA -->
+		<control Style="OSD Plot Expanded">
+            <description>Plot</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Play.Current.Plot</label>
+			<visible>Control.hasfocus(1237)</visible>
+			<animation effect="slide" time="250" end="0,60" condition="!Control.hasfocus(1237)">conditional</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Tagline">
+            <description>Genre</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <posX>30</posX>
+            <posY>675</posY>
+            <label>#Play.Current.Genre</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>Control.hasfocus(1237)+!string.equals(#mvCentral.isPlaying,true)</visible>
+			<animation effect="slide" time="250" end="0,60" condition="!Control.hasfocus(1237)">conditional</animation>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+    <!--  END EXPANDING OSD -->
+		<control>
+            <description>Runtime</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <posX>20</posX>
+            <posY>680</posY>
+			<width>195</width>
+			<label>#Play.Current.Runtime#(iif(neq(#OnlineVideos.length,''),'#OnlineVideos.length',''))</label>
+			<align>center</align>
+			<textcolor>#amped.textdim.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<visible>string.equals(#Play.Current.Runtime)|string.equals(#OnlineVideos.length)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>0</posX>
+            <posY>540</posY>
+			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+			<animation effect="zoom" time="0" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posX>20</posX>
+            <posY>550</posY>
+            <label>#OnlineVideos.Details.Actors</label>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <seperator>_____________</seperator>
+			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]+string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+			<animation effect="zoom" time="0" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Actors">
+            <description>Video Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posX>20</posX>
+            <posY>550</posY>
+			<label>#(iif(neq(#OnlineVideos.aired,''),' #OnlineVideos.Translation.Airdate.Label: #OnlineVideos.aired',''))#(iif(neq(#OnlineVideos.Details.Rating,''),' | Rating: #OnlineVideos.Details.Rating/#OnlineVideos.Details.NumRaters',''))#(iif(neq(#OnlineVideos.Details.FavoriteCount,''),' | Views: #OnlineVideos.Details.ViewCount',''))</label>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <seperator>_____________</seperator>
+			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]+string.equals(#OnlineVideos.state, videos)</visible>
+			<animation effect="zoom" time="0" end="80,80" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+    <import>common.osd.buttons.xml</import>
+    <import>common.osd.logos.xml</import>
+		<control Style="Imagelist">
+			<description>Site Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>90</posX>
+		    <posY>510</posY>
+			<height>50</height>
+			<width>50</width>
+			<texture>#Play.Current.OnlineVideos.SiteIcon</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+		</control>
+	</controls>
+</window>

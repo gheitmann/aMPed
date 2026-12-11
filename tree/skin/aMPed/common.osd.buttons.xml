@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!-- Up/Down button for expanding OSD -->
+		<control>
+		  <description>Up button</description>
+		  <type>button</type>
+		  <posX>175</posX>
+		  <id>213</id>
+		  <posY>520</posY>
+		  <width>30</width>
+		  <height>40</height>
+		  <onleft>213</onleft>
+		  <onright>997</onright>
+		  <ondown>997</ondown>
+		  <onup>1237</onup>
+		  <textureFocus>arrow_round_up_focus.png</textureFocus>
+		  <textureNoFocus>-</textureNoFocus>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <visible allowhiddenfocus="true">!Control.isvisible(1237)</visible>
+		  <animation effect="zoom" start="100,100" end="120,120" time="250" condition="!string.equals(#Play.Current.Plot,)" pulse="true">conditional</animation>
+          <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+		  <animation effect="zoom" start="100,100" end="100,100" time="300">unfocus</animation>
+		</control>
+		<control Style="BH Button 2">
+		  <description>Down button</description>
+		  <type>button</type>
+		  <id>1237</id>
+		  <posX>175</posX>
+		  <posY>520</posY>
+		  <width>30</width>
+		  <height>40</height>
+		  <onleft>1237</onleft>
+		  <onright>1237</onright>
+		  <ondown>213</ondown>
+		  <onup>1237</onup>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <textureFocus>arrow_round_down_focus.png</textureFocus>
+		  <textureNoFocus>arrow_round_down_nofocus.png</textureNoFocus>
+		  <visible allowhiddenfocus="true">Control.HasFocus(1237)</visible>
+          <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="zoom" start="100,100" end="100,100" time="100">focus</animation>
+		  <animation effect="zoom" start="100,100" end="100,100" time="300">unfocus</animation>
+		</control>
+		<!-- <control>
+		  <description>label InfoMenu</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>570</posX>
+		  <posY>480</posY>
+		  <label>Show Info</label>
+		  <align>left</align>
+		</control>
+		<control>
+		  <description>label Main Menu</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>570</posX>
+		  <posY>480</posY>
+		  <label>Main Menu</label>
+		  <align>left</align>
+		  <visible>Control.HasFocus(997)</visible>
+		</control>
+		<control>
+		  <description>label Subtitles</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>570</posX>
+		  <posY>480</posY>
+		  <label>Subtitle</label>
+		  <align>left</align>
+		  <visible>Control.HasFocus(218)</visible>
+		</control>
+		<control>
+		  <description>label Videopostion</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>570</posX>
+		  <posY>480</posY>
+		  <label>Videoposition</label>
+		  <align>left</align>
+		  <visible>Control.HasFocus(220)</visible>
+		</control>
+		<control>
+		  <description>label Mute</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>570</posX>
+		  <posY>480</posY>
+		  <label>Mute</label>
+		  <align>left</align>
+		  <visible>Control.HasFocus(998)</visible>
+		</control> -->
+
+	<control Style="Dialog Text">
+		<description>OSD Menu Group</description>
+		<type>group</type>
+		<posY>680</posY>
+		<layout>StackLayout(15,Horizontal,true)</layout>
+		<dimColor>ddffffff</dimColor>
+		<visible>!Control.hasfocus(1237)</visible>
+        <animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="slide" time="250" end="0,40" condition="Control.hasfocus(1237)">conditional</animation>
+    <!-- Player Controls (for touchscreen) -->
+		<control>
+		  <description>Skip Bwd</description>
+		  <type>button</type>
+		  <id>210</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>skipback_enabled.png</textureFocus>
+		  <textureNoFocus>skipback_disabled.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <action>15</action>
+		  <onleft>221</onleft>
+		  <onright>211</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Rewind</description>
+		  <type>button</type>
+		  <id>211</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>rew_enabled.png</textureFocus>
+		  <textureNoFocus>rew_disabled.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <action>78</action>
+		  <onleft>210</onleft>
+		  <onright>212</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Stop</description>
+		  <type>button</type>
+		  <id>212</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>stop_enabled.png</textureFocus>
+		  <textureNoFocus>stop_disabled.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <action>13</action>
+		  <onleft>211</onleft>
+		  <onright>214</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<!-- <control>
+		  <description>Play</description>
+		  <type>button</type>
+		  <id>1213</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>-</textureFocus>
+		  <textureNoFocus>-</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <action>79</action>
+		  <onleft>212</onleft>
+		  <onright>214</onright>
+		  <onup>1237</onup>
+		  <ondown>213</ondown>
+		  <visible>no</visible>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>  -->
+		<control>
+		  <description>Fast Forward</description>
+		  <type>button</type>
+		  <id>214</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>fastforward_enabled.png</textureFocus>
+		  <textureNoFocus>fastforward_disabled.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <action>77</action>
+		  <onleft>212</onleft>
+		  <onright>215</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Skip Fwd</description>
+		  <type>button</type>
+		  <id>215</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>skipforward_enabled.png</textureFocus>
+		  <textureNoFocus>skipforward_disabled.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>214</onleft>
+		  <onright>997</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		
+    <!-- OSD Menu Controls -->
+		<control>
+		  <description>Menu button</description>
+		  <type>button</type>
+		  <id>997</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <onleft>215</onleft>
+		  <onright>998</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <action>106</action>
+		  <textureFocus>OSD_Menu_button_focus.png</textureFocus>
+		  <textureNoFocus>OSD_Menu_button_nofocus.png</textureNoFocus>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Mute button</description>
+		  <type>button</type>
+		  <id>998</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <onleft>997</onleft>
+		  <onright>220</onright>
+		  <ondown>1237</ondown>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <action>9982</action>
+		  <textureFocus>osd_mute_focus.png</textureFocus>
+		  <textureNoFocus>osd_mute_nofocus.png</textureNoFocus>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Video Position Menu</description>
+		  <type>button</type>
+		  <id>220</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>osd_video_focus.png</textureFocus>
+		  <textureNoFocus>osd_video_nofocus.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>998</onleft>
+		  <onright>218</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+		  <animation effect="zoom" start="100,100" end="115,115" time="0">focus</animation>
+		</control>
+		<control>
+		  <description>Subtitles Menu</description>
+		  <type>button</type>
+		  <id>218</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>osd_subtitles_focus.png</textureFocus>
+		  <textureNoFocus>osd_subtitles_nofocus.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>220</onleft>
+		  <onright>221</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+          <animation effect="zoom" start="100,100" end="100,105" time="100">focus</animation>
+          <animation effect="zoom" start="100,105" end="100,100" time="300">unfocus</animation>
+		</control>
+		<control>
+		  <description>Audio Menu</description>
+		  <type>button</type>
+		  <id>221</id>
+		  <width>30</width>
+		  <height>30</height>
+		  <textureFocus>osd_audio_focus.png</textureFocus>
+		  <textureNoFocus>osd_audio_nofocus.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>218</onleft>
+		  <onright>210</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <colordiffuse>ffFFFFFF</colordiffuse>
+          <animation effect="zoom" start="100,100" end="100,105" time="100">focus</animation>
+          <animation effect="zoom" start="100,105" end="100,100" time="300">unfocus</animation>
+		</control>
+	</control>
+
+		<!-- VIDEO MENU -->
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+		    <id>304</id>
+			<posY>1300</posY>
+			<height>430</height>
+			<texture>overlay_bottom.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+		    <visible>no</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="Dialog Text">
+		  <description>Video Position label</description>
+		  <type>label</type>
+		  <id>750</id>
+		  <posY>545</posY>
+		  <label>Video Position</label>
+		  <align>right</align>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Narrow">
+		  <description>Video Position Slider</description>
+		  <type>slider</type>
+		  <id>700</id>
+		  <posY>550</posY>
+		  <spintype>int</spintype>
+		  <showrange>no</showrange>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>703</onup>
+		  <ondown>704</ondown>
+		  <onleft>700</onleft>
+		  <onright>700</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Text">
+		  <description>brightness label</description>
+		  <type>label</type>
+		  <id>752</id>
+		  <posY>575</posY>
+		  <label>464</label>
+		  <align>right</align>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Narrow">
+		  <description>brightness</description>
+		  <type>slider</type>
+		  <id>704</id>
+		  <posY>580</posY>
+		  <spintype>int</spintype>
+		  <showrange>no</showrange>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>700</onup>
+		  <ondown>705</ondown>
+		  <onleft>704</onleft>
+		  <onright>704</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Text">
+		  <description>contrast label</description>
+		  <type>label</type>
+		  <id>753</id>
+		  <posY>605</posY>
+		  <label>465</label>
+		  <align>right</align>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Narrow">
+		  <description>contrast</description>
+		  <type>slider</type>
+		  <id>705</id>
+		  <posY>610</posY>
+		  <spintype>int</spintype>
+		  <showrange>no</showrange>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>704</onup>
+		  <ondown>706</ondown>
+		  <onleft>705</onleft>
+		  <onright>705</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Text">
+		  <description>gamma label</description>
+		  <type>label</type>
+		  <id>754</id>
+		  <posY>635</posY>
+		  <label>466</label>
+		  <align>right</align>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Narrow">
+		  <type>slider</type>
+		  <id>706</id>
+		  <posY>640</posY>
+		  <spintype>int</spintype>
+		  <showrange>no</showrange>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>705</onup>
+		  <ondown>701</ondown>
+		  <onleft>706</onleft>
+		  <onright>706</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="BH Button 5">
+		  <description>Non-Interleaved Checkbox</description>
+		  <type>checkmark</type>
+		  <id>701</id>
+		  <posY>560</posY>
+		  <label>306</label>
+		  <align>right</align>
+		  <onup>706</onup>
+		  <ondown>702</ondown>
+		  <onleft>704</onleft>
+		  <onright>701</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="BH Button 5">
+		  <description>No Cache Checkbox</description>
+		  <type>checkmark</type>
+		  <id>702</id>
+		  <posY>590</posY>
+		  <label>431</label>
+		  <align>right</align>
+		  <onup>701</onup>
+		  <ondown>703</ondown>
+		  <onleft>705</onleft>
+		  <onright>702</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="BH Button 5">
+		  <description>Adjust Framerate Checkbox</description>
+		  <type>checkmark</type>
+		  <id>703</id>
+		  <posY>620</posY>
+		  <label>343</label>
+		  <align>right</align>
+		  <onup>702</onup>
+		  <ondown>700</ondown>
+		  <onleft>706</onleft>
+		  <onright>703</onright>
+		  <visible>no</visible>
+		</control>
+
+		<!-- SUBTITLES MENU -->
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+		    <id>302</id>
+			<posY>1300</posY>
+			<height>430</height>
+			<texture>overlay_bottom.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+		    <visible>no</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="BH Button 3">
+		  <description>SubTitles On/Off Checkbox</description>
+		  <type>checkmark</type>
+		  <id>801</id>
+          <posY>545</posY>
+		  <label>287</label>
+		  <onup>218</onup>
+		  <ondown>800</ondown>
+		  <onleft>801</onleft>
+		  <onright>801</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Left">
+		  <description>SubTitle Delay label</description>
+		  <type>label</type>
+		  <id>850</id>
+		  <posY>545</posY>
+		  <width>375</width>
+		  <label>303</label>
+		  <textcolor>#amped.textdim.color</textcolor>
+		  <align>center</align>
+		  <visible>no</visible>
+		  <animation effect="slide" time="0" end="5,0" condition="true">conditional</animation>
+		</control>
+		<control Style="Dialog Right">
+		  <description>SubTitle Delay Slider</description>
+		  <type>slider</type>
+		  <id>800</id>
+		  <posY>560</posY>
+		  <spintype>float</spintype>
+		  <showrange>yes</showrange>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>801</onup>
+		  <ondown>802</ondown>
+		  <onleft>800</onleft>
+		  <onright>800</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog List">
+		  <description>Sub Titles List Control</description>
+		  <type>listcontrol</type>
+		  <id>802</id>
+		  <posY>590</posY>
+		  <textalign>left</textalign>
+		  <height>90</height>
+		  <onleft>802</onleft>
+		  <onright>802</onright>
+		  <onup>800</onup>
+		  <ondown>801</ondown>
+		  <visible>no</visible>
+		</control>
+
+		<!-- Volume/Mute MENU -->
+		<control>
+		  <description>Mute</description>
+		  <type>button</type>
+		  <id>216</id>
+		  <posX>142</posX>
+		  <posY>635</posY>
+		  <width>25</width>
+		  <height>25</height>
+		  <AltTextureFocus>volume.states.mute.png</AltTextureFocus>
+		  <AltTextureNoFocus>volume.states.png</AltTextureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>215</onleft>
+		  <onright>212</onright>
+		  <onup>213</onup>
+		  <ondown>213</ondown>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Volume Slider</description>
+		  <type>slider</type>
+		  <id>400</id>
+		  <posX>184</posX>
+		  <posY>369</posY>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>216</onup>
+		  <ondown>216</ondown>
+		  <onleft>400</onleft>
+		  <onright>400</onright>
+		  <visible>no</visible>
+		</control>
+
+		<!-- AUDIO MENU -->
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+		    <id>305</id>
+			<posY>1300</posY>
+			<height>430</height>
+			<texture>overlay_bottom.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+		    <visible>no</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="Dialog Narrow">
+		  <description>A/v Delay label</description>
+		  <type>label</type>
+		  <id>550</id>
+		  <posY>545</posY>
+		  <label>297</label>
+		  <align>right</align>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog Narrow">
+		  <description>Forbidden</description>
+		  <id>1</id>
+		  <type>image</type>
+		  <posY>550</posY>
+		  <width>130</width>
+		  <height>30</height>
+		  <texture>video.action.forbidden.png</texture>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <align>center</align>
+		  <visible>string.equals(#VideoOSD.AudioVideoDelayPossible,false)</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Dialog Right">
+		  <description>A/V Delay Slider</description>
+		  <type>slider</type>
+		  <id>500</id>
+		  <posY>555</posY>
+		  <spintype>float</spintype>
+		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		  <onup>501</onup>
+		  <ondown>501</ondown>
+		  <onleft>500</onleft>
+		  <onright>500</onright>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog List">
+		  <description>Audio Stream List Control</description>
+		  <type>listcontrol</type>
+		  <id>501</id>
+		  <posY>590</posY>
+		  <height>90</height>
+		  <onleft>501</onleft>
+		  <onright>501</onright>
+		  <onup>500</onup>
+		  <ondown>500</ondown>
+		  <visible>no</visible>
+		</control>
+        <control Style="Tagline">
+		  <description>AV Delay disabled (no ffdshow)</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <posY>635</posY>
+		  <label>Delay Not Possible/need FFDShow</label>
+		  <align>center</align>
+		  <visible>Control.isvisible(500)+string.equals(#VideoOSD.AudioVideoDelayPossible,false)</visible>
+		  <animation effect="fade" time="250">visiblechange</animation>
+		  <animation effect="fade" time="250">windowopen</animation>
+		</control>
+		
+		<!-- UNUSED -->
+		<control>
+		  <description>Bookmarks Menu</description>
+		  <type>button</type>
+		  <id>219</id>
+		  <posX>144</posX>
+		  <posY>429</posY>
+		  <width>34</width>
+		  <height>34</height>
+		  <textureFocus>osd_settings_bookmark_focus.png</textureFocus>
+		  <textureNoFocus>osd_settings_bookmark_focus.png</textureNoFocus>
+		  <label>-</label>
+		  <font>-</font>
+		  <onleft>213</onleft>
+		  <onright>218</onright>
+		  <onup>215</onup>
+		  <ondown>214</ondown>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Sub Menu Background (volume)</description>
+		  <type>image</type>
+		  <id>300</id>
+		  <posX>439</posX>
+		  <posY>329</posY>
+		  <width>259</width>
+		  <height>229</height>
+		  <texture>dialog_schedule_rec.png</texture>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Sub Menu Background (subtitles)</description>
+		  <type>image</type>
+		  <id>302</id>
+		  <posX>439</posX>
+		  <posY>329</posY>
+		  <width>259</width>
+		  <height>229</height>
+		  <texture>dialog_schedule_rec.png</texture>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Sub Menu Background (bookmarks)</description>
+		  <type>image</type>
+		  <id>303</id>
+		  <posX>439</posX>
+		  <posY>329</posY>
+		  <width>259</width>
+		  <height>229</height>
+		  <texture>dialog_schedule_rec.png</texture>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Sub Menu Nib</description>
+		  <type>image</type>
+		  <id>350</id>
+		  <texture>-</texture>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Create Bookmark</description>
+		  <type>button</type>
+		  <id>600</id>
+		  <posX>184</posX>
+		  <posY>369</posY>
+		  <width>164</width>
+		  <textureFocus>button_green_focus_165x32.png</textureFocus>
+		  <textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
+		  <label>294</label>
+		  <colordiffuse>ffffffff</colordiffuse>
+		  <onleft>600</onleft>
+		  <onright>602</onright>
+		  <onup>600</onup>
+		  <ondown>601</ondown>
+		  <visible>no</visible>
+		</control>
+		<control>
+		  <description>Clear Bookmarks</description>
+		  <type>button</type>
+		  <id>602</id>
+		  <posX>374</posX>
+		  <posY>369</posY>
+		  <width>164</width>
+		  <textureFocus>button_green_focus_165x32.png</textureFocus>
+		  <textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
+		  <label>296</label>
+		  <colordiffuse>ffffffff</colordiffuse>
+		  <onleft>600</onleft>
+		  <onright>601</onright>
+		  <onup>600</onup>
+		  <ondown>601</ondown>
+		  <visible>no</visible>
+		</control>
+		<control Style="Dialog List">
+		  <description>Bookmarks List Control</description>
+		  <type>listcontrol</type>
+		  <id>601</id>
+		  <posX>184</posX>
+		  <posY>409</posY>
+		  <width>354</width>
+		  <height>120</height>
+		  <onleft>602</onleft>
+		  <onright>600</onright>
+		  <onup>600</onup>
+		  <ondown>601</ondown>
+		  <spinPosX>464</spinPosX>
+		  <spinPosY>480</spinPosY>
+		  <visible>no</visible>
+		</control>
+  </controls>
+</window>

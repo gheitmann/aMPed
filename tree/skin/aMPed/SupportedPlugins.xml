@@ -1,0 +1,723 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<pluginlist>
+    <!-- May be Used Later -->
+    <!-- 
+    <name>Skin Info</name> - May Add
+    <name>MyTorrents</name> - May Add
+	Note: Label is what displays in list in Editor, and thus on menu.
+	Name must match the plugin name and must be installed.
+ -->
+<!-- NEWS AND INFO -->
+    <!--"Weather" myweather.xml-->
+    <plugin>
+        <label>8</label>
+        <name>Weather</name>
+        <hover></hover>
+        <button>hover_my weather.png</button>
+        <hyperlink>79770</hyperlink>
+    </plugin>
+    <!--"World Weather" WorldWeather.xml-->
+    <plugin>
+        <label>World Weather</label>
+        <name>World Weather</name>
+        <hover></hover>
+        <button>hover_worldweather.png</button>
+        <hyperlink>7977</hyperlink>
+    </plugin>
+    <!--"yrWeather" yrWeather.xml-->
+    <plugin>
+        <label>yrWeather</label>
+        <name>yrWeather</name>
+        <hover></hover>
+        <button>hover_yrweather.png</button>
+        <hyperlink>3231</hyperlink>
+    </plugin>
+    <!--"News" myrss.xml-->
+    <plugin>
+        <label>9</label>
+        <name>RSS news</name>
+        <hover></hover>
+        <button>hover_my news.png</button>
+        <hyperlink>2700</hyperlink>
+    </plugin>
+    <!--"InfoService" infoservice.xml-->
+    <plugin>
+        <label>InfoService</label>
+        <name>InfoService</name>
+        <hover></hover>
+        <button>hover_my news.png</button>
+        <hyperlink>16001</hyperlink>
+    </plugin>
+    <!--"BrowseTheWeb" browsetheweb.xml -->
+    <plugin>
+        <label>BrowseTheWeb</label>
+        <name>BrowseTheWeb</name>
+        <hover></hover>
+        <button>hover_BrowseTheWeb.png</button>
+        <hyperlink>54537689</hyperlink>
+    </plugin>
+    <!--"BrowseTheWeb" OperaMobileLauncher.xml -->
+    <plugin>
+        <label>Opera Mobile</label>
+        <name>Opera Mobile Launcher</name>
+        <hover></hover>
+        <button>hover_Opera Mobile Launcher.png</button>
+        <hyperlink>156778</hyperlink>
+    </plugin>
+    <!--"Wikipedia" wikipedia.xml-->
+    <plugin>
+        <label>Wikipedia</label>
+        <name>Wikipedia</name>
+        <hover></hover>
+        <button>hover_wikipedia.png</button>
+        <hyperlink>4711</hyperlink>
+    </plugin>
+    <!--"Daily Comics" MyDailyComics.xml-->
+    <plugin>
+        <label>Comics</label>
+        <name>My Daily Comics</name>
+        <hover></hover>
+        <button>hover_my daily comics.png</button>
+        <hyperlink>7676</hyperlink>
+    </plugin>
+    <!--"Worldmap" MyWorldMap.xml-->
+    <plugin>
+        <label>WorldMap</label>
+        <name>My Worldmap</name>
+        <hover></hover>
+        <button>hover_worldmap.png</button>
+        <hyperlink>10234</hyperlink>
+    </plugin>
+    <!--"ScoreCenter" MyScoreCenter.xml-->
+    <plugin>
+        <label>ScoreCenter</label>
+        <name>My Score Center</name>
+        <hover></hover>
+        <button>hover_score center.png</button>
+        <hyperlink>42000</hyperlink>
+    </plugin>
+    <!--"WorldClock" WorldClock.xml-->
+    <plugin>
+        <label>World Clock</label>
+        <name>World Clock</name>
+        <hover></hover>
+        <button>hover_worldclock.png</button>
+        <hyperlink>7978</hyperlink>
+    </plugin>
+
+<!-- RADIO -->
+    <!--"Radio" myradio.xml-->
+    <plugin>
+        <label>Radio</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_my radio.png</button>
+        <hyperlink>30</hyperlink>
+    </plugin>
+    <!--"Recored Radio" myradiorecorded.xml-->
+    <plugin>
+        <label>811</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_my radio.png</button>
+        <hyperlink>763</hyperlink>
+    </plugin>
+    <!--"Radio Search" myradiosearch.xml-->
+    <plugin>
+        <label>Radio Search</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_my radio.png</button>
+        <hyperlink>8900</hyperlink>
+    </plugin>
+    <!--"Radio Guide" myradioguide.xml-->
+    <plugin>
+        <label>533</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_my radio.png</button>
+        <hyperlink>762</hyperlink>
+    </plugin>
+    <!--"Last.fm" MyRadioLastFM.xml-->
+    <plugin>
+        <label>Last.fm</label>
+        <name>Last.fm Radio</name>
+        <hover></hover>
+        <button>hover_LastFmRadio.png</button>
+        <hyperlink>7890</hyperlink>
+    </plugin>
+    <!--"RadioTime" RadioTime.xml-->
+    <plugin>
+        <label>TuneIn</label>
+        <name>TuneIn</name>
+        <hover></hover>
+        <button>hover_tunein.png</button>
+        <hyperlink>25650</hyperlink>
+    </plugin>
+    <!--"Streamradio" mystreamradio.xml-->
+    <plugin>
+        <label>Streamradio</label>
+        <name>My StreamRadio</name>
+        <hover></hover>
+        <button>hover_my Streamradio.png</button>
+        <hyperlink>15634330</hyperlink>
+    </plugin>
+    <!--"WebRadio" mywebradio.xml-->
+    <plugin>
+        <label>WebRadio</label>
+        <name>MyWebradio</name>
+        <hover></hover>
+        <button>hover_my Streamradio.png</button>
+        <hyperlink>5670</hyperlink>
+    </plugin>
+    <!--"Rockstar" rockstar.xml-->
+    <plugin>
+        <label>Rockstar</label>
+        <name>Rockstar</name>
+        <hover></hover>
+        <button>hover_rockstar.png</button>
+        <hyperlink>47286</hyperlink>
+    </plugin>
+    <!--"Pandora MusicBox" PandoraMusicBox.xml-->
+    <plugin>
+        <label>Pandora</label>
+        <name>Pandora MusicBox</name>
+        <hover></hover>
+        <button>hover_Pandora MusicBox.png</button>
+        <hyperlink>82341</hyperlink>
+    </plugin>
+<!-- MUSIC -->
+    <!--"Music" mymusicsongs.xml mymusicgenres.xml-->
+    <plugin>
+        <label>249</label>
+        <name>Music</name>
+        <hover></hover>
+        <button>hover_my music.png</button>
+        <hyperlink>500</hyperlink>
+    </plugin>
+    <!--"Music" mymusicplaylists.xml-->
+    <plugin>
+        <label>4555</label>
+        <name>Music</name>
+        <hover></hover>
+        <button>hover_my music.png</button>
+        <hyperlink>500</hyperlink>
+        <!--504 for genres but MP retains previous link-->
+    </plugin>
+    <!--"Now Playing" MyMusicPlayingNow.xml MyMusicPlayingNowAnVU..xml MyMusicPlayingNowLedVU.xml-->
+    <plugin>
+        <label>4540</label>
+        <name>Music</name>
+        <hover></hover>
+        <button>hover_my music.png</button>
+        <hyperlink>510</hyperlink>
+    </plugin>
+    <!--"Lyrics" MyLyrics.xml-->
+    <plugin>
+        <label>Lyrics</label>
+        <name>My Lyrics</name>
+        <hover></hover>
+        <button>hover_my lyrics.png</button>
+        <hyperlink>90478</hyperlink>
+    </plugin>
+    <!--"Global Search" GlobalSearch.Music.xml-->
+    <plugin>
+        <label>Global Search</label>
+        <name>Search music</name>
+        <hover></hover>
+        <button>hover_search music.png</button>
+        <hyperlink>30885</hyperlink>
+    </plugin>
+    <!--"Smart Playlists" SmartPlaylists.xml-->
+    <plugin>
+        <label>Smart Playlists</label>
+        <name>Smart Playlists</name>
+        <hover></hover>
+        <button>hover_smart playlists.png</button>
+        <hyperlink>45678</hyperlink>
+    </plugin>
+    <!--"Youtube.fm" youtubevideosbase.xml-->
+    <plugin>
+        <label>Youtube.fm</label>
+        <name>YouTube.fm</name>
+        <hover></hover>
+        <button>hover_youtube.fm.png</button>
+        <hyperlink>29050</hyperlink>
+    </plugin>
+    <!--"mvCentral" mvCentral.xml-->
+    <plugin>
+        <label>mvCentral</label>
+        <name>mvCentral</name>
+        <hover></hover>
+        <button>hover_mvCentral.png</button>
+        <hyperlink>112011</hyperlink>
+    </plugin>
+
+<!-- TV -->
+    <!--"TV-Series" TVSeries.xml-->
+    <plugin>
+        <label>1300</label>
+        <name>MP-TV Series</name>
+        <hover></hover>
+        <button>hover_my tv series.png</button>
+        <hyperlink>9811</hyperlink>
+    </plugin>
+    <!--"TV" mytvhome.xml-->
+    <plugin>
+        <label>605</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_my tv.png</button>
+        <hyperlink>1</hyperlink>
+    </plugin>
+    <!--"TV Guide" mytvguide.xml-->
+    <plugin>
+        <label>4</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_my tv.png</button>
+        <hyperlink>600</hyperlink>
+    </plugin>
+    <!--"Recorded TV" mytvrecordedtv.xml -->
+    <plugin>
+        <label>604</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_my tv.png</button>
+        <hyperlink>603</hyperlink>
+    </plugin>
+    <!--"Scheduled" mytvschedulerServer.xml-->
+    <plugin>
+        <label>603</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_my tv.png</button>
+        <hyperlink>601</hyperlink>
+    </plugin>
+    <!--"TV Search" mytvsearch.xml-->
+    <plugin>
+        <label>100747</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_my tv.png</button>
+        <hyperlink>604</hyperlink>
+    </plugin>
+    <!--"TV Search" TvWishListMP.xml-->
+    <plugin>
+        <label>TVWishList</label>
+        <name>TvWishListMP</name>
+        <hover></hover>
+        <button>hover_TvWishList.png</button>
+        <hyperlink>70943675</hyperlink>
+    </plugin>
+    <!--"Argus TV Home" Argus_Home.xml-->
+    <plugin>
+        <label>Argus TV</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>1</hyperlink>
+    </plugin>
+    <!--"Argus TV Guide" mytvguide.xml-->
+    <plugin>
+        <label>Argus TV Guide</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>600</hyperlink>
+    </plugin>
+    <!--"Argus TV Search" 4TR_TvGuideSearch.xml-->
+    <plugin>
+        <label>Argus TV Search</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>49850</hyperlink>
+    </plugin>
+    <!--"Argus Recorded TV" 4TR_RecordedTv.xml -->
+    <plugin>
+        <label>Argus Recorded TV</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>603</hyperlink>
+    </plugin>
+    <!--"Argus Upcoming" 4TR_Upcoming.xml-->
+    <plugin>
+        <label>Argus Upcoming</label>
+        <name>TV</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>49848</hyperlink>
+    </plugin>
+    <!--"Argus Radio" 4TR_RadioHome.xml-->
+    <plugin>
+        <label>Argus Radio</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>30</hyperlink>
+    </plugin>
+    <!--"Argus Radio Guide" 4TR_RadioGuide.xml-->
+    <plugin>
+        <label>Argus Radio Guide</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>762</hyperlink>
+    </plugin>
+    <!--"Argus Recorded Radio" 4TR_RecordedRadio.xml-->
+    <plugin>
+        <label>Argus Recorded Radio</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>49852</hyperlink>
+    </plugin>
+    <!--"Argus Radio Search" 4TR_RadioGuideSearch.xml-->
+    <plugin>
+        <label>Argus Radio Search</label>
+        <name>Radio</name>
+        <hover></hover>
+        <button>hover_Argus.png</button>
+        <hyperlink>49851</hyperlink>
+    </plugin>
+	
+<!-- VIDEOS -->
+    <!--"Videos" My videos.xml myvideotitles.xml-->
+    <plugin>
+        <label>3</label>
+        <name>Videos</name>
+        <hover>-</hover>
+        <button>hover_my videos.png</button>
+        <hyperlink>6</hyperlink>
+        <!--25 for Titles-->
+    </plugin>
+    <!--"NetFilx" MyNetFlix.xml MyNetFlixDetails.xml-->
+    <plugin>
+        <label>NetFlix</label>
+        <name>NetFlix</name>
+        <hover>-</hover>
+        <button>hover_NetFlix.png</button>
+        <hyperlink>10099</hyperlink>
+        <!--25 for Titles-->
+    </plugin>
+    <!--"SubCentral" SubCentral.xml-->
+    <plugin>
+        <label>SubCentral</label>
+        <name>SubCentral</name>
+        <hover></hover>
+        <button>hover_subcentral.png</button>
+        <hyperlink>84623</hyperlink>
+    </plugin>
+    <!--"Anime" Anime3_Main.xml-->
+    <plugin>
+        <label>Anime 3</label>
+        <name>My Anime 3</name>
+        <hover></hover>
+        <button>hover_my anime.png</button>
+        <hyperlink>6101</hyperlink>
+    </plugin>
+    <!--"Movies" movingpictures.xml-->
+    <plugin>
+        <label>342</label>
+        <name>Moving Pictures</name>
+        <hover></hover>
+        <button>hover_moving pictures.png</button>
+        <hyperlink>96742</hyperlink>
+    </plugin>
+    <!--"IMDB+" IMDb+.xml-->
+    <plugin>
+        <label>IMDb+</label>
+        <name>IMDbPlus</name>
+        <hover></hover>
+        <button>hover_imdb+.png</button>
+        <hyperlink>31415</hyperlink>
+    </plugin>
+    <!--"MyFilms" MyFilms.xml-->
+    <plugin>
+        <label>Films</label>
+        <name>MyFilms</name>
+        <hover></hover>
+        <button>hover_MyFilms.png</button>
+        <hyperlink>7986</hyperlink>
+    </plugin>
+    <!--"Trakt" Trakt.xml-->
+    <plugin>
+        <label>Trakt</label>
+        <name>Trakt</name>
+        <hover></hover>
+        <button>hover_trakt.png</button>
+        <hyperlink>87258</hyperlink>
+    </plugin>
+    <!--"ShowTimes" ShowTimesGUI.xml-->
+    <plugin>
+        <label>Showtimes</label>
+        <name>My ShowTimes</name>
+        <hover></hover>
+        <button>hover_my showtimes.png</button>
+        <hyperlink>7111992</hyperlink>
+    </plugin>
+    <!--"OnlineVideos" myonlinevideos.xml-->
+    <plugin>
+        <label>OnlineVids</label>
+        <name>Online Videos</name>
+        <hover></hover>
+        <button>hover_onlinevideos.png</button>
+        <hyperlink>4755</hyperlink>
+    </plugin>
+    <!--"DVD" no xml -->
+    <plugin>
+        <label>341</label>
+        <name>Play Disc</name>
+        <hover></hover>
+        <button>hover_play dvd.png</button>
+        <hyperlink>3001</hyperlink>
+    </plugin>
+
+<!-- MORE -->
+    <!--"Pictures" mypics.xml-->
+    <plugin>
+		<label>1</label>
+        <name>Pictures</name>
+        <hover></hover>
+        <button>hover_my pictures.png</button>
+        <hyperlink>2</hyperlink>
+    </plugin>
+    <!--"iSpy" ispy_servers.xml-->
+    <plugin>
+		<label>iSpy</label>
+        <name>iSpy</name>
+        <hover></hover>
+        <button>hover_iSpy.png</button>
+        <hyperlink>157800</hyperlink>
+    </plugin>
+    <!--"Settings" settings.xml-->
+    <plugin>
+        <label>5</label>
+        <name>Settings</name>
+        <hover></hover>
+        <button>hover_settings.png</button>
+        <hyperlink>4</hyperlink>
+    </plugin>
+    <!--"Skin Settings" settings_GUI_Skin.xml-->
+    <plugin>
+        <label>300120</label>
+        <name>Settings</name>
+        <hover></hover>
+        <button>hover_aMPed menu.png</button>
+        <hyperlink>705</hyperlink>
+    </plugin>
+    <!--"Plugins" myHomePlugins.xml-->
+    <plugin>
+        <label>913</label>
+        <name>Home</name>
+        <hover></hover>
+        <button>hover_my plugins.png</button>
+        <hyperlink>34</hyperlink>
+    </plugin>
+    <!--"Extensions" myextensions2.xml-->
+    <plugin>
+        <label>14001</label>
+        <name>MPEI</name>
+        <hover></hover>
+        <button>hover_extensions.png</button>
+        <hyperlink>801</hyperlink>
+    </plugin>
+	
+<!-- SYSTEM -->
+    <!--"MyAlarm" myalarm.xml-->
+    <plugin>
+        <label>850</label>
+        <name>MyAlarm</name>
+        <hover></hover>
+        <button>hover_my alarm.png</button>
+        <hyperlink>5000</hyperlink>
+    </plugin>
+    <!--"Media Slayer" MediaSlayer.xml-->
+    <plugin>
+        <label>Media Slayer</label>
+        <name>Media Slayer</name>
+        <hover></hover>
+        <button>hover_mediaslayer.png</button>
+        <hyperlink>8765</hyperlink>
+    </plugin>
+    <!--"Explorer" File Explorer_main.xml-->
+    <plugin>
+        <label>2200</label>
+        <name>File Explorer</name>
+        <hover></hover>
+        <button>hover_my explorer.png</button>
+        <hyperlink>557311</hyperlink>
+    </plugin>
+    <!--"Programs" myprograms.xml-->
+    <plugin>
+        <label>0</label>
+        <name>My Programs</name>
+        <hover></hover>
+        <button>hover_my programs.png</button>
+        <hyperlink>3</hyperlink>
+    </plugin>
+    <!--"Mail" OutlookMail.xml-->
+    <plugin>
+        <label>8000</label>
+        <name>Outlook Mail</name>
+        <hover></hover>
+        <button>hover_my mail.png</button>
+        <hyperlink>7294</hyperlink>
+    </plugin>
+    <!--"HTPCInfo" HTPCInfo.xml-->
+    <plugin>
+        <label>HTPC Info</label>
+        <name>HTPC Info</name>
+        <hover></hover>
+        <button>hover_htpcinfo.png</button>
+        <hyperlink>7972</hyperlink>
+    </plugin>
+    <!--"Update Control" UpdateControl.xml-->
+    <plugin>
+        <label>Update Control</label>
+        <name>Update Control</name>
+        <hover></hover>
+        <button>hover_updatecontrol.png</button>
+        <hyperlink>7984</hyperlink>
+    </plugin>
+    <!--"mpNZB" mpNZB.xml-->
+    <plugin>
+        <label>mpNZB</label>
+        <name>mpNZB</name>
+        <hover></hover>
+        <button>hover_mpnzb.png</button>
+        <hyperlink>3847</hyperlink>
+    </plugin>
+    <!--"Volume Control" VolumeControl.xml-->
+    <plugin>
+        <label>Volume Control</label>
+        <name>Volume Control</name>
+        <hover></hover>
+        <button>hover_volumecontrol.png</button>
+        <hyperlink>7971</hyperlink>
+    </plugin>
+    <!--"FrtzBox" FritzManager.xml-->
+    <plugin>
+        <label>FritzBox</label>
+        <name>FRITZ!Box Manager</name>
+        <hover></hover>
+        <button>hover_FritzBox.png</button>
+        <hyperlink>464554871</hyperlink>
+    </plugin>
+	
+<!-- GAMES -->
+    <!--"Tetris" mytetris.xml-->
+    <plugin>
+        <label>19001</label>
+        <name>Tetris</name>
+        <hover></hover>
+        <button>hover_tetris.png</button>
+        <hyperlink>7776</hyperlink>
+    </plugin>
+    <!--"Sudoku" mynumberplace.xml-->
+    <plugin>
+        <label>19101</label>
+        <name>Sudoku</name>
+        <hover></hover>
+        <button>hover_mynumberplace.png</button>
+        <hyperlink>7777</hyperlink>
+    </plugin>
+    <!--"Emulators" myEmulators.xml-->
+    <plugin>
+        <label>Emulators</label>
+        <name>My Emulators</name>
+        <hover></hover>
+        <button>hover_myEmulators.png</button>
+        <hyperlink>2497</hyperlink>
+    </plugin>
+    <!--"Emulators2" Emulators2.xml-->
+    <plugin>
+        <label>Emulators2</label>
+        <name>Emulators 2</name>
+        <hover></hover>
+        <button>hover_myEmulators.png</button>
+        <hyperlink>7942</hyperlink>
+    </plugin>
+    <!--"Games" GameMenu.xml-->
+    <plugin>
+        <label>Game Menu</label>
+        <name>Game Menu</name>
+        <hover></hover>
+        <button>hover_game menu.png</button>
+        <hyperlink>888811</hyperlink>
+    </plugin>
+<!-- MENUS -->
+    <!--"Extra Menu" ExtraMenu.xml-->
+    <plugin>
+        <label>Extra Menu</label>
+        <name>Extra Menu</name>
+        <hover></hover>
+        <button>hover_extra menu.png</button>
+        <hyperlink>88884</hyperlink>
+    </plugin>
+    <!--"Extra Menu1" ExtraMenu1.xml-->
+    <plugin>
+        <label>aMPed Menu</label>
+		<name>aMPed Menu</name>
+        <hover></hover>
+        <button>hover_extra menu.png</button>
+        <hyperlink>88887</hyperlink>
+    </plugin>
+    <!--"Watch Menu" WatchMenu.xml-->
+    <plugin>
+        <label>Watch Menu</label>
+        <name>Watch Menu</name>
+        <hover></hover>
+        <button>hover_watch menu.png</button>
+        <hyperlink>88883</hyperlink>
+    </plugin>
+    <!--"Music Menu" MusicMenu.xml-->
+    <plugin>
+        <label>Music Menu</label>
+        <name>Music</name>
+        <hover></hover>
+        <button>hover_my music.png</button>
+        <hyperlink>8888</hyperlink>
+    </plugin>
+    <!--"News Menu" NewsMenu.xml-->
+    <plugin>
+        <label>News Menu</label>
+        <name>News Menu</name>
+        <hover></hover>
+        <button>hover_my news.png</button>
+        <hyperlink>88885</hyperlink>
+    </plugin>
+    <plugin>
+        <label>System Menu</label>
+        <name>System Menu</name>
+        <hover></hover>
+        <button>hover_my programs.png</button>
+        <hyperlink>88886</hyperlink>
+    </plugin>
+    <!--"More" (Only on 3.0) -->
+    <plugin>
+        <label>5908</label>
+        <name>More</name>
+        <hover>hover_extra menu.png</hover>
+    </plugin>
+    <!--"Games" (Only on 3.0) -->
+    <plugin>
+        <label>Games</label>
+        <name>More</name>
+        <hover>hover_game menu.png</hover>
+    </plugin>
+    <!--"Games2" (Only on 3.0) -->
+    <plugin>
+        <label>Games2</label>
+        <name>More</name>
+        <hover>hover_game menu.png</hover>
+    </plugin>
+    <!--"System" (Only on 3.0) -->
+    <plugin>
+        <label>System</label>
+        <name>More</name>
+        <hover>hover_my programs.png</hover>
+    </plugin>
+</pluginlist>

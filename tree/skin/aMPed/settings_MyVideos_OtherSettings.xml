@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>1023</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:#(L(100703)) #(L(5))</define>
+    <define>#header.hover:hover_my videos.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title Label">
+            <description>Title</description>
+            <type>label</type>
+            <id>1</id>
+            <label>101023</label>
+        </control>
+        <control Style="Thumb">
+            <type>image</type>
+            <description>Logo Image</description>
+            <id>0</id>
+            <posY>485</posY>
+			<texture>defaultVideoBig.png</texture>
+            <border></border>
+            <animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+            <animation effect="slide" time="0" end="35,-10" condition="control.isvisible(10101)">conditional</animation>
+            <animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
+            <animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+            <animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="SettingsL">
+            <description>buttons</description>
+            <type>group</type>
+			<posY>150</posY>
+            <layout>StackLayout(0,Vertical,true)</layout>
+            <dimColor>bbffffff</dimColor>
+            <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+            <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+		  <control Style="Album">
+			<description>Mark watched files</description>
+			<type>checkbutton</type>
+			<id>2</id>
+			<label>300204</label>
+            <onright>2</onright>
+			<onup>6</onup>
+		  </control>
+		  <control Style="Album">
+			<description>Keep folders together</description>
+			<type>checkbutton</type>
+			<id>3</id>
+			<label>300205</label>
+            <onright>3</onright>
+		  </control>
+		  <control Style="Album">
+			<description>Use comskip data</description>
+			<type>checkbutton</type>
+			<id>4</id>
+			<label>300206</label>
+            <onright>4</onright>
+		  </control>
+		  <control Style="Album">
+		    <description>Watched percentage Label</description>
+		    <type>fadelabel</type>
+		    <id>101</id>
+		    <label>300207</label>
+			<textcolor>#amped.text2f.color</textcolor>
+		  </control>
+		  <control>
+            <description>Watched percentage</description>
+            <type>spincontrol</type>
+            <id>5</id>
+            <height>32</height>
+            <label>300207</label>
+            <buddycontrolid>101</buddycontrolid>
+            <onright>5</onright>
+		  </control>
+		<control Style="Album">
+            <description>Audio video delay</description>
+            <type>fadelabel</type>
+            <id>102</id>
+            <label>300208</label>
+            <textcolor>#amped.text2f.color</textcolor>
+		 </control>
+		 <control>
+            <description>Audio video delay</description>
+            <type>spincontrol</type>
+            <id>6</id>
+            <label>300208</label>
+            <height>32</height>
+            <ondown>2</ondown>
+            <buddycontrolid>102</buddycontrolid>
+            <onright>6</onright>
+		</control>
+     </control>
+        <import>settings.menu.xml</import>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

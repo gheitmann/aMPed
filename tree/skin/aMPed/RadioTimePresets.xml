@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>25653</id>
+    <defaultcontrol>101</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:TuneIn</define>
+    <define property="true">#header.hover:hover_tunein.png</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+		<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+		<control Style="Title Label">
+            <id>0</id>
+            <type>label</type>
+            <label>#RadioTime.Presets.Folder.Name</label>
+        </control>
+		<control Style="Title Label">
+			<description>Selected item Label</description>
+			<type>label</type>
+			<id>1</id>
+			<label>Fast Presets</label>
+			<visible>string.equals(#RadioTime.Presets.Folder.Name,)</visible>
+		</control>
+		
+	  <control Style="Menu Group">
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(0,Vertical,true)</layout>
+        <control>
+			<description>Home Button</description>
+            <id>2</id>
+            <type>button</type>
+            <onup>3</onup>
+            <ondown>3</ondown>
+            <onright>101</onright>
+            <label>#RadioTime.Translation.Home.Label</label>
+        </control>
+		<control>
+			<description>Folders Button</description>
+            <id>3</id>
+            <type>button</type>
+            <onup>2</onup>
+            <ondown>2</ondown>
+            <onright>101</onright>
+            <posX>470</posX>
+            <posY>525</posY>
+            <label>#RadioTime.Translation.Folders.Label</label>
+        </control>
+      </control>
+		
+	  <control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<posX>370</posX>
+        <posY>180</posY>
+		<layout>StackLayout(0,Vertical,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="500">WindowClose</animation>
+		<control Style="Album">
+            <id>101</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>110</onup>
+            <ondown>102</ondown>
+            <label>#RadioTime.Presets.1.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>102</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>101</onup>
+            <ondown>103</ondown>
+            <label>#RadioTime.Presets.2.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>103</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>102</onup>
+            <ondown>104</ondown>
+            <label>#RadioTime.Presets.3.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>104</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>103</onup>
+            <ondown>105</ondown>
+            <label>#RadioTime.Presets.4.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>105</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>104</onup>
+            <ondown>106</ondown>
+            <label>#RadioTime.Presets.5.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>106</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>105</onup>
+            <ondown>107</ondown>
+            <label>#RadioTime.Presets.6.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>107</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>106</onup>
+            <ondown>108</ondown>
+            <label>#RadioTime.Presets.7.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>108</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>107</onup>
+            <ondown>109</ondown>
+            <label>#RadioTime.Presets.8.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>109</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>108</onup>
+            <ondown>110</ondown>
+            <label>#RadioTime.Presets.9.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+		<control Style="Album">
+            <id>110</id>
+            <type>button</type>
+            <onleft>2</onleft>
+            <onup>109</onup>
+            <ondown>101</ondown>
+            <label>#RadioTime.Presets.10.Name</label>
+			<textcolorNoFocus>90dddddd</textcolorNoFocus>
+        </control>
+      </control>
+		<control Style="Cover Icons">
+            <type>image</type>
+            <posY>220</posY>
+            <texture flipY="true" diffuse="Thumb_Mask.png">#RadioTime.Selected.Logo</texture>
+			<border></border>
+			<visible>string.equals(#RadioTime.Selected.Logo)</visible>
+        </control>
+	<import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

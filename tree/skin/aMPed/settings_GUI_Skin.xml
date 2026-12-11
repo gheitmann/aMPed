@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>705</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:674</define>
+    <define>#header.hover:hover_MP.png</define>
+    <define>#multiimagepath:aMPed</define>
+    <define>#backdrop:animations\aMPed\Milky Way Wyoming.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+    <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+	<import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>300120</label>
+	</control>
+	<!-- <control Style="Radio Logo">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<texture>hover_watch menu.png</texture>
+		<border></border>
+		<visible>!facadeview.playlist+control.isvisible(10103)</visible>
+	</control> -->
+	<control>
+		<description>Skin Preview</description>
+		<type>image</type>
+		<id>20</id>
+        <posX>2000</posX>
+		<texture />
+		<visible>!facadeview.playlist</visible>
+	</control>
+	<control Style="Logo">
+		<description>Skin Preview</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>aMPed_icon.png</texture>
+		<border>-</border>
+		<visible>!facadeview.playlist</visible>
+	</control>
+	<control Style="SettingsL">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>150</posY>
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>bbffffff</dimColor>
+        <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <control Style="SettingsL">
+			<description>General Heading</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>101016</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <control Style="SettingsL">
+			<description>Skin</description>
+			<type>button</type>
+			<id>10</id>
+			<label>166</label>
+			<onup>100013</onup>
+            <onright>100014</onright>
+		</control>
+        <control Style="SettingsL">
+			<description>theme</description>
+			<type>menubutton</type>
+			<id>15</id>
+			<mode>dialoglist</mode>
+			<dialogTitle>90</dialogTitle>
+			<valueTextInButton>yes</valueTextInButton>
+			<valuePrefixText>94</valuePrefixText>
+			<onclick>#(skin.settheme(#selectedlabel15,15))</onclick>
+			<binding>#skin.currenttheme</binding>
+			<subitems>
+			  <subitem>#skin.themes</subitem>
+			</subitems>
+            <onright>35</onright>
+		</control>
+        <control Style="SettingsL">
+			<description>Language</description>
+			<type>button</type>
+			<id>11</id>
+			<label>248</label>
+            <onright>100017</onright>
+		</control>
+        <control Style="SettingsL">
+			<description>'My' Prefix</description>
+			<type>checkbutton</type>
+			<id>14</id>
+			<label>300137</label>
+            <onright>36</onright>
+		</control>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>10</height>
+            <width>#listwidth</width>
+            <label>-</label>
+        </control>
+        <control Style="SettingsL">
+			<description>Backdrops Heading</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>Backdrops</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <control Style="SettingsL">
+			 <description>Backdrops Style</description>
+			 <type>menubutton</type>
+			 <id>100015</id>
+			 <mode>dialoglist</mode>
+			 <dialogTitle>Backdrop images</dialogTitle>
+			 <valueTextInButton>yes</valueTextInButton>
+			 <valuePrefixText>#(L(750)): </valuePrefixText>
+			 <onclick>#(skin.setstring('#amped.BackDropLayout',#selectedlabel100015))</onclick>
+			 <binding>#amped.BackDropLayout</binding>
+			 <subitems>
+			   <subitem>Multiple</subitem>
+			   <subitem>Single</subitem>
+			   <subitem>None</subitem>
+			 </subitems>
+            <onright>4500</onright>
+		</control>
+        <control Style="SettingsL">
+			<description>Video/Pic Thumb Backdrop</description>
+			<type>checkbutton</type>
+			<id>100013</id>
+			<label>Video Thumb</label>
+			<selected>#(skin.hassetting('#amped.UseThumbAsBackdrop'))</selected>
+			<onclick>#(skin.togglesetting('#amped.UseThumbAsBackdrop'))</onclick>
+			<ondown>10</ondown>
+            <onright>4501</onright>
+            <ondown>10</ondown>
+		</control>
+    </control>
+	<control Style="SettingsR">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>150</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>ffffffff</dimColor>
+        <control Style="SettingsR">
+            <type>label</type>
+            <id>1</id>
+            <width>300</width>
+            <height>50</height>
+			<label>#(string.rtrim(L(300074),':'))</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <control Style="SettingsR">
+			 <description>Video Shares</description>
+			 <type>menubutton</type>
+			 <id>100014</id>
+			 <mode>dialoglist</mode>
+			 <dialogTitle>Video Shares Layout</dialogTitle>
+			 <valueTextInButton>yes</valueTextInButton>
+			 <valuePrefixText>Video Shares: </valuePrefixText>
+			 <onclick>#(skin.setstring('#amped.VideoSharesLayout',#selectedlabel100014))</onclick>
+			 <binding>#amped.VideoSharesLayout</binding>
+			 <subitems>
+			   <subitem>Covers</subitem>
+			   <subitem>Thumbs</subitem>
+			 </subitems>
+            <onleft>10</onleft>
+            <onright>100014</onright>
+		</control>
+        <control Style="SettingsR">
+			 <description>tvguide rows</description>
+			 <type>menubutton</type>
+			 <id>35</id>
+			 <mode>dialoglist</mode>
+			 <dialogTitle>#(L(862))/#(L(600)) #(L(300160))</dialogTitle>
+			 <valueTextInButton>yes</valueTextInButton>
+			 <valuePrefixText>#(L(862))/#(L(600)): </valuePrefixText>
+            <textcolor>#amped.textf.color</textcolor>
+			 <onclick>#(skin.setstring('#skin.tvguide.rows',#selectedlabel35))</onclick>
+			 <binding>#skin.tvguide.rows</binding>
+			 <subitems>
+			   <subitem> 8 lines</subitem>
+			   <subitem> 10 lines</subitem>
+			 </subitems>
+            <onleft>15</onleft>
+            <onright>35</onright>
+            <animation effect="zoom" start="100,100" end="105,105" time="100">focus</animation>
+            <animation effect="zoom" start="105,105" end="100,100" time="300">unfocus</animation>
+		</control>
+        <control Style="SettingsR">
+			 <description>List Layouts Style</description>
+			 <type>menubutton</type>
+			 <id>100017</id>
+			 <mode>dialoglist</mode>
+			 <dialogTitle>List Layout</dialogTitle>
+			 <valueTextInButton>yes</valueTextInButton>
+			 <valuePrefixText>List Layout: </valuePrefixText>
+			 <onclick>#(skin.setstring('#amped.listslayout',#selectedlabel100017))</onclick>
+			 <binding>#amped.listslayout</binding>
+			 <subitems>
+			   <subitem>Fanart</subitem>
+			   <subitem>No Fanart</subitem>
+			   <subitem>Wide Fanart</subitem>
+			 </subitems>
+            <hyperlink>1021</hyperlink>
+            <onleft>11</onleft>
+            <onright>100017</onright>
+		</control>
+        <control Style="SettingsR">
+			 <description>List Width</description>
+			 <type>menubutton</type>
+			 <id>36</id>
+			 <mode>dialoglist</mode>
+			 <dialogTitle>List Width</dialogTitle>
+			 <valueTextInButton>yes</valueTextInButton>
+			 <valuePrefixText>List Width: #amped.listwidth</valuePrefixText>
+			 <onclick>#(skin.setstring('#amped.listwidth'))</onclick>
+			 <binding>#amped.listwidth</binding>
+            <onleft>14</onleft>
+            <onright>36</onright>
+		  </control>
+        <control Style="SettingsR">
+			<description>Big Covers</description>
+			<type>checkbutton</type>
+			<id>100016</id>
+			<label>Big Covers</label>
+			<selected>#(skin.hassetting('#amped.UseBigCovers'))</selected>
+			<onclick>#(skin.togglesetting('#amped.UseBigCovers'))</onclick>
+            <onleft>100015</onleft>
+            <onright>100016</onright>
+		</control>
+        <control Style="SettingsR">
+			<description>aMPed Date Format</description>
+			<type>checkbutton</type>
+			<id>4500</id>
+			<label>Abbreviated days/months in date</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<selected>#(skin.hassetting('#skin.amped.dateformat'))</selected>
+			<onclick>#(skin.togglesetting('#skin.amped.dateformat'))</onclick>
+            <onleft>100015</onleft>
+            <onright>4500</onright>
+            <animation effect="zoom" start="100,100" end="105,105" time="100">focus</animation>
+            <animation effect="zoom" start="105,105" end="100,100" time="300">unfocus</animation>
+		</control>
+        <control Style="SettingsR">
+			<description>aMPed Logo</description>
+			<type>checkbutton</type>
+			<id>4501</id>
+			<label>aMPed logo on home screens</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<selected>#(skin.hassetting('#skin.amped.logo'))</selected>
+			<onclick>#(skin.togglesetting('#skin.amped.logo'))</onclick>
+            <onleft>100013</onleft>
+            <onright>4501</onright>
+			<ondown>100014</ondown>
+            <animation effect="zoom" start="100,100" end="105,105" time="100">focus</animation>
+            <animation effect="zoom" start="105,105" end="100,100" time="300">unfocus</animation>
+		</control>
+    </control>
+	<import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

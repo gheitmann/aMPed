@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+	<!-- ********* MY FILMS MOVIE THUMBS *********  -->
+        <control Style="Background">
+            <description>Background Overlay</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>127</posY>
+            <height>504</height>
+            <texture>background.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+            <visible>Control.hasfocus(10100)+control.isvisible(10101)+control.isvisible(10102)</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+        </control>
+        <!-- Movie Thumbs -->
+        <control>
+            <description>Movie Thumb Background</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>24</posX>
+            <posY>485</posY>
+            <width>321</width>
+            <height>150</height>
+            <texture>Picture_cover.png</texture>
+            <colordiffuse>#amped.border.color</colordiffuse>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10001)+control.isvisible(10101)</visible>
+            <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control>
+            <description>Movie Thumb</description>
+            <type>multiimage</type>
+            <id>1002</id>
+            <posX>28</posX>
+            <posY>488</posY>
+            <width>308</width>
+            <height>144</height>
+            <keepaspectratio>no</keepaspectratio>
+            <imagepath></imagepath>
+            <timeperimage>3000</timeperimage>
+            <fadetime>1000</fadetime>
+            <loop>yes</loop>
+            <randomize>true</randomize>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10001)+control.isvisible(10101)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+          <description>Movie Thumbs - composite control consisting of a list control and a thumbnail panel</description>
+          <type>facadeview</type>
+          <id>51</id>
+          <control Style="Wall Thumbs">
+            <description>Thumbnail Panel</description>
+            <type>thumbnailpanel</type>
+            <posY>300</posY>
+            <height>420</height>
+            <itemWidthBig>240</itemWidthBig>
+            <itemHeightBig>108</itemHeightBig>
+            <textureWidthBig>240</textureWidthBig>
+            <textureHeightBig>108</textureHeightBig>
+            <thumbWidthBig>232</thumbWidthBig>
+            <thumbHeightBig>108</thumbHeightBig>
+            <textureMask>Picturethumbmask.png</textureMask>
+            <keepaspectratio>yes</keepaspectratio>
+            <showFrame>no</showFrame>
+            <onleft>10099</onleft>
+            <visible>Control.IsVisible(45)+Control.hasfocus(10100)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+          </control>
+        </control> 
+    </controls>
+</window>

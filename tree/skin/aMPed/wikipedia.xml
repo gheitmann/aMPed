@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>4711</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:2516</define>
+    <define property="true">#header.hover:hover_wikipedia.png</define>
+    <define>#backdrop:animations\news\backdrop_wikipedia.jpg</define>
+    <define>#multiimagepath:News</define>
+    <define>#itemcount:-</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+		<control Style="Backdrop">
+            <description>Article Image</description>
+            <type>image</type>
+            <id>25</id>
+            <texture />
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <visible>Control.hasthumb(25)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+        </control>
+        <control Style="Backslide">
+            <description>Menu Background</description>
+            <id>0</id>
+			<type>image</type>
+			<visible>Control.isvisible(25)+!Control.isvisible(10101)</visible>
+		</control>
+
+		<control Style="Menu Group">
+            <type>group</type>
+            <description>group element</description>
+            <layout>StackLayout(0,Vertical,true)</layout>
+            <posY>140</posY>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <control>
+                <description>Search Button</description>
+                <type>button</type>
+                <id>10</id>
+                <onup>13</onup>
+                <onleft>20</onleft>
+                <onright>20</onright>
+                <label>137</label>
+            </control>
+            <control>
+                <description>Select local Wikipedia Button</description>
+                <type>button</type>
+                <id>11</id>
+                <label>200025</label>
+                <onleft>20</onleft>
+                <onright>20</onright>
+            </control>
+            <control>
+                <description>Back to the text (when viewing an image)</description>
+                <type>button</type>
+                <id>14</id>
+                <label>2514</label>
+                <visible>no</visible>
+                <onleft>20</onleft>
+                <onright>20</onright>
+            </control>
+            <control>
+                <description>Links Button</description>
+                <type>button</type>
+                <id>12</id>
+                <label>2511</label>
+                <onleft>20</onleft>
+                <onright>20</onright>
+            </control>
+            <control>
+                <description>Images Button</description>
+                <type>button</type>
+                <id>13</id>
+                <ondown>10</ondown>
+                <onleft>20</onleft>
+                <onright>20</onright>
+                <label>2515</label>
+            </control>
+        </control>
+        <control Style="Title Label">
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <description>Article title/searchterm</description>
+            <type>label</type>
+            <id>4</id>
+            <label>Article title/searchterm</label>
+            <visible>no</visible>
+        </control>
+        <control Style="Title">
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <description>Image description</description>
+            <type>label</type>
+            <id>5</id>
+            <visible>no</visible>
+            <label>Image description</label>
+            <font>font16</font>
+            <textcolor>#amped.text2f.color</textcolor>
+            <align>center</align>
+        </control>
+		<control Style="Plot Icons">
+            <description>Here is the article text displayed</description>
+            <type>textbox</type>
+            <id>20</id>
+            <posY>135</posY>
+            <visible>no</visible>
+            <height>550</height>
+            <spinColor>ffdddddd</spinColor>
+            <spinAlign>right</spinAlign>
+            <text />
+            <onleft>10</onleft>
+            <onright>10</onright>
+            <onup>13</onup>
+            <ondown>10</ondown>
+         </control>
+    </controls>
+</window>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>7942</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#Emulators2.plugintitle</define>
+    <define property="true">#header.hover:hover_myEmulators.png</define>
+    <define>#multiimagepath:Games</define>
+    <define>#backdrop:animations\Games\Emulators2_Fanart.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount</define>
+    <define>#topitem:#itemcount #emulator_title</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+		<import>Emulators2.dummy.xml</import>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Emulators2.Fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Emulators2.Fanart.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details text</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>control.hasfocus(4444)|!control.isvisible(50)</visible>
+        </control>
+
+        <!-- Title and Data (List) -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Emulators2.CurrentItem.title</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Emulators2.CurrentItem.emulatortitle</label>
+        </control>
+        <control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            <keepaspectratio>yes</keepaspectratio>
+			</subitems>
+			<percentage>#Emulators2.CurrentItem.grade</percentage>
+			<imagesToDraw>10</imagesToDraw>
+			<visible>string.equals(#Emulators2.CurrentItem.isgame,yes)</visible>
+		</control>
+		
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+string.equals(#Emulators2.CurrentItem.isgame,yes)+control.hasfocus(50)</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Filmstrip/Coverflow</description>
+		</control>
+
+        <!-- MENU -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+		    <defaultcontrol>10</defaultcontrol>
+		    <onexit>50</onexit>
+			<visible>![Control.HasFocus(10)|control.hasfocus(11)|control.hasfocus(12)|control.hasfocus(13)]</visible>
+			<control Style="Menu Group">
+                <type>group</type>
+                <visible>[Control.HasFocus(10)|control.hasfocus(11)|control.hasfocus(12)|control.hasfocus(13)]</visible>
+                <description>group element</description>
+                <layout>StackLayout(0,Vertical,true)</layout>
+				<control>
+				  <description>View-As button</description>
+				  <type>button</type>
+				  <id>10</id>
+				  <label>#Emulators2.Label.currentlayout</label>
+                  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>13</onup>
+				  <ondown>12</ondown>
+				</control>
+				<control>
+				  <description>Change Layout</description>
+				  <type>button</type>
+				  <id>12</id>
+				  <label>#Emulators2.Label.switchview</label>
+                  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>10</onup>
+				  <ondown>11</ondown>
+				</control>
+				<control>
+				  <description>Sort button</description>
+				  <type>sortbutton</type>
+				  <id>11</id>
+				  <label>#Emulators2.sortlabel</label>
+                  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>12</onup>
+				  <ondown>13</ondown>
+				</control>
+				<control>
+				  <description>Import button</description>
+				  <type>button</type>
+				  <id>13</id>
+				  <label>#Emulators2.Label.runimport</label>
+                  <onleft>50</onleft>
+				  <onright>50</onright>
+				  <onup>11</onup>
+				  <ondown>10</ondown>
+				</control>
+            </control>
+        </control>
+
+        <!-- LIST OF EMULATOR AND ROMS -->
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <control>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control>
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <onleft>10</onleft>
+                    <onright>4444</onright>
+                </control>
+                <control Style="Wide Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <id>50</id>
+					<keepaspectratio>yes</keepaspectratio>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>50</onup>
+                    <ondown>50</ondown>
+                </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>10</onup>
+                    <ondown>4444</ondown>
+                </control>
+                <control>
+					<description>Cover Flow</description>
+					<type>coverflow</type>
+					<id>0</id>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+					<onup>10</onup>
+                    <ondown>4444</ondown>
+				</control>
+            </control>
+        </control>
+
+        <!-- GAME DETAILS -->
+        <!-- GoodMerge/Favorite Icons -->
+		<control Style="Watched">
+			<description>Movie/File Status Icons group</description>
+			<type>group</type>
+			<width>450</width>
+			<layout>StackLayout(10,Horizontal,true)</layout>
+            <dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<control Style="Watched">
+				<type>image</type>
+				<description>Favorite Icon</description>
+				<id>0</id>
+				<width>30</width>
+				<height>25</height>
+				<texture>starbest.png</texture>
+				<colordiffuse>#amped.played.color</colordiffuse>
+				<keepaspectratio>yes</keepaspectratio>
+				<centered>yes</centered>
+				<visible>string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+			</control>
+			<control Style="Watched">
+				<type>image</type>
+				<description>GoodMerge Icon</description>
+				<id>0</id>
+				<width>30</width>
+				<height>25</height>
+				<texture>Emulators2_goodmerge.png</texture>
+				<colordiffuse>ffffffff</colordiffuse>
+				<keepaspectratio>yes</keepaspectratio>
+				<centered>yes</centered>
+				<visible>string.contains(#Emulators2.CurrentItem.goodmerge,yes)</visible>
+			</control>
+		</control>
+      <!-- Game Description -->
+        <control Style="TV Home">
+            <description>Game Description</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posX>240</posX>
+			<width>410</width>
+			<textalign>center</textalign>
+            <label>#Emulators2.CurrentItem.description</label>
+            <visible>!Control.isvisible(10101)+[Control.hasfocus(4444)|!Control.isvisible(50)]</visible>
+			<animation effect="slide" time="0" end="30,0" condition="control.isvisible(10106)">conditional</animation>
+			<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+       </control>
+        <control Style="Plot Center">
+            <description>Game Description</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Emulators2.CurrentItem.description</label>
+            <visible>Control.isvisible(10101)+[Control.hasfocus(4444)|!control.isvisible(50)]</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Game DescriptionIcons No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Emulators2.CurrentItem.description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia+control.isvisible(50)</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Game Description (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Emulators2.CurrentItem.description</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia+control.isvisible(50)</visible>
+       </control>
+
+        <!-- Picture - List View - No Media Playing -->
+        <control Style="Thumb">
+            <id>0</id>
+			<description>Game poster or flyer</description>
+            <type>image</type>
+            <texture>#Emulators2.CurrentItem.coverpath</texture>
+            <visible>[facadeview.list|control.hasfocus(4444)|!control.isvisible(50)]+string.equals(#Emulators2.CurrentItem.isgame,yes)</visible>
+        </control>
+        <control Style="Cover Icons">
+            <id>0</id>
+			<description>Game poster or flyer</description>
+            <type>image</type>
+            <texture>#Emulators2.CurrentItem.coverpath</texture>
+        </control>
+        <control Style="Thumb">
+			<id>0</id>
+			<description>back cover</description>
+			<type>image</type>
+			<posX>30</posX>
+			<texture>#Emulators2.CurrentItem.backcoverpath</texture>
+			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)+!Control.hasfocus(51)</visible>
+		</control>
+        <control Style="Thumb">
+			<description>title screenshot</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>200</posY>
+			<texture>#Emulators2.CurrentItem.titlescreenpath</texture>
+			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)</visible>
+		</control>
+        <control Style="Thumb">
+			<description>in game screenshot</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>200</posY>
+		    <texture>#Emulators2.CurrentItem.ingamescreenpath</texture>
+			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)+!control.hasfocus(51)</visible>
+		</control>
+
+      <!-- Detail ticker -->
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<description>Detail ticker</description>
+			<id>1</id>
+			<label>| #(iif(neq(#Emulators2.CurrentItem.year,''),'#Emulators2.CurrentItem.year | ',''))#(iif(neq(#Emulators2.CurrentItem.company,''),'#Emulators2.CurrentItem.company | ',''))#(iif(neq(#Emulators2.CurrentItem.genre,''),'#Emulators2.CurrentItem.genre | ',''))#(iif(neq(#Emulators2.CurrentItem.currentdisc ,''),'#Emulators2.Label.disc: #Emulators2.CurrentItem.currentdisc / #Emulators2.CurrentItem.totaldiscs | ',''))#(iif(neq(#Emulators2.CurrentItem.playcount,'0'),'#Emulators2.Label.lastplayed: #Emulators2.CurrentItem.latestplaydate / #Emulators2.CurrentItem.playcount',''))</label>
+			<visible>string.equals(#Emulators2.CurrentItem.isgame,yes)</visible>
+		</control>
+
+      <!-- DETAILS WINDOW (if selected in config) -->
+		<control Style="Menu Group">
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!control.isvisible(50)+!control.hasfocus(51)</visible>
+			<control>
+			  <description>Play Game</description>
+			  <type>button</type>
+			  <id>6</id>
+			  <label>2553</label>
+			  <onright>6</onright>
+			  <onleft>6</onleft>
+			  <onup>8</onup>
+			  <ondown>8</ondown>
+			</control>
+			<control>
+			  <description>Goodmerge</description>
+			  <type>button</type>
+			  <id>8</id>
+			  <label>#Emulators2.Label.goodmerge</label>
+			  <onright>51</onright>
+			  <onleft>51</onleft>
+			  <onup>6</onup>
+			  <ondown>6</ondown>
+			  <visible>string.contains(#Emulators2.CurrentItem.goodmerge,yes)</visible>
+			</control>
+		</control>
+		<control>
+			<description>Goodmerge List</description>
+			<type>listcontrol</type>
+			<id>51</id>
+			<onleft>8</onleft>
+			<onright>8</onright>
+		    <onup>51</onup>
+		    <ondown>51</ondown>
+			<visible>control.hasfocus(51)+string.equals(#Emulators2.CurrentItem.goodmerge,yes)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+		</control>
+	  
+		<control>
+		  <description>Import Animation</description>
+		  <type>animation</type>
+		  <id>0</id>
+		  <posX>335</posX>
+		  <posY>1</posY>
+		  <width>48</width>
+		  <height>48</height>
+		  <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+		  <Duration>0:0:01.5</Duration>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <visible>string.contains(#Emulators2.Importer.working,yes)</visible>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

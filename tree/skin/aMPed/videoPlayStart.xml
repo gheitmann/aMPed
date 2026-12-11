@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+	<!-- ********************   Video Now Playing Popup   ************************ -->
+	<control>
+		<description>Now Playing Popup</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<visible>!window.isosdvisible+!string.equals(#mvCentral.isPlaying,true)</visible>
+		<control Style="Background">
+			<description>background</description>
+			<type>image</type>
+			<id>117</id>
+			<posX>0</posX>
+			<posY>390</posY>
+			<height>330</height>
+			<texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+		</control>
+		<control>
+			<description>Hover/Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>550</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>#header.hover</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+		</control>
+	   <control Style="Ticker3">
+			<id>171</id>
+			<description>Now Playing Label</description>
+			<type>fadelabel</type>
+			<posX>100</posX>
+			<posY>585</posY>
+			<textcolor>#amped.text2f.color</textcolor>            
+			<label>4540</label>
+			<font>font16</font>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>620</posY>
+			<label>#Play.Current.Title#(iif(neq(#Play.Current.Year,''),' (#Play.Current.Year)',''))#(iif(neq(#Play.Current.Runtime,''),' - #Play.Current.Runtime #(L(2998))',''))</label>
+			<textcolor>#amped.textf.color</textcolor>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>660</posY>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#Play.Current.Rating</percentage>
+			<visible>!string.equals(#Play.Current.Rating,0)</visible>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Artist Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>675</posY>
+			<label>#(iif(neq(#Play.Current.Director,''),'#(L(199)) #Play.Current.Director',''))</label>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Current Thumb</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
+			<border></border>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control>
+			<id>1</id>
+			<description>Playing Next Label</description>
+			<type>fadelabel</type>
+			<posX>100</posX>
+			<posY>585</posY>
+			<textcolor>#amped.text2f.color</textcolor>            
+			<label>209</label>
+			<font>font16</font>
+			<visible>string.equals(#Play.Next.Title)|string.equals(#Play.Next.Artist)</visible>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Next Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>635</posY>
+			<font>font16</font>
+			<textcolor>#amped.textf.color</textcolor>            
+			<label>#Play.Next.Title#(iif(neq(#Play.Next.Year,''),' (#Play.Next.Year)',''))#(iif(neq(#Play.Next.Runtime,''),' - #Play.Next.Runtime #(L(2998))',''))</label>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Next Artist Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>665</posY>
+			<label>#Play.Next.Artist</label>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000">WindowOpen</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Next Thumb Image</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Play.Next.Thumb</texture>
+			<border></border>
+			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
+			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
+		</control>
+	</control>
+  </controls>
+</window>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2002</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <import>common.dialog.xml</import>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+            <control Style="Center">
+				<description>OK button</description>
+				<type>button</type>
+				<id>10</id>
+				<posY>495</posY>
+				<textYOff>7</textYOff>
+				<textureFocus>dialogue_ok_focus.png</textureFocus>
+				<textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
+				<label>-</label>
+                <colordiffuse>#amped.text1f.color</colordiffuse>
+				<onleft>10</onleft>
+				<onright>10</onright>
+				<onup>10</onup>
+				<ondown>10</ondown>
+			</control>
+		</control>
+    </controls>
+</window>

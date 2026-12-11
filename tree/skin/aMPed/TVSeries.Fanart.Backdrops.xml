@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <!-- ********** TV SERIES FANART  ********** -->
+		<control Style="Backdrop">
+            <description>Fanart Background #1</description>
+            <type>image</type>
+            <id>524</id>
+            <dimColor>50ffffff</dimColor>
+            <texture>#TVSeries.Fanart.1</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <animation effect="fade" start="0" end="100" time="1000">WindowOpen</animation>
+            <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+            <!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+        </control>
+		<control Style="Backdrop">
+            <description>Fanart Background #2</description>
+            <type>image</type>
+            <id>525</id>
+            <texture>#TVSeries.Fanart.2</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+            <!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+        </control>
+    </controls>
+</window>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>5673</id>
+  <defaultcontrol>5</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:WebRadio #(L(1957))</define>
+    <define property="true">#header.hover:hover_my Streamradio.png</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+	<define>#usePlayFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#streams.count #(L(666))</define>
+    <define>#topitem:#streams.count</define>
+    <define property="true">#amped.backdrop.overlay:nomenu text</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+
+
+    <control Style="Title Label">
+        <type>fadelabel</type>
+        <id>1</id>
+        <label>932</label>
+    </control>
+    <control Style="Menu">
+        <type>actiongroup</type>
+        <description>action menu</description>
+        <defaultcontrol>5</defaultcontrol>
+        <onexit>20</onexit>
+        <visible>Control.isvisible(10101)|Control.hasfocus(5)|Control.hasfocus(6)|Control.hasfocus(7)|Control.hasfocus(8)</visible>
+        <control Style="Menu Group">
+            <description>group element</description>
+            <type>group</type>
+            <posY>160</posY>
+            <dimColor>bbffffff</dimColor>
+            <onright>20</onright>
+            <layout>StackLayout(0, Vertical, true)</layout>
+            <visible>Control.isvisible(10101)|Control.hasfocus(5)|Control.hasfocus(6)|Control.hasfocus(7)|Control.hasfocus(8)</visible>
+            <control Style="Title2">
+              <description>Actions label</description>
+              <type>label</type>
+              <id>1</id>
+              <label>498</label>
+              <textcolor>#amped.text3nf.color</textcolor>
+            </control>
+            <control>
+                <description>Add</description>
+                <type>button</type>
+                <id>5</id>
+                <label>300063</label>
+                <width>170</width>
+                <onleft>20</onleft>
+                <onright>20</onright>
+                <onup>8</onup>
+                <ondown>6</ondown>
+            </control>		
+            <control>
+                <description>Delete</description>
+                <type>button</type>
+                <id>6</id>
+                <label>805</label>
+                <width>170</width>
+                <onleft>20</onleft>
+                <onright>20</onright>
+                <onup>5</onup>
+                <ondown>7</ondown>
+            </control>	
+            <control>
+                <description>Rename</description>
+                <type>button</type>
+                <id>7</id>
+                <label>118</label>
+                <width>170</width>
+            </control>
+            <control>
+                <description>Save</description>
+                <type>button</type>
+                <id>8</id>
+                <label>190</label>
+                <width>170</width>
+            </control>
+        </control>
+    </control>
+    <control Style="SettingsL">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>160</posY>
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>bbffffff</dimColor>
+        <visible>Control.isvisible(10101)|Control.hasfocus(20)|Control.hasfocus(21)</visible>
+		<control Style="Title2">
+		  <description>Favorites label</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <label>971</label>
+          <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+        <control Style="SettingsL">
+            <description>Favorites</description>
+            <type>checklistcontrol</type>
+            <id>20</id>
+            <MarkOffsetX>0</MarkOffsetX>
+            <textureFocus>menu_focus.png</textureFocus>
+            <textureNoFocus>-</textureNoFocus>
+            <onleft>5</onleft>
+            <onright>21</onright>
+        </control>
+    </control>
+    <control Style="SettingsR">
+		<description>buttons</description>
+		<type>group</type>
+		<posY>160</posY>
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>ffffffff</dimColor>
+		<control Style="Title2">
+		  <description>Group label</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <label>666</label>
+          <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+        <control Style="SettingsR">
+            <description>Stations</description>
+            <type>checklistcontrol</type>
+            <id>21</id>
+            <MarkOffsetX>0</MarkOffsetX>
+            <textureFocus>menu_focus.png</textureFocus>
+            <textureNoFocus>-</textureNoFocus>
+            <onleft>20</onleft>
+            <onright>5</onright>
+        </control>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:1</define>
+    <define>#header.image:-</define>
+    <define property="true">#header.hover:hover_my pictures.png</define>
+    <define>#fanart2:#fanarthandler.picture.backdrop.selected</define>
+    <define>#multiimagepath:Pictures</define>
+    <define>#backdrop:animations\Pictures\backdrop_pictures.JPG</define>
+    <define>#thumb_multiimagepath:Pictures</define>
+    <define>#thumb_backdrop:animations\Pictures\backdrop_pictures.JPG</define>
+    <define>#itemtext:#selectedindex/#itemcount #currentmodule</define>
+    <define>#topitem:#itemcount #currentmodule</define>
+    <define property="true" evaluateNow="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+
+        <control Style="Backdrop">
+            <description>Fanart2 (VideoThumbs, TVSeries Playlist, MyPics, Dialogs)</description>
+            <type>image</type>
+            <id>0</id>
+            <zoom>yes</zoom>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <colordiffuse>ffffffff</colordiffuse>
+            <texture>#selectedthumb</texture>
+            <visible>string.equals(#amped.UseThumbAsBackdrop,true)+!string.equals(#selectedthumb,DefaultFolderBig.png)+!control.isvisible(10103)+!plugin.isenabled(Fanart Handler)</visible>
+            <animation effect="fade" time="450">WindowOpen</animation>
+            <animation effect="fade" time="450">WindowClose</animation>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+        </control>
+		<control Style="Backdrop Wide">
+            <description>Fanart2 (VideoThumbs, TVSeries Playlist, MyPics, Dialogs)</description>
+            <type>image</type>
+            <id>0</id>
+            <zoom>yes</zoom>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <colordiffuse>ffffffff</colordiffuse>
+            <texture>#selectedthumb</texture>
+            <visible>string.equals(#amped.UseThumbAsBackdrop,true)+!string.equals(#selectedthumb,DefaultFolderBig.png)+control.isvisible(10103)+!plugin.isenabled(Fanart Handler)</visible>
+            <animation effect="fade" time="450">WindowOpen</animation>
+            <animation effect="fade" time="450">WindowClose</animation>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+                    <description>Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+                    <onup>100013</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <label>103</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>5</ondown>
+                    <onup>2</onup>
+                </control>
+                <control>
+                    <description>Switch View</description>
+                    <type>menubutton</type>
+                    <id>5</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>6</ondown>
+                    <onup>3</onup>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <description>SlideShow button</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>108</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>7</ondown>
+                    <onup>5</onup>
+                </control>
+                <control>
+                    <description>Recursive Slideshow</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label>361</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>100012</ondown>
+                    <onup>6</onup>
+                </control>
+                <control>
+                    <description>Settings Slideshow</description>
+                    <type>button</type>
+                    <id>100012</id>
+					<hyperlink>12</hyperlink>
+                    <label>5</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>100013</ondown>
+                    <onup>7</onup>
+                </control>
+				<control>
+					<description>Picture Backdrop</description>
+					<type>checkbutton</type>
+					<id>100013</id>
+					<label>Picture backdrop</label>
+					<selected>#(skin.hassetting('#amped.UseThumbAsBackdrop'))</selected>
+					<onclick>#(skin.togglesetting('#amped.UseThumbAsBackdrop'))</onclick>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>2</ondown>
+                    <onup>100012</onup>
+				</control>
+            </control>
+        </control>
+
+        <import>common.facade.pictures.xml</import>
+
+        <!-- Title and Data (List) -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Tagline">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+        </control>
+
+        <!-- Picture - List View - Backdrop -->
+        <control Style="Cover">
+            <type>image</type>
+            <description>Picture - List view with Backdrop </description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+            <visible>facadeview.list</visible>
+        </control>
+        <!-- Picture - Icons Views -->
+        <control Style="Icons Cover">
+            <description>Bottom Pic for Wall Thumbs</description>
+            <id>502</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+        </control>
+		<!-- <control Style="Cover Icons">
+            <description>Left Big Picture</description>
+            <id>502</id>
+			<posY>220</posY>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+			<textureMask>Picturethumbmask.png</textureMask>
+        </control> -->
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

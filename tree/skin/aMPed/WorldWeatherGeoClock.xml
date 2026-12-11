@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<!-- *** GeoClock *** -->
+		<control Style="Backdrop">
+			<description>GeoClock image</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#WorldWeather.ImageGeoClock</texture>
+			<visible>string.equals(#WorldWeather.View,GeoClock)+!control.isvisible(10103)</visible>
+        </control>
+		<control Style="Backdrop">
+			<description>GeoClock image</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#WorldWeather.ImageGeoClock</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,GeoClock)+control.isvisible(10103)</visible>
+		</control>
+		<control Style="Tagline">
+			<description>timezone description label</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>670</posY>
+			<align>center</align>
+			<label>#WorldWeather.LocationTimezoneDescription</label>
+			<visible>string.equals(#WorldWeather.View,GeoClock)+!string.equals(#WorldWeather.ImageGeoClock, )</visible>
+		</control>
+	</controls>
+</window>

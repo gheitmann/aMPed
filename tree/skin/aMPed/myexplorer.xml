@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>770</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:2200</define>
+    <define property="true">#header.hover:hover_my explorer.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_system.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <!-- Title -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+        <control>
+            <description>My explorer File Size label</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>280</posX>
+            <posY>505</posY>
+            <label>#explorer_size</label>
+            <font>font14</font>
+            <align>left</align>
+        </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>20</posX>
+                <posY>150</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>select source</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>2201</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>10</onup>
+                    <ondown>3</ondown>
+                </control>
+                <control>
+                    <description>select destination</description>
+                    <type>button</type>
+                    <id>3</id>
+                    <label>2202</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>2</onup>
+                    <ondown>4</ondown>
+                </control>
+                <control>
+                    <description>copy files</description>
+                    <type>button</type>
+                    <id>4</id>
+                    <label>2203</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>3</onup>
+                    <ondown>5</ondown>
+                </control>
+                <control>
+                    <description>move files</description>
+                    <type>button</type>
+                    <id>5</id>
+                    <label>2213</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>4</onup>
+                    <ondown>6</ondown>
+                </control>
+                <control>
+                    <description>delete files</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>2212</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>5</onup>
+                    <ondown>7</ondown>
+                </control>
+                <control>
+                    <description>make dir</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label>2204</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>6</onup>
+                    <ondown>8</ondown>
+                </control>
+                <control>
+                    <description>reset selection</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>2205</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>7</onup>
+                    <ondown>9</ondown>
+                </control>
+                <control>
+                    <description>mark all</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>2206</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>8</onup>
+                    <ondown>10</ondown>
+                </control>
+                <control>
+                    <description>trashcan</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>2223</label>
+                    <onleft>20</onleft>
+                    <onright>20</onright>
+                    <onup>9</onup>
+                    <ondown>2</ondown>
+                </control>
+              </control>
+            <control>
+                <description>file listcontrol</description>
+                <type>listcontrol</type>
+                <id>20</id>
+                <posX>280</posX>
+                <posY>150</posY>
+                <width>400</width>
+                <textXOff>5</textXOff>
+                <IconXOff>8</IconXOff>
+                <IconYOff>8</IconYOff>
+                <onleft>2</onleft>
+                <onright>2</onright>
+                <scrollOffset>5</scrollOffset>
+            </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

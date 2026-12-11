@@ -1,0 +1,260 @@
+﻿<window>
+  <id>6108</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define property="true">#header.hover:hover_my anime.png</define>
+	<define>#header.label:Anime3 Calendar</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+
+	<!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+	<control>
+	  <type>label</type>
+	  <description>Do any anime exist for the current month</description>
+	  <id>1401</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>5</width>
+	  <label></label>
+	  <visible>false</visible>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TOP BAR :: TIME :: LOCATION :::::::::::::::::::::::::::::: -->
+	<control>
+	  <description>composite control</description>
+	  <type>facadeview</type>
+	  <id>50</id>
+	  <visible>Control.HasFocus(50)|Control.HasFocus(81)|Control.HasFocus(82)|Control.HasFocus(83)|Control.HasFocus(84)|Control.HasFocus(85)|Control.HasFocus(86)</visible>
+	  <animation effect="fade" time="250">visiblechange</animation>
+		<control>
+			<description>Filmstrip view</description>
+			<type>filmstrip</type>
+			<posY>265</posY>
+			<ondown>50</ondown>
+			<onup>84</onup>
+			<onleft>920</onleft>
+			<onright>920</onright>
+			<showScrollbar>no</showScrollbar>
+			<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+			<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+	</control>
+
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>920</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+				<description>button group</description>
+				<type>group</type>
+				<posY>190</posY>
+                <layout>StackLayout(0,Vertical,true)</layout>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(81)+!Control.HasFocus(82)+!Control.HasFocus(83)+!Control.HasFocus(84)+!Control.HasFocus(85)+!Control.HasFocus(86)</visible>
+				<control>
+					<description>Continue Watching...</description>
+					<type>button</type>
+					<id>920</id>
+					<label>Continue Watching...</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>926</onup>
+					<ondown>921</ondown>
+				</control>
+				<control>
+					<description>Utilities</description>
+					<type>button</type>
+					<id>921</id>
+					<label>Utilities</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>920</onup>
+					<ondown>923</ondown>
+				</control>
+				<control>
+					<description>Downloads</description>
+					<type>button</type>
+					<id>923</id>
+					<label>Downloads</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>921</onup>
+					<ondown>925</ondown>
+				</control>
+				<control>
+					<description>Recommendations</description>
+					<type>button</type>
+					<id>925</id>
+					<label>Recommendations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>923</onup>
+					<ondown>926</ondown>
+				</control>
+				<control>
+					<description>Something Random</description>
+					<type>button</type>
+					<id>926</id>
+					<label>Something Random</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>925</onup>
+					<ondown>920</ondown>
+				</control>
+			</control>
+		</control>
+	
+	<!--  ************** BUTTONS TOOLBAR *****************  -->
+    <control Style="Title2">
+	  <description>Current Month</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>#Anime3.Calendar.CurrentMonth #Anime3.Calendar.CurrentYear</label>
+	  <visible>Control.IsVisible(1401)</visible>
+	</control>
+    <control Style="Title2">
+	  <description>Current Month</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>Nothing found for #Anime3.Calendar.CurrentMonth #Anime3.Calendar.CurrentYear</label>
+	  <visible>!Control.IsVisible(1401)</visible>
+	</control>
+	<control>
+      <description>Button group</description>
+      <type>group</type>
+	  <posX>135</posX>
+	  <posY>190</posY>
+	  <layout>StackLayout(2,Horizontal,true)</layout>
+	  <visible>Control.HasFocus(50)|Control.HasFocus(81)|Control.HasFocus(82)|Control.HasFocus(83)|Control.HasFocus(84)|Control.HasFocus(85)|Control.HasFocus(86)</visible>
+	  <animation effect="slide" time="0" end="-5,0">WindowOpen</animation>
+	  <animation effect="slide" time="0" end="-5,0">WindowClose</animation>
+      <dimColor>ffffffff</dimColor>
+		<control>
+		  <description>Month -3</description>
+		  <type>button</type>
+		  <id>81</id>
+		  <label>#Anime3.Calendar.MinusThreeMonth #Anime3.Calendar.MinusThreeYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>86</onleft>
+		  <onright>82</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		 <visible>Control.IsVisible(10101)</visible>
+		</control>
+		<control>
+		  <description>Month -2</description>
+		  <type>button</type>
+		  <id>82</id>
+		  <label>#Anime3.Calendar.MinusTwoMonth #Anime3.Calendar.MinusTwoYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>81</onleft>
+		  <onright>83</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		</control>
+		<control>
+		  <description>Month -1</description>
+		  <type>button</type>
+		  <id>83</id>
+		  <label>#Anime3.Calendar.MinusOneMonth #Anime3.Calendar.MinusOneYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>82</onleft>
+		  <onright>84</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		</control>
+		<control>
+		  <description>Month +1</description>
+		  <type>button</type>
+		  <id>84</id>
+		  <label>#Anime3.Calendar.PlusOneMonth #Anime3.Calendar.PlusOneYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>83</onleft>
+		  <onright>85</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		</control>
+		<control>
+		  <description>Month +2</description>
+		  <type>button</type>
+		  <id>85</id>
+		  <label>#Anime3.Calendar.PlusTwoMonth #Anime3.Calendar.PlusTwoYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>84</onleft>
+		  <onright>86</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		</control>
+		<control>
+		  <description>Month +3</description>
+		  <type>button</type>
+		  <id>86</id>
+		  <label>#Anime3.Calendar.PlusThreeMonth #Anime3.Calendar.PlusThreeYear</label>
+		  <width>170</width>
+		  <textalign>center</textalign>
+		  <onleft>85</onleft>
+		  <onright>81</onright>
+		  <ondown>50</ondown>
+		  <onup>920</onup>
+		 <visible>Control.IsVisible(10101)</visible>
+		</control>
+	</control>
+
+	<!--  ************** SELECTED SERIES *****************  -->
+	<control Style="Title">
+	  <type>textboxscrollup</type>
+	  <description>Series Title</description>
+	  <id>0</id>
+	  <label>#Anime3.Calendar.Title</label>
+	  <visible>Control.IsVisible(1401)</visible>
+	</control>
+	<control Style="Plot Icons">
+		<description>Plot (Filmstrip)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Anime3.Calendar.Description</label>
+		<visible>Control.IsVisible(1401)+!Player.HasMedia</visible>
+	</control>
+	<control Style="Plot Media">
+		<description>Plot (Filmstrip Media Playing)</description>
+		<type>textboxscrollup</type>
+		<id>631</id>
+		<label>#Anime3.Calendar.Description</label>
+		<visible>Control.IsVisible(1401)+Player.HasMedia</visible>
+	</control>
+	<control Style="Actors BG">
+		<description>Background</description>
+		<type>image</type>
+		<id>0</id>
+		<visible>string.equals(#Anime3.Calendar.Genre)+Control.IsVisible(1401)</visible>
+	</control>
+	<control Style="Actors">
+		<description>Airs Date (List Posters)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#(L(174)) #Anime3.Calendar.Genre</label>
+		<visible>Control.IsVisible(1401)+string.equals(#Anime3.Calendar.Genre)</visible>
+	</control>
+	<control Style="Tagline">
+	  <description>Ticker</description>
+	  <type>textboxscrollup</type>
+	  <posY>635</posY>
+	  <label>Airs: #Anime3.Calendar.AirDate</label>
+	  <visible>Control.IsVisible(1401)+string.equals(#Anime3.Calendar.AirDate)</visible>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

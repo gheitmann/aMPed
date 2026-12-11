@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9815</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.dialog.xml</import>
+    
+	  <control Style="Dialog Text">
+		<description>Lock</description>
+		<type>image</type>
+		<id>1</id>
+		<posY>220</posY>
+		<height>36</height>		
+		<texture>lock.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>right</align>
+    </control>
+	
+	<!-- Star Controls -->
+	  <control Style="Imagelist">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>380</posY>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(0,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+			<description>PinCode Item 1</description>
+			<type>image</type>
+			<id>1</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>101</onup>
+			<texture>movingpictures\UserRatingStarOff.png</texture>		
+		</control>
+		<control>
+			<description>PinCode Item 2</description>
+			<type>image</type>
+			<id>1</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>101</onup>
+			<texture>movingpictures\UserRatingStarOff.png</texture>		
+		</control>
+		<control>
+			<description>PinCode Item 3</description>
+			<type>image</type>
+			<id>1</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>101</onup>
+			<texture>movingpictures\UserRatingStarOff.png</texture>		
+		</control>
+		<control>
+			<description>PinCode Item 4</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>380</posX>
+			<posY>400</posY>
+			<width>32</width>
+			<height>32</height>
+			<onup>101</onup>
+			<texture>movingpictures\UserRatingStarOff.png</texture>		
+		</control>
+	</control>
+	  <control Style="Imagelist">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>380</posY>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(0,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+			<description>PinCode Item 1</description>
+			<type>image</type>
+			<id>100</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>101</onup>
+			<texture>movingpictures\UserRatingStarOn.png</texture>		
+		</control>
+		<control>
+			<description>PinCode Item 2</description>
+			<type>image</type>
+			<id>101</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>102</onup>
+			<texture>movingpictures\UserRatingStarOn.png</texture>
+		</control>
+		<control>
+			<description>PinCode Item 3</description>
+			<type>image</type>
+			<id>102</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>103</onup>
+			<texture>movingpictures\UserRatingStarOn.png</texture>
+		</control>
+		<control>
+			<description>PinCode Item 4</description>
+			<type>image</type>
+			<id>103</id>
+			<width>32</width>
+			<height>32</height>
+			<onup>104</onup>
+			<texture>movingpictures\UserRatingStarOn.png</texture>
+		</control>
+	</control>
+	<control Style="Dialog Text">
+		<description>Feedback</description>
+		<type>label</type>
+		<id>6</id>
+		<posY>430</posY>
+		<align>center</align>		
+    </control>
+  </controls>
+</window>

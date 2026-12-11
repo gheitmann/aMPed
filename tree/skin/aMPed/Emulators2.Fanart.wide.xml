@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		<!-- List Wide Fanart -->
+	<control Style="Backdrop Wide">
+		<description>Fanart Background #1</description>
+		<type>image</type>
+		<id>0</id>
+      <texture>#Emulators2.CurrentItem.fanartpath</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<dimColor>50ffffff</dimColor>
+        <visible>control.isvisible(1230)</visible>
+		<animation effect="fade" start="0" end="100" time="1000">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+    </control>
+	<control Style="Backdrop Wide">
+		<description>Fanart Background #2</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#Emulators2.CurrentItem.fanartpath2</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<dimColor>50ffffff</dimColor>
+        <visible>control.isvisible(1231)</visible>
+		<animation effect="fade" start="0" end="100" time="1000">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+    </control>
+  </controls>
+</window>

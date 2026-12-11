@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+	<!-- *** Processor *** -->
+		<!-- *** Label Processor Gauge *** -->
+		<control>
+			<description>Processor Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>130</posY>
+			<label>Processor</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Processor Progressbar</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>140</posY>
+			<height>18</height>
+			<texture>#HTPCInfo.ProcessorGauge</texture>
+			<width>435</width>
+			<keepaspectratio>no</keepaspectratio>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+		</control>
+		<control>
+			<description>Processor Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>165</posY>
+			<width>110</width>
+			<height>90</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#HTPCInfo.ProcessorGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<!-- *** Processor Usage *** -->
+		<control>
+			<description>Processor Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>160</posY>
+			<label>Usage:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Processor Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>160</posY>
+			<label>#HTPCInfo.ProcessorUsage%</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+		<!-- *** Label Processor Core Count *** -->
+		<control>
+			<description>Processor Core Count Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>190</posY>
+			<label>Core:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Processor Core Count</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>190</posY>
+			<font>font14</font>
+			<label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.SensorTemperature0/#HTPCInfo.SensorVoltage0/#HTPCInfo.SensorFan0)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+		<!-- *** Label Processor Name *** -->
+		<control>
+			<description>Processor Usage Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>220</posY>
+			<label>Type:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Processor Core Count</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>220</posY>
+			<label>#HTPCInfo.ProcessorVersion</label>
+			<align>left</align>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+
+	<!-- *** Memory Gauge *** -->
+		<control>
+			<description>Memory Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>260</posY>
+			<label>Memory</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Memory Progressbar</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>270</posY>
+			<height>18</height>
+			<width>435</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#HTPCInfo.MemoryGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+		</control>
+		<control>
+			<description>Memory Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>295</posY>
+			<width>110</width>
+			<height>90</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#HTPCInfo.MemoryGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<!-- *** Memory Usage *** -->
+		<control>
+			<description>Memory Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>290</posY>
+			<label>Usage:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Memory Usage</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>290</posY>
+			<label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable free)</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+		<!-- *** Label Processor Name *** -->
+		<control>
+			<description>Pagefile Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>320</posY>
+			<label>Pagefile:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Pagefile Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>320</posY>
+			<label>#HTPCInfo.PagefileUsed%</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+		<!-- *** Label Processor Core Count *** -->
+		<control>
+			<description>Memory Size Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>350</posY>
+			<label>Size:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Memory Size</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>350</posY>
+			<label>#HTPCInfo.MemoryPhysical</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+
+	<!-- *** Drive Gauges *** -->
+		<!-- *** Label Drives Gauge *** -->
+		<control>
+			<description>Drives Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>380</posY>
+			<label>Harddisks</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<!-- *** Drive1 Gauge *** -->
+        <control Style="Plot Icons">
+			<description>Drive1 Progressbar</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>410</posY>
+			<height>18</height>
+			<width>435</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#HTPCInfo.Drive1Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+		</control>
+		<control>
+			<description>Drive1 Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>420</posY>
+			<width>65</width>
+			<height>60</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#HTPCInfo.Drive1Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<!-- *** Drive2 Gauge *** -->
+        <control Style="Plot Icons">
+			<description>Drive2 Progressbar</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>470</posY>
+			<height>18</height>
+			<width>435</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#HTPCInfo.Drive2Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+		</control>
+		<control>
+			<description>Drive2 Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>490</posY>
+			<width>65</width>
+			<height>60</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#HTPCInfo.Drive2Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+		<!-- *** Drive C Usage *** -->
+		<control>
+			<description>Drive 1 Usage Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>430</posY>
+			<label>#HTPCInfo.Drive1Name:</label>
+			<width>150</width>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Drive 1 Usage</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>430</posY>
+			<label>#HTPCInfo.Drive1PercentUsedSpace% used (#HTPCInfo.Drive1FreeSpace free)</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+		<!-- *** Drive D Usage *** -->
+		<control>
+			<description>Drive 2 Usage Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>300</posX>
+			<posY>490</posY>
+			<width>150</width>
+			<label>#HTPCInfo.Drive2Name:</label>
+			<align>right</align>
+			<textcolor>ff808080</textcolor>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+        <control Style="Plot Icons">
+			<description>Drive 2 Usage</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posY>490</posY>
+			<label>#HTPCInfo.Drive2PercentUsedSpace% used (#HTPCInfo.Drive2FreeSpace free)</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+		</control>
+	</controls>
+</window>

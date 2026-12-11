@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <!-- ********************* MOVING PICTURES FANART *************************** -->
+		<control Style="Backdrop">
+		  <description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+		  <type>image</type>
+		  <id>1</id>
+		  <texture>#MovingPictures.Backdrop</texture>
+		  <animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+		  <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		   <!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above 
+			   defines for conditional visibility if you dont want to use fan-art only specific views.  -->
+		</control>
+		<control Style="Backdrop">
+		  <description>Alternate Movie Backdrop - Toggles Load with Component 1 for animations on visibility</description>
+		  <type>image</type>
+		  <id>11</id>
+		  <texture>#MovingPictures.Backdrop2</texture>
+		  <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		   <!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above 
+			   defines for conditional visibility if you dont want to use fan-art only specific views.  -->
+		</control>
+		<control Style="Backdrop">
+            <description>Fanart Overlay Details View</description>
+            <id>0</id>
+            <type>image</type>
+            <dimColor>50ffffff</dimColor>
+            <texture>fanart_overlay.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+            <animation effect="fade" start="0" end="100" time="500">WindowOpen</animation>
+        </control>
+    </controls>
+</window>
