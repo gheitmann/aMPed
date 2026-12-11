@@ -67,4 +67,12 @@
         <start>0</start>
         <end>1536</end>
     </font>
-</fonts>
+	<alias>
+	  <name>font9</name>
+	  <fontname>font12</fontname>
+	</alias>
+	<alias>
+	  <name>dingbats</name>
+	  <fontname>font12</fontname>
+	</alias>
+</fonts>

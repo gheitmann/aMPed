@@ -12,7 +12,7 @@
         <import>aMPed.settings.xml</import>
 		<import>common.window.xml</import>
         <import>common.time.xml</import>
-		<include condition="#(eq(#skin.tvguide.rows,' 8 lines'))">myadioguide.8lines.xml</include>
+		<include condition="#(eq(#skin.tvguide.rows,' 8 lines'))">myradioguide.8lines.xml</include>
 		<include condition="#(eq(#skin.tvguide.rows,' 10 lines'))">myradioguide.10lines.xml</include>
 		<import>common.mediaoverlay.tvguide.xml</import>
   </controls>

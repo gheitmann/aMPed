@@ -1,8 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
 <window>
-    <id>112014</id>
-  <!-- ************************************************* -->
-  <!--     Specific Multiselect Dialog for MyFilms     -->
-  <!-- ************************************************* -->	
+    <id>7993</id>
+  
+  
+  	
     <defaultcontrol>3</defaultcontrol>
     <allowoverlay>no</allowoverlay>
     <controls>
@@ -103,4 +104,4 @@
 			</control>
 		</control>
     </controls>
-</window>
+</window>
