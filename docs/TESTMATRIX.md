@@ -62,3 +62,15 @@ Gleiches Paket, zwei Prozessarchitekturen, Ziel = MP-Kopie:
 
 Damit ist belegt: `Condition="PlatformTarget_x86|x64"` wählt im Installer das
 passende Plugin-Set, und das Paket enthält keine doppelten Ziele.
+
+## 4:3-Varianten (Nachtrag 12.12.2026)
+
+| Variante / Größe | Skin | Skin-Größe | Typfehler |
+|---|---|---|---|
+| 4x3 / 12, 15, 18 pt | aMPed | 900x720 | 0 |
+| True 4x3 / 12, 15, 18 pt | aMPed | 960x720 | 0 |
+| 4x3 / 12 pt, Fenster 1 (Home) | aMPed | 900x720 | 0 (48 Engine-Warnungen) |
+
+Statische Prüfung der Varianten-Dateien: keine fehlenden Texturen (nur der
+Platzhalter `-` in zwei 16x9-`references.xml`). Am Paket ändert sich nichts —
+die 4:3-Dateien waren bereits enthalten, `aMPed-4.0.0.0-MP139.mpe1` bleibt gültig.

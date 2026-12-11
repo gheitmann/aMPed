@@ -139,8 +139,8 @@ Entschieden am 11.12.2026 durch den Nutzer:
    Rückfall.
 2. **Version: 4.0** — MPEI `4.0.0.0`, Skin-Version bleibt `1.4.0.0` (API-Version).
 3. **Themes: alle 14** — jede Theme-Variante wird mitgepflegt und getestet.
-4. **4:3: ignorieren** — die 4:3-Layouts bleiben als Dateien erhalten, werden aber
-   nicht gepflegt und nicht getestet; Doku weist das aus.
+4. **4:3: doch mitpflegen** (Nachtrag 12.12.2026) — die Varianten `4x3` (900x720)
+   und `True 4x3` (960x720) werden getestet und bleiben im Paket.
 
 ## Quellen
 
