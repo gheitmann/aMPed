@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>70943677</id>
+    <defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>true</disabletopbar>
+	<define>#header.label:#headershort.label</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tv.jpg</define>
+    <define property="true">#header.hover:hover_TvWishList.png</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Album">
+                <id>50</id>
+                <description>listcontrol</description>
+                <type>listcontrol</type>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<visible allowhiddenfocus="true">Control.hasfocus(50)|control.isvisible(10101)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+            </control>
+        </control>
+		<control Style="Title Label">
+			<type>label</type>
+			<description>Title</description>
+			<id>1</id>
+			<label>Edit</label>
+		</control>
+        <control Style="View">
+            <id>22</id>
+            <description>Mode</description>
+            <type>label</type>
+            <posY>635</posY>
+            <width>350</width>
+            <label>#modus.label</label>
+        </control>
+		<control Style="Menu Group">
+			<description>group element</description>
+			<type>group</type>
+			<dimColor>ffffffff</dimColor>
+			<visible>[!Control.HasFocus(50)+!Control.hasfocus(4444)]|control.isvisible(10101)</visible>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<control>
+				<id>2</id>
+				<description>Back</description>
+				<type>button</type>
+				<onup>9</onup>
+				<ondown>3</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<hyperlink>70943675</hyperlink>
+			</control>
+			<control>
+				<id>3</id>
+				<description>Previous</description>
+				<type>button</type>
+				<onup>2</onup>
+				<ondown>4</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>4</id>
+				<description>Next</description>
+				<type>button</type>
+				<onup>3</onup>
+				<ondown>5</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>5</id>
+				<description>New</description>
+				<type>button</type>
+				<onup>4</onup>
+				<ondown>6</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>6</id>
+				<description>Delete</description>
+				<type>button</type>
+				<onup>5</onup>
+				<ondown>7</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>7</id>
+				<description>Save</description>
+				<type>button</type>
+				<onup>6</onup>
+				<ondown>8</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>8</id>
+				<description>Cancel</description>
+				<type>button</type>
+				<onup>7</onup>
+				<ondown>9</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<id>9</id>
+				<description>More</description>
+				<type>button</type>
+				<onup>8</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+		</control>
+		<control Style="Plot List">
+            <id>61</id>
+			<posY>635</posY>
+            <type>fadelabel</type>
+            <label>#status.label</label>
+        </control>
+		<control Style="Thumb">
+            <id>20</id>
+            <description>TvWishListIcon</description>
+            <type>image</type>
+            <texture>TvWishList.Icon.png</texture>
+            <border></border>
+        </control>
+		<!-- NOT USED -->
+		<control>
+			<id>21</id>
+			<description>Header</description>
+			<type>label</type>
+			<posX>20</posX>
+			<posY>1675</posY>
+			<font>font16</font>
+			<label>#header.label</label>
+		</control>
+    <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

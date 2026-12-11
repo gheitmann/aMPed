@@ -1,4 +1,4 @@
+dist/*.mpe1
+dist/plugins/
 _incoming/
 _work/
-dist/*.mpe1
-*tmp*
