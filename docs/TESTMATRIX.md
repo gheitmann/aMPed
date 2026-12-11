@@ -50,3 +50,15 @@ registration removed
   GUI-Weg wurde noch nicht durchgeklickt)
 - Theme-Wechsel über die MP-GUI (bisher über `SkinSettings.xml` gesetzt)
 - Live-TV/Radio, echte Medienwiedergabe
+
+## Architektur-Bedingung der Plugins (isoliert, 12.12.2026)
+
+Gleiches Paket, zwei Prozessarchitekturen, Ziel = MP-Kopie:
+
+| Lauf | pluginArch | Skin-Dateien | Plugins | Uninstall |
+|---|---|---|---|---|
+| x86-Prozess | **x86** | 2.621 | 6 | 0 Dateien, Registrierung entfernt |
+| x64-Prozess | **x64** | 2.621 | 6 | 0 Dateien, Registrierung entfernt |
+
+Damit ist belegt: `Condition="PlatformTarget_x86|x64"` wählt im Installer das
+passende Plugin-Set, und das Paket enthält keine doppelten Ziele.

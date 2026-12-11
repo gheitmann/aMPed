@@ -37,6 +37,7 @@ class MpeRealAmped
         foreach (var group in package.Groups.Items) group.Checked = true;
         package.Install(null);
 
+        Console.WriteLine("pluginArch=" + Arch(pluginX64));
         Console.WriteLine("install: files=" + Count() +
             " rating=" + File.Exists(Path.Combine(skin, "DialogUserRating.xml")) +
             " plugins=" + Directory.GetFiles(Path.Combine(baseDir, "plugins", "windows"), "*.dll").Length +
@@ -53,6 +54,22 @@ class MpeRealAmped
         catch (Exception e)
         {
             Console.WriteLine("uninstall failed: " + e.GetType().Name + ": " + e.Message);
+        }
+    }
+
+    static string Arch(string path)
+    {
+        if (!File.Exists(path)) return "fehlt";
+        using (var stream = File.OpenRead(path))
+        {
+            var head = new byte[0x200];
+            stream.Read(head, 0, head.Length);
+            int pe = BitConverter.ToInt32(head, 0x3c);
+            stream.Seek(pe, SeekOrigin.Begin);
+            var sig = new byte[6];
+            stream.Read(sig, 0, 6);
+            int machine = BitConverter.ToUInt16(sig, 4);
+            return machine == 0x14c ? "x86" : machine == 0x8664 ? "x64" : ("0x" + machine.ToString("x"));
         }
     }
 
