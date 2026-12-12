@@ -56,3 +56,24 @@ dieselbe Größenordnung wie bei Titan 1.39 (54–60).
 - 32 Titan-Dateien: überwiegend Plugin-Fenster (Wetter, Gemist, PowerControl,
   SleepControl, WorldNews, VideoSearch, Shoutcast, MP1Studio, MyFilmsActorsInfo)
 - Menü-Plugins x64 neu bauen (siehe `docs/PLUGINS.md`)
+
+## Grafik-Refresh 4.0.1 (12.12.2026)
+
+Der Skin war auf 1280x720 ausgelegt; aktuelle Skins sind 1920x1080. Alle Bilder
+wurden deshalb auf das 1,5-fache gebracht (Zielauflösung bei 1080p = 1:1):
+
+| Gruppe | Dateien | Verfahren |
+|---|---|---|
+| Icons/Overlays mit Transparenz | 1.873 | Lanczos + Unscharfmaskierung, Alpha erhalten |
+| opake Bilder < 1000 px | 194 | Lanczos + Unscharfmaskierung |
+| Hero-Backdrops (7 Raumfahrt-Motive + Splash) | 8 | Real-ESRGAN x2, dann 1920x1080 |
+
+Gesamt 2.075 Bilder. Manifest: `report/asset-upscale.json` (von → nach, Verfahren).
+
+Warum nicht alle per KI: die 2010er Illustrationen (z. B. Jupiter) haben keine
+höher aufgelöste Quelle; ESRGAN liefert dort sichtbar mehr Struktur, bei flachen
+Icons erzeugt es dagegen Halos. Ein vollständiger ESRGAN-Lauf über alle 172
+großen Bilder hätte ~1,5 h GPU-Zeit gebraucht und wurde verworfen.
+
+Paket: `aMPed-4.0.1.0-MP139.mpe1`, 125.823.369 B (vorher 46 MB, PNG-Anteil
+wächst durch die 1,5-fache Auflösung).
