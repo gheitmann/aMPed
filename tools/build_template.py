@@ -93,18 +93,18 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "aMPed 4.0.1 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "aMPed 4.0.2 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Dadeo, Migue; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/aMPed"
     ET.SubElement(general, "ForumPage").text = "https://forum.team-mediaportal.com/forums/amped.495/"
     ET.SubElement(general, "UpdateUrl")
-    version(ET.SubElement(general, "Version"), 4, 0, 1, 0)
+    version(ET.SubElement(general, "Version"), 4, 0, 2, 0)
     ET.SubElement(general, "ExtensionDescription").text = (
         "aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. "
         "Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.")
     ET.SubElement(general, "VersionDescription").text = (
-        "4.0.1: 1080p asset refresh (all 2.075 images at 1.5x, large ones via Real-ESRGAN). 4.0: MediaPortal 1.39 port. Added 1.39 core windows (DialogUserRating, PictureExifInfo, "
+        "4.0.2: alle Grafiken per Real-ESRGAN (1.873 Alpha-Bilder mit getrenntem Alpha-Kanal, 92 grosse Backdrops). 4.0.1: 1080p asset refresh (all 2.075 images at 1.5x, large ones via Real-ESRGAN). 4.0: MediaPortal 1.39 port. Added 1.39 core windows (DialogUserRating, PictureExifInfo, "
         "myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, "
         "rebuilt the six menu plugins for x86 and x64.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"

@@ -44,6 +44,7 @@ def run_group(kind: str, files: list[str], model: str) -> int:
     src_dir = os.path.join(work, "in")
     out_dir = os.path.join(work, "out")
     os.makedirs(src_dir)
+    os.makedirs(out_dir, exist_ok=True)
     mapping = {}
     for index, path in enumerate(files):
         name = f"{index:04d}{os.path.splitext(path)[1].lower()}"
@@ -75,6 +76,9 @@ def run_group(kind: str, files: list[str], model: str) -> int:
 def main() -> None:
     data = json.load(open(MANIFEST, encoding="utf-8")) if os.path.exists(MANIFEST) else {}
     groups = collect()
+    for kind in groups:
+        groups[kind] = [p for p in groups[kind]
+                        if data.get(os.path.relpath(p, SKIN), {}).get("how") != "esrgan"]
     print(f"ESRGAN: {len(groups['jpg'])} JPG, {len(groups['png'])} PNG")
     done = run_group("jpg", groups["jpg"], "realesrgan-x4plus")
     done += run_group("png", groups["png"], "realesrgan-animevideov3")

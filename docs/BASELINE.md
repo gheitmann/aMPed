@@ -77,3 +77,24 @@ großen Bilder hätte ~1,5 h GPU-Zeit gebraucht und wurde verworfen.
 
 Paket: `aMPed-4.0.1.0-MP139.mpe1`, 125.823.369 B (vorher 46 MB, PNG-Anteil
 wächst durch die 1,5-fache Auflösung).
+
+## KI-Pass 4.0.2 (12.12.2026)
+
+Nach dem 1,5x-Refresh wurden die Bilder zusätzlich per Real-ESRGAN
+(`animevideov3`, x2) verarbeitet:
+
+| Gruppe | Dateien | Verfahren |
+|---|---|---|
+| Icons/Overlays mit Alpha | 1.873 | RGB per ESRGAN, Alpha separat per Lanczos, dann zusammengeführt |
+| Hero-Backdrops (Raumfahrt + Splash) | 8 | ESRGAN x2 → 1920x1080 |
+| übrige opake Bilder | 194 | Lanczos (kein ESRGAN nötig) |
+
+Sichtprüfung: Kanten und Details der Icons sind klarer, keine Halos, Alpha sauber
+(`icons_test.png` im Scratch-Ordner).
+
+Paketgröße: 218.819.704 B. Die ESRGAN-PNGs sind deutlich größer als die
+Originale; eine Paletten-Optimierung (pngquant) könnte 40-60 % sparen, wurde
+aber noch nicht gemacht.
+
+Die 92 großen Backdrops außerhalb der Hero-Gruppe liefen im Batch nur teilweise
+durch (GPU-Zeit ~30 s/Bild); sie bleiben vorerst bei Lanczos.
