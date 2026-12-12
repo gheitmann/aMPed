@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>7970</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.hover:header_mailtip.png</define>
+<define>#header.label:E-Mail</define>
+<import>common.window.xml</import>
+<controls>
+<!--            :: BACKGROUNDS ::           	 -->
+<control>
+<description>BackGround</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>background.png</texture>
+<shouldCache>true</shouldCache>
+</control>
+<control>
+<description>BG</description>
+<type>image</type>
+<id>1</id>
+<width>1920</width>
+<height>1080</height>
+<texture>hover_my alarm.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="zoom" start="105,105" end="110,110" time="20000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="slide" start="0,0" end="-30,-30" time="10000" tween="cubic" easing="inout" pulse="true" reversible="false" condition="string.equals(#skin.enable.animated.background,True)">Conditional</animation>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#skin.enable.Hovers,true)</visible>
+</control>
+<control>
+<description>background listview</description>
+<type>image</type>
+<id>0</id>
+<posX>0</posX>
+<posY>0</posY>
+<width>1920</width>
+<height>1080</height>
+<texture>fanart_overlay.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<include condition="#(eq(#skin.enable.background.overlay.plugins,'True'))">BasicHome.BackgroundSelected.overlay.xml</include>
+<control>
+<description>Mailbox icon</description>
+<type>image</type>
+<id>1</id>
+<posX>368</posX>
+<posY>482</posY>
+<width>320</width>
+<height>320</height>
+<texture>#MailTip.MailboxProviderImage</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>VIEWPORT</description>
+<type>image</type>
+<id>0</id>
+<posX>10</posX>
+<posY>252</posY>
+<width>1903</width>
+<height>790</height>
+<texture>background_glass_menu_area.png</texture>
+<shouldCache>true</shouldCache>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<type>actiongroup</type>
+<description>action menu</description>
+<defaultcontrol>3</defaultcontrol>
+<onexit>50</onexit>
+<dimColor>00ffffff</dimColor>
+<buttonX>0</buttonX>
+<buttonY>0</buttonY>
+<buttonwidth>521</buttonwidth>
+<buttonheight>1080</buttonheight>
+<control>
+<type>image</type>
+<id>0</id>
+<width>1920</width>
+<height>1080</height>
+<texture>background_glass_overlay.png</texture>
+<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+<animation effect="fade" time="450">visible</animation>
+<animation effect="fade" time="400">hidden</animation>
+</control>
+<control>
+<type>image</type>
+<id>0</id>
+<posY>0</posY>
+<posX>0</posX>
+<width>612</width>
+<height>1074</height>
+<texture>background_glass_menu_area.png</texture>
+<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Menu label</description>
+<type>label</type>
+<id>1</id>
+<posX>116</posX>
+<posY>100</posY>
+<label>924</label>
+<font>font16</font>
+<textcolor>393939</textcolor>
+<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<type>group</type>
+<description>group element</description>
+<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+<posX>53</posX>
+<posY>155</posY>
+<layout>StackLayout(0, Vertical, true)</layout>
+<control>
+<description>Mailbox</description>
+<type>button</type>
+<id>2</id>
+<onleft>50</onleft>
+<onright>50</onright>
+<onup>4</onup>
+<ondown>5</ondown>
+<textureFocus>list_sub_focus.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Refresh</description>
+<type>button</type>
+<id>5</id>
+<onleft>50</onleft>
+<onright>50</onright>
+<onup>2</onup>
+<ondown>3</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<textureFocus>list_sub_focus.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Delete messages</description>
+<type>button</type>
+<id>3</id>
+<onleft>50</onleft>
+<onright>50</onright>
+<onup>5</onup>
+<ondown>4</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<textureFocus>list_sub_focus.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+<control>
+<description>Delete messages</description>
+<type>button</type>
+<id>4</id>
+<onleft>50</onleft>
+<onright>50</onright>
+<onup>3</onup>
+<ondown>2</ondown>
+<posX>69</posX>
+<posY>285</posY>
+<width>459</width>
+<height>70</height>
+<textureFocus>list_sub_focus.png</textureFocus>
+<textureNoFocus>-</textureNoFocus>
+<width>499</width>
+<height>69</height>
+<textXOff>62</textXOff>
+<textYOff>16</textYOff>
+<animation effect="fade" time="0">WindowClose</animation>
+<animation effect="slide" start="-150,0" time="100">visible</animation>
+<animation effect="fade" time="50">visible</animation>
+<animation effect="fade" time="0">hidden</animation>
+</control>
+</control>
+</control>
+<!-- *** Action *** -->
+<control>
+<description>Status</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>150</posX>
+<posY>100</posY>
+<align>Right</align>
+<width>300</width>
+<font>font12</font>
+<label>126</label>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description> : </description>
+<type>label</type>
+<id>0</id>
+<posX>155</posX>
+<posY>115</posY>
+<align>center</align>
+<width>10</width>
+<font>font12</font>
+<label>:</label>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Action</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>170</posX>
+<posY>100</posY>
+<textalign>Left</textalign>
+<width>300</width>
+<font>font12</font>
+<label>#MailTip.TranslationAction</label>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>Action</description>
+<type>fadelabel</type>
+<id>0</id>
+<posX>340</posX>
+<posY>100</posY>
+<textalign>Left</textalign>
+<width>300</width>
+<font>font12</font>
+<label>#MailTip.ReceiveProgress</label>
+<visible>string.equals(#MailTip.Action,Receive)+string.equals(#MailTip.MailSender, )</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- *** List *** -->
+<!--            :: Listview Lines ::            -->
+<control>
+<description>List Lines</description>
+<type>image</type>
+<id>1</id>
+<posX>1080</posX>
+<posY>385</posY>
+<width>740</width>
+<height>506</height>
+<texture>list_sub_nofocus.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<description>list</description>
+<type>listcontrol</type>
+<id>50</id>
+<posX>1023</posX>
+<posY>331</posY>
+<height>700</height>
+<width>800</width>
+<onleft>2</onleft>
+<onright>2</onright>
+<textXOff>25</textXOff>
+<textXOff2>800</textXOff2>
+<textcolor2>FF00b7ff</textcolor2>
+<textYOff>-5</textYOff>
+<textYOff2>24</textYOff2>
+<font2>TitanLight10</font2>
+<textureHeight>54</textureHeight>
+<scrollOffset>1</scrollOffset>
+<IconXOff>5</IconXOff>
+<IconYOff>3</IconYOff>
+<itemWidth>45</itemWidth>
+<itemHeight>45</itemHeight>
+<PinIconXOff>5</PinIconXOff>
+<PinIconYOff>3</PinIconYOff>
+<PinIconWidth>45</PinIconWidth>
+<PinIconHeight>45</PinIconHeight>
+<spinPosX>1828</spinPosX>
+<dimColor>ffffffff</dimColor>
+<spinPosY>1000</spinPosY>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<visible>string.equals(#MailTip.Action,Idle)</visible>
+</control>
+<control>
+<id>1</id>
+<type>image</type>
+<posX>0</posX>
+<posY>440</posY>
+<width>64</width>
+<height>199</height>
+<texture>background_textbox.png</texture>
+<dimColor>ffffffff</dimColor>
+<visible>!Control.HasFocus(2) + !Control.HasFocus(3) + !Control.HasFocus(4) + !Control.HasFocus(5) + !string.contains(#Titan.HiddenMenu, false)</visible>
+<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+</control>
+<control>
+<description>Selected item Label</description>
+<type>fadelabel</type>
+<id>1</id>
+<posX>90</posX>
+<posY>330</posY>
+<align>left</align>
+<width>900</width>
+<font>font12</font>
+<textcolor>FF00b7ff</textcolor>
+<label>#MailTip.MailboxDescription - #MailTip.MailSender</label>
+<visible>!string.equals(#MailTip.MailSender, )</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- *** Item Selection Mail Number *** -->
+<control>
+<type>label</type>
+<id>0</id>
+<posX>96</posX>
+<posY>1000</posY>
+<align>left</align>
+<font>font12</font>
+<textcolor>000000</textcolor>
+<label>#MailTip.MailNumber #MailTip.TranslationOf #MailTip.MailCount  (#MailTip.MailTotalCount)</label>
+<visible>!string.equals(#MailTip.MailSender, )</visible>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<!-- *** Mailbox description *** -->
+<control>
+<type>label</type>
+<id>0</id>
+<posX>200</posX>
+<posY>1015</posY>
+<width>1520</width>
+<align>center</align>
+<font>font12</font>
+<textcolor>000000</textcolor>
+<label>#MailTip.MailboxDescription</label>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<control>
+<id>0</id>
+<type>image</type>
+<posX>66</posX>
+<posY>34</posY>
+<width>60</width>
+<height>60</height>
+<texture>hover_my alarm.png</texture>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+</control>
+<import>common.time.xml</import>
+<!-- *** Item Selection Mail Text *** -->
+<control>
+<description>Text</description>
+<type>textboxscrollup</type>
+<id>0</id>
+<posX>90</posX>
+<posY>390</posY>
+<width>880</width>
+<height>560</height>
+<label>#MailTip.MailText</label>
+<visible>!string.equals(#MailTip.MailSender, )</visible>
+<scrollStartDelaySec>2</scrollStartDelaySec>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<dimColor>ffffffff</dimColor>
+</control>
+<!-- *** Empty mailbox Text *** -->
+<control>
+<description>Empty Mailbox Text</description>
+<type>label</type>
+<id>0</id>
+<posX>90</posX>
+<posY>330</posY>
+<align>left</align>
+<width>880</width>
+<font>font12</font>
+<textcolor>FF00b7ff</textcolor>
+<label>#MailTip.TranslationMailboxEmpty</label>
+<visible>string.equals(#MailTip.MailCount,0)</visible>
+<scrollStartDelaySec>2</scrollStartDelaySec>
+<animation effect="fade" time="250">WindowOpen</animation>
+<animation effect="fade" time="250">WindowClose</animation>
+<dimColor>ffffffff</dimColor>
+</control>
+</controls>
+</window>
