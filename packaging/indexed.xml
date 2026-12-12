@@ -19299,7 +19299,7 @@ Directory.Delete(dir);
     <Items />
   </PluginDependencies>
   <GeneralInfo>
-    <Name>aMPed 4.0.2 (MP 1.39)</Name>
+    <Name>aMPed 4.0.3 (MP 1.39)</Name>
     <Id>2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d</Id>
     <Author>Dadeo, Migue; 1.39 port by gheitmann</Author>
     <HomePage>https://github.com/gheitmann/aMPed</HomePage>
@@ -19308,11 +19308,11 @@ Directory.Delete(dir);
     <Version>
       <Major>4</Major>
       <Minor>0</Minor>
-      <Build>2</Build>
+      <Build>3</Build>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.</ExtensionDescription>
-    <VersionDescription>4.0.2: alle Grafiken per Real-ESRGAN (1.873 Alpha-Bilder mit getrenntem Alpha-Kanal, 92 grosse Backdrops). 4.0.1: 1080p asset refresh (all 2.075 images at 1.5x, large ones via Real-ESRGAN). 4.0: MediaPortal 1.39 port. Added 1.39 core windows (DialogUserRating, PictureExifInfo, myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, rebuilt the six menu plugins for x86 and x64.</VersionDescription>
+    <VersionDescription>4.0.3: pngquant-Optimierung (66 MB gespart) und Backdrop-ESRGAN. 4.0.2: alle Grafiken per Real-ESRGAN (1.873 Alpha-Bilder mit getrenntem Alpha-Kanal, 92 grosse Backdrops). 4.0.1: 1080p asset refresh (all 2.075 images at 1.5x, large ones via Real-ESRGAN). 4.0: MediaPortal 1.39 port. Added 1.39 core windows (DialogUserRating, PictureExifInfo, myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, rebuilt the six menu plugins for x86 and x64.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation />
     <ReleaseDate>2026-12-11T00:00:00</ReleaseDate>

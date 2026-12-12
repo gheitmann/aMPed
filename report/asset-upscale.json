@@ -329,10 +329,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\Emulators2_goodmerge.png": {
@@ -456,7 +456,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\TVguideHeader.png": {
@@ -3625,10 +3625,10 @@
    720
   ],
   "to": [
-   1440,
-   1080
+   2160,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\spotify.png": {
@@ -5200,7 +5200,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\Jupiter.jpg": {
@@ -5212,7 +5212,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\Meteor.jpg": {
@@ -5224,7 +5224,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\Milky Way Wyoming.jpg": {
@@ -5236,7 +5236,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\Nebula  Space Tunnel.jpg": {
@@ -5248,7 +5248,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\Nebula Over Beach.jpg": {
@@ -5260,7 +5260,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\aMPed\\SuperNova.jpg": {
@@ -5272,7 +5272,7 @@
    1920,
    1080
   ],
-  "how": "esrgan",
+  "how": "lanczos",
   "status": "ok"
  },
  "Media\\animations\\Canada\\Banff.jpg": {
@@ -5281,10 +5281,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Canada\\Hudson Bay.jpg": {
@@ -5293,10 +5293,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Canada\\Montreal.jpg": {
@@ -5305,10 +5305,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Canada\\Okanagan.jpg": {
@@ -5317,10 +5317,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Canada\\toronto.jpg": {
@@ -5329,10 +5329,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Autumn.jpg": {
@@ -5341,10 +5341,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Bamboo.jpg": {
@@ -5353,10 +5353,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Bud.jpg": {
@@ -5365,10 +5365,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\CherryBlossoms.jpg": {
@@ -5377,10 +5377,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Flowers.jpg": {
@@ -5389,10 +5389,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Leaves.jpg": {
@@ -5401,10 +5401,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Lotus.jpg": {
@@ -5413,10 +5413,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Rose2.jpg": {
@@ -5425,10 +5425,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Spring.jpg": {
@@ -5437,10 +5437,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Floral\\Tulips.jpg": {
@@ -5449,10 +5449,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\Backdrop_card_game.jpg": {
@@ -5461,10 +5461,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\Backdrop_cards.jpg": {
@@ -5473,10 +5473,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\Emulators2_Fanart.jpg": {
@@ -5485,10 +5485,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\backdrop_chess.jpg": {
@@ -5497,10 +5497,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\backdrop_chessboard.jpg": {
@@ -5509,10 +5509,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Games\\backdrop_console.jpg": {
@@ -5521,10 +5521,10 @@
    1620
   ],
   "to": [
-   4320,
-   2430
+   6480,
+   3645
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\Brook.jpg": {
@@ -5533,10 +5533,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\Dawn.jpg": {
@@ -5545,10 +5545,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\IndianSummer.jpg": {
@@ -5557,10 +5557,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\Lagoon.jpg": {
@@ -5569,10 +5569,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\LastLight.jpg": {
@@ -5581,10 +5581,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\Sundown.jpg": {
@@ -5593,10 +5593,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\Sunset.jpg": {
@@ -5605,10 +5605,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\glimpseofsun.jpg": {
@@ -5617,10 +5617,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Landscape\\purplehaze.jpg": {
@@ -5629,10 +5629,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Music\\Blue Abstract.jpg": {
@@ -5641,10 +5641,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Music\\Musicvids.png": {
@@ -5665,10 +5665,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Music\\backdrop_Music1.jpg": {
@@ -5677,10 +5677,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Music\\backdrop_Music2.jpg": {
@@ -5689,10 +5689,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Music\\backdrop_radio.jpg": {
@@ -5701,10 +5701,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\News\\backdrop_mynews.jpg": {
@@ -5713,10 +5713,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\News\\backdrop_scorecenter.png": {
@@ -5737,10 +5737,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\News\\backdrop_world.jpg": {
@@ -5749,10 +5749,10 @@
    1080
   ],
   "to": [
-   2880,
-   1620
+   4320,
+   2430
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\News\\hover_myworldmap.jpg": {
@@ -5761,10 +5761,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Pictures\\backdrop_pictures.JPG": {
@@ -5773,10 +5773,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Pictures\\backdrop_pictures1.JPG": {
@@ -5785,10 +5785,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Pictures\\backdrop_pictures2.jpg": {
@@ -5797,10 +5797,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Pictures\\backdrop_pictures4.jpg": {
@@ -5809,10 +5809,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Plugins\\backdrop_hdd.jpg": {
@@ -5821,10 +5821,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Plugins\\backdrop_plugins.jpg": {
@@ -5833,10 +5833,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Plugins\\backdrop_settings.jpg": {
@@ -5845,10 +5845,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Plugins\\backdrop_system.jpg": {
@@ -5857,10 +5857,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Albania.jpg": {
@@ -5869,10 +5869,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\BoraBora.jpg": {
@@ -5881,10 +5881,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\China.jpg": {
@@ -5893,10 +5893,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Dresden.jpg": {
@@ -5905,10 +5905,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\France.jpg": {
@@ -5917,10 +5917,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Greenland.jpg": {
@@ -5929,10 +5929,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\HongKong.jpg": {
@@ -5941,10 +5941,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\India.jpg": {
@@ -5953,10 +5953,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Ireland.jpg": {
@@ -5965,10 +5965,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Italy.jpg": {
@@ -5977,10 +5977,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Lake Heron NZ.JPG": {
@@ -5989,10 +5989,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Louvre.jpg": {
@@ -6001,10 +6001,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Maldives.jpg": {
@@ -6013,10 +6013,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\New Zealand.jpg": {
@@ -6025,10 +6025,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\New Zealand2.jpg": {
@@ -6037,10 +6037,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Portugal.jpg": {
@@ -6049,10 +6049,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Rome.jpg": {
@@ -6061,10 +6061,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\San Francisco.jpg": {
@@ -6073,10 +6073,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Scotland.jpg": {
@@ -6085,10 +6085,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Taipei.jpg": {
@@ -6097,10 +6097,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Vecors France.jpg": {
@@ -6109,10 +6109,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Venice.jpg": {
@@ -6121,10 +6121,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Travel\\Venice2.jpg": {
@@ -6133,10 +6133,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\TV\\backdrop_tv.jpg": {
@@ -6145,10 +6145,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\TV\\backdrop_tv2.jpg": {
@@ -6157,10 +6157,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\TV\\backdrop_tv3.jpg": {
@@ -6169,10 +6169,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\TV\\backdrop_tvseries.jpg": {
@@ -6181,10 +6181,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\Anime2_DefaultBackground.jpg": {
@@ -6193,10 +6193,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\backdrop_myvideos.jpg": {
@@ -6205,10 +6205,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\backdrop_myvideos2.jpg": {
@@ -6217,10 +6217,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\backdrop_myvideos3.jpg": {
@@ -6229,10 +6229,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\backdrop_popcorn.jpg": {
@@ -6241,10 +6241,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Video\\projector.jpg": {
@@ -6253,10 +6253,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\-1.jpg": {
@@ -6265,10 +6265,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\0.jpg": {
@@ -6277,10 +6277,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\1.jpg": {
@@ -6289,10 +6289,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\10.jpg": {
@@ -6301,10 +6301,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\11.jpg": {
@@ -6313,10 +6313,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\12.jpg": {
@@ -6325,10 +6325,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\13.jpg": {
@@ -6337,10 +6337,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\14.jpg": {
@@ -6349,10 +6349,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\15.jpg": {
@@ -6361,10 +6361,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\16.jpg": {
@@ -6373,10 +6373,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\17.jpg": {
@@ -6385,10 +6385,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\18.jpg": {
@@ -6397,10 +6397,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\19.jpg": {
@@ -6409,10 +6409,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\2.jpg": {
@@ -6421,10 +6421,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\20.jpg": {
@@ -6433,10 +6433,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\21.jpg": {
@@ -6445,10 +6445,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\22.jpg": {
@@ -6457,10 +6457,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\23.jpg": {
@@ -6469,10 +6469,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\24.jpg": {
@@ -6481,10 +6481,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\25.jpg": {
@@ -6493,10 +6493,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\26.jpg": {
@@ -6505,10 +6505,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\27.jpg": {
@@ -6517,10 +6517,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\28.jpg": {
@@ -6529,10 +6529,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\29.jpg": {
@@ -6541,10 +6541,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\3.jpg": {
@@ -6553,10 +6553,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\30.jpg": {
@@ -6565,10 +6565,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\31.jpg": {
@@ -6577,10 +6577,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\32.jpg": {
@@ -6589,10 +6589,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\33.jpg": {
@@ -6601,10 +6601,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\34.jpg": {
@@ -6613,10 +6613,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\35.jpg": {
@@ -6625,10 +6625,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\36.jpg": {
@@ -6637,10 +6637,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\37.jpg": {
@@ -6649,10 +6649,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\38.jpg": {
@@ -6661,10 +6661,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\39.jpg": {
@@ -6673,10 +6673,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\4.jpg": {
@@ -6685,10 +6685,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\40.jpg": {
@@ -6697,10 +6697,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\41.jpg": {
@@ -6709,10 +6709,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\42.jpg": {
@@ -6721,10 +6721,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\43.jpg": {
@@ -6733,10 +6733,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\44.jpg": {
@@ -6745,10 +6745,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\45.jpg": {
@@ -6757,10 +6757,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\46.jpg": {
@@ -6769,10 +6769,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\47.jpg": {
@@ -6781,10 +6781,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\5.jpg": {
@@ -6793,10 +6793,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\6.jpg": {
@@ -6805,10 +6805,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\7.jpg": {
@@ -6817,10 +6817,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\8.jpg": {
@@ -6829,10 +6829,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\9.jpg": {
@@ -6841,10 +6841,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\animations\\Weather\\na.jpg": {
@@ -6853,10 +6853,10 @@
    405
   ],
   "to": [
-   1080,
-   608
+   1620,
+   912
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\FritzBox\\CallMonitor.Missing.png": {
@@ -13105,10 +13105,10 @@
    720
   ],
   "to": [
-   1920,
-   1080
+   2880,
+   1620
   ],
-  "how": "lanczos",
+  "how": "esrgan",
   "status": "ok"
  },
  "Media\\MyAnime\\anime2_ArrowLeft_64.png": {
