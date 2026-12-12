@@ -1,0 +1,183 @@
+{
+ "skin": "C:/ProgramData/Team MediaPortal/MediaPortal/skin/MayaHD",
+ "xml_files": 479,
+ "parse_errors": [],
+ "unresolved_textures": {
+  "button_small_settings_nofocus02.png": [
+   "ARGUS_RadioGuide.xml",
+   "ARGUS_TvGuide.xml",
+   "custom files\\mytvguide10rows.xml",
+   "custom files\\mytvguide7rows.xml"
+  ],
+  "basichome_weather_bg.png": [
+   "BasicHome.forcast.WorldWeather.xml"
+  ],
+  "BBCWeather\\header_BBCWeather.png": [
+   "BBCWeather.xml"
+  ],
+  "BBCWeather\\five_day_group.png": [
+   "BBCWeather.xml"
+  ],
+  "BBCWeather\\map_background.png": [
+   "BBCWeather.xml"
+  ],
+  "BBCWeather\\overlay.png": [
+   "BBCWeather.xml"
+  ],
+  "scrollbar_bg.png": [
+   "common.facade.music.xml"
+  ],
+  "scrollbar_left_hor.png": [
+   "WorldWeatherImage.xml",
+   "common.facade.music.xml",
+   "common.facade.pictures.xml",
+   "common.facade.youtube.xml"
+  ],
+  "scrollbar_right_hor.png": [
+   "WorldWeatherImage.xml",
+   "common.facade.music.xml",
+   "common.facade.pictures.xml",
+   "common.facade.youtube.xml"
+  ],
+  "dialogue_shutdown_focus.png": [
+   "DialogMvMultiSelect.xml",
+   "dialogProgress.xml"
+  ],
+  "dialogue_shutdown_nofocus.png": [
+   "DialogMvMultiSelect.xml",
+   "dialogProgress.xml"
+  ],
+  "album_preview_thumb_background.png": [
+   "infoservice.twitter.xml"
+  ],
+  "MovingPictures\\menu_focus.png": [
+   "custom files\\movingpictures.facade.noinfo.xml",
+   "custom files\\movingpictures.facade.xml",
+   "movingpictures.facade.xml"
+  ],
+  "dialog_button_nofocus.png": [
+   "custom files\\movingpictures.facade.noinfo.xml",
+   "custom files\\movingpictures.facade.xml",
+   "movingpictures.facade.xml"
+  ],
+  "Logos\\audio\\pcm_20.png": [
+   "movingpictures.mediainfo.filmstrip.xml",
+   "movingpictures.mediainfo.thumbview.xml"
+  ],
+  "list_background_focus_ledon.png": [
+   "MP1StudioSettings.xml"
+  ],
+  "list_background_nofocus_ledon.png": [
+   "MP1StudioSettings.xml"
+  ],
+  "Animations\\Background_stage.png": [
+   "MusicMenu.xml"
+  ],
+  "Playing_cover.png": [
+   "myEmulators.xml"
+  ],
+  "backgroundtop.png": [
+   "MyFilmsCoverManager.xml"
+  ],
+  "DVD Cover.png": [
+   "MyFilmsCoverManager.xml"
+  ],
+  "bg_left.png": [
+   "MyFilmsCoverManager.xml"
+  ],
+  "dialogue_exit_focus.png": [
+   "MyFilmsDialogMultiSelect.xml"
+  ],
+  "dialogue_exit_nofocus.png": [
+   "MyFilmsDialogMultiSelect.xml"
+  ],
+  "coverart_logo.png": [
+   "MyMusicCoverArtGrabberProgress.xml",
+   "MyMusicCoverArtGrabberResults.xml"
+  ],
+  "amazonlogo.png": [
+   "MyMusicCoverArtGrabberProgress.xml",
+   "MyMusicCoverArtGrabberResults.xml"
+  ],
+  "VisualizationTrackInfo.png": [
+   "MyMusicFullScreenVisualization.xml"
+  ],
+  "logo_crossfade.png": [
+   "MyMusicFullScreenVisualization.xml"
+  ],
+  "video+2x.png": [
+   "myonlinevideosFullScreen.xml",
+   "mytvFullScreen.xml",
+   "videoFullScreen.xml",
+   "youtubeFullScreen.xml"
+  ],
+  "video+4x.png": [
+   "myonlinevideosFullScreen.xml",
+   "mytvFullScreen.xml",
+   "videoFullScreen.xml",
+   "youtubeFullScreen.xml"
+  ],
+  "video+8x.png": [
+   "myonlinevideosFullScreen.xml",
+   "mytvFullScreen.xml",
+   "videoFullScreen.xml",
+   "youtubeFullScreen.xml"
+  ],
+  "video+16x.png": [
+   "myonlinevideosFullScreen.xml",
+   "mytvFullScreen.xml",
+   "videoFullScreen.xml",
+   "youtubeFullScreen.xml"
+  ],
+  "video+32x.png": [
+   "myonlinevideosFullScreen.xml",
+   "mytvFullScreen.xml",
+   "videoFullScreen.xml",
+   "youtubeFullScreen.xml"
+  ],
+  "osd_settings_bookmark_focus.png": [
+   "TVOSD.xml",
+   "myonlinevideosOSD.xml",
+   "videoOSD.xml"
+  ],
+  "osd_settings_bookmark_nofocus.png": [
+   "myonlinevideosOSD.xml"
+  ],
+  "button_green_focus_165x32.png": [
+   "TVOSD.xml",
+   "myonlinevideosOSD.xml",
+   "videoOSD.xml"
+  ],
+  "button_green_nofocus_165x32.png": [
+   "TVOSD.xml",
+   "myonlinevideosOSD.xml",
+   "videoOSD.xml"
+  ],
+  "thumbs\\ars_article.png": [
+   "myrss.xml"
+  ],
+  "MyTrailers/MostPopular.png": [
+   "mytrailers.index.xml"
+  ],
+  "album_background_focus.png": [
+   "mytvpriorities.xml",
+   "youtube.facade.xml"
+  ]
+ },
+ "unresolved_texture_count": 52,
+ "unknown_fonts": {
+  "-": [
+   "TVOSD.xml",
+   "myonlinevideosOSD.xml",
+   "videoOSD.xml"
+  ]
+ },
+ "missing_imports": {},
+ "images": 1771,
+ "images_over_1920": 0,
+ "images_over_1920_detail": [],
+ "palette_pngs": 32,
+ "skin_version": null,
+ "theme_versions": {},
+ "distinct_window_ids": 827
+}

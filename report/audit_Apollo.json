@@ -1,0 +1,207 @@
+{
+ "skin": "C:/ProgramData/Team MediaPortal/MediaPortal/skin/Apollo",
+ "xml_files": 538,
+ "parse_errors": [],
+ "unresolved_textures": {
+  "background_02.jpg": [
+   "ALTERNATE mytvhomeServer.xml",
+   "wikipedia.xml"
+  ],
+  "togglebutton-on-focusTV.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "togglebutton-on-nofocusTV.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "togglebutton-off-focusTV.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "togglebutton-off-nofocusTV.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "LCD.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "osd_progress_background_medium.png": [
+   "ALTERNATE mytvhomeServer.xml"
+  ],
+  "background_coverflow.png": [
+   "BingImage.xml"
+  ],
+  "scrollbar_bg.png": [
+   "Emulators2.facade.xml",
+   "TVSeries.Facade.extended.xml",
+   "TVSeries.Facade.xml",
+   "Themes\\Darkness\\Emulators2.facade.xml"
+  ],
+  "scrollbar_left_hor.png": [
+   "Emulators2.facade.xml",
+   "TVSeries.Facade.extended.xml",
+   "TVSeries.Facade.xml",
+   "Themes\\Darkness\\Emulators2.facade.xml"
+  ],
+  "scrollbar_right_hor.png": [
+   "Emulators2.facade.xml",
+   "TVSeries.Facade.extended.xml",
+   "TVSeries.Facade.xml",
+   "Themes\\Darkness\\Emulators2.facade.xml"
+  ],
+  "if.png": [
+   "common.osd.buttons.xml"
+  ],
+  "volume_back.png": [
+   "common.play.xml"
+  ],
+  "volumelevel.png": [
+   "common.play.xml",
+   "myonlinevideosFullScreen.xml"
+  ],
+  "osd_progress_background.png": [
+   "DialogFile.xml",
+   "LogoManager.xml",
+   "Themes\\Darkness\\LogoManager.xml",
+   "mvCentral.StatsAndInfo.xml"
+  ],
+  "list_sub_focus.png": [
+   "DialogFile.xml",
+   "DialogTVConflict.xml",
+   "RadioTimeMiniGuide.xml",
+   "mytvpriorities.xml"
+  ],
+  "list_sub_nofocus.png": [
+   "DialogFile.xml",
+   "DialogTVConflict.xml",
+   "RadioTimeMiniGuide.xml",
+   "mytvpriorities.xml"
+  ],
+  "UserRatingStarOn.png": [
+   "DialogPinCode.xml",
+   "TVSeries.PinCodeDialog.xml",
+   "TVSeries.RatingDialog.xml",
+   "dialogGeneralRating.xml"
+  ],
+  "UserRatingStarOff.png": [
+   "DialogPinCode.xml",
+   "TVSeries.PinCodeDialog.xml",
+   "TVSeries.RatingDialog.xml",
+   "dialogGeneralRating.xml"
+  ],
+  "osd_play_focus.png": [
+   "dialogRating.xml"
+  ],
+  "osd_play_nofocus.png": [
+   "dialogRating.xml"
+  ],
+  "unwatched_icon.png": [
+   "movingpictures.filmstripview.xml"
+  ],
+  "list_background_focus_ledon.png": [
+   "MP1StudioSettings.xml"
+  ],
+  "list_background_nofocus_ledon.png": [
+   "MP1StudioSettings.xml"
+  ],
+  "Animations\\Background_stage.png": [
+   "MusicMenu.xml"
+  ],
+  "play_enabled.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml",
+   "videoOverlay.xml"
+  ],
+  "pause_enabled.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml",
+   "videoOverlay.xml",
+   "videoOverlayTop.xml"
+  ],
+  "fastforward_enabled.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml",
+   "videoOverlay.xml",
+   "videoOverlayTop.xml"
+  ],
+  "rew_enabled.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml",
+   "videoOverlay.xml",
+   "videoOverlayTop.xml"
+  ],
+  "logo_gap.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml"
+  ],
+  "logo_gapless.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml"
+  ],
+  "logo_crossfade.png": [
+   "MyMusicFullScreenVisualization.xml",
+   "musicOverlay.xml"
+  ],
+  "smallart_shadow.png": [
+   "MyMusicPlayingNow.xml",
+   "MyMusicPlayingNowAnVU.xml",
+   "MyMusicPlayingNowLedVU.xml",
+   "Themes\\Darkness\\MyMusicPlayingNow.xml"
+  ],
+  "music_logo.png": [
+   "Themes\\Darkness\\myLyrics.xml",
+   "myLyrics.xml"
+  ],
+  "nowplaying_background.png": [
+   "Themes\\Darkness\\myLyrics.xml",
+   "myLyrics.xml"
+  ],
+  "coverart_logo.png": [
+   "MyMusicCoverArtGrabberProgress.xml"
+  ],
+  "amazonlogo.png": [
+   "MyMusicCoverArtGrabberProgress.xml",
+   "MyMusicCoverArtGrabberResults.xml"
+  ],
+  "osd_progress_BH Music.jpg": [
+   "MyMusicCoverArtGrabberProgress.xml"
+  ],
+  "VisualizationTrackInfo.png": [
+   "MyMusicFullScreenVisualization.xml"
+  ],
+  "logo_stop.png": [
+   "MyMusicFullScreenVisualization.xml"
+  ]
+ },
+ "unresolved_texture_count": 65,
+ "unknown_fonts": {
+  "font22": [
+   "MP1StudioSettings.xml"
+  ],
+  "font111": [
+   "Themes\\Darkness\\mytvschedulerServer.xml",
+   "mytvschedulerServer.xml"
+  ],
+  "font18bold": [
+   "Themes\\Darkness\\WorldWeatherHistoryCondition.xml",
+   "WorldWeatherHistoryCondition.xml"
+  ],
+  "font8": [
+   "Themes\\Darkness\\WorldWeatherHistoryCondition.xml",
+   "WorldWeatherHistoryCondition.xml"
+  ],
+  "font16bold": [
+   "Themes\\Darkness\\WorldWeatherHistoryCondition.xml",
+   "WorldWeatherHistoryCondition.xml"
+  ]
+ },
+ "missing_imports": {},
+ "images": 1508,
+ "images_over_1920": 0,
+ "images_over_1920_detail": [],
+ "palette_pngs": 27,
+ "skin_version": null,
+ "theme_versions": {
+  "Darkness": null,
+  "default": null,
+  "Fanart": null
+ },
+ "distinct_window_ids": 752
+}
