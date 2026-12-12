@@ -98,3 +98,14 @@ aber noch nicht gemacht.
 
 Die 92 großen Backdrops außerhalb der Hero-Gruppe liefen im Batch nur teilweise
 durch (GPU-Zeit ~30 s/Bild); sie bleiben vorerst bei Lanczos.
+
+### Abschluss 4.0.4 (12.12.2026)
+
+- Die 25 großen opaken PNGs (u. a. `background.png`, Wetter `day/night`,
+  14 Theme-Previews) wurden einzeln per ESRGAN nachgezogen; der Batch war an
+  einem dieser Dateien gescheitert.
+- Verteilung im Manifest: 1.873 `esrgan-alpha`, 158 `esrgan`, 44 `lanczos`.
+- pngquant danach: 957 PNGs, 64,7 MB -> 37,2 MB.
+- Paket `aMPed-4.0.4.0-MP139.mpe1`, 187.439.381 B.
+- Isolierter Lebenszyklus vollständig: 2.621 Dateien + 6 x64-Plugins, Uninstall
+  auf 0 Dateien, Registrierung entfernt.

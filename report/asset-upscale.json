@@ -460,16 +460,12 @@
   "status": "ok"
  },
  "Media\\TVguideHeader.png": {
-  "from": [
-   720,
-   40
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   60
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   90
+  ]
  },
  "Media\\Thumb_Mask.png": {
   "how": "esrgan-alpha",
@@ -676,16 +672,12 @@
   ]
  },
  "Media\\background.png": {
-  "from": [
-   1280,
-   720
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1920,
-   1080
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   2880,
+   1620
+  ]
  },
  "Media\\background_glass_menu_area.png": {
   "how": "esrgan-alpha",
@@ -2636,16 +2628,12 @@
   ]
  },
  "Media\\list_sub_focus.png": {
-  "from": [
-   750,
-   50
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1125,
-   75
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1688,
+   112
+  ]
  },
  "Media\\list_sub_nofocus.png": {
   "how": "esrgan-alpha",
@@ -3392,16 +3380,12 @@
   "status": "ok"
  },
  "Media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Media\\previewbackground.png": {
   "from": [
@@ -4736,16 +4720,12 @@
   ]
  },
  "Media\\vertical-line.png": {
-  "from": [
-   40,
-   720
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   60,
-   1080
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   90,
+   1620
+  ]
  },
  "Media\\video+16x.png": {
   "how": "esrgan-alpha",
@@ -5648,16 +5628,12 @@
   "status": "ok"
  },
  "Media\\animations\\Music\\Musicvids.png": {
-  "from": [
-   1920,
-   1080
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   2880,
-   1620
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   4320,
+   2430
+  ]
  },
  "Media\\animations\\Music\\Speakergrill.jpg": {
   "from": [
@@ -5720,16 +5696,12 @@
   "status": "ok"
  },
  "Media\\animations\\News\\backdrop_scorecenter.png": {
-  "from": [
-   1920,
-   1080
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   2880,
-   1620
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   4320,
+   2430
+  ]
  },
  "Media\\animations\\News\\backdrop_wikipedia.jpg": {
   "from": [
@@ -16752,52 +16724,36 @@
   ]
  },
  "Media\\WorldWeather\\GeoClock\\high\\day.png": {
-  "from": [
-   1920,
-   960
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   2880,
-   1440
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   4320,
+   2160
+  ]
  },
  "Media\\WorldWeather\\GeoClock\\high\\night.png": {
-  "from": [
-   1920,
-   960
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   2880,
-   1440
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   4320,
+   2160
+  ]
  },
  "Media\\WorldWeather\\GeoClock\\low\\day.png": {
-  "from": [
-   960,
-   480
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1440,
-   720
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   2160,
+   1080
+  ]
  },
  "Media\\WorldWeather\\GeoClock\\low\\night.png": {
-  "from": [
-   960,
-   480
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1440,
-   720
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   2160,
+   1080
+  ]
  },
  "Media\\WorldWeather\\GeoClock\\low\\pin.png": {
   "how": "esrgan-alpha",
@@ -17240,171 +17196,115 @@
   ]
  },
  "Themes\\aMPed\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Arctic Ice\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Bollywood\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Forest\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Inferno\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Midas Touch\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Midnight\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Mist\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Monochrome\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Moonlight\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\MP\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Super Blue\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Tropical\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  },
  "Themes\\Wine Glass\\media\\preview.png": {
-  "from": [
-   720,
-   405
-  ],
+  "how": "esrgan",
+  "status": "ok",
   "to": [
-   1080,
-   608
-  ],
-  "how": "lanczos",
-  "status": "ok"
+   1620,
+   912
+  ]
  }
 }
