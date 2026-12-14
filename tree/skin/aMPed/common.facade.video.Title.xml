@@ -62,18 +62,18 @@
 								<description>background</description>
 								<type>image</type>
 								<posX>0</posX>
-								<posY>40</posY>
-								<width>190</width>
-								<height>280</height>
+								<posY>60</posY>
+								<width>285</width>
+								<height>420</height>
 								<texture mask="Picturethumbmask.png">context_background.png</texture>
 							</control>
 							<control>
 								<description>Info Guide</description>
 								<type>fadelabel</type>
 								<id>0</id>
-								<posX>10</posX>
-								<posY>120</posY>
-								<width>170</width>
+								<posX>15</posX>
+								<posY>180</posY>
+								<width>255</width>
 								<align>center</align>
 								<label>F3</label>
 								<textcolor>ffdddddd</textcolor>
@@ -86,10 +86,10 @@
 								<description>Yellow Button</description>
 								<type>image</type>
 								<id>0</id>
-								<posX>80</posX>
-								<posY>165</posY>
-								<width>25</width>
-								<height>25</height>
+								<posX>120</posX>
+								<posY>247</posY>
+								<width>37</width>
+								<height>37</height>
 								<align>center</align>
 								<texture>remote_yellow.png</texture>
 								<keepaspectratio>yes</keepaspectratio>
@@ -99,9 +99,9 @@
 								<description>Info Guide</description>
 								<type>fadelabel</type>
 								<id>0</id>
-								<posX>10</posX>
-								<posY>205</posY>
-								<width>170</width>
+								<posX>15</posX>
+								<posY>307</posY>
+								<width>255</width>
 								<align>center</align>
 								<label>Lookup</label>
 								<textcolor>ffdddddd</textcolor>
@@ -119,11 +119,11 @@
                 <description>playlist listcontrol</description>
                 <type>playlistcontrol</type>
                 <id>50</id>
-                <posY>150</posY>
+                <posY>225</posY>
                 <onleft>2</onleft>
                 <onright>4444</onright>
 			</control>
 		  </control>
         </control>
     </controls>
-</window>
+</window>

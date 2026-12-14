@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="general">
+    <entry name="Theme">aMPed</entry>
+    <entry name="ScreenSize">16x9</entry>
+    <entry name="FontSize">15pt</entry>
+    <entry name="VideoSharesLayout">Covers</entry>
+    <entry name="TVGuideLayout">10 lines</entry>
+    <entry name="basicHomeLayout">revaMPed</entry>
+	<entry name="listslayout">Fanart</entry>
+    <entry name="ListWidth">375</entry>
+    <entry name="ListWidthW">320</entry>
+	<entry name="UseThumbAsBackdrop">no</entry>
+	<entry name="UseBigCovers">no</entry>
+	<entry name="UseDateFormat">yes</entry>
+	<entry name="aMPedLogo">yes</entry>
+  </section>
+ <section name="previews">
+    <entry name="2.0">preview classic.png</entry>
+    <entry name="3.0">preview revaMPed.png</entry>
+  </section>
+ <section name="backdrops">
+    <entry name="BackDropLayout">1</entry>
+  </section>
+</profile>

@@ -1,0 +1,501 @@
+﻿<window>
+  <id>6110</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:Anime3 Downloads</define>
+	<define property="true">#header.hover:hover_my anime.png</define>
+    <define>#multiimagepath:Plugins</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+	<define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for torrents page</description>
+	  <id>1600</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for search page</description>
+	  <id>1601</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for browse torrents page</description>
+	  <id>1602</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for torrent files page</description>
+	  <id>1603</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for search page - where we looking for a specified episode</description>
+	  <id>1604</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+    <control Style="Title Label">
+	  <description>Top title</description>
+	  <type>label</type>
+	  <id>0</id>
+	  <label>Downloads</label>
+	</control>
+	
+	<!-- :::::::::::::::::::::::::::::: TORRENTS :::::::::::::::::::::::::::::: -->
+	<control>
+		<description>composite control </description>
+		<type>facadeview</type>
+		<id>50</id>
+		<control Style="Album">
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<onleft>801</onleft>
+			<onright>803</onright>
+			<width>820</width>
+			<visible allowhiddenfocus="true">[control.hasfocus(50)|control.isvisible(10101)]</visible>
+			<animation delay="200" effect="Fade" end="100" start="0" time="200">Visible</animation>
+			<animation effect="Fade" end="0" start="100" time="200">Hidden</animation>
+		</control>
+	</control>
+
+	<!--  ************** Hidden Menu *****************  -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>801</defaultcontrol>
+		<onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>button group</description>
+			<type>group</type>
+			<posY>190</posY>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+		  <control>
+					<description>Torrent Monitor</description>
+					<type>button</type>
+					<id>801</id>
+					<label>Torrent Monitor</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>926</onup>
+					<ondown>802</ondown>
+				</control>
+				<control>
+					<description>Search</description>
+					<type>button</type>
+					<id>802</id>
+					<label>Search</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>801</onup>
+					<ondown>803</ondown>
+				</control>
+				<control>
+					<description>Browse Torrents</description>
+					<type>button</type>
+					<id>803</id>
+					<label>Browse Torrents</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>802</onup>
+					<ondown>920</ondown>
+				</control>
+				<control>
+					<description>Continue Watching...</description>
+					<type>button</type>
+					<id>920</id>
+					<label>Continue Watching...</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>803</onup>
+					<ondown>921</ondown>
+				</control>
+				<control>
+					<description>Utilities</description>
+					<type>button</type>
+					<id>921</id>
+					<label>Utilities</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>920</onup>
+					<ondown>922</ondown>
+				</control>
+				<control>
+					<description>Calendar</description>
+					<type>button</type>
+					<id>922</id>
+					<label>Calendar</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>921</onup>
+					<ondown>925</ondown>
+				</control>
+				<control>
+					<description>Recommendations</description>
+					<type>button</type>
+					<id>925</id>
+					<label>Recommendations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>922</onup>
+					<ondown>926</ondown>
+				</control>
+				<control>
+					<description>Something Random</description>
+					<type>button</type>
+					<id>926</id>
+					<label>Something Random</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>925</onup>
+					<ondown>801</ondown>
+				</control>
+		  </control>
+	  </control>
+
+	  <!-- :::::::::::::::::::::::::::::: TORRENTS PAGE :::::::::::::::::::::::::::::: -->
+
+    <control>
+      <description>Torrents group</description>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+	  <visible>Control.IsVisible(1600)+[!control.hasfocus(901)+!control.hasfocus(902)+!control.hasfocus(801)+!control.hasfocus(802)+!control.hasfocus(803)|control.isvisible(10101)]</visible>
+	  <animation effect="slide" time="0" end="170,0" condition="control.isvisible(10101)">conditional</animation>
+		<control Style="View">
+		  <type>label</type>
+		  <label>Torrents</label>
+		  <posY>180</posY>
+		</control>
+
+		<control>
+		  <type>label</type>
+		  <label>#Anime3.Torrent.Summary</label>
+		  <posX>220</posX>
+		  <posY>180</posY>
+		  <width>550</width>
+		</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT DETAILS :::::::::::::::::::::::::::::: -->
+
+	<control>
+	  <type>label</type>
+	  <label>Name</label>
+	  <posX>30</posX>
+	  <posY>220</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Name</label>
+	  <posX>220</posX>
+	  <posY>220</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Size</label>
+	  <posX>30</posX>
+	  <posY>260</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Size</label>
+	  <posX>220</posX>
+	  <posY>260</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Done</label>
+	  <posX>30</posX>
+	  <posY>300</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Done</label>
+	  <posX>220</posX>
+	  <posY>300</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Down Speed</label>
+	  <posX>30</posX>
+	  <posY>340</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.DownloadSpeed</label>
+	  <posX>220</posX>
+	  <posY>340</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Up Speed</label>
+	  <posX>30</posX>
+	  <posY>380</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.UploadSpeed</label>
+	  <posX>220</posX>
+	  <posY>380</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Downloaded</label>
+	  <posX>30</posX>
+	  <posY>420</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Downloaded</label>
+	  <posX>220</posX>
+	  <posY>420</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Uploaded</label>
+	  <posX>30</posX>
+	  <posY>460</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Uploaded</label>
+	  <posX>220</posX>
+	  <posY>460</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Ratio</label>
+	  <posX>30</posX>
+	  <posY>500</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Ratio</label>
+	  <posX>220</posX>
+	  <posY>500</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Seeds</label>
+	  <posX>30</posX>
+	  <posY>540</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Seeds (#Anime3.Torrent.SInSwarm)</label>
+	  <posX>220</posX>
+	  <posY>540</posY>
+	  <width>220</width>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Peers</label>
+	  <posX>30</posX>
+	  <posY>590</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.Torrent.Peers (#Anime3.Torrent.PInSwarm)</label>
+	  <posX>220</posX>
+	  <posY>590</posY>
+	  <width>220</width>
+	  <visible>Control.IsVisible(1600)</visible>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT FILES PAGE :::::::::::::::::::::::::::::: -->
+
+    <control Style="View">
+	  <type>label</type>
+	  <label>Torrent Files</label>
+	  <posY>180</posY>
+	  <visible>Control.IsVisible(1603)+!control.hasfocus(901)+!control.hasfocus(902)+!control.hasfocus(801)+!control.hasfocus(802)+!control.hasfocus(803)</visible>
+	</control>
+
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.TorrentFile.Summary</label>
+	  <posX>220</posX>
+	  <posY>180</posY>
+	  <width>250</width>
+	  <visible>Control.IsVisible(1603)</visible>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT FILE DETAILS :::::::::::::::::::::::::::::: -->
+
+	<control>
+	  <type>label</type>
+	  <label>Name</label>
+	  <posX>30</posX>
+	  <posY>220</posY>
+	  <visible>Control.IsVisible(1603)</visible>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.TorrentFile.Name</label>
+	  <posX>220</posX>
+	  <posY>220</posY>
+	  <width>220</width>
+	  <visible>Control.IsVisible(1603)</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Size</label>
+	  <posX>30</posX>
+	  <posY>210</posY>
+	  <visible>Control.IsVisible(1603)</visible>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.TorrentFile.Size</label>
+	  <posX>200</posX>
+	  <posY>210</posY>
+	  <width>220</width>
+	  <visible>Control.IsVisible(1603)</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Downloaded</label>
+	  <posX>30</posX>
+	  <posY>240</posY>
+	  <visible>Control.IsVisible(1603)</visible>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.TorrentFile.Downloaded</label>
+	  <posX>200</posX>
+	  <posY>240</posY>
+	  <width>220</width>
+	  <visible>Control.IsVisible(1603)</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>Priority</label>
+	  <posX>30</posX>
+	  <posY>270</posY>
+	  <visible>Control.IsVisible(1603)</visible>
+	  <textcolor>#amped.text2f.color</textcolor>
+	</control>
+	<control>
+	  <type>label</type>
+	  <label>#Anime3.TorrentFile.Priority</label>
+	  <posX>200</posX>
+	  <posY>270</posY>
+	  <width>220</width>
+	  <visible>Control.IsVisible(1603)</visible>
+	</control>
+	</control>
+	<!-- :::::::::::::::::::::::::::::: SEARCH PAGE :::::::::::::::::::::::::::::: -->
+
+    <control Style="View">
+	  <type>label</type>
+	  <label>137</label>
+	  <visible>Control.IsVisible(1601)+!control.hasfocus(901)+!control.hasfocus(902)+!control.hasfocus(801)+!control.hasfocus(802)+!control.hasfocus(803)</visible>
+	</control>
+    <control Style="Title2">
+	  <type>textboxscrollup</type>
+	  <label>#Anime3.Search.Summary</label>
+	  <visible>Control.IsVisible(1601)+string.equals(#Anime3.Search.Summary)</visible>
+	</control>
+    <control Style="Count">
+	  <type>label</type>
+	  <label>#Anime3.Search.ResultDescription</label>
+	  <visible>Control.IsVisible(1601)</visible>
+	</control>
+    <control Style="Plot List">
+	  <type>fadelabel</type>
+	  <posY>635</posY>
+	  <label>| #(iif(neq(#Anime3.TorrentLink.SourceLong,''),'Source: #Anime3.TorrentLink.SourceLong | ',''))#(iif(neq(#Anime3.TorrentLink.Seeders,''),'Seeders: #Anime3.TorrentLink.Seeders | ',''))#(iif(neq(#Anime3.TorrentLink.Leechers,''),'Leechers: #Anime3.TorrentLink.Leechers | ',''))</label>
+	  <visible>Control.IsVisible(1601)</visible>
+	  <animation effect="slide" time="0" end="170,0" condition="!control.isvisible(10101)">conditional</animation>
+	</control>
+	<!-- :::::::::::::::::::::::::::::: SEARCH PAGE - Sub Group Details :::::::::::::::::::::::::::::: -->
+    <control Style="Ticker">
+	  <type>fadelabel</type>
+	  <label>| #(iif(neq(#Anime3.SubGroup.AnimeName,''),'Sub Group: #Anime3.SubGroup.AnimeName | ',''))#(iif(neq(#Anime3.SubGroup.EpisodeName,''),'Episode: #Anime3.SubGroup.EpisodeName | ',''))#(iif(neq(#Anime3.SubGroup.FileDetails,''),'Size: #Anime3.SubGroup.FileDetails | ',''))</label>
+	  <visible>Control.IsVisible(1601)+Control.IsVisible(1604)</visible>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: BROWSE TORRENTS PAGE :::::::::::::::::::::::::::::: -->
+	<control Style="View">
+		<description>Torrents</description>
+		<type>label</type>
+		<label>Torrents</label>
+		<visible>Control.IsVisible(1602)+control.hasfocus(50)</visible>
+	</control>
+    <control Style="Title2">
+	  <type>textboxscrollup</type>
+	  <label>Source: #Anime3.Browse.Source</label>
+	  <visible>Control.IsVisible(1602)</visible>
+	</control>
+    <control Style="Count">
+	  <type>label</type>
+	  <label>#Anime3.Browse.ResultDescription</label>
+	  <visible>Control.IsVisible(1602)</visible>
+	</control>
+    <control Style="Ticker5">
+	  <type>fadelabel</type>
+	  <label>| #(iif(neq(#Anime3.TorrentLink.Seeders,''),'Seeders: #Anime3.TorrentLink.Seeders | ',''))#(iif(neq(#Anime3.TorrentLink.Leechers,''),'Leechers: #Anime3.TorrentLink.Leechers | ',''))</label>
+	  <visible>Control.IsVisible(1602)</visible>
+	</control>
+
+    <!-- <control Style="Ticker">
+	  <type>fadelabel</type>
+	  <label>| #(iif(neq(#Anime3.Browse.Source,''),'Source: #Anime3.Browse.Source | ',''))#(iif(neq(#Anime3.TorrentLink.Name,''),'Name: #Anime3.TorrentLink.Name | ',''))#(iif(neq(#Anime3.TorrentLink.Size,''),'Size: #Anime3.TorrentLink.Size | ',''))#(iif(neq(#Anime3.TorrentLink.Seeders,''),'Seeders: #Anime3.TorrentLink.Seeders | ',''))#(iif(neq(#Anime3.TorrentLink.Leechers,''),'Leechers: #Anime3.TorrentLink.Leechers | ',''))</label>
+	  <visible>Control.IsVisible(1602)</visible>
+	</control>  -->
+  </controls>
+</window>

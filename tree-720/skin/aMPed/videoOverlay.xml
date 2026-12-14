@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>3000</id>
+    <defaultcontrol>99</defaultcontrol>
+    <controls>
+        <!--  Background -->
+		<control Style="Overlay BG">
+			<description>Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>470</posY>
+			<width>238</width>
+			<height>225</height>
+			<texture>basic_button_nofocus.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+			<visible>player.hasmedia</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+        <!-- Video/TV -->
+		<control Style="Video">
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posY>520</posY>
+			<width>192</width>
+			<height>112</height>
+			<action>18</action>
+			<textureFocus>tv_green_border.png</textureFocus>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>Player.hasmedia+!Control.isvisible(3337)+!Control.isvisible(3441)</visible>
+		</control>
+    </controls>
+</window>

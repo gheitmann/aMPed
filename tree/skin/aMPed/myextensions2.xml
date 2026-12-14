@@ -28,24 +28,24 @@
 		<visible>string.contains(#MPE.View.Name,Website</visible>
         <control>
             <type>image</type>
-			<width>100</width>
-			<height>25</height>
+			<width>150</width>
+			<height>37</height>
 		    <visible>string.equals(#MPE.Selected.JustAded,true)</visible>
             <texture>status_new.png</texture>
             <keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
-			<width>85</width>
-			<height>25</height>
+			<width>127</width>
+			<height>37</height>
 			<visible>string.equals(#MPE.Selected.Popular,true)</visible>			
             <texture>status_popular.png</texture>
             <keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
-			<width>145</width>
-			<height>25</height>
+			<width>217</width>
+			<height>37</height>
 			<visible>string.equals(#MPE.Selected.DeveloperPick,true)</visible>
             <texture>status_editorpick.png</texture>
             <keepaspectratio>yes</keepaspectratio>
@@ -53,7 +53,7 @@
 	</control>
 		<control Style="Watched">
             <type>image</type>
-			<width>30</width>
+			<width>45</width>
 			<valign>top</valign>
             <description>Update Image</description>
             <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
@@ -224,7 +224,7 @@
 			<type>fadelabel</type>
 			<description>Detail ticker</description>
 			<id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#mpei.updates</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<scrollStartDelaySec>5</scrollStartDelaySec>

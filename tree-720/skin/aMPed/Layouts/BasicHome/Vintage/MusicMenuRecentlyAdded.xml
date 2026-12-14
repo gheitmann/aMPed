@@ -1,0 +1,62 @@
+<window>
+  <controls>
+    <control>
+      <description>Recently Added Tickers</description>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+      <visible>plugin.isenabled(Latest Media Handler)</visible>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <!-- Common Ticker when no other ticker present -->
+      <control Style="Ticker2">
+        <description>TVSeries/Moving Pictures/MyFilms updates</description>
+        <type>fadelabel</type>
+        <id>98770</id>
+        <label>#(iif(and(neq(#latestMediaHandler.tvseries.latest.enabled,'false'), neq(#latestMediaHandler.tvseries.latest1.serieName,'')),'TV Series: #latestMediaHandler.tvseries.latest1.serieName #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName | #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName | #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName | ',''))#(iif(and(neq(#latestMediaHandler.movingpicture.latest.enabled,'false'), neq(#latestMediaHandler.movingpicture.latest1.title,'')),'Movies: #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year) | #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year) | #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year) | ',''))#(iif(and(neq(#latestMediaHandler.myfilms.latest.enabled,'false'), neq(#latestMediaHandler.myfilms.latest1.title,'')),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year) | #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year) | #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year) | ',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+!Control.isvisible(98771)+!Control.isvisible(98772)+!Control.isvisible(98773)+!Control.isvisible(98774)+!Control.isvisible(98775)+!Control.isvisible(98776)</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>TVSeries updates</description>
+        <type>fadelabel</type>
+        <id>98771</id>
+		<label>#(iif(neq(#latestMediaHandler.tvseries.latest1.serieName,''),'#(L(1300)): #latestMediaHandler.tvseries.latest1.serieName - #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest2.serieName,''),'| #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest3.serieName,''),'| #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName',''))</label>
+        <visible>no</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Moving Pictures updates</description>
+        <type>fadelabel</type>
+        <id>98772</id>
+		<label>#(iif(neq(#latestMediaHandler.movingpicture.latest1.title,''),'#(L(342)): #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest2.title,''),'| #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest3.title ,''),'| #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year)',''))</label>
+        <visible>no</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>TV Recordings updates</description>
+        <type>fadelabel</type>
+        <id>98773</id>
+		<label>#(iif(neq(#latestMediaHandler.tvrecordings.latest1.title,''),'#(L(604)): #latestMediaHandler.tvrecordings.latest1.title (#latestMediaHandler.tvrecordings.latest1.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest2.title,''),'| #latestMediaHandler.tvrecordings.latest2.title (#latestMediaHandler.tvrecordings.latest2.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest3.title ,''),'| #latestMediaHandler.tvrecordings.latest3.title (#latestMediaHandler.tvrecordings.latest3.dateAdded)',''))</label>
+        <visible>no</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Music updates</description>
+        <type>fadelabel</type>
+        <id>98774</id>
+        <label>#(L(2)): #latestMediaHandler.music.latest1.artist - #latestMediaHandler.music.latest1.album  | #latestMediaHandler.music.latest2.artist - #latestMediaHandler.music.latest2.album | #latestMediaHandler.music.latest3.artist - #latestMediaHandler.music.latest3.album</label>
+        <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.music.latest.enabled,True)+[control.hasfocus(2) | control.hasfocus(6) | control.hasfocus(7) | control.hasfocus(8) | control.hasfocus(3) | control.hasfocus(4) | control.hasfocus(12) | control.hasfocus(5) | control.hasfocus(11) | control.hasfocus(9) | control.hasfocus(10)]</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Pictures updates</description>
+        <type>fadelabel</type>
+        <id>98775</id>
+        <label>#(L(1)): #latestMediaHandler.picture.latest1.title | #latestMediaHandler.picture.latest2.title | #latestMediaHandler.picture.latest3.title</label>
+        <visible>no</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>My Films updates</description>
+        <type>fadelabel</type>
+        <id>98776</id>
+		<label>#(iif(neq(#latestMediaHandler.myfilms.latest1.title,''),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest2.title,''),'| #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest3.title ,''),'| #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year)',''))</label>
+        <visible>no</visible>
+      </control>
+    </control>
+  </controls>
+</window>

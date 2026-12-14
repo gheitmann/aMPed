@@ -53,7 +53,7 @@
 			<description>Icon Number</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-            <posY>540</posY>
+            <posY>810</posY>
 			<label>#WorldWeather.TodayIconNumber #WorldWeather.TodayIconDescription</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control> -->
@@ -71,7 +71,7 @@
 			<type>textboxscrollup</type>
 			<id>0</id>
 			<label>#WorldWeather.Action</label>
-			<posY>635</posY>
+			<posY>952</posY>
 			<visible>!string.equals(#WorldWeather.View,Condition)+!string.equals(#WorldWeather.View,Calendar)</visible>
             <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
 		</control>
@@ -91,7 +91,7 @@
 			<description>Weather provided by</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>590</posY>
+			<posY>885</posY>
 			<label>#WorldWeather.TranslationProvider #WorldWeather.ForecastProvider</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -101,8 +101,8 @@
 			<description>provider Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>145</posY>
-			<height>40</height>
+			<posY>217</posY>
+			<height>60</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastProviderImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -117,7 +117,7 @@
 			<description>Lsst Refresh</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>590</posY>
+			<posY>885</posY>
 			<label>#(L(184)): #WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
 			<animation effect="zoom" time="5" end="95,95" condition="true">conditional</animation>
@@ -128,7 +128,7 @@
 			<description>Refresh Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>190</posY>
+			<posY>285</posY>
 			<label>#(L(184)):</label>
 			<shadowColor>00083556</shadowColor>
 			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)|Control.hasfocus(44449)]</visible>
@@ -137,7 +137,7 @@
 			<description>Lsst Refresh</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<textcolor>90ffffff</textcolor>
 			<shadowColor>00083556</shadowColor>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
@@ -147,7 +147,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>190</posY>
+			<posY>285</posY>
 			<label>#(L(397)):</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<shadowColor>00083556</shadowColor>
@@ -160,7 +160,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<textcolor>90ffffff</textcolor>
 			<shadowColor>00083556</shadowColor>
@@ -175,7 +175,7 @@
 			<description>Current Details</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#(iif(neq(#WorldWeather.TodayWind,''),'#WorldWeather.TranslationWind: #WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection',''))#(iif(neq(#WorldWeather.TodayPressure,' '),' | #WorldWeather.TranslationPressure: #WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayBarometricPressure,' '),' #WorldWeather.TodayBarometricPressure',''))#(iif(neq(#WorldWeather.TodayPrecipitation,' '),' | #WorldWeather.TranslationPrecipitation: #WorldWeather.TodayPrecipitation',''))#(iif(neq(#WorldWeather.TodayHumidity,''),' | #WorldWeather.TranslationHumidity: #WorldWeather.TodayHumidity',''))#(iif(neq(#WorldWeather.TodayDewPoint,''),' | #WorldWeather.TranslationDewPoint: #WorldWeather.TodayDewPoint',''))#(iif(neq(#WorldWeather.TodayVisibility,' '),' | #WorldWeather.TranslationVisibility: #WorldWeather.TodayVisibility',''))#(iif(neq(#WorldWeather.TodayCloudCoverage,' '),' | #WorldWeather.TranslationCloudCoverage: #WorldWeather.TodayCloudCoverage',''))</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -196,7 +196,7 @@
 				<type>group</type>
 				<description>group element</description>
 				<layout>StackLayout(0,Vertical,true)</layout>
-				<posY>140</posY>
+				<posY>210</posY>
 				<animation effect="fade" time="200">WindowOpen</animation>
 				<animation effect="fade" time="200">WindowClose</animation>
 				<control>
@@ -386,8 +386,8 @@
 			<description>current sunrise static label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>500</posX>
-			<posY>190</posY>
+			<posX>750</posX>
+			<posY>285</posY>
 			<label>744</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -396,16 +396,16 @@
 			<description>current sunrise label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>510</posX>
-			<posY>190</posY>
+			<posX>765</posX>
+			<posY>285</posY>
 			<label>#WorldWeather.LocationSunriseTime</label>
 		</control>
 		<control>
 			<description>current sunset static label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>500</posX>
-			<posY>220</posY>
+			<posX>750</posX>
+			<posY>330</posY>
 			<label>745</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -414,16 +414,16 @@
 			<description>current sunset label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>510</posX>
-			<posY>220</posY>
+			<posX>765</posX>
+			<posY>330</posY>
 			<label>#WorldWeather.LocationSunsetTime</label>
 		</control>
 		<control>
 			<description>current moonphase static label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>500</posX>
-			<posY>250</posY>
+			<posX>750</posX>
+			<posY>375</posY>
 			<label>#WorldWeather.TranslationMoonPhase</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -432,19 +432,19 @@
 			<description>current moonphase label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>510</posX>
-			<posY>250</posY>
-			<width>250</width>
+			<posX>765</posX>
+			<posY>375</posY>
+			<width>375</width>
 			<label>#WorldWeather.LocationMoonPhase</label>
 		</control>
 		<control>
 			<description>current Moonphase image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>680</posX>
-			<posY>190</posY>
-			<width>160</width>
-			<height>50</height>
+			<posX>1020</posX>
+			<posY>285</posY>
+			<width>240</width>
+			<height>75</height>
 			<align>right</align>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.LocationMoonPhaseImage</texture>
@@ -473,7 +473,7 @@
 			<description>current Location</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>150</posY>
+			<posY>225</posY>
 			<label>#WorldWeather.Location</label>
             <font>font16</font>
 		</control>
@@ -481,9 +481,9 @@
 			<description>current Location info</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>35</posX>
-			<posY>180</posY>
-			<width>320</width>
+			<posX>52</posX>
+			<posY>270</posY>
+			<width>480</width>
 			<label>#(iif(neq(#WorldWeather.LocationCountry,' '),'#WorldWeather.LocationCountry, ',''))#(iif(neq(#WorldWeather.LocationPostalCode,''),'#WorldWeather.LocationPostalCode',''))</label>
 			<textcolor>90ffffff</textcolor>
 		</control>
@@ -491,9 +491,9 @@
 			<description>current Location code</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>35</posX>
-			<posY>210</posY>
-			<width>320</width>
+			<posX>52</posX>
+			<posY>315</posY>
+			<width>480</width>
 			<label>#(iif(neq(#WorldWeather.LocationCityCode,' '),'#WorldWeather.LocationCityCode',''))</label>
 			<textcolor>90ffffff</textcolor>
 		</control>
@@ -501,9 +501,9 @@
 			<description>current Location Coordinates</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>35</posX>
-			<posY>240</posY>
-			<width>320</width>
+			<posX>52</posX>
+			<posY>360</posY>
+			<width>480</width>
 			<label>#(iif(neq(#WorldWeather.LocationCoordinates,' '),'#WorldWeather.LocationCoordinates',''))</label>
 			<textcolor>90ffffff</textcolor>
 		</control>
@@ -511,18 +511,18 @@
 			<description>current Daylight zone</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>270</posY>
-			<width>320</width>
+			<posX>37</posX>
+			<posY>405</posY>
+			<width>480</width>
 			<label>#(iif(neq(#WorldWeather.LocationDaylightDescription,' '),'#WorldWeather.LocationDaylightDescription','DST: N/A'))</label>
 		</control>
 		<control>
 			<description>current DST Start</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>35</posX>
-			<posY>320</posY>
-			<width>300</width>
+			<posX>52</posX>
+			<posY>480</posY>
+			<width>450</width>
 			<label>#(iif(neq(#WorldWeather.LocationDaylightStart,' '),'#WorldWeather.LocationDaylightStart - ',''))</label>
 			<textcolor>90ffffff</textcolor>
 		</control>
@@ -530,9 +530,9 @@
 			<description>current DST end</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>35</posX>
-			<posY>330</posY>
-			<width>320</width>
+			<posX>52</posX>
+			<posY>495</posY>
+			<width>480</width>
 			<label>#(iif(neq(#WorldWeather.LocationDaylightEnd,' '),'#WorldWeather.LocationDaylightEnd',''))</label>
 			<textcolor>90ffffff</textcolor>
 		</control>
@@ -540,9 +540,9 @@
 			<description>current Time zone</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>360</posY>
-			<width>320</width>
+			<posX>37</posX>
+			<posY>540</posY>
+			<width>480</width>
 			<lineSpacing>.9</lineSpacing>
 			<label>#(iif(neq(#WorldWeather.LocationTimezoneDescription,' '),'#WorldWeather.LocationTimezoneDescription',''))</label>
 			<textcolor>90ffffff</textcolor>
@@ -552,8 +552,8 @@
 			<description>current humidity static label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>330</posY>
+			<posX>232</posX>
+			<posY>495</posY>
 			<label>#WorldWeather.TranslationHumidity:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -562,16 +562,16 @@
 			<description>current humidity label</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>330</posY>
+			<posX>247</posX>
+			<posY>495</posY>
 			<label>#WorldWeather.TodayHumidity</label>
 		</control>
 		<control>
 			<description>current pressue static label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>360</posY>
+			<posX>232</posX>
+			<posY>540</posY>
 			<label>#WorldWeather.TranslationPressure:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -580,16 +580,16 @@
 			<description>current pressure</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>360</posY>
+			<posX>247</posX>
+			<posY>540</posY>
 			<label>#(iif(neq(#WorldWeather.TodayPressure,' '),'#WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayBarometricPressure,' '),', #WorldWeather.TodayBarometricPressure',''))</label>
 		</control>
 		<control>
 			<description>current wind static label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>390</posY>
+			<posX>232</posX>
+			<posY>585</posY>
 			<label>#WorldWeather.TranslationWind:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -598,16 +598,16 @@
 			<description>current wind</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>390</posY>
+			<posX>247</posX>
+			<posY>585</posY>
 			<label>#WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection</label>
 		</control>
 		<control>
 			<description>current visibility label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>420</posY>
+			<posX>232</posX>
+			<posY>630</posY>
 			<label>#WorldWeather.TranslationVisibility:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -616,16 +616,16 @@
 			<description>current visibility</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>420</posY>
+			<posX>247</posX>
+			<posY>630</posY>
 			<label>#WorldWeather.TodayVisibility</label>
 		</control>
 		<control>
 			<description>current Cloud Cover label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>450</posY>
+			<posX>232</posX>
+			<posY>675</posY>
 			<label>#WorldWeather.TranslationCloudCoverage:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -634,16 +634,16 @@
 			<description>current Cloud Cover</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>450</posY>
+			<posX>247</posX>
+			<posY>675</posY>
 			<label>#WorldWeather.TodayCloudCoverage</label>
 		</control>
 		<control>
 			<description>current Fog Cover label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>480</posY>
+			<posX>232</posX>
+			<posY>720</posY>
 			<label>#WorldWeather.TranslationPrecipitation:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -652,16 +652,16 @@
 			<description>current Fog Cover</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>480</posY>
+			<posX>247</posX>
+			<posY>720</posY>
 			<label>#WorldWeather.TodayPrecipitation</label>
 		</control>
 		<control>
 			<description>current Dew Point label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>155</posX>
-			<posY>510</posY>
+			<posX>232</posX>
+			<posY>765</posY>
 			<label>#WorldWeather.TranslationDewPoint:</label>
 			<align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -670,8 +670,8 @@
 			<description>current Dew Point</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>165</posX>
-			<posY>510</posY>
+			<posX>247</posX>
+			<posY>765</posY>
 			<label>#WorldWeather.TodayDewPoint</label>
 		</control>
 	</control> -->
@@ -680,7 +680,7 @@
 			<type>fadelabel</type>
 			<id>0</id>
 			<label>143</label>
-			<posY>635</posY>
+			<posY>952</posY>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>  -->
 
@@ -691,8 +691,8 @@
             <id>44442</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>500</posY>
+            <posX>-315</posX>
+            <posY>750</posY>
             <onleft>2</onleft>
             <onright>2</onright>
             <onup>2</onup>
@@ -705,8 +705,8 @@
             <id>44443</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>550</posY>
+            <posX>-315</posX>
+            <posY>825</posY>
             <onleft>3</onleft>
             <onright>3</onright>
             <onup>3</onup>
@@ -719,8 +719,8 @@
             <id>44444</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>600</posY>
+            <posX>-315</posX>
+            <posY>900</posY>
             <onleft>4</onleft>
             <onright>4</onright>
             <onup>4</onup>
@@ -733,8 +733,8 @@
             <id>44449</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>650</posY>
+            <posX>-315</posX>
+            <posY>975</posY>
             <onleft>9</onleft>
             <onright>9</onright>
             <onup>9</onup>
@@ -747,8 +747,8 @@
             <id>44445</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>650</posY>
+            <posX>-315</posX>
+            <posY>975</posY>
             <onleft>797704</onleft>
             <onright>797704</onright>
             <onup>797704</onup>

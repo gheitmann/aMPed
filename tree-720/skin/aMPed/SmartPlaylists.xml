@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>45678</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Smart Playlists</define>
+    <define property="true">#header.hover:hover_smart playlists.png</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_Music1.jpg</define>
+    <define>#usePlayFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(182))</define>
+    <define>#topitem:#itemcount #(L(182))</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <layout>StackLayout</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+                    <description>Execute smart playlist</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>Select smart playlist</label>
+                    <onup>6</onup>
+                    <ondown>3</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+                <control>
+                    <description>Add to playlist</description>
+                    <type>button</type>
+                    <id>3</id>
+                    <label>Add to playlist</label>
+                    <onup>2</onup>
+                    <ondown>4</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control>
+                    <description>History</description>
+                    <type>button</type>
+                    <id>4</id>
+                    <label>History</label>
+					<onup>3</onup>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+					<ondown>5</ondown>
+                </control>
+				<control Style="Link">
+                    <description>Jump to my playlist</description>
+                    <type>button</type>
+                    <id>5</id>
+                    <label>4555</label>
+                    <onup>4</onup>
+                    <ondown>6</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control Style="Link">
+                    <description>Jump to playing now</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>4540</label>
+                    <onup>5</onup>
+                    <ondown>2</ondown>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+            </control>
+         </control>
+		<!-- Album Cover (does not support styles) -->
+        <control>
+            <type>image</type>
+            <description>album art image</description>
+            <id>0</id>
+			<texture>#selectedthumb</texture>
+			<posX>675</posX>
+			<posY>465</posY>
+			<width>200</width>
+			<height>200</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>right</align>
+			<valign>bottom</valign>
+			<visible>!control.isvisible(10101)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="0" end="55,0" condition="Control.isvisible(10106)">conditional</animation>
+			<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control>
+            <type>image</type>
+            <description>album art image</description>
+            <id>0</id>
+			<texture>#selectedthumb</texture>
+			<posX>50</posX>
+			<posY>220</posY>
+			<width>280</width>
+			<height>280</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>control.isvisible(10101)+control.hasfocus(50)</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+
+        <!-- Title and Data (List) -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Plot List">
+			<description>Total Duration</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>670</posY>
+			<label>#(L(136)) #(L(180)): #runtime</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+		</control>
+		<import>common.facade.radio.xml</import>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<!-- ********* DO NOT REMOVE *********   -->
+    <define evaluateNow="true">#listwidth:#(cint(#amped.listwidth))</define>
+    <define evaluateNow="true">#listbgwidth:#(add(cint(#amped.listwidth),100))</define>
+	<define evaluateNow="true" property="true">#amped.covervalign:#(iif(#amped.UseBigCovers,'middle','bottom'))</define>
+</window>

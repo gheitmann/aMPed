@@ -4,8 +4,8 @@
     <control>
       <type>label</type>
       <id>1</id>
-      <posX>120</posX>
-      <posY>27</posY>
+      <posX>180</posX>
+      <posY>40</posY>
       <label>#(iif(and(neq(L(102012), #currentmodule), neq(L(102002), #currentmodule), neq(L(100100), #currentmodule), neq(L(102015), #currentmodule)), #currentmodule, ' '))</label>
       <font>font16</font>
       <align>left</align>
@@ -15,8 +15,8 @@
       <description>Number of Files Label</description>
       <type>label</type>
       <id>1</id>
-      <posX>1244</posX>
-      <posY>60</posY>
+      <posX>1866</posX>
+      <posY>90</posY>
       <label>#selectedindex/#itemcount #itemtype</label>
       <align>right</align>
       <textcolor>White</textcolor>
@@ -27,8 +27,8 @@
       <description>Total duration Label</description>
       <type>label</type>
       <id>1</id>
-      <posX>1140</posX>
-      <posY>85</posY>
+      <posX>1710</posX>
+      <posY>127</posY>
       <label>180</label>
       <align>right</align>
       <textcolor>White</textcolor>
@@ -39,8 +39,8 @@
       <description>Total duration Label</description>
       <type>label</type>
       <id>1</id>
-      <posX>1244</posX>
-      <posY>85</posY>
+      <posX>1866</posX>
+      <posY>127</posY>
       <label>#totalduration</label>
       <align>right</align>
       <textcolor>White</textcolor>
@@ -51,9 +51,9 @@
       <description>Selected item Label</description>
       <type>fadelabel</type>
       <id>1</id>
-      <posX>120</posX>
-      <posY>65</posY>
-      <width>711</width>
+      <posX>180</posX>
+      <posY>97</posY>
+      <width>1066</width>
       <label>#selecteditem</label>
       <align>left</align>
       <textcolor>#amped.text2f.color</textcolor>

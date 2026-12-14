@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>5000</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#MyAlarm.Translation.Alarm.Label</define>
+    <define property="true">#header.hover:hover_my alarm.png</define>
+    <define>#backdrop:animations\Plugins\backdrop_system.jpg</define>
+    <define>#multiimagepath:Plugins</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+   <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+		
+    <!--Dummy Labels for conditional visibility-->
+    <control>
+      <description>CurrentAlarm.Enabled</description>
+      <type>label</type>
+      <id>61</id>
+      <label> </label>
+      <visible>string.equals(#MyAlarm.SelectedAlarm.Enabled,True)</visible>
+    </control>
+    <control>
+      <description>CurrentAlarm.Recurring</description>
+      <type>label</type>
+      <id>62</id>
+      <label> </label>
+      <visible>string.equals(#MyAlarm.SelectedAlarm.Recurring,True)</visible>
+    </control>
+    <control>
+      <description>CurrentAlarm.Selected</description>
+      <type>label</type>
+      <id>63</id>
+      <label> </label>
+      <visible>!String.Contains(#MyAlarm.SelectedAlarm.Time.shorttime,MyAlarm.SelectedAlarm.Time.shorttime)+!String.Equals(#MyAlarm.SelectedAlarm.Time.shorttime,)+!String.Equals(#MyAlarm.SelectedAlarm.Time.shorttime, )+!String.Equals(#MyAlarm.SelectedAlarm.Time.shorttime,  )</visible>
+    </control>
+    <control>
+      <description>CurrentAlarm.Snoozed</description>
+      <type>label</type>
+      <id>64</id>
+      <label> </label>
+      <visible>!String.Contains(#MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime,MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime)+!String.Equals(#MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime,)+!String.Equals(#MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime, )+!String.Equals(#MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime,  )</visible>
+    </control>
+	
+	<!-- ********** Title********** -->
+	<control Style="Title">
+		<description>Alarm Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#MyAlarm.SelectedAlarm.Name</label>
+	</control>
+
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<animation effect="slide" time="450" start="-300,0">visible</animation>
+			<animation effect="slide" time="450" end="-300,0">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Menu Group">
+				<description>group element</description>
+				<type>group</type>
+				<posY>150</posY>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<visible>!Control.HasFocus(50)</visible>
+				<control>
+				<description>New button</description>
+				<type>button</type>
+				<id>2</id>
+				<label>#MyAlarm.Translation.NewAlarm.Label</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>4</onup>
+				<ondown>4</ondown>
+			</control>
+		  <!--  not implemented yet in myalarm screen -->
+          
+          <!-- <control>
+				<description>Rename button</description>
+				<type>button</type>
+				<id>3</id>
+				<posX>60</posX>
+				<posY>97</posY>
+				<label>#MyAlarm.Translation.RenameAlarm.Label</label>
+				<onup>2</onup>
+				<ondown>4</ondown>
+				<onright>50</onright>
+          </control>
+          -->
+          <control>
+            <description>Delete button</description>
+            <type>button</type>
+            <id>4</id>
+            <posX>60</posX>
+            <posY>97</posY>
+            <label>#MyAlarm.Translation.DeleteAlarm.Label</label>
+            <onup>2</onup>
+            <ondown>2</ondown>
+            <onright>50</onright>
+            <onleft>50</onleft>
+			<ondown>2</ondown>
+          </control>
+		  
+		  <!--  old button to sleeptimer -->
+            <!--  <control>
+                <description>Sleep timer Button</description>
+                <type>button</type>
+                <id>4</id>
+                <label>859</label>
+                <onright>50</onright>
+                <onleft>5</onleft>
+                <onup>3</onup>
+                <ondown>3</ondown>
+                </control> -->
+            </control>
+          </control>
+        </control>
+		
+    <!--Time Controls-->
+    <control>
+      <description>enabled alarm</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>150</posY>
+      <label>#MyAlarm.Translation.AlarmEnabled.Label</label>
+      <visible>Control.IsVisible(61)+!Control.IsVisible(64)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>enabled alarm</description>
+      <type>label</type>
+      <posX>310</posX>
+      <posY>150</posY>
+      <label>#MyAlarm.Translation.AlarmEnabled.Label (#MyAlarm.Translation.SnoozeActive.Label @ #MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime)</label>
+      <visible>Control.IsVisible(61)+Control.IsVisible(64)+Control.IsVisible(63)</visible>
+    </control>
+
+    <control>
+      <description>disabled alarm</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>150</posY>
+      <label>#MyAlarm.Translation.AlarmDisabled.Label</label>
+	  <textcolor>aadddddd</textcolor>
+      <visible>!Control.IsVisible(61)+!Control.IsVisible(64)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>disabled alarm</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>150</posY>
+      <label>#MyAlarm.Translation.AlarmDisabled.Label (#MyAlarm.Translation.SnoozeActive.Label @ #MyAlarm.SelectedAlarm.SnoozeAlarmTime.shorttime)</label>
+      <visible>!Control.IsVisible(61)+Control.IsVisible(64)+Control.IsVisible(63)</visible>
+    </control>
+
+    <!--Time Controls-->
+    <control>
+      <description>Time</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>190</posY>
+      <label>#MyAlarm.Translation.AlarmTime.Label</label>
+      <textcolor>#amped.text2f.color</textcolor>
+      <visible>Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>alarm time</description>
+      <type>label</type>
+      <posX>550</posX>
+      <posY>190</posY>
+      <label>#MyAlarm.SelectedAlarm.Time.shorttime</label>
+      <visible>Control.IsVisible(63)</visible>
+    </control>
+
+    <!--Date controls for OnceAlarm-->
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>230</posY>
+      <label>#MyAlarm.Translation.AlarmDate.Label</label>
+      <textcolor>#amped.text2f.color</textcolor>
+      <visible>!Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>alarm date</description>
+      <type>label</type>
+      <posX>550</posX>
+      <posY>230</posY>
+      <label>#MyAlarm.SelectedAlarm.Time.shortdate</label>
+      <visible>!Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+
+    <!--Day controls for RecurringAlarm-->
+    <control>
+      <description>Enabled Days</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>230</posY>
+      <label>#MyAlarm.Translation.EnabledOnTheseDays.Label</label>
+      <textcolor>#amped.text2f.color</textcolor>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Monday</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Mon.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Tuesday</description>
+      <type>label</type>
+      <posX>440</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Tue.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Wednesday</description>
+      <type>label</type>
+      <posX>510</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Wed.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Thursday</description>
+      <type>label</type>
+      <posX>580</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Thu.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Friday</description>
+      <type>label</type>
+      <posX>650</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Fri.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Saturday</description>
+      <type>label</type>
+      <posX>720</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Sat.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Sunday</description>
+      <type>label</type>
+      <posX>790</posX>
+      <posY>265</posY>
+      <label>#MyAlarm.SelectedAlarm.Sun.ShortLocalized</label>
+      <visible>Control.IsVisible(62)+Control.IsVisible(63)</visible>
+    </control>
+
+    <!--media type-->
+    <control>
+      <description>Media Type</description>
+      <type>label</type>
+      <posX>370</posX>
+      <posY>300</posY>
+      <label>#MyAlarm.SelectedAlarm.MediaType.localized</label>
+      <textcolor>#amped.text2f.color</textcolor>
+      <visible>Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Media Type</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#MyAlarm.SelectedAlarm.Sound</label>
+      <posX>550</posX>
+      <posY>300</posY>
+      <visible>string.equals(#MyAlarm.SelectedAlarm.MediaType.id,File)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Media Type</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#MyAlarm.SelectedAlarm.Playlist</label>
+      <posX>550</posX>
+      <posY>300</posY>
+      <visible>string.equals(#MyAlarm.SelectedAlarm.MediaType.id,Playlist)+Control.IsVisible(63)</visible>
+    </control>
+    <control>
+      <description>Media Type</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#MyAlarm.SelectedAlarm.Message</label>
+      <posX>550</posX>
+      <posY>300</posY>
+      <visible>string.equals(#MyAlarm.SelectedAlarm.MediaType.id,Message)+Control.IsVisible(63)</visible>
+    </control>
+	
+	<!-- Facade (List) -->
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!Control.HasFocus(50)</visible>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <animation effect="slide" time="450" start="-600,0">Focus</animation>
+          <animation effect="slide" time="450" end="-600,0">UnFocus</animation>
+          <posY>150</posY>
+          <width>250</width>
+          <onleft>2</onleft>
+        </control>
+      </control>
+    </control>
+    </controls>
+</window>

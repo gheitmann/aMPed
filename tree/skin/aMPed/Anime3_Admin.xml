@@ -20,8 +20,8 @@
 		  <type>label</type>
 		  <description>Dummy Label showing server status groups</description>
 		  <id>3511</id>
-		  <posX>-50</posX>
-		  <posY>-50</posY>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
 		  <width>0</width>
 		  <visible>false</visible>
 		</control>
@@ -29,8 +29,8 @@
 		  <type>label</type>
 		  <description>Dummy Label showing unlinked files</description>
 		  <id>3512</id>
-		  <posX>-50</posX>
-		  <posY>-50</posY>
+		  <posX>-75</posX>
+		  <posY>-75</posY>
 		  <width>0</width>
 		  <visible>false</visible>
 		</control>
@@ -56,7 +56,7 @@
 			<control Style="Menu Group">
 				<description>button group</description>
 				<type>group</type>
-				<posY>170</posY>
+				<posY>255</posY>
                 <layout>StackLayout(0,Vertical,true)</layout>
 				<visible>!Control.HasFocus(50)</visible>
 				<control>
@@ -165,9 +165,9 @@
 				<description>Text List</description>
 				<type>listcontrol</type>
 				<id>50</id>
-				<posY>190</posY>
-				<width>840</width>
-				<height>360</height>
+				<posY>285</posY>
+				<width>1260</width>
+				<height>540</height>
 				<scrollOffset>3</scrollOffset>
 				<onleft>101</onleft>
 				<onright>101</onright>
@@ -177,8 +177,8 @@
 			<description>Folder</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>530</posY>
-			<width>800</width>
+			<posY>795</posY>
+			<width>1200</width>
 			<label>Folder: #Anime3.Utilities.UnlinkedFile.Folder</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
@@ -187,8 +187,8 @@
 			<description>File Name</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>560</posY>
-			<width>800</width>
+			<posY>840</posY>
+			<width>1200</width>
 			<label>Filename: #Anime3.Utilities.UnlinkedFile.FileName</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
@@ -197,8 +197,8 @@
 			<description>File Size</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>590</posY>
-			<width>800</width>
+			<posY>885</posY>
+			<width>1200</width>
 			<label>Filesize: #Anime3.Utilities.UnlinkedFile.Size | On Disk: #Anime3.Utilities.UnlinkedFile.FileExists</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<visible>Control.IsVisible(3512)+[control.hasfocus(50)|control.isvisible(10101)]</visible>
@@ -207,8 +207,8 @@
 			<description>Unlinked Files Count</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>635</posY>
-			<width>800</width>
+			<posY>952</posY>
+			<width>1200</width>
 			<label>Unlinked: #selectedindex/#Anime3.Utilities.UnlinkedFilesCount Files</label>
 			<visible>Control.IsVisible(3512)</visible>
 		</control>
@@ -228,10 +228,10 @@
 			<control>
 				<description>AniDB icon</description>
 				<type>image</type>
-				<posX>30</posX>
-				<posY>545</posY>
-				<width>30</width>
-				<height>30</height>
+				<posX>45</posX>
+				<posY>817</posY>
+				<width>45</width>
+				<height>45</height>
 				<texture>MyAnime\Anime2_anidb.png</texture>
 				<align>center</align>
 			</control>
@@ -239,9 +239,9 @@
 				<type>fadelabel</type>
 				<description>General Queue</description>
 				<id>1</id>
-				<posX>300</posX>
-				<posY>540</posY>
-				<width>250</width>
+				<posX>450</posX>
+				<posY>810</posY>
+				<width>375</width>
 				<label>General Queue:</label>
 				<textcolor>#amped.text2nf.color</textcolor>
 				<align>right</align>
@@ -250,18 +250,18 @@
 				<type>fadelabel</type>
 				<description>General Queue</description>
 				<id>1</id>
-				<posX>310</posX>
-				<posY>540</posY>
-				<width>800</width>
+				<posX>465</posX>
+				<posY>810</posY>
+				<width>1200</width>
 				<label>#Anime3.Utilities.Status.GeneralQueueCount | #Anime3.Utilities.Status.GeneralQueueRunning | #Anime3.Utilities.Status.GeneralQueueState</label>
 			</control>
 			<control>
 				<description>Hasher icon</description>
 				<type>image</type>
-				<posX>30</posX>
-				<posY>575</posY>
-				<width>30</width>
-				<height>30</height>
+				<posX>45</posX>
+				<posY>862</posY>
+				<width>45</width>
+				<height>45</height>
 				<texture>MyAnime\Anime2_hash.png</texture>
 				<align>center</align>
 			</control>
@@ -269,9 +269,9 @@
 				<type>fadelabel</type>
 				<description>Hasher Queue</description>
 				<id>1</id>
-				<posX>300</posX>
-				<posY>570</posY>
-				<width>250</width>
+				<posX>450</posX>
+				<posY>855</posY>
+				<width>375</width>
 				<label>Hasher Queue:</label>
 				<textcolor>#amped.text2nf.color</textcolor>
 				<align>right</align>
@@ -280,18 +280,18 @@
 				<type>fadelabel</type>
 				<description>Hasher Queue</description>
 				<id>1</id>
-				<posX>310</posX>
-				<posY>570</posY>
-				<width>800</width>
+				<posX>465</posX>
+				<posY>855</posY>
+				<width>1200</width>
 				<label>#Anime3.Utilities.Status.HasherQueueCount | #Anime3.Utilities.Status.HasherQueueRunning | #Anime3.Utilities.Status.HasherQueueState</label>
 			</control>
 			<control>
 				<description>Images icon</description>
 				<type>image</type>
-				<posX>30</posX>
-				<posY>605</posY>
-				<width>30</width>
-				<height>30</height>
+				<posX>45</posX>
+				<posY>907</posY>
+				<width>45</width>
+				<height>45</height>
 				<texture>MyAnime\Anime2_image.png</texture>
 				<align>center</align>
 			</control>
@@ -299,9 +299,9 @@
 				<type>fadelabel</type>
 				<description>Image Queue</description>
 				<id>1</id>
-				<posX>300</posX>
-				<posY>600</posY>
-				<width>250</width>
+				<posX>450</posX>
+				<posY>900</posY>
+				<width>375</width>
 				<label>Images Queue:</label>
 				<textcolor>#amped.text2nf.color</textcolor>
 				<align>right</align>
@@ -310,9 +310,9 @@
 				<type>fadelabel</type>
 				<description>Image Queue</description>
 				<id>1</id>
-				<posX>310</posX>
-				<posY>600</posY>
-				<width>800</width>
+				<posX>465</posX>
+				<posY>900</posY>
+				<width>1200</width>
 				<label>#Anime3.Utilities.Status.ImagesQueueCount | #Anime3.Utilities.Status.ImagesQueueRunning | #Anime3.Utilities.Status.ImagesQueueState</label>
 			</control>
 		</control>

@@ -19,8 +19,8 @@
       <description>Dummy Control for Vintage Layout</description>
       <type>label</type>
       <id>10105</id>
-      <posX>180</posX>
-      <posY>1690</posY>
+      <posX>270</posX>
+      <posY>2535</posY>
       <label>True</label>
       <visible>Control.hastext(10105)</visible>
     </control>
@@ -54,9 +54,9 @@
         <description>Button2</description>
         <type>button</type>
         <id>2</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>84623</hyperlink>
@@ -76,9 +76,9 @@
         <description>Button2 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(2)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -88,8 +88,8 @@
         <description>Button2 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>255</posY>
-        <width>200</width>
+        <posY>382</posY>
+        <width>300</width>
         <label>SubCentral</label>
         <align>center</align>
         <visible>Control.isvisible(2)</visible>
@@ -98,9 +98,9 @@
         <description>Button2 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>115</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>172</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_subcentral.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -110,9 +110,9 @@
         <description>Button3</description>
         <type>button</type>
         <id>3</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>31415</hyperlink>
@@ -132,9 +132,9 @@
         <description>Button3 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(3)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -144,8 +144,8 @@
         <description>Button3 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>255</posY>
-        <width>200</width>
+        <posY>382</posY>
+        <width>300</width>
         <label>IMDb+</label>
         <align>center</align>
         <visible>Control.isvisible(3)</visible>
@@ -154,9 +154,9 @@
         <description>Button3 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>115</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>172</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_imdb+.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -166,9 +166,9 @@
         <description>Button4</description>
         <type>button</type>
         <id>4</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>82341</hyperlink>
@@ -188,9 +188,9 @@
         <description>Button4 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(4)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -200,8 +200,8 @@
         <description>Button4 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>255</posY>
-        <width>200</width>
+        <posY>382</posY>
+        <width>300</width>
         <label>Pandora</label>
         <align>Center</align>
         <visible>Control.isvisible(4)</visible>
@@ -210,9 +210,9 @@
         <description>Button4 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>115</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>172</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_Pandora MusicBox.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -222,9 +222,9 @@
         <description>Button5</description>
         <type>button</type>
         <id>5</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>10099</hyperlink>
@@ -244,9 +244,9 @@
         <description>Button5 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>130</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>195</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(5)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -256,8 +256,8 @@
         <description>Button5 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>255</posY>
-        <width>200</width>
+        <posY>382</posY>
+        <width>300</width>
         <label>NetFlix</label>
         <align>Center</align>
         <visible>Control.isvisible(5)</visible>
@@ -266,9 +266,9 @@
         <description>Button5 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>115</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>172</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_NetFlix.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -278,9 +278,9 @@
         <description>Button6</description>
         <type>button</type>
         <id>6</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>7776</hyperlink>
@@ -300,9 +300,9 @@
         <description>Button6 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(6)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -312,8 +312,8 @@
         <description>Button6 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>420</posY>
-        <width>200</width>
+        <posY>630</posY>
+        <width>300</width>
         <label>19001</label>
         <align>center</align>
         <visible>Control.isvisible(6)</visible>
@@ -322,9 +322,9 @@
         <description>Button6 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>280</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>420</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_tetris.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -334,9 +334,9 @@
         <description>Button7</description>
         <type>button</type>
         <id>7</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>7777</hyperlink>
@@ -356,9 +356,9 @@
         <description>Button7 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(7)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -368,8 +368,8 @@
         <description>Button7 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>420</posY>
-        <width>200</width>
+        <posY>630</posY>
+        <width>300</width>
         <label>19101</label>
         <align>center</align>
         <visible>Control.isvisible(7)</visible>
@@ -378,9 +378,9 @@
         <description>Button7 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>280</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>420</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_mynumberplace.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -390,9 +390,9 @@
         <description>Button8</description>
         <type>button</type>
         <id>8</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>7942</hyperlink>
@@ -412,9 +412,9 @@
         <description>Button8 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(8)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -424,8 +424,8 @@
         <description>Button8 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>420</posY>
-        <width>200</width>
+        <posY>630</posY>
+        <width>300</width>
         <label>Emulators</label>
         <align>Center</align>
         <visible>Control.isvisible(8)</visible>
@@ -434,9 +434,9 @@
         <description>Button8 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>280</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>420</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_myEmulators.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -446,9 +446,9 @@
         <description>Button9</description>
         <type>button</type>
         <id>9</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>15634330</hyperlink>
@@ -468,9 +468,9 @@
         <description>Button9 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>295</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>442</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(9)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -480,8 +480,8 @@
         <description>Button9 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>420</posY>
-        <width>200</width>
+        <posY>630</posY>
+        <width>300</width>
         <label>Streamradio</label>
         <align>Center</align>
         <visible>Control.isvisible(9)</visible>
@@ -490,9 +490,9 @@
         <description>Button9 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>280</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>420</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_my Streamradio.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -502,9 +502,9 @@
         <description>Button10</description>
         <type>button</type>
         <id>10</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>464554871</hyperlink>
@@ -524,9 +524,9 @@
         <description>Button10 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(10)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -536,8 +536,8 @@
         <description>Button10 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>585</posY>
-        <width>200</width>
+        <posY>877</posY>
+        <width>300</width>
         <label>FritzBox</label>
         <align>Center</align>
         <visible>Control.isvisible(10)</visible>
@@ -546,9 +546,9 @@
         <description>Button10 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>445</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>667</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_FritzBox.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -558,9 +558,9 @@
         <description>Button11</description>
         <type>button</type>
         <id>11</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>70943675</hyperlink>
@@ -580,9 +580,9 @@
         <description>Button11 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(11)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -592,8 +592,8 @@
         <description>Button11 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>585</posY>
-        <width>200</width>
+        <posY>877</posY>
+        <width>300</width>
         <label>TVWishList</label>
         <align>Center</align>
         <visible>Control.isvisible(11)</visible>
@@ -602,9 +602,9 @@
         <description>Button11 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>445</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>667</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_TvWishList.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -614,9 +614,9 @@
         <description>Button12</description>
         <type>button</type>
         <id>12</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>157800</hyperlink>
@@ -636,9 +636,9 @@
         <description>Button12 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>460</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>690</posY>
+        <width>300</width>
+        <height>270</height>
         <visible>Control.HasFocus(12)</visible>
         <texture>Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -648,8 +648,8 @@
         <description>Button12 Label</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posY>585</posY>
-        <width>200</width>
+        <posY>877</posY>
+        <width>300</width>
         <label>iSpy</label>
         <align>Center</align>
         <visible>Control.isvisible(12)</visible>
@@ -658,9 +658,9 @@
         <description>Button12 Image</description>
         <type>image</type>
         <id>0</id>
-        <posY>445</posY>
-        <width>200</width>
-        <height>180</height>
+        <posY>667</posY>
+        <width>300</width>
+        <height>270</height>
         <texture>hover_iSpy.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>

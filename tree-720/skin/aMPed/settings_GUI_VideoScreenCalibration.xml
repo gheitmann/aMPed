@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>11</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+            <description>videowindow</description>
+            <type>videowindow</type>
+            <id>20</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <height>720</height>
+        </control>
+        <control>
+            <description>OSD Y Offset logo</description>
+            <type>image</type>
+            <id>12</id>
+            <posX>200</posX>
+            <posY>500</posY>
+            <texture>calibrate_subtitles.png</texture>
+            <colorkey>FFFF00FF</colorkey>
+        </control>
+		<control Style="Background">
+            <description>rectangle image</description>
+            <type>image</type>
+            <id>1</id>
+            <posY>440</posY>
+            <height>100</height>
+            <texture>calibration_bar.png</texture>
+        </control>
+		<control Style="Background">
+            <description>coordinates label</description>
+            <type>label</type>
+            <id>2</id>
+            <posY>455</posY>
+            <label>-</label>
+            <font>font14</font>
+			<align>center</align>
+        </control>
+		<control Style="Title Label">
+            <description>help information</description>
+            <type>label</type>
+            <id>3</id>
+            <posY>475</posY>
+            <label>-</label>
+            <font>font14</font>
+        </control>
+        <control>
+            <description>top left logo</description>
+            <type>image</type>
+            <id>8</id>
+            <texture>calibrate_topleft.png</texture>
+        </control>
+        <control>
+            <description>right bottom logo</description>
+            <type>image</type>
+            <id>9</id>
+            <texture>calibrate_bottomright.png</texture>
+        </control>
+        <control>
+            <description>subtitle position logo</description>
+            <type>image</type>
+            <id>10</id>
+            <texture>calibrate_subtitles.png</texture>
+        </control>
+        <control>
+            <description>pixel aspect ratio box</description>
+            <type>image</type>
+            <id>11</id>
+            <texture>calibrate_pixelratio.png</texture>
+        </control>
+    </controls>
+</window>

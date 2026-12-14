@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2015</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+                <type>image</type>
+                <id>0</id>
+				<posY>170</posY>
+				<height>340</height>
+                <texture>dialog_schedule_rec.png</texture>
+            </control>
+			<control Style="Title Label">
+                <description>Heading text label</description>
+                <type>label</type>
+                <id>4</id>
+                <posY>190</posY>
+                <label>181</label>
+            </control>
+			<control Style="Dialog Right">
+                <description>Label text</description>
+                <type>label</type>
+                <id>5</id>
+                <posY>370</posY>
+                <label>-</label>
+            </control>
+			<control Style="Dialog Right">
+                <description>Label text</description>
+                <type>label</type>
+                <id>6</id>
+                <posY>400</posY>
+                <label>-</label>
+            </control>
+			<control Style="Dialog List">
+                <description>options listcontrol</description>
+                <type>listcontrol</type>
+                <id>3</id>
+                <posY>280</posY>
+                <width>450</width>
+                <height>260</height>
+                <textureFocus>menu_list_focus.png</textureFocus>
+                <textureNoFocus>menu_list_nofocus.png</textureNoFocus>
+                <onleft>2</onleft>
+                <onright>2</onright>
+                <onup>2</onup>
+                <ondown>2</ondown>
+                <spinPosX>580</spinPosX>
+                <spinPosY>498</spinPosY>
+                <spinWidth>16</spinWidth>
+                <spinHeight>16</spinHeight>
+                <textureHeight>35</textureHeight>
+                <textYOff>3</textYOff>
+            </control>
+            <control Style="Center">
+				<description>Exit button</description>
+				<type>button</type>
+				<id>2</id>
+				<posY>525</posY>
+				<textureFocus>dialogue_shutdown_focus.png</textureFocus>
+				<textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+				<label>-</label>
+				<onleft>3</onleft>
+				<onright>3</onright>
+				<onup>3</onup>
+				<ondown>3</ondown>
+				<keepaspectratio>yes</keepaspectratio>
+				<align>center</align>
+                <colordiffuse>#amped.text1f.color</colordiffuse>
+			</control>
+        </control>
+    </controls>
+</window>

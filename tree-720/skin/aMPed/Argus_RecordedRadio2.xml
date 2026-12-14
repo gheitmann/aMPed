@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>49852</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Argus #(L(811))</define>
+    <define property="true">#header.hover:hover_Argus.png</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(811))</define>
+    <define>#topitem:#itemcount #(L(811))</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+		<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+		<control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>facadeview.list+control.hasfocus(50)</visible>
+        </control>
+
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Current Program Title</description>
+            <id>0</id>
+            <label>#Radio.RecordedTV.Title</label>
+        </control>
+		<control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Current program time</description>
+            <id>1</id>
+            <label>Recorded: #selecteditem2</label>
+			<visible>string.equals(#selecteditem2)+![facadeview.album+control.hasfocus(50)]</visible>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#Radio.Recorded.Description)</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Coverflow/Filmstrip</description>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <id>24</id>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.HasFocus(4444)</visible>
+                <control>
+                    <type>menubutton</type>
+                    <description>Change Layout</description>
+                    <id>2</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>5</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <type>menubutton</type>
+                    <description>All,Genre,Channel button</description>
+                    <id>5</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+					<onup>2</onup>
+					<ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort by button</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>6</ondown>
+                    <label>620</label>
+                </control>
+				<control>
+                    <description>Clean up button</description>
+					<type>button</type>
+					<id>6</id>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>3</onup>
+					<ondown>2</ondown>
+					<label>624</label>
+				</control>
+             </control>
+        </control>
+        <control Style="Plot List">
+            <description>Description</description>
+            <type>textboxscrollup</type>
+            <id>15</id>
+            <label>#Radio.RecordedTV.Description</label>
+            <seperator>____________________________</seperator>
+			<visible>[Control.HasFocus(4444)+[facadeview.album|facadeview.coverflow|facadeview.filmstrip]]|[[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+        </control>
+        <import>common.facade.recordings.xml</import>
+	    <control Style="Thumb">
+            <description>Video Thumb - List Layout</description>
+            <id>500</id>
+            <type>image</type>
+            <posY>260</posY>
+            <keepaspectratio>yes</keepaspectratio>
+            <texture>#selectedthumb</texture>
+            <visible>facadeview.list</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="450" end="0,-20" condition="Player.hasmedia">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Thumb Album">
+			<description>Video Thumb - Big List layout</description>
+            <id>1</id>
+            <type>image</type>
+            <posY>220</posY>
+            <texture>#selectedthumb</texture>
+			<visible>facadeview.album+[Control.HasFocus(50)|control.hasfocus(4444)]</visible>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Cover Icons">
+			<description>Video Thumb - Big List layout</description>
+            <id>1</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+        </control>
+		<control Style="Logo">
+            <description>Channel Logo</description>
+            <type>image</type>
+            <id>1</id>
+			<posY>530</posY>
+            <texture>#Radio.RecordedTV.thumb</texture>
+            <visible>!Player.hasmedia</visible>
+        </control>
+		<control Style="Align Right">
+            <description>Current program channel</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posY>640</posY>
+            <width>330</width>
+            <label>#Radio.RecordedTV.Channel</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <visible>!Player.hasmedia</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Align Right">
+            <description>genre</description>
+            <type>label</type>
+            <id>0</id>
+            <posY>670</posY>
+            <width>330</width>
+            <label>#Radio.RecordedTV.Genre</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <control>
+            <description>record pin</description>
+            <type>image</type>
+            <id>31</id>
+            <posX>440</posX>
+            <posY>670</posY>
+            <texture>tvguide_record_button.png</texture>
+            <visible>no</visible>
+        </control>
+		<control>
+			<description>Disk used</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>280</posX>
+			<posY>635</posY>
+			<width>680</width>
+			<label>HDD #Radio.RecordedTV.Diskinfo.PercentageUsed %</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<visible>#Radio.RecordedTV.Diskinfo.PercentageUsed</visible>
+		</control>
+		<control>
+			<description>Disk used</description>
+			<type>progress</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>640</posY>
+			<width>230</width>
+			<height>25</height>
+			<label>#TV.RecordedTV.Diskinfo.PercentageUsed</label>
+			<texturebg>osd_progress_background.png</texturebg>
+			<onlymidtexture>yes</onlymidtexture>
+			<midwidth>234</midwidth>
+			<midheight>18</midheight>
+			<midoffsetX>3</midoffsetX>
+			<midoffsetY>4</midoffsetY>
+			<midtexture>osd_progress_mid.png</midtexture>
+			<visible>yes</visible>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

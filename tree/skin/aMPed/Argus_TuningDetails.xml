@@ -33,9 +33,9 @@
 				<description>Channel name</description>
 				<type>label</type>
 				<id>2</id>
-				<posX>30</posX>
-				<posY>150</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>225</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.ChannelName.label: #TV.TuningDetails.ChannelName</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -44,9 +44,9 @@
 				<description>Frequency</description>
 				<type>label</type>
 				<id>3</id>
-				<posX>490</posX>
-				<posY>150</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>225</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Frequency.label: #TV.TuningDetails.Frequency.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -55,9 +55,9 @@
 				<description>Channel Type</description>
 				<type>fadelabel</type>
 				<id>4</id>
-				<posX>30</posX>
-				<posY>185</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>277</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.ChannelType.label: #TV.TuningDetails.ChannelType.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -66,8 +66,8 @@
 				<description>Detail 1</description>
 				<type>label</type>
 				<id>5</id>
-				<posX>400</posX>
-				<posY>130</posY>
+				<posX>600</posX>
+				<posY>195</posY>
 				<label>#TV.TuningDetails.Detail1.label: #TV.TuningDetails.Detail1.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -76,9 +76,9 @@
 				<description>Provider</description>
 				<type>label</type>
 				<id>6</id>
-				<posX>30</posX>
-				<posY>185</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>277</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Provider.label: #TV.TuningDetails.Provider.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -87,9 +87,9 @@
 				<description>Detail 2</description>
 				<type>label</type>
 				<id>7</id>
-				<posX>490</posX>
-				<posY>185</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>277</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail2.label: #TV.TuningDetails.Detail2.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -98,9 +98,9 @@
 				<description>Streaming Mode</description>
 				<type>label</type>
 				<id>8</id>
-				<posX>30</posX>
-				<posY>220</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>330</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.StreamingMode.label: #TV.TuningDetails.StreamingMode.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -109,9 +109,9 @@
 				<description>Detail 3</description>
 				<type>label</type>
 				<id>9</id>
-				<posX>490</posX>
-				<posY>220</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>330</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail3.label: #TV.TuningDetails.Detail3.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -120,9 +120,9 @@
 				<description>RTSP URL</description>
 				<type>label</type>
 				<id>10</id>
-				<posX>30</posX>
-				<posY>255</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>382</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.RTSPURL.label: #TV.TuningDetails.RTSPURL.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -131,9 +131,9 @@
 				<description>Detail 4</description>
 				<type>label</type>
 				<id>11</id>
-				<posX>490</posX>
-				<posY>255</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>382</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail4.label: #TV.TuningDetails.Detail4.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -142,9 +142,9 @@
 				<description>Resolution</description>
 				<type>label</type>
 				<id>12</id>
-				<posX>30</posX>
-				<posY>290</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>435</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.VideoResolution.label: #TV.TuningDetails.VideoResolution.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -153,9 +153,9 @@
 				<description>Detail 5</description>
 				<type>label</type>
 				<id>13</id>
-				<posX>490</posX>
-				<posY>290</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>435</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail5.label: #TV.TuningDetails.Detail5.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -164,9 +164,9 @@
 				<description>Audio Type</description>
 				<type>label</type>
 				<id>14</id>
-				<posX>30</posX>
-				<posY>325</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>487</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.AudioType.label: #TV.TuningDetails.AudioType.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -175,9 +175,9 @@
 				<description>Detail 6</description>
 				<type>label</type>
 				<id>15</id>
-				<posX>490</posX>
-				<posY>325</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>487</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail6.label: #TV.TuningDetails.Detail6.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -186,9 +186,9 @@
 				<description>Audio Language</description>
 				<type>label</type>
 				<id>16</id>
-				<posX>30</posX>
-				<posY>360</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>540</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.AudioLanguage.label: #TV.TuningDetails.AudioLanguage.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -197,9 +197,9 @@
 				<description>Detail 7</description>
 				<type>label</type>
 				<id>17</id>
-				<posX>490</posX>
-				<posY>360</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>540</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail7.label: #TV.TuningDetails.Detail7.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -208,9 +208,9 @@
 				<description>Subtitles</description>
 				<type>label</type>
 				<id>18</id>
-				<posX>30</posX>
-				<posY>395</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>592</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.SubtitleStream.label: #TV.TuningDetails.SubtitleStream.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -219,9 +219,9 @@
 				<description>Detail 8</description>
 				<type>label</type>
 				<id>19</id>
-				<posX>490</posX>
-				<posY>395</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>592</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.Detail8.label: #TV.TuningDetails.Detail8.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -230,9 +230,9 @@
 				<description>Signal level</description>
 				<type>label</type>
 				<id>22</id>
-				<posX>30</posX>
-				<posY>500</posY>
-				<width>430</width>
+				<posX>45</posX>
+				<posY>750</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.SignalLevel.label: #TV.TuningDetails.SignalLevel.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -241,10 +241,10 @@
 				<description>Signal level progress bar</description>
 				<type>progress</type>
 				<id>23</id>
-				<posX>20</posX>
-				<posY>540</posY>
-				<width>250</width>
-				<height>20</height>
+				<posX>30</posX>
+				<posY>810</posY>
+				<width>375</width>
+				<height>30</height>
 				<innerheight>12</innerheight>
 				<label>#TV.TuningDetails.SignalLevel.value</label>
 				<visible>yes</visible>
@@ -255,9 +255,9 @@
 				<description>Signal Quality</description>
 				<type>label</type>
 				<id>24</id>
-				<posX>490</posX>
-				<posY>500</posY>
-				<width>430</width>
+				<posX>735</posX>
+				<posY>750</posY>
+				<width>645</width>
 				<label>#TV.TuningDetails.SignalQuality.label: #TV.TuningDetails.SignalQuality.value</label>
 				<animation effect="fade" time="250">WindowOpen</animation>
 				<animation effect="fade" time="250">WindowClose</animation>
@@ -266,10 +266,10 @@
 				<description>Signal quality progress bar</description>
 				<type>progress</type>
 				<id>25</id>
-				<posX>480</posX>
-				<posY>540</posY>
-				<width>400</width>
-				<height>20</height>
+				<posX>720</posX>
+				<posY>810</posY>
+				<width>600</width>
+				<height>30</height>
 				<innerheight>12</innerheight>
 				<label>#TV.TuningDetails.SignalQuality.value</label>
 				<visible>yes</visible>
@@ -278,4 +278,4 @@
 			</control>
 		  </control>
     </controls>
-</window>
+</window>

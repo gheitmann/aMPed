@@ -70,7 +70,7 @@
         <!-- Background for List Control -->
         <control Style="Backslide">
             <type>image</type>
-			<width>400</width>
+			<width>600</width>
 			<visible>![Control.isvisible(10101)+Control.isvisible(10102)]+[Control.hasfocus(166)|control.hasfocus(50)]</visible>
         </control>
 		
@@ -127,8 +127,8 @@
 			<id>0</id>
 			<description>Fullscreen Button text</description>
 			<type>fadelabel</type>
-			<posX>130</posX>
-			<posY>565</posY>
+			<posX>195</posX>
+			<posY>847</posY>
 			<label>#Youtube.fm.Translation.Fullscreen.Label</label>
 			<visible>Control.hasfocus(5555)</visible>
 		</control>
@@ -136,15 +136,15 @@
 			<id>0</id>
 			<description>Info Button text</description>
 			<type>label</type>
-				<posX>130</posX>
-			<posY>565</posY>
+				<posX>195</posX>
+			<posY>847</posY>
 			<label>#Youtube.fm.Translation.Info.Label</label>
 			<visible>Control.hasfocus(96)</visible>
 		</control> -->
         <!-- Related Videos -->
 		<control Style="View">
             <id>1</id>
-            <posY>150</posY>
+            <posY>225</posY>
             <description>Related Videos Label</description>
             <type>fadelabel</type>
             <label>#Youtube.fm.Translation.RelatedVideos.Label</label>
@@ -154,9 +154,9 @@
             <description>Related Video</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posX>20</posX>
-			<posY>560</posY>
-            <width>330</width>
+			<posX>30</posX>
+			<posY>840</posY>
+            <width>495</width>
             <label>#selecteditem</label>
 			<textcolor>#amped.text3f.color</textcolor>
             <visible>Control.hasfocus(50)</visible>
@@ -169,14 +169,14 @@
             <description>Related videos</description>
             <type>thumbnailpanel</type>
             <id>50</id>
-            <posX>25</posX>
-            <posY>190</posY>
-            <width>350</width>
-            <height>420</height>
-            <itemWidth>156</itemWidth>
-            <itemHeight>120</itemHeight>
-            <textureWidth>156</textureWidth>
-            <textureHeight>116</textureHeight>
+            <posX>37</posX>
+            <posY>285</posY>
+            <width>525</width>
+            <height>630</height>
+            <itemWidth>234</itemWidth>
+            <itemHeight>180</itemHeight>
+            <textureWidth>234</textureWidth>
+            <textureHeight>174</textureHeight>
             <thumbWidth>140</thumbWidth>
             <thumbHeight>104</thumbHeight>
             <thumbPosX>4</thumbPosX>
@@ -192,7 +192,7 @@
         <!-- Similar Artists -->
 		<control Style="View">
             <id>1</id>
-            <posY>150</posY>
+            <posY>225</posY>
             <description>Similar Artists Label</description>
             <type>fadelabel</type>
             <label>#Youtube.fm.Translation.SimilarArtists.Label</label>
@@ -202,10 +202,10 @@
             <id>166</id>
             <description>list similar artists</description>
             <type>listcontrol</type>
-            <posX>25</posX>
-            <posY>190</posY>
-            <width>350</width>
-            <height>380</height>
+            <posX>37</posX>
+            <posY>285</posY>
+            <width>525</width>
+            <height>570</height>
 			<onleft>5555</onleft>
 			<onright>50</onright>
             <visible allowhiddenfocus="true">Control.hasfocus(166)</visible>
@@ -218,7 +218,7 @@
 			<description>video background</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>180</posY>
+			<posY>270</posY>
 			<texture>Picture_cover.png</texture>
 			<visible>Player.hasmedia</visible>
 		</control>
@@ -226,7 +226,7 @@
 			<description>video preview window</description>
 			<type>videowindow</type>
 			<id>99</id>
-			<posY>204</posY>
+			<posY>306</posY>
 			<action>18</action>
 			<textureFocus>tv_green_border.png</textureFocus>
 			<keepaspectratio>yes</keepaspectratio>
@@ -240,8 +240,8 @@
             <description>Progress background</description>
             <type>image</type>
             <id>117</id>
-            <posY>513</posY>
-            <height>31</height>
+            <posY>769</posY>
+            <height>46</height>
             <texture>osd_progress_background.png</texture>
             <colordiffuse>ff00FFFF</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -250,8 +250,8 @@
             <type>progress</type>
             <description>track progress</description>
             <id>118</id>
-            <posY>514</posY>
-            <height>32</height>
+            <posY>771</posY>
+            <height>48</height>
 			<label>#percentage</label>
 			<visible>player.hasmedia</visible>
             <colordiffuse>ff00FFFF</colordiffuse>
@@ -260,8 +260,8 @@
             <type>label</type>
             <description>PlayTime / track duration</description>
             <id>0</id>
-            <height>35</height>
-            <posY>513</posY>
+            <height>52</height>
+            <posY>769</posY>
             <label>#currentplaytime/#Youtube.fm.NowPlaying.Video.Duration</label>
             <textcolor>#amped.textf.color</textcolor>
 			<valign>middle</valign>
@@ -277,8 +277,8 @@
 			<type>fadelabel</type>
 			<description>Likes</description>
 			<id>1</id>
-			<height>40</height>
-			<posY>635</posY>
+			<height>60</height>
+			<posY>952</posY>
 			<label>#(iif(neq(#Youtube.fm.NowPlaying.Video.NumLike,' '),'#Youtube.fm.Translation.Like.Label: #Youtube.fm.NowPlaying.Video.NumLike #Youtube.fm.Translation.Dislike.Label: #Youtube.fm.NowPlaying.Video.NumDisLike',''))</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<visible>!string.equals(#Youtube.fm.NowPlaying.Video.NumLike,)</visible>
@@ -288,8 +288,8 @@
             <description>Plot List Details</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>565</posY>
-			<height>65</height>
+			<posY>847</posY>
+			<height>97</height>
             <label>#Youtube.fm.NowPlaying.Video.Summary</label>
        </control>
 	<!-- Detail ticker -->

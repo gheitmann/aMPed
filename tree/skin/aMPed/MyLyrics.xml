@@ -36,8 +36,8 @@
             <type>textbox</type>
 			<description>The Static Lyric Static</description>
             <id>20</id>
-            <posY>210</posY>
-            <height>460</height>
+            <posY>315</posY>
+            <height>690</height>
             <onleft>2</onleft>
             <onright>2</onright>
             <onup>2</onup>
@@ -53,8 +53,8 @@
 			<type>textboxscrollup</type>
 			<description>The Scrolling Lyric area</description>
 			<id>1020</id>
-            <posY>210</posY>
-            <height>430</height>
+            <posY>315</posY>
+            <height>645</height>
 			<label>-</label>
 			<text>6</text>
 			<spinPosX>780</spinPosX>
@@ -74,14 +74,14 @@
             <type>label</type>
             <description>Screen Title (Lyric Type)</description>
             <id>2</id>
-            <posY>135</posY>
+            <posY>202</posY>
             <label>Titel</label>
         </control>
 		<control Style="Title Label">
 			<type>label</type>
 			<description>LrcPick status</description>
 			<id>1011</id>
-            <posY>585</posY>
+            <posY>877</posY>
 			<label></label>
 			<font>font12</font>
 			<textcolor>#amped.text1f.color</textcolor>
@@ -90,7 +90,7 @@
             <type>label</type>
             <description>Status</description>
             <id>11</id>
-            <posY>585</posY>
+            <posY>877</posY>
 			<font>font12</font>
             <label>No media playing</label>
             <textcolor>80ffffff</textcolor>
@@ -113,7 +113,7 @@
             <type>fadelabel</type>
             <description>Song label</description>
             <id>33</id>
-            <posY>135</posY>
+            <posY>202</posY>
             <label>#(L(435)) #Play.Current.Track</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -135,8 +135,8 @@
             <type>image</type>
             <description>album art image</description>
             <id>112</id>
-			<posX>40</posX>
-            <posY>250</posY>
+			<posX>60</posX>
+            <posY>375</posY>
 			<centered>yes</centered>
             <valign>bottom</valign>
             <visible>control.hasthumb(112)</visible>
@@ -149,9 +149,9 @@
             <type>progress</type>
             <description>track progress</description>
             <id>118</id>
-            <posX>25</posX>
-            <posY>485</posY>
-            <height>10</height>
+            <posX>37</posX>
+            <posY>727</posY>
+            <height>15</height>
             <innerheight>6</innerheight>
 			<label>#percentage</label>
 			<visible>player.hasmedia</visible>
@@ -161,9 +161,9 @@
             <description>Progress background</description>
             <type>image</type>
             <id>117</id>
-            <posX>25</posX>
-            <posY>485</posY>
-            <height>10</height>
+            <posX>37</posX>
+            <posY>727</posY>
+            <height>15</height>
             <texture>osd_progress_background.png</texture>
             <colordiffuse>#amped.button.color</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -183,9 +183,9 @@
             <type>label</type>
             <description>PlayTime / track duration</description>
             <id>1</id>
-            <posX>25</posX>
-            <posY>502</posY>
-            <height>40</height>
+            <posX>37</posX>
+            <posY>753</posY>
+            <height>60</height>
             <label>#currentplaytime/#duration</label>
             <textcolor>#amped.textf.color</textcolor>
 			<align>center</align>
@@ -202,10 +202,10 @@
 			<type>image</type>
 			<overlay>yes</overlay>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>575</posY>
-			<width>90</width>
-			<height>90</height>
+			<posX>45</posX>
+			<posY>862</posY>
+			<width>135</width>
+			<height>135</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<valign>bottom</valign>
 			<align>center</align>
@@ -215,8 +215,8 @@
             <type>label</type>
             <description>up next label</description>
             <id>0</id>
-            <posX>150</posX>
-            <posY>635</posY>
+            <posX>225</posX>
+            <posY>952</posY>
             <label>4541</label>
             <textcolor>#amped.text2dim.color</textcolor>
             <visible>Control.hastext(121)</visible>
@@ -226,18 +226,18 @@
             <type>fadelabel</type>
             <description>Dummy for next track (do not remove)</description>
             <id>121</id>
-            <posX>1225</posX>
-            <posY>1285</posY>
-            <width>380</width>
+            <posX>1837</posX>
+            <posY>1927</posY>
+            <width>570</width>
             <label>#Play.Next.Title</label>
         </control>
         <control>
             <type>fadelabel</type>
             <description>Dummy for Next Artist</description>
             <id>123</id>
-            <posX>1225</posX>
-            <posY>1169</posY>
-            <width>194</width>
+            <posX>1837</posX>
+            <posY>1753</posY>
+            <width>291</width>
             <label>#Play.Next.Artist</label>
             <align>left</align>
             <textcolor>80ffffff</textcolor>
@@ -246,8 +246,8 @@
             <type>fadelabel</type>
             <description>next artist label</description>
             <id>0</id>
-            <posX>25</posX>
-            <posY>670</posY>
+            <posX>37</posX>
+            <posY>1005</posY>
             <label>#Play.Next.Artist - #Play.Next.Title</label>
             <textcolor>#amped.textdiff.color</textcolor>
 			<visible>string.equals(#Play.Next.Artist)</visible>
@@ -258,14 +258,14 @@
             <type>label</type>
             <description>line 0</description>
             <id>200</id>
-            <posY>210</posY>
+            <posY>315</posY>
             <label>line 0</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 0</description>
             <id>300</id>
-            <posY>210</posY>
+            <posY>315</posY>
             <label>line 0</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -273,8 +273,8 @@
             <type>label</type>
             <description>time 0</description>
             <id>600</id>
-            <width>160</width>
-            <posY>212</posY>
+            <width>240</width>
+            <posY>318</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -283,14 +283,14 @@
             <type>label</type>
             <description>line 1</description>
             <id>201</id>
-            <posY>242</posY>
+            <posY>363</posY>
             <label>line 1</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 1</description>
             <id>301</id>
-            <posY>242</posY>
+            <posY>363</posY>
             <label>line 1</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -298,8 +298,8 @@
             <type>label</type>
             <description>time 1</description>
             <id>601</id>
-            <width>160</width>
-            <posY>244</posY>
+            <width>240</width>
+            <posY>366</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -308,14 +308,14 @@
             <type>label</type>
             <description>line 2</description>
             <id>202</id>
-            <posY>274</posY>
+            <posY>411</posY>
             <label>line 2</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 2</description>
             <id>302</id>
-            <posY>274</posY>
+            <posY>411</posY>
             <label>line 2</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -323,8 +323,8 @@
             <type>label</type>
             <description>time 2</description>
             <id>602</id>
-            <width>160</width>
-            <posY>276</posY>
+            <width>240</width>
+            <posY>414</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -333,14 +333,14 @@
             <type>label</type>
             <description>line 3</description>
             <id>203</id>
-            <posY>306</posY>
+            <posY>459</posY>
             <label>line 3</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 3</description>
             <id>303</id>
-            <posY>306</posY>
+            <posY>459</posY>
             <label>line 3</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -348,8 +348,8 @@
             <type>label</type>
             <description>time 3</description>
             <id>603</id>
-            <width>160</width>
-            <posY>308</posY>
+            <width>240</width>
+            <posY>462</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -358,14 +358,14 @@
             <type>label</type>
             <description>line 4</description>
             <id>204</id>
-            <posY>338</posY>
+            <posY>507</posY>
             <label>line 4</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 4</description>
             <id>304</id>
-            <posY>338</posY>
+            <posY>507</posY>
             <label>line 4</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -373,8 +373,8 @@
             <type>label</type>
             <description>time 4</description>
             <id>604</id>
-            <width>160</width>
-            <posY>340</posY>
+            <width>240</width>
+            <posY>510</posY>
             <label>(xx:xx:xx)</label>
             <align>right</align>
             <textcolor>80ffffff</textcolor>
@@ -383,14 +383,14 @@
             <type>label</type>
             <description>line 5</description>
             <id>205</id>
-            <posY>370</posY>
+            <posY>555</posY>
             <label>line 5</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 5</description>
             <id>305</id>
-            <posY>370</posY>
+            <posY>555</posY>
             <label>line 5</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -398,8 +398,8 @@
             <type>label</type>
             <description>time 5</description>
             <id>605</id>
-            <width>160</width>
-            <posY>372</posY>
+            <width>240</width>
+            <posY>558</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -408,14 +408,14 @@
             <type>label</type>
             <description>line 6</description>
             <id>206</id>
-            <posY>402</posY>
+            <posY>603</posY>
             <label>line 6</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 6</description>
             <id>306</id>
-            <posY>402</posY>
+            <posY>603</posY>
             <label>line 6</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -423,8 +423,8 @@
             <type>label</type>
             <description>time 6</description>
             <id>606</id>
-            <width>160</width>
-            <posY>404</posY>
+            <width>240</width>
+            <posY>606</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -433,14 +433,14 @@
             <type>label</type>
             <description>line 7</description>
             <id>207</id>
-            <posY>434</posY>
+            <posY>651</posY>
             <label>line 7</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 7</description>
             <id>307</id>
-            <posY>434</posY>
+            <posY>651</posY>
             <label>line 7</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -448,8 +448,8 @@
             <type>label</type>
             <description>time 7</description>
             <id>607</id>
-            <width>160</width>
-            <posY>436</posY>
+            <width>240</width>
+            <posY>654</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -458,14 +458,14 @@
             <type>label</type>
             <description>line 8</description>
             <id>208</id>
-            <posY>466</posY>
+            <posY>699</posY>
             <label>line 8</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 8</description>
             <id>308</id>
-            <posY>466</posY>
+            <posY>699</posY>
             <label>line 8</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -473,8 +473,8 @@
             <type>label</type>
             <description>time 8</description>
             <id>608</id>
-            <width>160</width>
-            <posY>468</posY>
+            <width>240</width>
+            <posY>702</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -483,14 +483,14 @@
             <type>label</type>
             <description>line 9</description>
             <id>209</id>
-            <posY>498</posY>
+            <posY>747</posY>
             <label>line 9</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 9</description>
             <id>309</id>
-            <posY>498</posY>
+            <posY>747</posY>
             <label>line 9</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -498,8 +498,8 @@
             <type>label</type>
             <description>time 9</description>
             <id>609</id>
-            <width>160</width>
-            <posY>500</posY>
+            <width>240</width>
+            <posY>750</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -508,14 +508,14 @@
             <type>label</type>
             <description>line 10</description>
             <id>210</id>
-            <posY>530</posY>
+            <posY>795</posY>
             <label>line 10</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 10</description>
             <id>310</id>
-            <posY>530</posY>
+            <posY>795</posY>
             <label>line 10</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -523,8 +523,8 @@
             <type>label</type>
             <description>time 10</description>
             <id>610</id>
-            <width>160</width>
-            <posY>532</posY>
+            <width>240</width>
+            <posY>798</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -533,14 +533,14 @@
             <type>label</type>
             <description>line 11</description>
             <id>211</id>
-            <posY>562</posY>
+            <posY>843</posY>
             <label>line 11</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 11</description>
             <id>311</id>
-            <posY>562</posY>
+            <posY>843</posY>
             <label>line 11</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -548,8 +548,8 @@
             <type>label</type>
             <description>time 11</description>
             <id>611</id>
-            <width>160</width>
-            <posY>564</posY>
+            <width>240</width>
+            <posY>846</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -558,14 +558,14 @@
             <type>label</type>
             <description>line 12</description>
             <id>212</id>
-            <posY>594</posY>
+            <posY>891</posY>
             <label>line 12</label>
         </control>
 		<control Style="Lyric">
             <type>label</type>
             <description>line 12</description>
             <id>312</id>
-            <posY>594</posY>
+            <posY>891</posY>
             <label>line 12</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -573,8 +573,8 @@
             <type>label</type>
             <description>time 12</description>
             <id>612</id>
-            <width>160</width>
-            <posY>596</posY>
+            <width>240</width>
+            <posY>893</posY>
             <label>(xx:xx:xx)</label>
             <textcolor>80ffffff</textcolor>
             <align>right</align>
@@ -583,7 +583,7 @@
             <type>label</type>
             <description>line 0</description>
             <id>400</id>
-            <posY>210</posY>
+            <posY>315</posY>
             <colordiffuse>80ffffff</colordiffuse>
             <label>line 0</label>
             <textcolor>80ffffff</textcolor>
@@ -593,7 +593,7 @@
             <type>label</type>
             <description>line 0</description>
             <id>500</id>
-            <posY>210</posY>
+            <posY>315</posY>
             <label>line 0</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -601,7 +601,7 @@
             <type>label</type>
             <description>line 1</description>
             <id>401</id>
-            <posY>242</posY>
+            <posY>363</posY>
             <label>line 1</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -609,7 +609,7 @@
             <type>label</type>
             <description>line 1</description>
             <id>501</id>
-            <posY>242</posY>
+            <posY>363</posY>
             <label>line 1</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -617,7 +617,7 @@
             <type>label</type>
             <description>line 2</description>
             <id>402</id>
-            <posY>274</posY>
+            <posY>411</posY>
             <label>line 2</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -625,7 +625,7 @@
             <type>label</type>
             <description>line 2</description>
             <id>502</id>
-            <posY>274</posY>
+            <posY>411</posY>
             <label>line 2</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -633,7 +633,7 @@
             <type>label</type>
             <description>line 3</description>
             <id>403</id>
-            <posY>306</posY>
+            <posY>459</posY>
             <label>line 3</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -641,7 +641,7 @@
             <type>label</type>
             <description>line 3</description>
             <id>503</id>
-            <posY>306</posY>
+            <posY>459</posY>
             <label>line 3</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -649,7 +649,7 @@
             <type>label</type>
             <description>line 4</description>
             <id>404</id>
-            <posY>338</posY>
+            <posY>507</posY>
             <label>line 4</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -657,7 +657,7 @@
             <type>label</type>
             <description>line 4</description>
             <id>504</id>
-            <posY>338</posY>
+            <posY>507</posY>
             <label>line 4</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -665,7 +665,7 @@
             <type>label</type>
             <description>line 5</description>
             <id>405</id>
-            <posY>370</posY>
+            <posY>555</posY>
             <label>line 5</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -673,7 +673,7 @@
             <type>label</type>
             <description>line 5</description>
             <id>505</id>
-            <posY>370</posY>
+            <posY>555</posY>
             <label>line 5</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -681,7 +681,7 @@
             <type>label</type>
             <description>line 6</description>
             <id>406</id>
-            <posY>402</posY>
+            <posY>603</posY>
             <label>line 6</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -689,7 +689,7 @@
             <type>label</type>
             <description>line 6</description>
             <id>506</id>
-            <posY>402</posY>
+            <posY>603</posY>
             <label>line 6</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -697,7 +697,7 @@
             <type>label</type>
             <description>line 7</description>
             <id>407</id>
-            <posY>434</posY>
+            <posY>651</posY>
             <label>line 7</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -705,7 +705,7 @@
             <type>label</type>
             <description>line 7</description>
             <id>507</id>
-            <posY>434</posY>
+            <posY>651</posY>
             <label>line 7</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -713,7 +713,7 @@
             <type>label</type>
             <description>line 8</description>
             <id>408</id>
-            <posY>466</posY>
+            <posY>699</posY>
             <label>line 8</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -721,7 +721,7 @@
             <type>label</type>
             <description>line 8</description>
             <id>508</id>
-            <posY>466</posY>
+            <posY>699</posY>
             <label>line 8</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -729,7 +729,7 @@
             <type>label</type>
             <description>line 9</description>
             <id>409</id>
-            <posY>498</posY>
+            <posY>747</posY>
             <label>line 9</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -737,7 +737,7 @@
             <type>label</type>
             <description>line 9</description>
             <id>509</id>
-            <posY>498</posY>
+            <posY>747</posY>
             <label>line 9</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -745,7 +745,7 @@
             <type>label</type>
             <description>line 10</description>
             <id>410</id>
-            <posY>530</posY>
+            <posY>795</posY>
             <label>line 10</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -753,7 +753,7 @@
             <type>label</type>
             <description>line 10</description>
             <id>510</id>
-            <posY>530</posY>
+            <posY>795</posY>
             <label>line 10</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -761,7 +761,7 @@
             <type>label</type>
             <description>line 11</description>
             <id>411</id>
-            <posY>562</posY>
+            <posY>843</posY>
             <label>line 11</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -769,7 +769,7 @@
             <type>label</type>
             <description>line 11</description>
             <id>511</id>
-            <posY>562</posY>
+            <posY>843</posY>
             <label>line 10</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>
@@ -777,7 +777,7 @@
             <type>label</type>
             <description>line 12</description>
             <id>412</id>
-            <posY>594</posY>
+            <posY>891</posY>
             <label>line 12</label>
             <textcolor>80ffffff</textcolor>
         </control>
@@ -785,7 +785,7 @@
             <type>label</type>
             <description>line 12</description>
             <id>512</id>
-            <posY>594</posY>
+            <posY>891</posY>
             <label>line 12</label>
            <textcolor>#amped.textf.color</textcolor>
         </control>

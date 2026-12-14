@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <id>7111992</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define property="true">#header.hover:hover_my showtimes.png</define>
+    <define>#header.label:#currentmodule</define>
+    <define>#fanart:#st_backdrop</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#multiimagepath:Video</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>Control.isvisible(24)</visible>
+        </control>
+        <control>
+            <description>Showtimes Control (dummy)</description>
+            <type>fadelabel</type>
+            <id>46</id>
+            <posX>2221</posX>
+            <posY>1110</posY>
+        </control>
+        <control>
+            <description>Theatre view Control (dummy)</description>
+            <type>fadelabel</type>
+            <id>47</id>
+            <posX>1221</posX>
+            <posY>1110</posY>
+			<visible>no</visible>
+        </control>
+
+        <!-- Titles/Rating Stars -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Imagelist">
+            <description>Rating Stars</description>
+            <type>imagelist</type>
+            <id>32</id>
+            <subitems>
+              <subitem>starbad.png</subitem>
+              <subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#st_userrating</percentage>
+            <keepaspectratio>yes</keepaspectratio>
+            <visible>!control.isvisible(47)</visible>
+        </control>
+
+        <!-- Poster Details View -->
+		<control Style="Thumb">
+            <description>Movie Poster</description>
+            <type>image</type>
+            <id>24</id>
+			<animation effect="zoom" start="100,100" end="140,140" center="1250,650" time="0" condition="true" reversible="true">conditional</animation>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Cover Icons">
+            <description>Movie Poster</description>
+            <type>image</type>
+            <id>0</id>
+			<posY>180</posY>
+            <texture>#selectedthumb</texture>
+        </control>
+		<control Style="Cover">
+            <description>Movie Poster</description>
+            <type>image</type>
+            <id>0</id>
+            <texture>#selectedthumb</texture>
+			<visible>[facadeview.list|control.hasfocus(4444)]+!control.isvisible(24)+!control.isvisible(47)</visible>
+        </control>
+        <control>
+            <description>Movie Border</description>
+            <type>image</type>
+            <id>23</id>
+            <texture>-</texture>
+			<posY>1300</posY>
+        </control>
+      <!-- Details Layout -->  
+	   <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+			<visible>control.hasfocus(4444)|control.isvisible(24)</visible>
+        </control>
+		<control Style="Actors List">
+            <description>Actors Details</description>
+            <type>textboxscrollup</type>
+            <id>2040</id>
+            <label>#st_starring</label>
+			<visible>control.hasfocus(4444)|control.isvisible(24)</visible>
+       </control>
+	   <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(24)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors (Icons)</description>
+            <type>textboxscrollup</type>
+            <id>2040</id>
+            <label>#st_starring</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(24)</visible>
+		</control>
+        <!-- <control Style="Title2">
+			<description>Actors (Filmstrip)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>540</posY>
+            <label>#(L(206))</label>
+            <visible>facadeview.filmstrip+Control.hasfocus(50)+!control.isvisible(24)</visible>
+        </control>
+		<control Style="Actors Filmstrip">
+			<description>Actors (Filmstrip)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#st_starring</label>
+            <visible>facadeview.filmstrip+Control.hasfocus(50)+!control.isvisible(24)</visible>
+        </control> -->
+        <control Style="Plot List">
+            <description>Plot</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#st_plot</label>
+			<visible>control.hasfocus(4444)|control.isvisible(24)</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot Wide</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#st_plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(24)+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot Media</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#st_plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!control.isvisible(24)+Player.hasmedia</visible>
+       </control>
+
+      <!-- No Theater Selected -->
+		<control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Next Refresh</description>
+            <id>45</id>
+			<label>#st_extra #showtimes_nextupdate</label>
+            <visible>!Control.hasfocus(50)+!control.isvisible(24)</visible>
+			<animation effect="fade" time="300">visiblechange</animation>
+        </control>
+
+      <!-- Theater Selected (Showtimes Visible) -->
+	          <control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Showtimes</description>
+            <id>0</id>
+            <label>#st_theater</label>
+            <disabledcolor>ff808080</disabledcolor>
+            <visible>control.isvisible(24)+control.hastext(46)+facadeview.list</visible>
+        </control>
+
+        <control Style="Title2">
+            <type>textboxscrollup</type>
+            <description>Showtimes</description>
+            <id>0</id>
+            <label>#st_theater</label>
+            <disabledcolor>ff808080</disabledcolor>
+            <visible>control.isvisible(24)+control.hastext(46)+!facadeview.list</visible>
+        </control>
+        <!--<control>
+            <type>fadelabel</type>
+            <description>Showtimes</description>
+            <id>0</id>
+            <posX>202</posX>
+            <posY>108</posY>
+            <width>505</width>
+            <align>left</align>
+            <label>#st_theater: #st_moviedate @ #st_showtimes</label>
+            <disabledcolor>ff808080</disabledcolor>
+            <font>font14</font>
+            <visible>control.hastext(46)</visible>
+            <textcolor>black</textcolor>
+        </control> -->
+        <control Style="Ticker4">
+            <type>fadelabel</type>
+            <description>Showtimes</description>
+            <id>0</id>
+            <label>#st_moviedate @ #st_showtimes</label>
+            <disabledcolor>ff808080</disabledcolor>
+            <visible>control.isvisible(24)+control.hastext(46)</visible>
+        </control>
+
+    <!-- Detail ticker -->
+      <control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Detail ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#st_runtime,''),'#st_runtime | ',''))#(iif(neq(#st_rating,''),'Rated: #st_rating | ',''))#(iif(neq(#st_genre,''),'#st_genre | ',''))#(iif(neq(#st_userrating ,''),'IMDB: #st_userrating | ',''))#(iif(neq(#director,''),string.format('{0} {1} | ', L(199), #director),''))</label>
+         <visible>!control.isvisible(47)</visible>
+        </control>
+
+		<!-- Facades -->
+        <control>
+            <type>group</type>
+			  <visible>control.hasfocus(50)</visible>
+            <control>
+              <description>composite control consisting of a list control and a thumbnail panel</description>
+              <type>facadeview</type>
+              <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+              <control>
+                <description>Text List</description>
+                <type>listcontrol</type>
+                <id>50</id>
+                <onleft>2</onleft>
+                <onright>4444</onright>
+            </control>
+            <control Style="Cover Thumbs">
+                <description>Thumbnail Panel</description>
+                <type>thumbnailpanel</type>
+                <id>50</id>
+                <onleft>2</onleft>
+                <onright>2</onright>
+            </control>
+            <control>
+                <description>Filmstrip view</description>
+                <type>filmstrip</type>
+                <id>50</id>
+                <onup>2</onup>
+				<ondown>4444</ondown>
+				<onleft>2</onleft>
+				<onright>2</onright>
+            </control>
+			<control>
+				<description>Cover Flow</description>
+				<type>coverflow</type>
+				<id>50</id>
+				<onup>2</onup>
+				<ondown>4444</ondown>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<subitems>
+					<subitem>
+					</subitem>
+				</subitems>
+			</control>
+          </control>
+        </control>
+
+		<!-- Menus -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+!Control.isvisible(24)+!control.isvisible(47)</visible>
+		</control>
+		<control Style="Menu">
+			<type>actiongroup</type>
+			<description>Main Menu</description>
+			<defaultcontrol>3</defaultcontrol>
+			<onexit>50</onexit>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+				<visible>!control.isvisible(24)+!control.hasfocus(50)+!control.hasfocus(4444)</visible>
+                <control>
+                    <type>button</type>
+                    <description>Change View</description>
+                    <id>2</id>
+                    <label>417</label>
+                    <onup>4</onup>
+                    <ondown>3</ondown>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>Show Theaters</description>
+                    <id>3</id>
+                    <label>-</label>
+                    <onup>2</onup>
+                    <ondown>4</ondown>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                </control>
+				<control>
+					<type>button</type>
+					<description>Show BoxOffice</description>
+					<id>4</id>
+					<label>-</label>
+					<onup>3</onup>
+					<ondown>2</ondown>
+					<onleft>50</onleft>
+					<onright>50</onright>	  
+				</control>		
+            </control>
+		</control>
+		<control Style="Menu Group">
+			<description>Details Menu</description>
+			<type>group</type>
+			<posY>160</posY>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<visible>control.isvisible(24)+!control.hasfocus(4444)</visible>
+			<control>
+				<type>button</type>
+				<description>ShowTimes</description>
+				<id>40</id>
+				<label>-</label>
+				<onup>43</onup>
+				<ondown>41</ondown>
+				<onleft>40</onleft>
+				<onright>40</onright>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Play Trailer</description>
+				<id>41</id>
+				<label>-</label>
+				<onup>40</onup>
+				<ondown>42</ondown>
+				<onleft>41</onleft>
+				<onright>41</onright>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Next</description>
+				<id>42</id>
+				<label>209</label>
+				<onup>41</onup>
+				<ondown>43</ondown>
+				<onleft>42</onleft>
+				<onright>42</onright>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Previous</description>
+				<id>43</id>
+				<label>210</label>
+				<onup>42</onup>
+				<ondown>40</ondown>
+				<onleft>43</onleft>
+				<onright>43</onright>
+			</control>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

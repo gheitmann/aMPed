@@ -37,8 +37,8 @@
             <description>Dummy control Visible for Views</description>
             <id>34</id>
 			<label></label>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<visible>no</visible>
 			<!-- to make a control visible only when you are in a VIEW do this: <visible>control.isvisible(34)</visible> -->
 			<!-- to make a control invisible when you are in a VIEW do this: <visible>[Control.isvisible(36)|control.isvisible(39)]</visible> -->
@@ -49,8 +49,8 @@
             <description>Dummy control Visible when Fanart found</description>
             <id>35</id>
 			<label></label>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only when FANART is found: <visible>control.isvisible(35)</visible> -->
 			<!-- to make a control Invisible only when FANART is found: <visible>!control.isvisible(35)</visible> -->
        	</control>
@@ -58,8 +58,8 @@
 			<description>Dummy control for Films View</description>
 			<type>label</type>
 			<id>36</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in FILMS VIEW (Movies) do this: <visible>control.isvisible(36)</visible> -->
 			<!-- to make a control Invisible in FILMS VIEW (Movies) do this: <visible>!control.isvisible(36)</visible> -->
 		</control>
@@ -67,8 +67,8 @@
 			<description>Dummy control for Views other than Person views(Category, Year, Country, etc.)</description>
 			<type>label</type>
 			<id>37</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in non person VIEWS: <visible>control.isvisible(37)</visible> -->
 			<!-- to make a control Invisible in non person VIEWS: <visible>!control.isvisible(37)</visible> -->
 		</control>
@@ -76,8 +76,8 @@
 			<description>Dummy control for PERSONS VIEWS</description>
 			<type>label</type>
 			<id>38</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in PERSONS VIEWS (Actors, Writer, etc.): <visible>control.isvisible(38)</visible> -->
 			<!-- to make a control Invisible in PERSONS VIEWS (Actors, Writer, etc.): <visible>!control.isvisible(38)</visible> -->
 		</control>
@@ -85,8 +85,8 @@
 			<description>Dummy control for Groups/Hierarchies like Box Sets</description>
 			<type>label</type>
 			<id>39</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in GROUP HIERARCHY: <visible>control.isvisible(39)</visible> -->
 			<!-- to make a control Invisible in GROUP HIERARCHY: <visible>!control.isvisible(39)</visible> -->
 		</control>
@@ -94,8 +94,8 @@
 			<description>Dummy control for Views Menu</description>
 			<type>label</type>
 			<id>40</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in VIEWS MENU: <visible>control.isvisible(40)</visible> -->
 			<!-- to make a control Invisible in VIEWS MENU: <visible>!control.isvisible(40)</visible> -->
 		</control>
@@ -103,8 +103,8 @@
 			<description>Dummy control for Indexed View Level</description>
 			<type>label</type>
 			<id>41</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<!-- to make a control Visible only in Index View level: <visible>control.isvisible(41)</visible> -->
 			<!-- to make a control Invisible in Index View level: <visible>!control.isvisible(41)</visible> -->
 		</control>
@@ -114,16 +114,16 @@
 			<description>Update/Downloads group (displays on Menu)</description>
 			<type>group</type>
             <dimColor>ffffffff</dimColor>
-			<posY>460</posY>
+			<posY>690</posY>
 			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
 			<control>
 				<description>Update active Icon indicator on Menu</description>
 				<type>image</type>
 				<id>0</id>
-				<posX>30</posX>
-				<posY>540</posY>
-				<width>25</width>
-				<height>25</height>
+				<posX>45</posX>
+				<posY>810</posY>
+				<width>37</width>
+				<height>37</height>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>isupdate.png</texture>
 				<visible>[string.equals(#myfilms.statusmessage)|string.equals(#myfilms.details.downloads.count)|[plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)]]</visible>
@@ -133,8 +133,8 @@
 				<description>Global Updates Status Message</description>
 				<type>fadelabel</type>
 				<id>0</id>
-				<posX>70</posX>
-				<posY>540</posY>
+				<posX>105</posX>
+				<posY>810</posY>
 				<textcolor>90ffffff</textcolor>
 				<label>#myfilms.statusmessage</label>
 			</control>
@@ -143,9 +143,9 @@
 				<description>Persons Download icon</description>
 				<type>image</type>
 				<id>0</id>
-				<posX>30</posX>
-				<posY>575</posY>
-				<width>30</width>
+				<posX>45</posX>
+				<posY>862</posY>
+				<width>45</width>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>MyFilms\Persons.png</texture>
 				<visible>string.equals(#myfilms.details.downloads.count)</visible>
@@ -154,8 +154,8 @@
 				<description>Person Image/Info Download Status Messages</description>
 				<type>fadelabel</type>
 				<id>0</id>
-				<posX>70</posX>
-				<posY>570</posY>
+				<posX>105</posX>
+				<posY>855</posY>
 				<textcolor>90ffffff</textcolor>
 				<label>#myfilms.details.downloads.count - #myfilms.details.downloads.name</label>
 				<visible>string.equals(#myfilms.details.downloads.count)</visible>
@@ -164,10 +164,10 @@
 				<description>OnlineVideos icon</description>
 				<type>image</type>
 				<id>0</id>
-				<posX>20</posX>
-				<posY>600</posY>
-				<width>50</width>
-				<height>50</height>
+				<posX>30</posX>
+				<posY>900</posY>
+				<width>75</width>
+				<height>75</height>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>hover_onlinevideos.png</texture>
 				<visible>plugin.isenabled(OnlineVideos)+!string.equals(#OnlineVideos.currentDownloads,0)</visible>
@@ -176,8 +176,8 @@
 				<description>OnlineVideos Trailer downloads count</description>
 				<type>fadelabel</type>
 				<id>47016</id>
-				<posX>70</posX>
-				<posY>600</posY>
+				<posX>105</posX>
+				<posY>900</posY>
 				<align>left</align>
 				<label>#OnlineVideos.currentDownloads</label>
 				<textcolor>90ffffff</textcolor>
@@ -189,8 +189,8 @@
         <control>
 			<description>Global Filter Icons group</description>
 			<type>group</type>
-			<posX>90</posX>
-			<posY>112</posY>
+			<posX>135</posX>
+			<posY>168</posY>
 			<layout>StackLayout(5,Horizontal,true)</layout>
             <dimColor>ffffffff</dimColor>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -199,7 +199,7 @@
 				<type>image</type>
 				<description>Rating Global Filter Icon</description>
 				<id>0</id>
-				<width>27</width>
+				<width>40</width>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>stargood.png</texture>
@@ -209,7 +209,7 @@
 				<type>image</type>
 				<description>UnWatched Global Filter Icon</description>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>MyFilms\overlayunwatched.png</texture>
@@ -219,7 +219,7 @@
 				<type>image</type>
 				<description>Media Available Global Filter Icon</description>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
 				<texture>MyFilms\online.png</texture>
@@ -229,7 +229,7 @@
 				<type>image</type>
 				<description>Trailer Global Filter Icon</description>
 				<id>0</id>
-				<width>38</width>
+				<width>57</width>
 				<keepaspectratio>yes</keepaspectratio>
 				<valign>top</valign>
 				<texture>MyFilms\Trailer.png</texture>
@@ -239,8 +239,8 @@
 				<description>Update active Icon indicator whenever any downloads/updates are in process</description>
 				<type>image</type>
 				<id>0</id>
-				<width>26</width>
-				<height>26</height>
+				<width>39</width>
+				<height>38</height>
 				<valign>top</valign>
 				<keepaspectratio>no</keepaspectratio>
 				<texture>isupdate.png</texture>
@@ -254,8 +254,8 @@
 			<type>fadelabel</type>
 			<description>Selection</description>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>135</posY>
+			<posX>45</posX>
+			<posY>202</posY>
 			<label>#myfilms.select</label>
 			<visible>[Control.isvisible(36)|control.isvisible(39)]+[control.hasfocus(50)|control.isvisible(10101)]</visible>
 		</control>
@@ -265,8 +265,8 @@
 			<type>image</type>
 			<description>Favorite Icon</description>
 			<id>0</id>
-			<width>26</width>
-            <height>24</height>
+			<width>39</width>
+            <height>36</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>
 			<texture>love.png</texture>
@@ -280,8 +280,8 @@
 			<type>image</type>
 			<description>Trakt User Online Icon</description>
 			<id>0</id>
-			<width>24</width>
-            <height>24</height>
+			<width>36</width>
+            <height>36</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>
 			<texture>myfilms\Trakt.png</texture>
@@ -294,8 +294,8 @@
 			<description>User Watched Count/Global</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
 			<textcolor>#amped.played.color</textcolor>
 			<shadowAngle>45</shadowAngle>
 			<shadowDistance>2</shadowDistance>
@@ -311,7 +311,7 @@
 		<control Style="Watched">
 			<description>Movie/File Status Icons group</description>
 			<type>group</type>
-			<width>450</width>
+			<width>675</width>
 			<layout>StackLayout(10,Horizontal,true)</layout>
             <dimColor>ffffffff</dimColor>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -320,7 +320,7 @@
 				<type>image</type>
 				<description>Watched Icon</description>
 				<id>0</id>
-				<width>20</width>
+				<width>30</width>
 				<texture>MyFilms\overlaywatched.png</texture>
 				<colordiffuse>#amped.played.color</colordiffuse>
 				<keepaspectratio>yes</keepaspectratio>
@@ -331,7 +331,7 @@
 				<type>image</type>
 				<description>UnWatched Icon</description>
 				<id>0</id>
-				<width>20</width>
+				<width>30</width>
 				<texture>MyFilms\overlayunwatched.png</texture>
 				<colordiffuse>ffffffff</colordiffuse>
 				<keepaspectratio>yes</keepaspectratio>
@@ -342,7 +342,7 @@
 				<description>Movie available Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
@@ -353,7 +353,7 @@
 				<description>Movie offline Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
@@ -364,7 +364,7 @@
 				<description>Movie unavailable Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
@@ -375,7 +375,7 @@
 				<description>Movie unknown Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<valign>top</valign>
 				<keepaspectratio>yes</keepaspectratio>
@@ -386,7 +386,7 @@
 				<description>Trailer available Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 				<valign>top</valign>
@@ -397,7 +397,7 @@
 				<description>Trailer unavailable Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 				<valign>top</valign>
@@ -408,7 +408,7 @@
 				<description>Trailer offline Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 				<valign>top</valign>
@@ -419,7 +419,7 @@
 				<description>Trailer unknown Icon</description>
 				<type>image</type>
 				<id>0</id>
-				<width>24</width>
+				<width>36</width>
 				<texture>MyFilms\status.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 				<valign>top</valign>
@@ -433,9 +433,9 @@
 			<type>fadelabel</type>
 			<description>Menu Label</description>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>110</posY>
-			<width>280</width>
+			<posX>45</posX>
+			<posY>165</posY>
+			<width>420</width>
             <font>font16</font>
 			<align>left</align>
 			<label>924</label>
@@ -583,7 +583,7 @@
 			<type>textboxscrollup</type>
 			<description>View Count</description>
 			<id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#(L(342)): #selecteditem2</label>
 			<visible>[Control.isvisible(37)|control.isvisible(38)]+!string.equals(#selecteditem2,)</visible>
 		</control>
@@ -591,7 +591,7 @@
 			<type>textboxscrollup</type>
 			<description>Secondary Title</description>
 			<id>1</id>
-			<posY>130</posY>
+			<posY>195</posY>
             <label>#myfilms.user.secondarytitle.value</label>
 			<visible>Control.isvisible(10101)+[Control.isvisible(36)|control.isvisible(39)]+!string.equals(#myfilms.db.edition.value)+!string.equals(#myfilms.user.secondarytitle.value,#myfilms.user.mastertitle.value)+!Control.HasFocus(4444)</visible>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -622,7 +622,7 @@
             <description>Tagline</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>135</posY>
+			<posY>202</posY>
             <label>#myfilms.db.tagline.value</label>
 			<visible>Control.HasFocus(4444)</visible>
 			<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -717,7 +717,7 @@
 			<type>image</type>
 			<description>Group Cover on Film List (4x3 List Layout)</description>
 			<id>0</id>
-			<posY>180</posY>
+			<posY>270</posY>
 			<texture mask="Picturethumbmask.png">#myfilms.groupcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<border>-</border>
@@ -727,8 +727,8 @@
             <type>image</type>
 			<description>Group Cover Info View (16x9)</description>
             <id>0</id>
-			<posX>50</posX>
-			<posY>210</posY>
+			<posX>75</posX>
+			<posY>315</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#myfilms.groupcoverimage</texture>
@@ -772,10 +772,10 @@
 			<type>image</type>
 			<description>View Thumb on Film List (List Layout 4x3)</description>
 			<id>44441</id>
-            <posX>28</posX>
-            <posY>55</posY>
-            <width>70</width>
-            <height>70</height>
+            <posX>42</posX>
+            <posY>82</posY>
+            <width>105</width>
+            <height>105</height>
 			<border>-</border>
 			<align>left</align>
 			<valign>middle</valign>
@@ -787,8 +787,8 @@
             <type>image</type>
 			<description>View Image - Widescreen Big List Layout or Info View</description>
             <id>0</id>
-			<posX>50</posX>
-			<posY>210</posY>
+			<posX>75</posX>
+			<posY>315</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#myfilms.viewcoverimage</texture>
@@ -825,10 +825,10 @@
 			<type>image</type>
 			<description>Person Thumb on Film Lists</description>
 			<id>44442</id>
-            <posX>28</posX>
-            <posY>55</posY>
-            <width>70</width>
-            <height>70</height>
+            <posX>42</posX>
+            <posY>82</posY>
+            <width>105</width>
+            <height>105</height>
 			<border>-</border>
 			<align>left</align>
 			<valign>middle</valign>
@@ -840,8 +840,8 @@
             <type>image</type>
 			<description>View Image - Widescreen Big List Layout or Info View</description>
             <id>0</id>
-			<posX>50</posX>
-			<posY>210</posY>
+			<posX>75</posX>
+			<posY>315</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#myfilms.personcoverimage</texture>
@@ -853,8 +853,8 @@
             <type>image</type>
 			<description>View Image - Widescreen Big List Layout or Info View</description>
             <id>0</id>
-			<posX>50</posX>
-			<posY>210</posY>
+			<posX>75</posX>
+			<posY>315</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#myfilms.coverimage</texture>
@@ -928,10 +928,10 @@
 			<description>Certification Logo</description>
 			<type>image</type>
 			<id>0</id>
-		    <posX>350</posX>
-		    <posY>635</posY>
-			<width>57</width>
-			<height>37</height>
+		    <posX>525</posX>
+		    <posY>952</posY>
+			<width>85</width>
+			<height>55</height>
 			<texture>logos\ratings\#myfilms.config.country\#myfilms.db.certification.logo.value.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<visible>[Control.isvisible(36)|control.isvisible(39)]</visible>
@@ -941,10 +941,10 @@
             <description>thumb Logos ID 2003</description>
             <id>2003</id>
             <texture>#myfilms.logos_id2003</texture>
-			<posX>100</posX>
-			<posY>85</posY>
-			<height>30</height>
-			<width>200</width>
+			<posX>150</posX>
+			<posY>127</posY>
+			<height>45</height>
+			<width>300</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<spaceBetweenItems>0</spaceBetweenItems>
             <colordiffuse>ffffffff</colordiffuse>
@@ -953,7 +953,7 @@
             <description>Format</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posY>505</posY>
+            <posY>757</posY>
             <label>#myfilms.index</label>
             <textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>

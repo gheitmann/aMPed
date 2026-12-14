@@ -10,7 +10,7 @@
 			<type>image</type>
 			<id>0</id>
 			<posY>0</posY>
-			<height>720</height>
+			<height>1080</height>
 			<texture>black.png</texture>
 			<keepaspectratio>no</keepaspectratio>
 			<centered>yes</centered>
@@ -28,15 +28,15 @@
 				<description>background image</description>
 				<type>image</type>
 				<id>25</id>
-				<posY>130</posY>
-				<height>450</height>
+				<posY>195</posY>
+				<height>675</height>
 				<texture>context_background.png</texture>
 			</control>
 			<control Style="Title Label">
 				<type>label</type>
 				<id>24</id>
-				<posY>175</posY>
-				<height>35</height>
+				<posY>262</posY>
+				<height>52</height>
 				<label>Search for address or location</label>
 				<font>font16</font>
 				<textcolor>#amped.textf.color</textcolor>
@@ -44,92 +44,92 @@
 			<control Style="Topbar BG">
 				<type>button</type>
 				<id>2</id>
-				<posY>255</posY>
+				<posY>382</posY>
 				<onleft>2</onleft>
 				<onright>21</onright>
 				<onup>2</onup>
 				<ondown>3</ondown>
 				<animation>unfocus</animation>
 				<label>Street:</label>
-				<width>190</width>
-				<height>40</height>
+				<width>285</width>
+				<height>60</height>
 			</control>
 			<control Style="BH Button 4">
 				<type>label</type>
 				<id>12</id>
-				<posY>255</posY>
+				<posY>382</posY>
 				<label>x</label>
 			</control>
 			<control Style="Topbar BG">
 				<type>button</type>
 				<id>3</id>
-				<posY>295</posY>
+				<posY>442</posY>
 				<onleft>3</onleft>
 				<onright>21</onright>
 				<onup>2</onup>
 				<ondown>4</ondown>
 				<animation>unfocus</animation>
 				<label>City:</label>
-				<width>190</width>
-				<height>40</height>
+				<width>285</width>
+				<height>60</height>
 			</control>
 			<control Style="BH Button 4">
 				<type>label</type>
 				<id>13</id>
-				<posY>295</posY>
+				<posY>442</posY>
 				<label>x</label>
 			</control>
 			<control Style="Topbar BG">
 				<type>button</type>
 				<id>4</id>
-				<posY>335</posY>
+				<posY>502</posY>
 				<onleft>4</onleft>
 				<onright>21</onright>
 				<onup>3</onup>
 				<ondown>5</ondown>
 				<animation>unfocus</animation>
 				<label>Country:</label>
-				<width>190</width>
-				<height>40</height>
+				<width>285</width>
+				<height>60</height>
 			</control>
 			<control Style="BH Button 4">
 				<type>label</type>
 				<id>14</id>
-				<posY>335</posY>
+				<posY>502</posY>
 				<label>x</label>
 			</control>
 			<control Style="Topbar BG">
 				<type>button</type>
 				<id>5</id>
-				<posY>375</posY>
+				<posY>562</posY>
 				<onleft>5</onleft>
 				<onright>21</onright>
 				<onup>4</onup>
 				<ondown>21</ondown>
 				<animation>unfocus</animation>
 				<label>Placename:</label>
-				<width>190</width>
-				<height>40</height>
+				<width>285</width>
+				<height>60</height>
 			</control>
 			<control Style="BH Button 4">
 				<type>label</type>
 				<id>15</id>
-				<posY>375</posY>
+				<posY>562</posY>
 				<label>x</label>
 			</control>
         </control>
 		<control Style="Dialog Narrow">
 			<type>group</type>
 			<description>group element</description>
-			<width>450</width>
-            <posY>490</posY>
+			<width>675</width>
+            <posY>735</posY>
 			<layout>StackLayout(50,Horizontal,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<control>
 				<type>button</type>
 				<id>21</id>
-				<width>130</width>
-				<height>40</height>
+				<width>195</width>
+				<height>60</height>
 				<onleft>5</onleft>
 				<onright>22</onright>
 				<onup>5</onup>
@@ -140,8 +140,8 @@
 			<control>
 				<type>button</type>
 				<id>22</id>
-				<width>130</width>
-				<height>40</height>
+				<width>195</width>
+				<height>60</height>
 				<onleft>21</onleft>
 				<onright>22</onright>
 				<onup>5</onup>
@@ -151,4 +151,4 @@
 			</control>
         </control>
     </controls>
-</window>
+</window>

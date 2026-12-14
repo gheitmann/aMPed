@@ -12,7 +12,7 @@
 	  <control Style="Dialog Narrow">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>380</posY>
+		<posY>570</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(3,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -21,8 +21,8 @@
 			<description>1 Star</description>
 			<type>checkmark</type>
 			<id>100</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -30,8 +30,8 @@
 			<description>2 Star</description>
 			<type>checkmark</type>
 			<id>101</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -39,8 +39,8 @@
 			<description>3 Star</description>
 			<type>checkmark</type>
 			<id>102</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -48,8 +48,8 @@
 			<description>4 Star</description>
 			<type>checkmark</type>
 			<id>103</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -57,8 +57,8 @@
 			<description>5 Star</description>
 			<type>checkmark</type>
 			<id>104</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -66,8 +66,8 @@
 			<description>6 Star</description>
 			<type>checkmark</type>
 			<id>105</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -75,8 +75,8 @@
 			<description>7 Star</description>
 			<type>checkmark</type>
 			<id>106</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -84,8 +84,8 @@
 			<description>8 Star</description>
 			<type>checkmark</type>
 			<id>107</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -93,8 +93,8 @@
 			<description>9 Star</description>
 			<type>checkmark</type>
 			<id>108</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -102,8 +102,8 @@
 			<description>10 Star</description>
 			<type>checkmark</type>
 			<id>109</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureCheckmark>stargood.png</textureCheckmark>
 			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
 		</control>
@@ -112,7 +112,7 @@
 		<description>Selected Rating</description>
 		<type>label</type>
 		<id>7</id>
-		<posY>420</posY>
+		<posY>630</posY>
 		<align>center</align>		
     </control>
   </controls>

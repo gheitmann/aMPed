@@ -8,8 +8,8 @@
       <description>background image</description>
       <type>image</type>
       <id>1</id>
-      <width>720</width>
-      <height>576</height>
+      <width>1080</width>
+      <height>864</height>
 	  <texture>background.png</texture>
     </control>
   </controls>

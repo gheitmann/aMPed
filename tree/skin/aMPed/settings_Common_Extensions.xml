@@ -28,7 +28,7 @@
             <type>image</type>
             <description>Logo Image</description>
             <id>0</id>
-            <posY>485</posY>
+            <posY>727</posY>
 			<texture>defaultHardDiskBig.png</texture>
             <border></border>
             <animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
@@ -43,7 +43,7 @@
     <control Style="SettingsL">
 		<description>buttons</description>
 		<type>group</type>
-        <posY>150</posY>
+        <posY>225</posY>
         <layout>StackLayout(0,Vertical,true)</layout>
         <dimColor>bbffffff</dimColor>
         <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
@@ -60,7 +60,7 @@
             <description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>5</height>
+            <height>7</height>
             <label>-</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -69,7 +69,7 @@
 			<description>Add</description>
 			<type>button</type>
 			<id>3</id>
-            <width>180</width>
+            <width>270</width>
 			<onright>2</onright>
 			<onup>17</onup>
 			<label>300063</label>
@@ -79,7 +79,7 @@
 			<description>Remove</description>
 			<type>button</type>
 			<id>4</id>
-            <width>180</width>
+            <width>270</width>
 			<onright>2</onright>
 			<label>300064</label>
 		</control>
@@ -87,7 +87,7 @@
 			<description>Default</description>
 			<type>button</type>
 			<id>5</id>
-            <width>180</width>
+            <width>270</width>
 			<onright>2</onright>
 			<ondown>3</ondown>
 			<label>886</label>

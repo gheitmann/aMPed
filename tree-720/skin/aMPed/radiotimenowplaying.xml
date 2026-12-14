@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>25652</id>
+    <defaultcontrol>155</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<define>#header.image:radiotime_logo.png</define>
+    <define>#header.label:TuneIn</define>
+    <define property="true">#header.hover:hover_tunein.png</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_radio.jpg</define>
+	<define>#usePlayFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+
+        <!-- Background for List Control -->
+        <control Style="Backslide">
+            <description>Background for List Control or Menu</description>
+            <type>image</type>
+            <id>0</id>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+		<control Style="Thumb">
+            <id>112</id>
+            <description>album art image</description>
+            <type>image</type>
+            <texture>#RadioTime.Play.Image</texture>
+        </control>
+        <control Style="Title">
+            <id>0</id>
+            <description>Title label</description>
+            <type>textboxscrollup</type>
+            <label>#RadioTime.Play.Station</label>
+        </control>
+        <control Style="Title2">
+            <id>0</id>
+            <description>Artist label</description>
+            <type>textboxscrollup</type>
+            <label>#Play.Current.Artist - #Play.Current.Title</label>
+            <visible>string.equals(#Play.Current.Artist)</visible>
+        </control>
+		<control Style="Title3">
+            <id>0</id>
+            <description>Station label</description>
+            <type>textboxscrollup</type>
+            <label>#Play.Current.Album</label>
+            <visible>string.equals(#Play.Current.Album)+!string.equals(#Play.Current.Album,#RadioTime.Play.Station)</visible>
+        </control>
+        <control Style="Title3">
+            <id>0</id>
+			<description>Play Slogan</description>
+            <type>textboxscrollup</type>
+			<posY>635</posY>
+            <label>#RadioTime.Play.Slogan</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <visible>!string.equals(#RadioTime.Play.Slogan,#RadioTime.Play.Language)</visible>
+        </control>
+        <control Style="Title3">
+            <id>0</id>
+			<description>Play Location</description>
+            <type>textboxscrollup</type>
+			<posY>635</posY>
+            <label>#RadioTime.Play.Location</label>
+            <visible>!string.equals(#RadioTime.Play.Location,#RadioTime.Play.Language)</visible>
+        </control>
+        <!-- <control Style="Align Right">
+            <id>0</id>
+            <description>Play Info</description>
+            <type>fadelabel</type>
+            <posY>535</posY>
+            <width>220</width>
+			<label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.Album\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>  -->
+		
+        <!-- Progress Bar  -->
+		<control Style="Video">
+            <id>117</id>
+            <description>Progress background</description>
+            <type>image</type>
+			<posY>675</posY>
+			<width>192</width>
+            <height>12</height>
+            <texture>osd_progress_background.png</texture>
+            <colordiffuse>ff00FFFF</colordiffuse>
+            <visible>player.hasmedia</visible>
+        </control>
+		<control Style="Video">
+            <id>118</id>
+            <description>track progress</description>
+            <type>progress</type>
+			<posY>675</posY>
+			<width>192</width>
+            <height>14</height>
+            <innerheight>8</innerheight>
+            <label>#percentage</label>
+            <visible>player.hasmedia</visible>
+            <colordiffuse>ff00FFFF</colordiffuse>
+        </control>
+
+        <!-- Similar Stations -->
+        <control>
+            <id>28</id>
+            <description>similar stations</description>
+            <type>fadelabel</type>
+            <posX>25</posX>
+            <posY>210</posY>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <label>#RadioTime.Translation.SimilarStations.Label</label>
+        </control>
+        <control>
+            <id>155</id>
+            <description>list similar</description>
+            <type>listcontrol</type>
+            <onright>166</onright>
+            <ondown>166</ondown>
+            <posX>30</posX>
+            <posY>240</posY>
+            <width>330</width>
+            <height>230</height>
+			<textXOff>0</textXOff>
+            <IconXOff>1</IconXOff>
+            <textcolor>#amped.text1f.color</textcolor>
+            <textcolor2>fff8bc70</textcolor2>
+            <textcolor3>#amped.text2f.color</textcolor3>
+			<playedColor>#amped.played.color</playedColor>
+            <image>-</image>
+            <textureUp>-</textureUp>
+            <textureNoFocus>-</textureNoFocus>
+            <textureDown>-</textureDown>
+            <textureUpFocus>-</textureUpFocus>
+            <textureDownFocus>-</textureDownFocus>
+			<textureFocus>led.png</textureFocus>
+            <textureHeight>30</textureHeight>
+        </control>
+        <!-- Genres -->
+        <control>
+            <id>29</id>
+            <description>Genres</description>
+            <type>fadelabel</type>
+            <posX>25</posX>
+            <posY>450</posY>
+            <width>250</width>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <label>#RadioTime.Translation.Genres.Label</label>
+        </control>
+        <control>
+            <id>166</id>
+            <description>list genres</description>
+            <type>listcontrol</type>
+            <onleft>155</onleft>
+            <onup>155</onup>
+            <posX>30</posX>
+            <posY>480</posY>
+            <width>330</width>
+            <height>230</height>
+			<textXOff>0</textXOff>
+            <textcolor2>fff8bc70</textcolor2>
+            <textcolor3>#amped.text2f.color</textcolor3>
+            <IconXOff>1</IconXOff>
+            <spinColor>-</spinColor>
+            <image>-</image>
+            <textureUp>-</textureUp>
+            <textureDown>-</textureDown>
+            <textureUpFocus>-</textureUpFocus>
+            <textureDownFocus>-</textureDownFocus>
+			<textureFocus>led.png</textureFocus>
+            <textureHeight>30</textureHeight>
+            <textureNoFocus>-</textureNoFocus>
+        </control>
+	<import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

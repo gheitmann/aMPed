@@ -1,0 +1,89 @@
+<window>
+	<id>10099</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1001</id>
+      <texture>empty.png</texture>
+      <visible>!Control.IsVisible(50)</visible>
+    </control>
+
+	<!-- Detail Genres
+        <control Style="Title2">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#detailgenres</label>
+            <visible>Control.IsVisible(1001)</visible>
+        </control> -->
+  <!-- Actors Lists-->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#detailcast)+Control.IsVisible(1001)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#detailcast</label>
+            <visible>Control.IsVisible(1001)</visible>
+        </control>
+        <!--  Plot -->
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#detailsummary</label>
+            <visible>Control.IsVisible(1001)</visible>
+        </control>
+        <!-- Detail ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>| #(iif(neq(#detailruntime,''),'#detailruntime min | ',''))#(iif(neq(#detailyear,''),'#year | ',''))#(iif(neq(#detailgenres,''),'#detailgenres | ',''))</label>
+            <visible>Control.IsVisible(1001)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+        </control>
+	<control Style="View">
+		<description>Instant Available</description>
+		<type>label</type>
+		<id>72</id>
+		<posY>120</posY>
+        <textcolor>ccFF6347</textcolor>
+		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+		<label>From:    #detailinstavailablefrom</label>
+	</control>
+	<control Style="View">
+		<description>Instant Available</description>
+		<type>label</type>
+		<id>73</id>
+		<posY>150</posY>
+        <textcolor>ccFF6347</textcolor>
+		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+		<label>To:       #detailinstavailableto</label>
+	</control>
+	<control Style="View">
+		<description>DVD Available</description>
+		<type>label</type>
+		<id>70</id>
+		<posY>180</posY>
+		<visible>Control.IsVisible(1001)</visible>
+		<label>DVD:     #detaildvdavail</label>
+	</control>
+	<control Style="View">
+		<description>Bluray Available</description>
+		<type>fadelabel</type>
+		<id>71</id>
+		<posY>210</posY>
+        <textcolor>85cffe</textcolor>
+		<visible>Control.IsVisible(1001)+!string.equals(#detailblurayavailable,N/A)</visible>
+		<label>Blu-ray: #detailblurayavailable</label>
+	</control>
+  </controls>
+</window>

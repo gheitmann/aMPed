@@ -32,7 +32,7 @@
       <type>group</type>
       <description>group element</description>
       <animation effect="fade" time="200" delay="200">windowopen</animation>
-	  <posY>180</posY>
+	  <posY>270</posY>
 	  <layout>StackLayout(0,Vertical,true)</layout>
 	  <dimColor>00ffffff</dimColor>
       <control>

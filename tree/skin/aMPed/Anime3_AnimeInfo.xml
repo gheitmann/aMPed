@@ -26,9 +26,9 @@
 	  <type>label</type>
 	  <description>Dummy Label for info page</description>
 	  <id>1500</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>620</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>930</width>
 	  <textcolor>d4d2d2</textcolor>
 	  <font>font14</font>
 	  <label>
@@ -41,9 +41,9 @@
 	  <type>label</type>
 	  <description>Dummy Label for statistics page</description>
 	  <id>1501</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>620</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>930</width>
 	  <textcolor>d4d2d2</textcolor>
 	  <font>font14</font>
 	  <label>
@@ -56,9 +56,9 @@
 	  <type>label</type>
 	  <description>Dummy Label for poster</description>
 	  <id>1502</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>620</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>930</width>
 	  <textcolor>d4d2d2</textcolor>
 	  <font>font14</font>
 	  <label>
@@ -69,9 +69,9 @@
 	  <type>label</type>
 	  <description>Dummy Label for groups page</description>
 	  <id>1503</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>620</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>930</width>
 	  <textcolor>d4d2d2</textcolor>
 	  <font>font14</font>
 	  <label>
@@ -84,8 +84,8 @@
 		<type>label</type>
 		<description>Dummy Label for User Has Voted for Series Flag</description>
 		<id>1247</id>
-		<posX>-50</posX>
-		<posY>-50</posY>
+		<posX>-75</posX>
+		<posY>-75</posY>
 		<width>0</width>
 		<textcolor>d4d2d2</textcolor>
 		<label>
@@ -98,7 +98,7 @@
             <type>button</type>
             <description>Dummy for Menu</description>
             <id>567</id>
-            <posX>-1000</posX>
+            <posX>-1500</posX>
             <onleft>801</onleft>
             <onright>801</onright>
             <onup>567</onup>
@@ -228,9 +228,9 @@
 		  <type>label</type>
 		  <description>Other Titles</description>
 		  <id>0</id>
-		  <posX>35</posX>
-		  <posY>210</posY>
-		  <width>300</width>
+		  <posX>52</posX>
+		  <posY>315</posY>
+		  <width>450</width>
 		  <textcolor>#amped.text2f.color</textcolor>
 		  <label>Other Titles</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
@@ -241,7 +241,7 @@
 		  <type>fadelabel</type>
 		  <description>Other Titles Value</description>
 		  <id>0</id>
-		  <posY>210</posY>
+		  <posY>315</posY>
 		  <label>#Anime3.AnimeInfo.Info.OtherTitles</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
 		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
@@ -251,9 +251,9 @@
 		  <type>fadelabel</type>
 		  <description>Episode count</description>
 		  <id>0</id>
-		  <posX>35</posX>
-		  <posY>240</posY>
-		  <width>300</width>
+		  <posX>52</posX>
+		  <posY>360</posY>
+		  <width>450</width>
 		  <textcolor>#amped.text2f.color</textcolor>
 		  <label>Episodes</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
@@ -264,8 +264,8 @@
 		  <type>fadelabel</type>
 		  <description>Episode count Value</description>
 		  <id>0</id>
-		  <posX>350</posX>
-		  <posY>240</posY>
+		  <posX>525</posX>
+		  <posY>360</posY>
 		  <textcolor>#amped.text1f.color</textcolor>
 		  <label>#Anime3.AnimeInfo.Info.EpisodeSpecials</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
@@ -276,9 +276,9 @@
 		  <type>fadelabel</type>
 		  <description>Rating</description>
 		  <id>0</id>
-		  <posX>35</posX>
-		  <posY>270</posY>
-		  <width>300</width>
+		  <posX>52</posX>
+		  <posY>405</posY>
+		  <width>450</width>
 		  <textcolor>#amped.text2f.color</textcolor>
 		  <label>Rating</label>
 		  <align>left</align>
@@ -290,8 +290,8 @@
 		  <type>fadelabel</type>
 		  <description>Rating Value</description>
 		  <id>0</id>
-		  <posX>350</posX>
-		  <posY>270</posY>
+		  <posX>525</posX>
+		  <posY>405</posY>
 		  <textcolor>#amped.text1f.color</textcolor>
 		  <label>#Anime3.AnimeInfo.Info.Rating#(iif(neq(#Anime3.AnimeInfo.Info.MyRating,'-'),' (#Anime3.AnimeInfo.Info.MyRating)',''))</label>
 		  <align>left</align>
@@ -303,9 +303,9 @@
 		  <type>label</type>
 		  <description>Rating Value</description>
 		  <id>0</id>
-		  <posX>20</posX>
-		  <posY>505</posY>
-		  <width>500</width>
+		  <posX>30</posX>
+		  <posY>757</posY>
+		  <width>750</width>
 		  <label>#Anime3.AnimeInfo.Info.MyRating</label>
 		  <align>left</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -317,9 +317,9 @@
 		  <type>label</type>
 		  <description>Reviews</description>
 		  <id>0</id>
-		  <posX>35</posX>
-		  <posY>300</posY>
-		  <width>300</width>
+		  <posX>52</posX>
+		  <posY>450</posY>
+		  <width>450</width>
 		  <textcolor>#amped.text2f.color</textcolor>
 		  <label>Reviews</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
@@ -330,8 +330,8 @@
 		  <type>label</type>
 		  <description>Reviews Value</description>
 		  <id>0</id>
-		  <posX>350</posX>
-		  <posY>300</posY>
+		  <posX>525</posX>
+		  <posY>450</posY>
 		  <textcolor>#amped.text1f.color</textcolor>
 		  <label>#Anime3.AnimeInfo.Info.Reviews</label>
 		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
@@ -343,9 +343,9 @@
 	  <type>label</type>
 	  <description>Description</description>
 	  <id>0</id>
-	  <posX>10</posX>
-	  <posY>410</posY>
-	  <width>150</width>
+	  <posX>15</posX>
+	  <posY>615</posY>
+	  <width>225</width>
 	  <textcolor>#amped.text2f.color</textcolor>
 	  <label>Description</label>
 	  <seperator>______________________________________</seperator>
@@ -369,7 +369,7 @@
 		<description>Genre</description>
 		<type>fadelabel</type>
 		<id>0</id>
-		<posY>455</posY>
+		<posY>682</posY>
 		<label>#(L(135)):</label>
 		<textcolor>#amped.text2f.color</textcolor>
 		<visible>Control.IsVisible(1500)+!Control.HasFocus(567)</visible>
@@ -405,9 +405,9 @@
 	  <type>label</type>
 	  <description>Genre</description>
 	  <id>0</id>
-	  <posX>200</posX>
-	  <posY>300</posY>
-	  <width>650</width>
+	  <posX>300</posX>
+	  <posY>450</posY>
+	  <width>975</width>
 	  <textcolor>#amped.text2f.color</textcolor>
 	  <label>Genre</label>
 	  <align>left</align>
@@ -419,9 +419,9 @@
 	  <type>fadelabel</type>
 	  <description>Genre Value</description>
 	  <id>0</id>
-	  <posX>35</posX>
-	  <posY>505</posY>
-	  <width>530</width>
+	  <posX>52</posX>
+	  <posY>757</posY>
+	  <width>795</width>
 	  <textcolor>#amped.text2f.color</textcolor>
 	  <label>Genre ::: #Anime3.AnimeInfo.Info.Genre</label>
 	  <align>left</align>
@@ -434,7 +434,7 @@
 	<control Style="Plot List">
 	  <type>label</type>
 	  <label>My Groups:</label>
-	  <posY>260</posY>
+	  <posY>390</posY>
 	  <textcolor>#amped.text2f.color</textcolor>
 	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
 	</control>
@@ -442,14 +442,14 @@
 	  <type>textboxscrollup</type>
 	  <description>My Groups Desc</description>
 	  <id>0</id>
-	  <posY>300</posY>
+	  <posY>450</posY>
 	  <label>#Anime3.AnimeInfo.Groups.MyGroupsDescription</label>
 	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
 	</control>
 	<control Style="Plot List">
 	  <type>label</type>
 	  <label>Other Groups:</label>
-	  <posY>460</posY>
+	  <posY>690</posY>
 	  <textcolor>#amped.text2f.color</textcolor>
 	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
 	</control>

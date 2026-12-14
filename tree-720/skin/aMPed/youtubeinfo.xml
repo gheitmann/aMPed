@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>29052</id>
+    <defaultcontrol>5555</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_youtube.fm.png</define>
+    <define>#play1:#fanarthandler.music.backdrop1.play</define>
+    <define>#play2:#fanarthandler.music.backdrop2.play</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\music\backdrop_Music1.jpg</define>
+    <define>#usePlayFanart:Yes</define>
+    <define>#viewmode:smallicons</define>
+    <define>#topitem:-</define>
+    <define>#itemtext:-</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">youtube.common.fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">youtube.common.fanart.xml</include>
+		<control Style="Backdrop Overlay Bottom">
+			<description>Overlay Bottom</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>overlay_bottom.png</texture>
+            <visible>control.hasfocus(50)</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>youtube.mediainfo.xml</import>
+        <control Style="Count">
+            <description>Number of Files Label for Related Videos</description>
+            <type>label</type>
+            <id>1</id>
+			<label>#selectedindex/#itemcount #itemtype</label>
+            <visible>string.equals(#selectedindex)+string.equals(#itemcount)</visible>      
+        </control> 		
+		
+        <control Style="Title">
+            <description>Artist name</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#Youtube.fm.NowPlaying.Artist.Name</label>
+            <visible>Player.HasVideo</visible>
+        </control>
+        <control Style="Tagline">
+            <description>Video Title</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#Youtube.fm.NowPlaying.Video.Title</label>
+            <visible>Player.HasVideo</visible>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+            <visible>Player.HasVideo+!string.equals(#Youtube.fm.NowPlaying.Video.Rating,)</visible>
+        </control>
+		
+        <!-- Background for List Control -->
+        <control Style="Backslide">
+            <type>image</type>
+			<width>400</width>
+			<visible>![Control.isvisible(10101)+Control.isvisible(10102)]+[Control.hasfocus(166)|control.hasfocus(50)]</visible>
+        </control>
+		
+		<!-- Buttons -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<visible>!Control.HasFocus(50)+!control.hasfocus(166)</visible>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+				<layout>StackLayout(1,Vertical,true)</layout>
+				<visible>yes</visible>
+				<visible>!Control.HasFocus(50)+!control.hasfocus(166)</visible>
+                <control>
+                    <description>Fullscreen Button</description>
+                    <type>button</type>
+                    <id>5555</id>
+                    <label>595</label>
+					<action>18</action>
+                    <onleft>166</onleft>
+                    <onright>50</onright>
+                    <onup>96</onup>
+                    <ondown>96</ondown>
+                </control>
+				<control>
+                    <description>Jump to Info Screen Button</description>
+                    <type>button</type>
+                    <id>96</id>
+                    <label>Info</label>
+                    <onleft>166</onleft>
+                    <onright>50</onright>
+                    <onup>5555</onup>
+                    <ondown>5555</ondown>
+                </control>
+				<control Style="View">
+					<id>0</id>
+					<description>Related Videos Label</description>
+					<type>fadelabel</type>
+					<label>&gt; #Youtube.fm.Translation.RelatedVideos.Label</label>
+				</control>
+				<control Style="View">
+					<id>0</id>
+					<description>Similar Artists Label</description>
+					<type>fadelabel</type>
+					<label>&lt; #Youtube.fm.Translation.SimilarArtists.Label</label>
+		</control>
+			  </control>
+            </control>
+		<!-- Buttons Text -->
+		<!-- <control Style="View">
+			<id>0</id>
+			<description>Fullscreen Button text</description>
+			<type>fadelabel</type>
+			<posX>130</posX>
+			<posY>565</posY>
+			<label>#Youtube.fm.Translation.Fullscreen.Label</label>
+			<visible>Control.hasfocus(5555)</visible>
+		</control>
+		<control Style="View">
+			<id>0</id>
+			<description>Info Button text</description>
+			<type>label</type>
+				<posX>130</posX>
+			<posY>565</posY>
+			<label>#Youtube.fm.Translation.Info.Label</label>
+			<visible>Control.hasfocus(96)</visible>
+		</control> -->
+        <!-- Related Videos -->
+		<control Style="View">
+            <id>1</id>
+            <posY>150</posY>
+            <description>Related Videos Label</description>
+            <type>fadelabel</type>
+            <label>#Youtube.fm.Translation.RelatedVideos.Label</label>
+			<visible>Control.hasfocus(50)</visible>
+        </control>
+		<control Style="OSD Plot">
+            <description>Related Video</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posX>20</posX>
+			<posY>560</posY>
+            <width>330</width>
+            <label>#selecteditem</label>
+			<textcolor>#amped.text3f.color</textcolor>
+            <visible>Control.hasfocus(50)</visible>
+        </control>
+        <control>
+          <description>composite control consisting of a list control and a thumbnail panel</description>
+          <type>facadeview</type>
+          <id>50</id>
+         <control>
+            <description>Related videos</description>
+            <type>thumbnailpanel</type>
+            <id>50</id>
+            <posX>25</posX>
+            <posY>190</posY>
+            <width>350</width>
+            <height>420</height>
+            <itemWidth>156</itemWidth>
+            <itemHeight>120</itemHeight>
+            <textureWidth>156</textureWidth>
+            <textureHeight>116</textureHeight>
+            <thumbWidth>140</thumbWidth>
+            <thumbHeight>104</thumbHeight>
+            <thumbPosX>4</thumbPosX>
+            <thumbPosY>3</thumbPosY>
+            <thumbZoom>no</thumbZoom>
+            <enableFocusZoom>no</enableFocusZoom>
+			<onleft>5555</onleft>
+			<onright>166</onright>
+            <visible allowhiddenfocus="true">Control.hasfocus(50)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		  </control> 
+		</control>
+        <!-- Similar Artists -->
+		<control Style="View">
+            <id>1</id>
+            <posY>150</posY>
+            <description>Similar Artists Label</description>
+            <type>fadelabel</type>
+            <label>#Youtube.fm.Translation.SimilarArtists.Label</label>
+			<visible>Control.hasfocus(166)</visible>
+        </control>
+        <control>
+            <id>166</id>
+            <description>list similar artists</description>
+            <type>listcontrol</type>
+            <posX>25</posX>
+            <posY>190</posY>
+            <width>350</width>
+            <height>380</height>
+			<onleft>5555</onleft>
+			<onright>50</onright>
+            <visible allowhiddenfocus="true">Control.hasfocus(166)</visible>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+        </control>
+
+        <!-- Video Window -->
+		<control Style="TV Background">
+			<description>video background</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>180</posY>
+			<texture>Picture_cover.png</texture>
+			<visible>Player.hasmedia</visible>
+		</control>
+		<control Style="TV Window">
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posY>204</posY>
+			<action>18</action>
+			<textureFocus>tv_green_border.png</textureFocus>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<onleft>50</onleft>
+			<onright>166</onright>
+			<visible>Player.hasmedia</visible>
+		</control>
+        <!-- Progress Bar  -->
+        <control Style="TV Window">
+            <description>Progress background</description>
+            <type>image</type>
+            <id>117</id>
+            <posY>513</posY>
+            <height>31</height>
+            <texture>osd_progress_background.png</texture>
+            <colordiffuse>ff00FFFF</colordiffuse>
+			<visible>player.hasmedia</visible>
+        </control>
+        <control Style="TV Window">
+            <type>progress</type>
+            <description>track progress</description>
+            <id>118</id>
+            <posY>514</posY>
+            <height>32</height>
+			<label>#percentage</label>
+			<visible>player.hasmedia</visible>
+            <colordiffuse>ff00FFFF</colordiffuse>
+        </control>
+		<control Style="TV Window">
+            <type>label</type>
+            <description>PlayTime / track duration</description>
+            <id>0</id>
+            <height>35</height>
+            <posY>513</posY>
+            <label>#currentplaytime/#Youtube.fm.NowPlaying.Video.Duration</label>
+            <textcolor>#amped.textf.color</textcolor>
+			<valign>middle</valign>
+			<align>center</align>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>4</shadowDistance>
+			<shadowColor>ff000000</shadowColor>
+			<visible>player.hasmedia</visible>
+		</control>
+
+		<!-- Likes/Dislikes -->
+		<control Style="Plot Icons">
+			<type>fadelabel</type>
+			<description>Likes</description>
+			<id>1</id>
+			<height>40</height>
+			<posY>635</posY>
+			<label>#(iif(neq(#Youtube.fm.NowPlaying.Video.NumLike,' '),'#Youtube.fm.Translation.Like.Label: #Youtube.fm.NowPlaying.Video.NumLike #Youtube.fm.Translation.Dislike.Label: #Youtube.fm.NowPlaying.Video.NumDisLike',''))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<visible>!string.equals(#Youtube.fm.NowPlaying.Video.NumLike,)</visible>
+		</control>
+
+		<control Style="Plot Icons">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>565</posY>
+			<height>65</height>
+            <label>#Youtube.fm.NowPlaying.Video.Summary</label>
+       </control>
+	<!-- Detail ticker -->
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<description>Detail ticker</description>
+			<id>1</id>
+			<label>| #(iif(neq(#Youtube.fm.NowPlaying.Video.Duration,' '),'#Youtube.fm.NowPlaying.Video.Duration | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.PublishDate,' '),'#Youtube.fm.NowPlaying.Video.PublishDate | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.Autor,' '),'#Youtube.fm.NowPlaying.Video.Autor | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.ViewCount,' '),'#Youtube.fm.Translation.ViewCount.Label: #Youtube.fm.NowPlaying.Video.ViewCount | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.FavoriteCount ,' '),'#Youtube.fm.Translation.FavoriteCount.Label: #Youtube.fm.NowPlaying.Video.FavoriteCount | ',''))</label>
+			<visible>!string.equals(#Youtube.fm.NowPlaying.Video.Duration,)</visible>
+		</control>
+	</controls>
+</window>

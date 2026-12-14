@@ -12,9 +12,9 @@
 				<type>label</type>
 				<description>Current PlayTime</description>
 				<id>2</id>
-				<posY>487</posY>
-				<width>230</width>
-				<height>30</height>
+				<posY>730</posY>
+				<width>345</width>
+				<height>45</height>
 				<label>#currentplaytime</label>
 				<textcolor>#amped.text1f.color</textcolor>
 				<valign>middle</valign>
@@ -27,9 +27,9 @@
                 <description>play logo</description>
                 <type>image</type>
                 <id>3</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_play.png</texture>
                 <visible>player.playing</visible>
             </control>
@@ -37,9 +37,9 @@
                 <description>Pause logo</description>
                 <type>image</type>
                 <id>4</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_pause.png</texture>
                 <visible>player.paused</visible>
             </control>
@@ -47,9 +47,9 @@
                 <description>FF logo</description>
                 <type>image</type>
                 <id>5</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_fastforward.png</texture>
                 <visible>player.forwarding</visible>
             </control>
@@ -57,9 +57,9 @@
                 <description>RW logo</description>
                 <type>image</type>
                 <id>6</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_rewind.png</texture>
                 <visible>player.rewinding</visible>
             </control>
@@ -67,9 +67,9 @@
                 <description>scrolling info label</description>
                 <type>fadelabel</type>
                 <id>0</id>
-                <posY>635</posY>
-				<width>200</width>
-                <height>30</height>
+                <posY>952</posY>
+				<width>300</width>
+                <height>45</height>
                 <align>left</align>
                 <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.Album\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
                 <textcolor>#amped.text2f.color</textcolor>
@@ -80,9 +80,9 @@
                 <description>scrolling info label (mvCentral)</description>
                 <type>fadelabel</type>
                 <id>0</id>
-                <posY>635</posY>
-				<width>200</width>
-                <height>30</height>
+                <posY>952</posY>
+				<width>300</width>
+                <height>45</height>
                 <align>left</align>
                 <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.mvArtist\r#Play.Current.Album\r#Play.Current.mvAlbum\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
                 <textcolor>#amped.text2f.color</textcolor>

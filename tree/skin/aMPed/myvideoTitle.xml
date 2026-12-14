@@ -179,7 +179,7 @@
 		<control Style="Menu Group">
 			<description>Last Update group</description>
 			<type>group</type>
-			<posY>570</posY>
+			<posY>855</posY>
 			<layout>StackLayout(0,Vertical,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
@@ -188,8 +188,8 @@
 				<description>Last DB Update Label</description>
 				<label>1279</label>
 				<type>fadelabel</type>
-				<width>300</width>
-				<height>30</height>
+				<width>450</width>
+				<height>45</height>
 				<textcolor>#amped.textdiff.color</textcolor>
 			</control>
 			<control>
@@ -197,8 +197,8 @@
 				<description>Last DB Update Value</description>
 				<label>#lastupdate</label>
 				<type>fadelabel</type>
-				<width>300</width>
-				<height>30</height>
+				<width>450</width>
+				<height>45</height>
 				<textcolor>#amped.text2dim.color</textcolor>
 			</control>
         </control>
@@ -259,8 +259,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'0'),' | #watchedcountx',''))</label>
             <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
@@ -272,8 +272,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
             <textcolor>#amped.played.color</textcolor>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
@@ -338,7 +338,7 @@
             <description>Movies Label</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>635</posY>
+            <posY>952</posY>
             <label>#(L(342)): #(L(107))</label>
             <visible>!string.equals(#groupmovielist,)</visible>
         </control>
@@ -346,7 +346,7 @@
             <description>Movielist(List Layout)</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>670</posY>
+            <posY>1005</posY>
             <label>#groupmovielist</label>
 			<animation effect="slide" time="0" start="50,0" end="50,0" condition="!control.isvisible(10101)">conditional</animation>
         </control>
@@ -368,7 +368,7 @@
 			<description>Movielist (Filmstrip)</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>580</posY>
+			<posY>870</posY>
             <label>#(L(342)): #groupmovielist</label>
 			<seperator>_____________</seperator>
             <visible>[facadeview.filmstrip|facadeview.coverflow]+Control.hasfocus(50)+!string.equals(#Actor.Biography)+!string.equals(#groupmovielist,)</visible>
@@ -435,8 +435,8 @@
                 <description>Certification (MPAA) Logo</description>
                 <type>image</type>
                 <id>0</id>
-                <width>57</width>
-                <height>37</height>
+                <width>85</width>
+                <height>55</height>
                 <texture>logos\ratings\#mpaarating.png</texture>
                 <keepaspectratio>yes</keepaspectratio>
             </control>
@@ -444,8 +444,8 @@
 			  <description>Video codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -453,8 +453,8 @@
 			  <description>Video resolution</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoResolution.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -462,8 +462,8 @@
 			  <description>Aspect ratio</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AspectRatio.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -471,8 +471,8 @@
 			  <description>Audio codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -480,8 +480,8 @@
 			  <description>Audio channels</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioChannels.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -489,8 +489,8 @@
 			  <description>Subtitles</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\subtitles.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			  <visible>string.equals(#HasSubtitles,True)</visible>

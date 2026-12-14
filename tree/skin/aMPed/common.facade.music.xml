@@ -66,17 +66,17 @@
 								<type>image</type>
 								<posX>0</posX>
 								<posY>0</posY>
-								<width>280</width>
-								<height>280</height>
+								<width>420</width>
+								<height>420</height>
 								<texture mask="Picturethumbmask.png">context_background.png</texture>
 							</control>
 							<control>
 								<description>Info Guide</description>
 								<type>fadelabel</type>
 								<id>0</id>
-								<posX>10</posX>
-								<posY>80</posY>
-								<width>260</width>
+								<posX>15</posX>
+								<posY>120</posY>
+								<width>390</width>
 								<align>center</align>
 								<label>F3</label>
 								<textcolor>ffdddddd</textcolor>
@@ -89,10 +89,10 @@
 								<description>Yellow Button</description>
 								<type>image</type>
 								<id>0</id>
-								<posX>125</posX>
-								<posY>120</posY>
-								<width>25</width>
-								<height>25</height>
+								<posX>187</posX>
+								<posY>180</posY>
+								<width>37</width>
+								<height>37</height>
 								<align>center</align>
 								<texture>remote_yellow.png</texture>
 								<keepaspectratio>yes</keepaspectratio>
@@ -102,9 +102,9 @@
 								<description>Info Guide</description>
 								<type>fadelabel</type>
 								<id>0</id>
-								<posX>10</posX>
-								<posY>160</posY>
-								<width>260</width>
+								<posX>15</posX>
+								<posY>240</posY>
+								<width>390</width>
 								<align>center</align>
 								<label>Lookup</label>
 								<textcolor>#ffdddddd</textcolor>
@@ -128,4 +128,4 @@
             </control>
         </control>
     </controls>
-</window>
+</window>

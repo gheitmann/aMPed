@@ -142,7 +142,7 @@
             <type>image</type>
             <description>Thumb - List View - widescreen</description>
             <id>501</id>
-			<posY>220</posY>
+			<posY>330</posY>
             <texture>#selectedthumb</texture>
             <visible>control.isvisible(10101)+facadeview.list+Control.hasfocus(50)</visible>
         </control>

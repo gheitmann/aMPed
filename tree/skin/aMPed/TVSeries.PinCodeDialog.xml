@@ -12,8 +12,8 @@
 		<description>Lock</description>
 		<type>image</type>
 		<id>1</id>
-		<posY>220</posY>
-		<height>36</height>		
+		<posY>330</posY>
+		<height>54</height>		
 		<texture>lock.png</texture>
 		<keepaspectratio>yes</keepaspectratio>
 		<align>right</align>
@@ -23,7 +23,7 @@
 	  <control Style="Imagelist">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>380</posY>
+		<posY>570</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(0,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -32,8 +32,8 @@
 			<description>PinCode Item 1</description>
 			<type>image</type>
 			<id>1</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>101</onup>
 			<texture>movingpictures\UserRatingStarOff.png</texture>		
 		</control>
@@ -41,8 +41,8 @@
 			<description>PinCode Item 2</description>
 			<type>image</type>
 			<id>1</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>101</onup>
 			<texture>movingpictures\UserRatingStarOff.png</texture>		
 		</control>
@@ -50,8 +50,8 @@
 			<description>PinCode Item 3</description>
 			<type>image</type>
 			<id>1</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>101</onup>
 			<texture>movingpictures\UserRatingStarOff.png</texture>		
 		</control>
@@ -59,10 +59,10 @@
 			<description>PinCode Item 4</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>380</posX>
-			<posY>400</posY>
-			<width>32</width>
-			<height>32</height>
+			<posX>570</posX>
+			<posY>600</posY>
+			<width>48</width>
+			<height>48</height>
 			<onup>101</onup>
 			<texture>movingpictures\UserRatingStarOff.png</texture>		
 		</control>
@@ -70,7 +70,7 @@
 	  <control Style="Imagelist">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>380</posY>
+		<posY>570</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(0,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -79,8 +79,8 @@
 			<description>PinCode Item 1</description>
 			<type>image</type>
 			<id>100</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>101</onup>
 			<texture>movingpictures\UserRatingStarOn.png</texture>		
 		</control>
@@ -88,8 +88,8 @@
 			<description>PinCode Item 2</description>
 			<type>image</type>
 			<id>101</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>102</onup>
 			<texture>movingpictures\UserRatingStarOn.png</texture>
 		</control>
@@ -97,8 +97,8 @@
 			<description>PinCode Item 3</description>
 			<type>image</type>
 			<id>102</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>103</onup>
 			<texture>movingpictures\UserRatingStarOn.png</texture>
 		</control>
@@ -106,8 +106,8 @@
 			<description>PinCode Item 4</description>
 			<type>image</type>
 			<id>103</id>
-			<width>32</width>
-			<height>32</height>
+			<width>48</width>
+			<height>48</height>
 			<onup>104</onup>
 			<texture>movingpictures\UserRatingStarOn.png</texture>
 		</control>
@@ -116,7 +116,7 @@
 		<description>Feedback</description>
 		<type>label</type>
 		<id>6</id>
-		<posY>430</posY>
+		<posY>645</posY>
 		<align>center</align>		
     </control>
   </controls>

@@ -29,15 +29,15 @@
             <description>Showtimes Control (dummy)</description>
             <type>fadelabel</type>
             <id>46</id>
-            <posX>2221</posX>
-            <posY>1110</posY>
+            <posX>3331</posX>
+            <posY>1665</posY>
         </control>
         <control>
             <description>Theatre view Control (dummy)</description>
             <type>fadelabel</type>
             <id>47</id>
-            <posX>1221</posX>
-            <posY>1110</posY>
+            <posX>1831</posX>
+            <posY>1665</posY>
 			<visible>no</visible>
         </control>
 
@@ -77,7 +77,7 @@
             <description>Movie Poster</description>
             <type>image</type>
             <id>0</id>
-			<posY>180</posY>
+			<posY>270</posY>
             <texture>#selectedthumb</texture>
         </control>
 		<control Style="Cover">
@@ -92,7 +92,7 @@
             <type>image</type>
             <id>23</id>
             <texture>-</texture>
-			<posY>1300</posY>
+			<posY>1950</posY>
         </control>
       <!-- Details Layout -->  
 	   <control Style="Actors List BG">
@@ -125,7 +125,7 @@
 			<description>Actors (Filmstrip)</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>540</posY>
+			<posY>810</posY>
             <label>#(L(206))</label>
             <visible>facadeview.filmstrip+Control.hasfocus(50)+!control.isvisible(24)</visible>
         </control>
@@ -190,9 +190,9 @@
             <type>fadelabel</type>
             <description>Showtimes</description>
             <id>0</id>
-            <posX>202</posX>
-            <posY>108</posY>
-            <width>505</width>
+            <posX>303</posX>
+            <posY>162</posY>
+            <width>757</width>
             <align>left</align>
             <label>#st_theater: #st_moviedate @ #st_showtimes</label>
             <disabledcolor>ff808080</disabledcolor>
@@ -321,7 +321,7 @@
 		<control Style="Menu Group">
 			<description>Details Menu</description>
 			<type>group</type>
-			<posY>160</posY>
+			<posY>240</posY>
 			<layout>StackLayout(0, Vertical, true)</layout>
 			<visible>control.isvisible(24)+!control.hasfocus(4444)</visible>
 			<control>
@@ -367,4 +367,4 @@
 		</control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

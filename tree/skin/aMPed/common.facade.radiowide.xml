@@ -50,11 +50,11 @@
                     <description>playlist listcontrol</description>
                     <type>playlistcontrol</type>
                     <id>50</id>
-                    <height>410</height>
+                    <height>615</height>
                     <onleft>3</onleft>
                     <onright>3</onright>
                 </control>
             </control>
         </control>
     </controls>
-</window>
+</window>

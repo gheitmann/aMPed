@@ -254,7 +254,7 @@
             <description>Song (Icons Layout)</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>640</posY>
+			<posY>960</posY>
             <label>#music.title</label>
             <visible>string.equals(#itemtype,Songs)+!string.equals(#music.title,)+[facadeview.smallicons|facadeview.largeicons]</visible>
         </control> -->
@@ -271,7 +271,7 @@
             <type>fadelabel</type>
             <description>Tones ticker</description>
             <id>1</id>
-            <posY>507</posY>
+            <posY>760</posY>
 			<textcolor>#amped.text2dim.color</textcolor>
             <label>#(L(175)) #ArtistInfo.Tones</label>
             <visible>[string.equals(#itemtype,Artists)|string.equals(#itemtype,Album Artists)]+string.equals(#ArtistInfo.Tones)</visible>

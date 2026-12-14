@@ -31,8 +31,8 @@
             <type>image</type>
             <description>Amazon Logo image</description>
             <id>30</id>
-            <posY>625</posY>
-			<height>40</height>
+            <posY>937</posY>
+			<height>60</height>
             <texture>amazonlogo.png</texture>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
 			<keepaspectratio>yes</keepaspectratio>
@@ -46,8 +46,8 @@
             <type>label</type>
             <description>Album Cover Art Label</description>
             <id>11</id>
-            <posX>64</posX>
-            <posY>670</posY>
+            <posX>96</posX>
+            <posY>1005</posY>
             <label>4519</label>
             <textcolor>#amped.text2f.color</textcolor>
         </control>
@@ -75,7 +75,7 @@
             <type>label</type>
             <description>Release year value</description>
             <id>14</id>
-            <posY>130</posY>
+            <posY>195</posY>
             <label>-</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -116,4 +116,4 @@
 				</control>
 			</control>
     </controls>
-</window>
+</window>

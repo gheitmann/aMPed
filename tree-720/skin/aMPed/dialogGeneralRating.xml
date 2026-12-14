@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>28380</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.dialog.xml</import>
+	  <control Style="Imagelist">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>380</posY>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(3,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<!-- Star Controls -->
+		<control>
+			<description>1 Star</description>
+			<type>checkbutton</type>
+			<id>100</id>
+			<width>24</width>
+			<height>25</height>
+			<textureFocus>stargood.png</textureFocus>
+			<textureNoFocus>stargood.png</textureNoFocus>
+			<textureCheckmark>starbad.png</textureCheckmark>
+			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
+		</control>
+		<control>
+			<description>2 Star</description>
+			<type>checkbutton</type>
+			<id>101</id>
+			<width>24</width>
+			<height>25</height>
+			<textureFocus>stargood.png</textureFocus>
+			<textureNoFocus>stargood.png</textureNoFocus>
+			<textureCheckmark>starbad.png</textureCheckmark>
+			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
+		</control>
+		<control>
+			<description>3 Star</description>
+			<type>checkbutton</type>
+			<id>102</id>
+			<width>24</width>
+			<height>25</height>
+			<textureFocus>stargood.png</textureFocus>
+			<textureNoFocus>stargood.png</textureNoFocus>
+			<textureCheckmark>starbad.png</textureCheckmark>
+			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
+		</control>
+		<control>
+			<description>4 Star</description>
+			<type>checkbutton</type>
+			<id>103</id>
+			<posX>365</posX>
+			<posY>300</posY>
+			<width>24</width>
+			<height>25</height>
+			<textureFocus>stargood.png</textureFocus>
+			<textureNoFocus>stargood.png</textureNoFocus>
+			<textureCheckmark>starbad.png</textureCheckmark>
+			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
+		</control>
+		<control>
+			<description>5 Star</description>
+			<type>checkbutton</type>
+			<id>104</id>
+			<posX>390</posX>
+			<posY>300</posY>
+			<width>24</width>
+			<height>25</height>
+			<textureFocus>stargood.png</textureFocus>
+			<textureNoFocus>stargood.png</textureNoFocus>
+			<textureCheckmark>starbad.png</textureCheckmark>
+			<textureCheckmarkNoFocus>starbad.png</textureCheckmarkNoFocus>
+		</control>
+    </control>
+		
+		<!-- Rating Label -->
+		  <control Style="Dialog Text">
+			<description>Selected Rating</description>
+			<type>label</type>
+			<id>7</id>
+			<posY>420</posY>
+			<align>center</align>		
+		</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

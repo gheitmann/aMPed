@@ -8,8 +8,8 @@
             <description>rec logo</description>
             <type>image</type>
             <id>4</id>
-			<posX>10</posX>
-			<posY>10</posY>
+			<posX>15</posX>
+			<posY>15</posY>
             <texture>rec.png</texture>
 			<animation effect="zoom" start="100,100" end="120,120" time="700" condition="true" pulse="true">conditional</animation>
         </control> -->
@@ -17,8 +17,8 @@
             <description>rec logo</description>
             <type>image</type>
             <id>4</id>
-            <posY>80</posY>
-			<height>24</height>
+            <posY>120</posY>
+			<height>36</height>
             <texture>rec.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <animation effect="slide" end="0,5" time="0" condition="string.equals(#amped.fontsize,18pt)">conditional</animation>
@@ -27,12 +27,12 @@
             <description>rec logo</description>
             <type>image</type>
             <id>4</id>
-			<width>90</width>
-			<height>20</height>
+			<width>135</width>
+			<height>30</height>
             <texture>rec.png</texture>
 			<align>right</align>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="zoom" start="100,100" end="120,120" time="700" condition="true" pulse="true">conditional</animation>
         </control> -->
     </controls>
-</window>
+</window>

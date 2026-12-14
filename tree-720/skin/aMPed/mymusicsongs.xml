@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>501</id>
+    <defaultcontrol>51</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my music.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\backdrop_Music1.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #currentmodule</define>
+    <define>#topitem:#itemcount #currentmodule</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button - Needed for navigation</description>
+			<visible>no</visible>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+                <layout>StackLayout(1,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+					<description>Change Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>108</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <label>103</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                </control>
+                <control>
+                    <description>Switch View</description>
+                    <type>menubutton</type>
+                    <id>5</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>12</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+				<!-- <control>
+                    <description>Search</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>137</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>12</ondown>
+                </control> -->
+                <control>
+                    <description>Play CD</description>
+                    <type>button</type>
+                    <id>12</id>
+                    <label>890</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>10</ondown>
+                </control>
+                <!--<control>
+					<description>Eject Disc</description>
+					<type>button</type>
+					<id>13</id>
+					<label>654</label>
+					<action>100</action>
+					<onright>50</onright>
+			    </control> -->
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>983</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>12</onup>
+                    <ondown>9</ondown>
+                </control>
+				<!--<control Style="Link">
+                    <description>Jump to</description>
+                    <type>button</type>
+                    <id>0</id>
+                    <label>#(L(1065)):</label>
+                    <textureFocus></textureFocus>
+                    <textureNoFocus></textureNoFocus>
+                </control> -->
+				<control Style="Link">
+                    <description>Current Playlist</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>4555</label>
+                    <action>33</action>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10</onup>
+                    <ondown>11</ondown>
+                </control>
+				<control Style="Link">
+                    <description>Now playing</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <label>4540</label>
+                    <hyperlink>510</hyperlink>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>9</onup>
+                    <ondown>105</ondown>
+                </control>
+				<control Style="Link">
+                    <description>Radio</description>
+                    <type>button</type>
+                    <id>105</id>
+                    <label>862</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>11</onup>
+                    <ondown>107</ondown>
+                    <hyperlink>30</hyperlink>
+                    <visible>plugin.isenabled(Radio)</visible>
+                </control>
+				<control Style="Link">
+                    <description>My Lyrics</description>
+                    <type>button</type>
+                    <id>107</id>
+                    <label>Lyrics</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>105</onup>
+                    <ondown>108</ondown>
+                    <hyperlink>90478</hyperlink>
+                    <visible>plugin.isenabled(My Lyrics)</visible>
+                </control>
+				<control Style="Link">
+                    <description>Music Settings</description>
+                    <type>button</type>
+                    <id>108</id>
+                    <label>5</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>107</onup>
+                    <ondown>2</ondown>
+                    <hyperlink>14</hyperlink>
+                </control>
+            </control>
+         </control>
+        <import>common.facade.music.xml</import>
+
+        <!-- Artist Image / Album Cover -->
+        <control Style="Cover">
+            <type>image</type>
+            <description>album art image - List</description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+        <!-- Album Icons View -->
+        <control Style="Cover Icons">
+            <type>image</type>
+            <description>album art image (Icons) </description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+
+        <!-- Title and Data -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Title2">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+        </control>
+        <!-- Track Details Ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+            <label>#(iif(neq(#music.duration,''),'#music.duration | ',''))#(iif(neq(#music.bitRate,''),'#music.bitRate kbps | ',''))#(iif(neq(#music.bitratemode,''),'#music.bitratemode | ',''))#(iif(neq(#music.bpm,''),'#music.bpm | ',''))#(iif(neq(#music.samplerate,''),'#music.samplerate | ',''))#(iif(neq(#music.filetype,''),'#music.filetype | ',''))#(iif(neq(#music.codec,''),'#music.codec | ',''))#(iif(neq(#music.channels,''),string.format('{0} {1} | ', L(627), #music.channels),''))#(iif(neq(#music.dateadded,''),string.format('{0} {1} | ', L(1230), #music.dateadded),''))#(iif(neq(#music.timesplayed,''),'Played: #music.timesplayedx | ',''))#(iif(neq(#music.datelastplayed,''),string.format('{0} {1} | ', L(1231), #music.datelastplayed),''))</label>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

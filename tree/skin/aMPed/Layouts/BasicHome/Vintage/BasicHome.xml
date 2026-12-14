@@ -29,8 +29,8 @@
       <description>Dummy Control for Vintage BH Layout</description>
       <type>label</type>
       <id>10105</id>
-      <posX>180</posX>
-      <posY>1505</posY>
+      <posX>270</posX>
+      <posY>2257</posY>
       <label>True</label>
       <visible>Control.hastext(10105)</visible>
     </control>
@@ -98,7 +98,7 @@
       <description>Big text</description>
       <type>label</type>
       <id>200</id>
-      <posY>310</posY>
+      <posY>465</posY>
       <label>#highlightedbutton</label>
       <textcolor>#amped.textdiff.color</textcolor>
       <font>font22</font>
@@ -121,9 +121,9 @@
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
         <hyperlink>88884</hyperlink>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <hover>
         </hover>
         <hoverX>233</hoverX>
@@ -144,9 +144,9 @@
         <description>Button2 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>Control.HasFocus(2)</visible>
         <colordiffuse>#amped.button.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
@@ -156,9 +156,9 @@
         <description>Button2 NO FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>!Control.HasFocus(2)</visible>
         <colordiffuse>#amped.bar.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
@@ -167,9 +167,9 @@
         <description>Button2 HOVER</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <texture flipY="true" diffuse="Thumb_Mask.png">hover_extra menu.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -180,9 +180,9 @@
         <id>3</id>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <hyperlink>88885</hyperlink>
         <hover>
         </hover>
@@ -204,9 +204,9 @@
         <description>Button3 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>Control.HasFocus(3)</visible>
         <colordiffuse>#amped.button.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
@@ -216,9 +216,9 @@
         <description>Button3 NO FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>!Control.HasFocus(3)</visible>
         <colordiffuse>#amped.bar.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
@@ -227,10 +227,10 @@
         <description>Button3 HOVER</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
-        <height>141</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
+        <height>211</height>
         <texture flipY="true" diffuse="Thumb_Mask.png">hover_my news.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -241,9 +241,9 @@
         <id>4</id>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
-        <posY>150</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>225</posY>
+        <width>225</width>
+        <height>225</height>
         <hyperlink>88883</hyperlink>
         <hover>
         </hover>
@@ -265,9 +265,9 @@
         <description>Button4 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>150</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>225</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>Control.HasFocus(4)</visible>
         <colordiffuse>#amped.button.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
@@ -277,9 +277,9 @@
         <description>Button4 NO FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>150</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>225</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>!Control.HasFocus(4)</visible>
         <colordiffuse>#amped.bar.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
@@ -288,9 +288,9 @@
         <description>Button4 HOVER</description>
         <type>image</type>
         <id>0</id>
-        <posY>150</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>225</posY>
+        <width>225</width>
+        <height>225</height>
         <texture flipY="true" diffuse="Thumb_Mask.png">hover_watch menu.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -301,9 +301,9 @@
         <id>5</id>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <hyperlink>8888</hyperlink>
         <hover>
         </hover>
@@ -326,9 +326,9 @@
         <description>Button5 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>Control.HasFocus(5)</visible>
         <colordiffuse>#amped.button.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
@@ -338,9 +338,9 @@
         <description>Button5 NO FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>!Control.HasFocus(5)</visible>
         <colordiffuse>#amped.bar.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
@@ -349,9 +349,9 @@
         <description>Button5 HOVER</description>
         <type>image</type>
         <id>0</id>
-        <posY>170</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>255</posY>
+        <width>225</width>
+        <height>225</height>
         <texture flipY="true" diffuse="Thumb_Mask.png">hover_my music.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -362,9 +362,9 @@
         <id>6</id>
         <textureFocus>basic_button_focus.png</textureFocus>
         <textureNoFocus>basic_button_nofocus.png</textureNoFocus>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <hyperlink>88886</hyperlink>
         <hover>
         </hover>
@@ -386,9 +386,9 @@
         <description>Button6 FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>Control.HasFocus(6)</visible>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_focus.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
@@ -398,9 +398,9 @@
         <description>Button6 NO FOCUS</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <visible>!Control.HasFocus(6)</visible>
         <colordiffuse>#amped.bar.color</colordiffuse>
         <texture flipY="true" diffuse="Thumb_Mask.png">Basic_button_nofocus.png</texture>
@@ -409,9 +409,9 @@
         <description>Button6 HOVER</description>
         <type>image</type>
         <id>0</id>
-        <posY>190</posY>
-        <width>150</width>
-        <height>150</height>
+        <posY>285</posY>
+        <width>225</width>
+        <height>225</height>
         <texture flipY="true" diffuse="Thumb_Mask.png">hover_my programs.png</texture>
         <keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -421,9 +421,9 @@
       <description>Startup Guide</description>
       <type>fadelabel</type>
       <id>1</id>
-      <posX>55</posX>
-      <posY>590</posY>
-      <width>595</width>
+      <posX>82</posX>
+      <posY>885</posY>
+      <width>892</width>
       <font>font14</font>
       <textcolor>#amped.text3dim.color</textcolor>
       <label>400</label>
@@ -439,10 +439,10 @@
       <description>Down Arrow</description>
       <type>image</type>
       <id>0</id>
-      <posX>30</posX>
-      <posY>595</posY>
-      <width>20</width>
-      <height>25</height>
+      <posX>45</posX>
+      <posY>892</posY>
+      <width>30</width>
+      <height>37</height>
       <texture>page_down_focus.png</texture>
       <colordiffuse>#amped.text3dim.color</colordiffuse>
       <visible>plugin.isenabled(InfoService)+[plugin.isenabled(World Weather)|plugin.isenabled(World Weather Lite)]+!Control.HasFocus(1111)</visible>

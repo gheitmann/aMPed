@@ -9,10 +9,10 @@
       <id>100</id>
       <description>1 Star</description>
       <type>checkmark</type>
-      <posX>700</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1050</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -23,10 +23,10 @@
       <id>101</id>
       <description>2 Star</description>
       <type>checkmark</type>
-      <posX>750</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1125</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -37,10 +37,10 @@
       <id>102</id>
       <description>3 Star</description>
       <type>checkmark</type>
-      <posX>800</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1200</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
 			<animation effect="fade" time="250">WindowOpen</animation>
@@ -51,10 +51,10 @@
       <id>103</id>
       <description>4 Star</description>
       <type>checkmark</type>
-      <posX>850</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1275</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -65,10 +65,10 @@
       <id>104</id>
       <description>5 Star</description>
       <type>checkmark</type>
-      <posX>900</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1350</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
 			<textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -79,10 +79,10 @@
       <id>105</id>
       <description>6 Star</description>
       <type>checkmark</type>
-      <posX>950</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1425</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -93,10 +93,10 @@
       <id>106</id>
       <description>7 Star</description>
       <type>checkmark</type>
-      <posX>1000</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1500</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -107,10 +107,10 @@
       <id>107</id>
       <description>8 Star</description>
       <type>checkmark</type>
-      <posX>1050</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1575</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -121,10 +121,10 @@
       <id>108</id>
       <description>9 Star</description>
       <type>checkmark</type>
-      <posX>1100</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1650</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -135,10 +135,10 @@
       <id>109</id>
       <description>10 Star</description>
       <type>checkmark</type>
-      <posX>1150</posX>
-      <posY>766</posY>
-      <width>53</width>
-      <height>41</height>
+      <posX>1725</posX>
+      <posY>1149</posY>
+      <width>79</width>
+      <height>61</height>
       <textureCheckmark>UserRatingStarOn.png</textureCheckmark>
       <textureCheckmarkNoFocus>UserRatingStarOff.png</textureCheckmarkNoFocus>
     	<animation effect="fade" time="250">WindowOpen</animation>
@@ -149,9 +149,9 @@
       <id>7</id>
       <description>Selected Rating</description>
       <type>label</type>
-      <posX>575</posX>
-      <posY>866</posY>
-      <width>768</width>
+      <posX>862</posX>
+      <posY>1299</posY>
+      <width>1152</width>
       <align>center</align>
       <textcolor>ff393939</textcolor>
     	<animation effect="fade" time="250">WindowOpen</animation>

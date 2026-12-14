@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the details view
+-->
+<window>
+  <controls>
+
+    <!--   :: HEADER LABEL ::    -->
+	<control Style="Background">
+      <description>Header Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posY>10</posY>
+      <label>#MovingPictures.Translation.MovieDetails.Label</label>
+      <align>center</align>
+      <font>font14</font>
+      <textcolor>#amped.textdiff.color</textcolor>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+      <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" time="200" delay="100">WindowClose</animation>
+    </control>
+	<control>
+		<description>PLAY Button</description>
+		<type>button</type>
+		<id>6</id>
+		<label>-</label>
+		<onup>6</onup>
+		<ondown>6</ondown>
+		<onleft>11899</onleft>
+		<onright>11899</onright>
+		<textureFocus>-</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<visible allowhiddenfocus="true">!control.isvisible(50)+!control.isvisible(51)</visible>
+	</control>
+	
+   <control Style="Cover">
+		<type>image</type>
+		<description>Thumb - List View no Backdrop no Media</description>
+		<id>24</id>
+		<texture>#MovingPictures.Coverart</texture>
+        <visible>!Control.isvisible(50)+!Control.IsVisible(51)</visible>
+	</control>
+
+    <!-- <control>
+      <description>Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>186</posX>
+      <posY>319</posY>
+      <width>32</width>
+      <height>39</height>
+      <texture>overlaywubg.png</texture>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+    </control>
+    <control>
+      <description>Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>193</posX>
+      <posY>323</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>overlaywatched.png</texture>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+Control.IsVisible(9)</visible>
+    </control>
+    <control>
+      <description>Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>193</posX>
+      <posY>323</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>overlayunwatched.png</texture>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.IsVisible(9)</visible>
+    </control> -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>11899</defaultcontrol>
+		<onexit>0</onexit>
+		<control Style="Menu Group">
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!control.isvisible(50)+!control.isvisible(51)+[control.hasfocus(11899)|control.hasfocus(66623)|control.hasfocus(66624)|control.hasfocus(97270)]</visible>
+			<control Style="Link">
+				<description>Trailers</description>
+				<id>11899</id>
+				<type>button</type>
+				<label>#Trailers.Translation.Trailers.Label...</label>
+				<visible allowhiddenfocus="true">plugin.isenabled(Trailers)</visible>
+				<onup>66624</onup>
+				<onright>6</onright>
+				<ondown>97270</ondown>
+			</control>
+			<control Style="Link">
+				<description>Trakt Context Menu</description>
+				<type>button</type>
+				<id>97270</id>
+				<label>Trakt...</label>
+				<onup>11899</onup>
+				<ondown>66623</ondown>
+				<onright>6</onright>
+				<visible>plugin.isenabled(Trakt)</visible>
+			</control>
+			<control Style="Link">
+				<description>SubCentral</description>
+				<id>66623</id>
+				<type>button</type>
+				<label>287</label>
+				<hyperlink>84623</hyperlink>
+				<visible>plugin.isenabled(SubCentral)</visible>
+				<onup>97270</onup>
+				<onright>6</onright>
+				<ondown>66624</ondown>     
+			</control>
+			<control Style="Link">
+				<description>dlCentral</description>
+				<type>button</type>
+				<id>66624</id>
+				<label>Download Central</label>
+				<hyperlink>181966</hyperlink>
+				<ondown>11899</ondown>
+				<onup>66623</onup>
+				<onright>6</onright>
+				<visible>plugin.isenabled(dlCentral)</visible>
+			</control>
+		</control>
+	</control>
+
+	<control Style="Actors List BG">
+      <description>Actors Background</description>
+      <type>image</type>
+      <id>0</id>
+      <visible>!Control.isvisible(50)+!Control.IsVisible(51)+Control.hasfocus(6)</visible>
+    </control>
+	<control Style="Actors List">
+	  <description>Actors (List and Details)</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>#MovingPictures.SelectedMovie.actors</label>
+      <visible>!Control.isvisible(50)+!Control.IsVisible(51)+Control.hasfocus(6)</visible>
+    </control>
+	<control Style="Plot List">
+	  <description>Plot</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>#MovingPictures.SelectedMovie.summary</label>
+      <visible>!Control.isvisible(50)+!Control.IsVisible(51)</visible>
+	</control>
+  </controls>
+</window>

@@ -1,0 +1,472 @@
+﻿
+<window>
+  <id>6109</id>
+  <defaultcontrol>567</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+	<define>#header.label:Anime3 Info</define>
+	<define property="true">#header.hover:hover_my anime.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+	<controls>
+	<!-- Import Dummy Controls to handle visibility -->
+		<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- Dummies -->
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for info page</description>
+	  <id>1500</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>620</width>
+	  <textcolor>d4d2d2</textcolor>
+	  <font>font14</font>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	  <!-- to make a control visible only when FANART is loaded do this: <visible>Control.IsVisible(1500)</visible> -->
+	  <!-- to make a control invisible when FANART is loaded do this: <visible>!Control.IsVisible(1500)</visible> -->
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for statistics page</description>
+	  <id>1501</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>620</width>
+	  <textcolor>d4d2d2</textcolor>
+	  <font>font14</font>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	  <!-- to make a control visible only when FANART is loaded do this: <visible>Control.IsVisible(1501)</visible> -->
+	  <!-- to make a control invisible when FANART is loaded do this: <visible>!Control.IsVisible(1501)</visible> -->
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for poster</description>
+	  <id>1502</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>620</width>
+	  <textcolor>d4d2d2</textcolor>
+	  <font>font14</font>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	</control>
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for groups page</description>
+	  <id>1503</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <width>620</width>
+	  <textcolor>d4d2d2</textcolor>
+	  <font>font14</font>
+	  <label>
+	  </label>
+	  <visible>false</visible>
+	  <!-- to make a control visible only when FANART is loaded do this: <visible>Control.IsVisible(1502)</visible> -->
+	  <!-- to make a control invisible when FANART is loaded do this: <visible>!Control.IsVisible(1502)</visible> -->
+	</control>
+	<control>
+		<type>label</type>
+		<description>Dummy Label for User Has Voted for Series Flag</description>
+		<id>1247</id>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<width>0</width>
+		<textcolor>d4d2d2</textcolor>
+		<label>
+		</label>
+		<visible>false</visible>
+	  </control>
+
+	<!--  ************** HIDDEN MENU *****************  -->
+        <control>
+            <type>button</type>
+            <description>Dummy for Menu</description>
+            <id>567</id>
+            <posX>-1000</posX>
+            <onleft>801</onleft>
+            <onright>801</onright>
+            <onup>567</onup>
+            <ondown>567</ondown>
+            <label />
+        </control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>801</defaultcontrol>
+            <onexit>567</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(567)</visible>
+				<control Style="Link">
+                    <description>Characters</description>
+                    <type>button</type>
+                    <id>911</id>
+                    <label>Characters</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+                    <onup>915</onup>
+                    <ondown>912</ondown>
+                </control>
+				<control Style="Link">
+                    <description>Relations</description>
+                    <type>button</type>
+                    <id>912</id>
+                    <label>Relations</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+                    <onup>911</onup>
+                    <ondown>801</ondown>
+                </control>
+                <control>
+                    <description>AniDB Info</description>
+                    <type>button</type>
+                    <id>801</id>
+                    <label>AniDB Info</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+                    <onup>912</onup>
+                    <ondown>803</ondown>
+                </control>
+                <control>
+                    <description>Groups button</description>
+                    <type>button</type>
+                    <id>803</id>
+                    <label>Groups</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+                    <onup>801</onup>
+                    <ondown>913</ondown>
+                </control>
+				<control Style="Link">
+					<description>Fanart</description>
+					<type>button</type>
+					<id>913</id>
+					<label>Fanart</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+					<onup>803</onup>
+					<ondown>914</ondown>
+				</control>
+				<control Style="Link">
+					<description>Posters</description>
+					<type>button</type>
+					<id>914</id>
+					<label>Posters</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+					<onup>913</onup>
+					<ondown>915</ondown>
+				</control>
+				<control Style="Link">
+					<description>Wide Banners</description>
+					<type>button</type>
+					<id>915</id>
+					<label>Wide Banners</label>
+                    <onleft>567</onleft>
+                    <onright>567</onright>
+					<onup>914</onup>
+					<ondown>911</ondown>
+				</control>
+            </control>
+        </control>
+
+	<!-- :::::::::::::::::::::::::::::: TITLE :::::::::::::::::::::::::::::: -->
+	<control Style="Title">
+	  <description>Title</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>#Anime3.AnimeInfo.Info.AnidbTitle</label>
+	</control>
+	<control Style="Title2">
+	  <description>Type - Aired</description>
+	  <type>textboxscrollup</type>
+	  <id>0</id>
+	  <label>#Anime3.AnimeInfo.Info.Type - #Anime3.AnimeInfo.Info.Year</label>
+	</control>
+	<control Style="Ticker4">
+	  <description>Other Titles</description>
+	  <type>fadelabel</type>
+	  <id>0</id>
+	  <label>#Anime3.AnimeInfo.Info.OtherTitles</label>
+	</control>
+
+	<!-- POSTER -->
+		<control Style="Thumb">
+          <type>image</type>
+          <description>Series Poster (Fanart)</description>
+          <id>0</id>
+          <texture>#Anime3.AnimeInfo.Poster</texture>
+          <visible>Control.IsVisible(1502)</visible>
+        </control>
+
+	<!--		Pages 	-->
+	<!--		Info page
+	<control>
+	  <description>Info group</description>
+	  <type>group</type>
+	  <dimColor>ffffffff</dimColor>
+	  <animation effect="slide" time="0" end="15,0" condition="control.isvisible(10101)">conditional</animation>
+		<control>
+		  <type>label</type>
+		  <description>Other Titles</description>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>210</posY>
+		  <width>300</width>
+		  <textcolor>#amped.text2f.color</textcolor>
+		  <label>Other Titles</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control Style="Plot List">
+		  <type>fadelabel</type>
+		  <description>Other Titles Value</description>
+		  <id>0</id>
+		  <posY>210</posY>
+		  <label>#Anime3.AnimeInfo.Info.OtherTitles</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control>
+		  <type>fadelabel</type>
+		  <description>Episode count</description>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>240</posY>
+		  <width>300</width>
+		  <textcolor>#amped.text2f.color</textcolor>
+		  <label>Episodes</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control Style="Plot Icons">
+		  <type>fadelabel</type>
+		  <description>Episode count Value</description>
+		  <id>0</id>
+		  <posX>350</posX>
+		  <posY>240</posY>
+		  <textcolor>#amped.text1f.color</textcolor>
+		  <label>#Anime3.AnimeInfo.Info.EpisodeSpecials</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control>
+		  <type>fadelabel</type>
+		  <description>Rating</description>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>270</posY>
+		  <width>300</width>
+		  <textcolor>#amped.text2f.color</textcolor>
+		  <label>Rating</label>
+		  <align>left</align>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control Style="Plot Icons">
+		  <type>fadelabel</type>
+		  <description>Rating Value</description>
+		  <id>0</id>
+		  <posX>350</posX>
+		  <posY>270</posY>
+		  <textcolor>#amped.text1f.color</textcolor>
+		  <label>#Anime3.AnimeInfo.Info.Rating#(iif(neq(#Anime3.AnimeInfo.Info.MyRating,'-'),' (#Anime3.AnimeInfo.Info.MyRating)',''))</label>
+		  <align>left</align>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>	-->
+		<!-- <control>
+		  <type>label</type>
+		  <description>Rating Value</description>
+		  <id>0</id>
+		  <posX>20</posX>
+		  <posY>505</posY>
+		  <width>500</width>
+		  <label>#Anime3.AnimeInfo.Info.MyRating</label>
+		  <align>left</align>
+		  <textcolor>#amped.text2f.color</textcolor>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control>
+		  <type>label</type>
+		  <description>Reviews</description>
+		  <id>0</id>
+		  <posX>35</posX>
+		  <posY>300</posY>
+		  <width>300</width>
+		  <textcolor>#amped.text2f.color</textcolor>
+		  <label>Reviews</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+		<control Style="Plot Icons">
+		  <type>label</type>
+		  <description>Reviews Value</description>
+		  <id>0</id>
+		  <posX>350</posX>
+		  <posY>300</posY>
+		  <textcolor>#amped.text1f.color</textcolor>
+		  <label>#Anime3.AnimeInfo.Info.Reviews</label>
+		  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+		  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+		</control>
+	</control>  -->
+	<!-- <control>
+	  <type>label</type>
+	  <description>Description</description>
+	  <id>0</id>
+	  <posX>10</posX>
+	  <posY>410</posY>
+	  <width>150</width>
+	  <textcolor>#amped.text2f.color</textcolor>
+	  <label>Description</label>
+	  <seperator>______________________________________</seperator>
+	  <align>left</align>
+	  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+	  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+	</control> -->
+	<control Style="Plot List">
+		<type>textboxscrollup</type>
+		<description>Description Value</description>
+		<id>0</id>
+		<label>#Anime3.AnimeInfo.Info.Description</label>
+		<font>font14</font>
+		<visible>Control.IsVisible(1500)</visible>
+	</control>
+
+	<!-- ********** Genre (on Panel) ********** 
+
+	<control Style="Plot List">
+		<description>Genre</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posY>455</posY>
+		<label>#(L(135)):</label>
+		<textcolor>#amped.text2f.color</textcolor>
+		<visible>Control.IsVisible(1500)+!Control.HasFocus(567)</visible>
+	</control>
+	<control Style="Plot List">
+		<description>Genre</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<label>#Anime3.AnimeInfo.Info.Genre</label>
+		<visible>Control.IsVisible(1500)+!Control.HasFocus(567)</visible>
+	</control> -->
+        <control Style="Actors List BG">
+            <description>Genres Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Anime3.AnimeInfo.Info.Genre)+Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Genres (List Posters)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Anime3.AnimeInfo.Info.Genre</label>
+			<visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+        </control>
+    <control Style="Ticker">
+		<type>fadelabel</type>
+		<label>| #(iif(neq(#Anime3.SeriesGroup.Year,''),'#Anime3.SeriesGroup.Year | ',''))#(iif(neq(#Anime3.AnimeInfo.Info.EpisodeSpecials,''),'#Anime3.AnimeInfo.Info.EpisodeSpecials | ',''))#(iif(neq(#Anime3.AnimeInfo.Info.Rating,''),'#Anime3.AnimeInfo.Info.Rating | ',''))#(iif(neq(#Anime3.AnimeInfo.Info.MyRating,'-'),'#Anime3.AnimeInfo.Info.MyRating | ',''))</label>
+		<visible>Control.IsVisible(1500)</visible>
+	</control> 
+
+
+	<!-- <control>
+	  <type>label</type>
+	  <description>Genre</description>
+	  <id>0</id>
+	  <posX>200</posX>
+	  <posY>300</posY>
+	  <width>650</width>
+	  <textcolor>#amped.text2f.color</textcolor>
+	  <label>Genre</label>
+	  <align>left</align>
+	  <visible>Control.IsVisible(1500)+Control.HasFocus(567)</visible>
+	  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+	</control>
+	<control>
+	  <type>fadelabel</type>
+	  <description>Genre Value</description>
+	  <id>0</id>
+	  <posX>35</posX>
+	  <posY>505</posY>
+	  <width>530</width>
+	  <textcolor>#amped.text2f.color</textcolor>
+	  <label>Genre ::: #Anime3.AnimeInfo.Info.Genre</label>
+	  <align>left</align>
+	  <visible>Control.IsVisible(1500)+!Control.HasFocus(567)</visible>
+	  <animation effect="fade" start="0" end="100" time="200" delay="200">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="200">Hidden</animation>
+	</control> -->
+
+	<!-- Groups -->
+	<control Style="Plot List">
+	  <type>label</type>
+	  <label>My Groups:</label>
+	  <posY>260</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
+	</control>
+	<control Style="Plot List">
+	  <type>textboxscrollup</type>
+	  <description>My Groups Desc</description>
+	  <id>0</id>
+	  <posY>300</posY>
+	  <label>#Anime3.AnimeInfo.Groups.MyGroupsDescription</label>
+	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
+	</control>
+	<control Style="Plot List">
+	  <type>label</type>
+	  <label>Other Groups:</label>
+	  <posY>460</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
+	</control>
+	<control Style="Plot List">
+	  <type>textboxscrollup</type>
+	  <description>Other Groups Desc</description>
+	  <id>0</id>
+	  <label>#Anime3.AnimeInfo.Groups.OtherGroupsDescription</label>
+	  <visible>Control.IsVisible(1503)+Control.hasfocus(567)</visible>
+	</control>
+	
+	<control Style="Count">
+	  <description>ANIDB Status</description>
+	  <type>label</type>
+	  <id>114</id>
+	  <label>#(iif(neq(#Anime3.AnimeInfo.DownloadStatus,'-'),'#Anime3.AnimeInfo.DownloadStatus',''))</label>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

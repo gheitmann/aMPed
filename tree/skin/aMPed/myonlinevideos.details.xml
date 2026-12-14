@@ -5,7 +5,7 @@
             <description>Header Label</description>
             <type>label</type>
             <id>0</id>
-            <posY>10</posY>
+            <posY>15</posY>
             <label>#OnlineVideos.selectedSite</label>
             <align>center</align>
             <font>font14</font>
@@ -26,10 +26,10 @@
 			<type>button</type>
 			<id>97258</id>
 			<label>-</label>
-			<posX>105</posX>
-			<posY>130</posY>
-			<width>30</width>
-			<height>30</height>
+			<posX>157</posX>
+			<posY>195</posY>
+			<width>45</width>
+			<height>45</height>
 			<textureFocus>logos\trakt.png</textureFocus>
 			<textureNoFocus>-</textureNoFocus>
             <colordiffuse>ffffffff</colordiffuse>
@@ -43,8 +43,8 @@
 			<description>Button text</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>20</posX>
-			<posY>160</posY>
+			<posX>30</posX>
+			<posY>240</posY>
 			<label>#Trakt.Translation.AddToWatchList.Label</label>
 			<visible>Control.hasfocus(97258)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -65,8 +65,8 @@
             <type>listcontrol</type>
             <description>listcontrol</description>
             <id>51</id>
-            <posY>220</posY>
-            <height>260</height>
+            <posY>330</posY>
+            <height>390</height>
 			<scrollOffset>2</scrollOffset>
             <onright>97258</onright>
             <onleft>97258</onleft>
@@ -100,10 +100,10 @@
 			<description>Highlight item</description>
 			<type>image</type>
 			<id>23</id>
-			<posX>20</posX>
-			<posY>420</posY>
-			<width>228</width>
-			<height>290</height>
+			<posX>30</posX>
+			<posY>630</posY>
+			<width>342</width>
+			<height>435</height>
 			<texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
 			<visible>String.Equals(#OnlineVideos.state,details)<!--+String.Equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)-->
 			</visible>
@@ -147,7 +147,7 @@
             <description>Details ITunes only</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>635</posY>
+            <posY>952</posY>
             <label>#OnlineVideos.Details.Studio</label>
 		    <textcolor>#amped.text2f.color</textcolor>
 		    <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>

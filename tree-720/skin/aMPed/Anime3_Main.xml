@@ -1,0 +1,478 @@
+﻿<window>
+	<id>6101</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:Anime3</define>
+    <define>#multiimagepath:TV</define>
+	<define property="true">#header.hover:hover_my anime.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+	<!-- Import Dummy Controls to handle visibility -->
+		<import>Anime3_Dummy.xml</import>
+		<import>aMPed.colors.xml</import>
+		<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- ************************** Icons ***********************************-->
+	<control Style="Watched">
+      <description>Button group</description>
+      <type>group</type>
+	  <width>450</width>
+	  <layout>StackLayout(10,Horizontal,true)</layout>
+      <dimColor>ffffffff</dimColor>
+	  <animation effect="fade" time="200">WindowOpen</animation>
+	  <animation effect="fade" time="200">WindowClose</animation>
+		<control>
+            <description>Fave Icon (List View)</description>
+            <id>601</id>
+            <type>image</type>
+            <width>30</width>
+            <height>30</height>
+            <texture>Anime2_heart1_48.png</texture>
+			<valign>top</valign>
+            <visible>Control.IsVisible(1245)+!control.isvisible(1250)</visible>
+		</control>
+		<control>
+            <description>Exclamation Icon (Missing Episodes)</description>
+            <id>602</id>
+            <type>image</type>
+            <width>30</width>
+            <height>30</height>
+            <texture>Anime2_ex_48.png</texture>
+            <visible>Control.IsVisible(1246)+!control.isvisible(1250)</visible>
+			<valign>top</valign>
+		</control>
+	</control>
+
+	<!-- ************************** VIEW SELECTION ***********************************-->
+	<control Style="View">
+            <type>label</type>
+            <description>cur_view</description>
+            <id>0</id>
+            <label>#Anime3.SimpleCurrentView (#selectedindex/#Anime3.GroupCount)</label>
+            <visible>Control.HasFocus(50)</visible>
+	</control>
+
+	<!-- ************************** COUNT ***********************************-->
+        <control>
+            <description>Group Count in Group View</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posX>50</posX>
+            <posY>635</posY>
+            <width>340</width>
+			<label>Group count: #Anime3.GroupFilter.GroupCount</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font14</font>
+            <align>left</align>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <visible>Control.IsVisible(1250)</visible>
+        </control>
+        <control>
+            <description>Unwatched Icon (Series)</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>20</posX>
+            <posY>643</posY>
+            <height>20</height>
+            <width>20</width>
+            <texture>tvseries_UnWatched.png</texture>
+            <textalign>right</textalign>
+            <colordiffuse>#amped.text2f.color</colordiffuse>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <visible>!Control.IsVisible(3463)+!Control.IsVisible(1250)+!string.equals(#currentmodule)</visible>
+        </control>
+        <control>
+            <description>Series Episode Count (Series)</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <posX>50</posX>
+            <posY>635</posY>
+            <width>340</width>
+            <label>#Anime3.SeriesGroup.EpisodeCountUnwatched/#Anime3.SeriesGroup.EpisodeCountNormal</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font14</font>
+            <align>left</align>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+            <visible>!Control.IsVisible(3463)+!Control.IsVisible(1250)+!string.equals(#currentmodule)</visible>
+        </control>
+
+        <!-- ********** TITLES ********** -->
+        <control Style="Title">
+            <description>TITLE</description>
+            <type>textboxscrollup</type>
+            <id>640</id>
+            <label>#Anime3.Title</label>
+            <visible>!Control.IsVisible(1240)+!string.equals(#currentmodule)</visible>
+        </control>
+        <control Style="Title">
+            <description>TITLE</description>
+            <type>textboxscrollup</type>
+            <id>640</id>
+            <label>#Anime3.SeriesTitle</label>
+            <visible>Control.IsVisible(1240)+!string.equals(#currentmodule)</visible>
+        </control>
+       <control Style="Title2">
+            <description>Episode TITLE (Episodes)</description>
+            <type>textboxscrollup</type>
+            <id>640</id>
+            <label>#Anime3.Episode.EpisodeName</label>
+            <visible>Control.IsVisible(1239)+Control.hasfocus(4444)</visible>
+          <animation effect="fade" time="450" >VisibleChange</animation>
+        </control>
+
+	<!-- GROUP/SERIES POSTER ( LIST LAYOUT) -->
+		<control Style="Cover">
+          <type>image</type>
+          <description>Series Poster (Fanart)</description>
+          <id>46</id>
+          <texture>#Anime3.GroupSeriesPoster</texture>
+		  <visible>[facadeview.list|[facadeview.coverflow+control.hasfocus(4444)]|[facadeview.filmstrip+control.hasfocus(4444)]]</visible>
+      </control>
+		<control Style="Cover Icons">
+            <type>image</type>
+            <description>Movie Cover Icons Layout</description>
+            <id>0</id>
+			<texture>#Anime3.GroupSeriesPoster</texture>
+        </control> 
+
+    <!-- *********************** LIST /GRAPHICAL VIEW*********************************** -->
+      <control>
+          <type>group</type>
+          <description>group element</description>
+          <id>28</id>
+          <layout>StackLayout</layout>
+          <posX>30</posX>
+          <posY>110</posY>
+      <control>
+          <id>50</id>
+          <description>composite control consisting of a list control and a thumbnail panel</description>
+          <type>facadeview</type>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+			<control Style="Album">
+              <description>graphical list (series and seasons if set - old)</description>
+              <type>listcontrol</type>
+              <subtype>album</subtype>
+              <id>50</id>
+			</control>
+			<control Style="Banner Thumbs">
+				<description>graphical thumbpanel banners(series and seasons if set)</description>
+                    <type>thumbnailpanel</type>
+                    <id>50</id>
+                    <onleft>12</onleft>
+                    <onright>12</onright>
+                    <disabledcolor>10ffffff</disabledcolor>
+                    <dimColor>10ffffff</dimColor>
+                </control>
+                <control>
+                    <description>Filmstrip view (used for Series and Seasons Filmstrip)</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+                    <onleft>12</onleft>
+                    <onright>12</onright>
+                    <onup>12</onup>
+                    <ondown>4444</ondown>
+                </control>
+                <control>
+                    <description>Text List</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+                    <onleft>12</onleft>
+                    <onright>4444</onright>
+                </control>
+				<control>
+					<description>Cover Flow view</description>
+					<type>coverflow</type>
+					<id>50</id>
+					<onup>12</onup>
+					<onleft>12</onleft>
+					<onright>12</onright>
+                    <ondown>4444</ondown>
+				</control>
+            </control>
+        </control>
+
+	<!--  ************** HIDDEN MENU *****************  -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+!control.isvisible(1250)</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Filmstrip/Coverflow</description>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>12</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+		  <control>
+			<description>Switch User</description>
+			<type>button</type>
+			<id>12</id>
+			<label>Switch User</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>926</onup>
+			<ondown>11</ondown>
+		  </control>
+		  <control>
+			<description>Change Layout</description>
+			<type>button</type>
+			<id>11</id>
+			<label>Change Layout</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>12</onup>
+			<ondown>4</ondown>
+		  </control>
+		  <control>
+			<description>Options</description>
+			<type>button</type>
+			<id>4</id>
+			<label>Options</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>11</onup>
+			<ondown>920</ondown>
+		  </control>
+		  <control>
+			<description>Continue Watching...</description>
+			<type>button</type>
+			<id>920</id>
+			<label>Continue Watching...</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>4</onup>
+			<ondown>921</ondown>
+		  </control>
+			<control>
+				<description>Utilities</description>
+				<type>button</type>
+				<id>921</id>
+				<label>Utilities</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>920</onup>
+			<ondown>922</ondown>
+			</control>
+			<control>
+				<description>Calendar</description>
+				<type>button</type>
+				<id>922</id>
+				<label>Calendar</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>921</onup>
+				<ondown>923</ondown>
+			</control>
+			<control>
+			  <description>Downloads</description>
+			  <type>button</type>
+			  <id>923</id>
+			  <label>Downloads</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>922</onup>
+			<ondown>925</ondown>
+			</control>
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>925</id>
+				<label>Recommendations</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>923</onup>
+				<ondown>926</ondown>
+			</control>
+			<control>
+				<description>Something Random</description>
+				<type>button</type>
+				<id>926</id>
+				<label>Something Random</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>925</onup>
+				<ondown>12</ondown>
+			</control>
+		  </control>
+        </control>
+
+        <!-- ********** DESCRIPTIONS ********** -->
+        <control Style="Plot List">
+            <description>Series Description (List Posters) on Panel</description>
+            <type>textboxscrollup</type>
+            <id>631</id>
+            <label>#Anime3.Description</label>
+            <visible>Control.HasFocus(4444)+[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Series Description (Banners)</description>
+            <type>textboxscrollup</type>
+            <id>631</id>
+            <label>#Anime3.Description</label>
+            <visible>facadeview.largeicons+!Control.IsVisible(1240)+!Control.IsVisible(1239)+!Player.hasmedia</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Series Description (Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>631</id>
+            <label>#Anime3.Description</label>
+            <visible>facadeview.largeicons+!Control.IsVisible(1240)+!Control.IsVisible(1239)+Player.hasmedia</visible>
+        </control>
+
+        <!-- ********** Genres ********** -->
+        <control Style="Actors List BG">
+            <description>Genres Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Anime3.SeriesGroup.Genre)+Control.hasfocus(4444)+[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+!Control.IsVisible(1240)+!Control.IsVisible(1239)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Genres (List Posters)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Anime3.SeriesGroup.Genre</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+!Control.IsVisible(1240)+!Control.IsVisible(1239)</visible>
+        </control>
+        <!-- ********** Genres(Icons) ********** -->
+        <control Style="Actors BG">
+            <description>Genres Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Anime3.SeriesGroup.Genre)+Control.hasfocus(50)+[facadeview.largeicons]+!Control.IsVisible(1240)+!Control.IsVisible(1239)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Genres (List Posters)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Anime3.SeriesGroup.Genre</label>
+            <visible>Control.hasfocus(50)+[facadeview.largeicons]+!Control.IsVisible(1240)+!Control.IsVisible(1239)</visible>
+        </control>
+	
+        <!-- ********** TICKER ********** -->
+        <control Style="Ticker">
+            <description>TICKER All except Episodes</description>
+            <type>fadelabel</type>
+            <id>0</id>
+			<label>| #(iif(neq(#Anime3.SeriesGroup.Year,''),'#Anime3.SeriesGroup.Year | ',''))#(iif(neq(#Anime3.SeriesGroup.Episodes,''),'Episodes: #Anime3.SeriesGroup.Episodes | ',''))#(iif(neq(#Anime3.SeriesGroup.Rating,''),string.format('{0} {1} | ', L(173), #Anime3.SeriesGroup.Rating),''))</label>
+            <visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+!Control.IsVisible(3463)+!string.equals(#currentmodule)</visible>
+        </control>
+        <control Style="Ticker">
+            <description>TICKER Episode Layout</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <label>| #Anime3.Episode.Length mn | Aired: #Anime3.Episode.AirDate | #Anime3.Episode.Rating | #Anime3.Episode.SeriesTypeLabel | #Anime3.Episode.FileInfo |</label>
+            <visible>facadeview.list+Control.IsVisible(1239)+!Control.IsVisible(3463)+!string.equals(#currentmodule)</visible>
+        </control>
+
+        <!-- *********************** FIND PANEL *********************************** -->
+		<control>
+            <type>group</type>
+            <description>group element</description>
+			<dimColor>ffffffff</dimColor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+                <type>image</type>
+                <id>0</id>
+                <posY>410</posY>
+				<height>200</height>
+                <texture>osd_bg.png</texture>
+				<visible>Control.IsVisible(3463)</visible>
+            </control>
+			<control Style="Dialog Left">
+				<description>Find Label</description>
+				<type>label</type>
+				<id>0</id>
+				<posY>440</posY>
+				<label>Find: #Anime3.FindText</label>
+				<font>font16</font>
+				<visible>Control.IsVisible(3463)</visible>
+			</control>
+			<control Style="Dialog Left">
+				<description>Find description *-key (T9)</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posY>470</posY>
+				<label>*=#Anime3.FindAsteriskMode #=#Anime3.FindSharpMode</label>
+				<textcolor>#amped.text2f.color</textcolor>
+				<visible>Control.IsVisible(3463)+Control.IsVisible(3464)</visible>
+			</control>
+			<control Style="Dialog Left">
+				<description>Find description C+W-key (text)</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posY>500</posY>
+				<textcolor>#amped.text2f.color</textcolor>
+				<label>C+W=Start Word (#Anime3.FindStartWord) TAB=Next Match</label>
+				<visible>Control.IsVisible(3463)+Control.IsVisible(3465)</visible>
+			</control>
+			<control Style="Dialog Left">
+				<description>Find description C+M-key</description>
+				<type>label</type>
+				<id>0</id>
+				<posY>530</posY>
+				<textcolor>#amped.text2f.color</textcolor>
+				<label>C+M=Mode (#Anime3.FindMode)</label>
+				<visible>Control.IsVisible(3463)</visible>
+			</control>
+        </control>
+
+        <!-- ********** EPISODE PANEL (Episode Thumb/Description) ********** -->
+		<control Style="Cover Icons">
+            <description>Big Episode Thumb</description>
+            <type>image</type>
+            <id>67</id>
+            <posX>35</posX>
+            <posY>255</posY>
+            <width>300</width>
+            <height>180</height>
+            <keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+            <texture>#Anime3.Episode.Image</texture>
+            <visible>Control.HasFocus(4444)+Control.IsVisible(1239)+Control.isvisible(1243)</visible>
+        </control>
+        <control Style="Logos">
+            <description>Logos (SERIES/SEASON/EPISODE LAYOUTS)</description>
+            <type>image</type>
+            <id>66</id>
+            <align>left</align>
+            <texture>#Anime3.Logos</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <spaceBetweenItems>2</spaceBetweenItems>
+		    <visible>Control.IsVisible(1239)+Control.IsVisible(1235)+Control.IsVisible(1244)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Episode Description</description>
+            <type>textboxscrollup</type>
+            <id>631</id>
+            <label>#Anime3.Episode.Description</label>
+            <visible>Control.HasFocus(4444)+Control.IsVisible(1239)</visible>
+        </control>
+		<import>Anime3_QueueStatus.xml</import>
+		<import>Anime3_SkinSettings.xml</import>
+        <import>common.mediaoverlay.xml</import>
+	</controls>
+</window>

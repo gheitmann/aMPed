@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>3007</id>
+    <defaultcontrol>213</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+            <description>background</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>0</posX>
+			<posY>400</posY>
+            <height>330</height>
+            <texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Logo">
+            <description>TV Logo</description>
+            <type>image</type>
+            <id>10</id>
+            <posX>30</posX>
+            <posY>560</posY>
+            <texture>#TV.View.thumb</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+        </control>
+		<control Style="View">
+            <description>Current channel</description>
+            <type>label</type>
+            <id>35</id>
+            <posX>1</posX>
+            <posY>675</posY>
+            <width>280</width>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>40</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+			<animation effect="zoom" time="0" start="100,100" end="70,70" condition="true">conditional</animation>
+			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
+        </control>
+        <control>
+            <description>Duration</description>
+            <type>fadelabel</type>
+            <id>1</id>
+			<posX>55</posX>
+			<posY>520</posY>
+			<width>125</width>
+			<label>#duration</label>
+			<align>center</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<shadowAngle>40</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+        </control>
+		<control>
+			<description>Genre Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>20</posX>
+			<posY>515</posY>
+			<width>70</width>
+			<height>110</height>
+            <texture>Logos\Genres\#TV.View.genre.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+			<valign>top</valign>
+            <visible>![[control.isvisible(302)|control.isvisible(304)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+		</control>
+		<control Style="OSD Title">
+            <description>On tv NOW</description>
+            <id>36</id>
+            <type>textbox</type>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+		<control Style="OSD Title">
+            <description>On tv NEXT</description>
+            <id>37</id>
+            <posY>650</posY>
+            <type>textbox</type>
+            <textcolor>#amped.text2nf.color</textcolor>
+        </control>
+		<control Style="OSD Title">
+            <description>Progress Bar</description>
+            <type>progress</type>
+            <id>20</id>
+            <posX>250</posX>
+            <posY>590</posY>
+			<height>10</height>
+            <innerheight>10</innerheight>
+            <texturebg>osd_progress_back.png</texturebg>
+            <visible>yes</visible>
+            <label>#TV.View.Percentage</label>
+			<colordiffuse>#amped.button.color</colordiffuse>
+        </control>
+		<control Style="OSD Title">
+            <description>progress bar background</description>
+            <type>image</type>
+            <id>0</id>
+            <posY>580</posY>
+            <height>60</height>
+            <texture>osd_progress_background.png</texture>
+			<colordiffuse>#amped.button.color</colordiffuse>
+        </control>
+		<control Style="OSD Plot">
+            <description>Start Time Info</description>
+            <type>label</type>
+            <id>101</id>
+            <posY>600</posY>
+            <label>#TV.View.start</label>
+			<align>left</align>
+            <animation effect="slide" time="0" start="20,0" end="20,0" condition="!Control.isvisible(10101)">conditional</animation>
+        </control>
+		<control Style="BH Button 6">
+            <description>End Time Info</description>
+            <type>label</type>
+            <id>102</id>
+            <posY>600</posY>
+            <label>#TV.View.stop</label>
+            <animation effect="slide" time="0" start="-120,0" end="-120,0" condition="!Control.isvisible(10101)">conditional</animation>
+        </control>
+        <control>
+            <description>rec logo</description>
+            <type>image</type>
+            <id>39</id>
+			<posX>175</posX>
+			<posY>590</posY>
+			<height>30</height>
+            <texture>rec.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control>
+            <description>On tv NOW</description>
+            <id>36</id>
+            <type>textbox</type>
+            <width>550</width>
+            <height>30</height>
+            <posX>160</posX>
+            <posY>450</posY>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+        <control>
+            <description>On tv NEXT</description>
+            <id>37</id>
+            <type>textbox</type>
+            <width>560</width>
+            <height>30</height>
+            <posX>160</posX>
+            <posY>520</posY>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control>
+		<control Style="Title Label">
+		  <description>Zap to channel no</description>
+		  <type>label</type>
+		  <id>38</id>
+		  <posY>660</posY>
+		  <label>-</label>
+		  <font>font16</font>
+		  <align>center</align>
+          <textcolor>#amped.textdim.color</textcolor>
+		  <visible>no</visible>
+		</control>
+    </controls>
+</window>

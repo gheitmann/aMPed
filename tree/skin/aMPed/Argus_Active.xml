@@ -15,8 +15,8 @@
 	  <type>label</type>
 	  <description>Number of Files Label</description>
 	  <id>12</id>
-	  <posX>260</posX>
-	  <posY>410</posY>
+	  <posX>390</posX>
+	  <posY>615</posY>
 	  <label>#selecteditem/#itemcount #itemtype</label>
 	  <visible>false</visible>
 	  <animation effect="fade" time="250">WindowOpen</animation>
@@ -26,8 +26,8 @@
 		<type>fadelabel</type>
 		<description>Current program title (dummy)</description>
 		<id>13</id>
-		<posX>1595</posX>
-		<posY>1500</posY>
+		<posX>2392</posX>
+		<posY>2250</posY>
 		<label>#TV.Active.Title</label>
 	  </control>
 	<control Style="Title">
@@ -40,7 +40,7 @@
 		<description>Current program time</description>
 		<type>textboxscrollup</type>
 		<id>14</id>
-		<posY>110</posY>
+		<posY>165</posY>
 		<label>#TV.Active.Time</label>
 		<visible>Control.hasthumb(11111)</visible>
 	</control>
@@ -48,9 +48,9 @@
 	  <type>fadelabel</type>
 	  <description>Selected item Label</description>
 	  <id>1</id>
-	  <posX>680</posX>
-	  <posY>75</posY>
-	  <width>350</width>
+	  <posX>1020</posX>
+	  <posY>112</posY>
+	  <width>525</width>
 	  <label>#selecteditem</label>
 	  <font>font14</font>
 	  <align>right</align>
@@ -62,10 +62,10 @@
 	  <type>group</type>
 	  <description>group element</description>
 	  <id>24</id>
-	  <posX>56</posX>
-	  <posY>93</posY>
-	  <width>198</width>
-	  <height>176</height>
+	  <posX>84</posX>
+	  <posY>139</posY>
+	  <width>297</width>
+	  <height>264</height>
 	  <animation effect="fade" time="250">WindowOpen</animation>
 	  <animation effect="fade" time="250">WindowClose</animation>
 	  <mpe>
@@ -84,10 +84,10 @@
 	  <type>group</type>
 	  <description>group element</description>
 	  <id>0</id>
-	  <posX>256</posX>
-	  <posY>93</posY>
-	  <width>438</width>
-	  <height>467</height>
+	  <posX>384</posX>
+	  <posY>139</posY>
+	  <width>657</width>
+	  <height>700</height>
 	  <animation effect="fade" time="250">WindowOpen</animation>
 	  <animation effect="fade" time="250">WindowClose</animation>
 	  <mpe>
@@ -105,8 +105,8 @@
 		<description>active recordings listcontrol</description>
 		<type>listcontrol</type>
 		<id>10</id>
-		<width>480</width>
-		<height>310</height>
+		<width>720</width>
+		<height>465</height>
 		<textXOff>15</textXOff>
 		<onleft>10</onleft>
 		<onright>10</onright>
@@ -117,7 +117,7 @@
 		<description>Description</description>
 		<type>textboxscrollup</type>
 		<id>15</id>
-		<width>450</width>
+		<width>675</width>
 		<label>#TV.Active.Description</label>
 		<seperator>____________________________</seperator>
 		<textcolor>#amped.text2f.color</textcolor>
@@ -127,7 +127,7 @@
 		<description>Thumb</description>
 		<type>image</type>
 		<id>11111</id>
-		<posY>530</posY>
+		<posY>795</posY>
 		<texture>#TV.Active.thumb</texture>
 		<visible>!Player.hasmedia</visible>
 	</control>
@@ -135,8 +135,8 @@
 		<description>genre</description>
 		<type>label</type>
 		<id>17</id>
-		<posY>670</posY>
-		<width>400</width>
+		<posY>1005</posY>
+		<width>600</width>
 		<textcolor>#amped.text2f.color</textcolor>
 		<label>#TV.Active.Genre</label>
 		<visible>!Player.playing+Control.hasthumb(11111)</visible>

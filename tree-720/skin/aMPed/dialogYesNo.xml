@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>100</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <import>common.dialog.xml</import>
+		<control Style="Center">
+			<type>group</type>
+			<description>group element</description>
+			<width>450</width>
+            <posY>440</posY>
+			<layout>StackLayout(10,Horizontal,true)</layout>
+			<dimColor>ffffffff</dimColor>
+        <control>
+            <description>Yes button</description>
+            <type>button</type>
+            <id>11</id>
+            <label>107</label>
+            <width>115</width>
+            <textalign>center</textalign>
+			<textYOff>-1</textYOff>
+            <onleft>10</onleft>
+            <onright>10</onright>
+            <onup>11</onup>
+            <ondown>11</ondown>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>No button</description>
+            <type>button</type>
+            <id>10</id>
+            <label>106</label>
+            <width>115</width>
+            <textalign>center</textalign>
+			<textYOff>-1</textYOff>
+            <onleft>11</onleft>
+            <onright>11</onright>
+            <onup>10</onup>
+            <ondown>10</ondown>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+      </control>
+    </controls>
+</window>

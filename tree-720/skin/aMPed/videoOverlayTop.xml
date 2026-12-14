@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <defaultcontrol>4</defaultcontrol>
+    <id>3008</id>
+    <controls>
+		<!-- Common Overlay Buttons/Info -->
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Progress Right">
+				<type>label</type>
+				<description>Current PlayTime</description>
+				<id>2</id>
+				<posY>487</posY>
+				<width>230</width>
+				<height>30</height>
+				<label>#currentplaytime</label>
+				<textcolor>#amped.text1f.color</textcolor>
+				<valign>middle</valign>
+				<shadowAngle>45</shadowAngle>
+				<shadowDistance>4</shadowDistance>
+				<shadowColor>ff000000</shadowColor>
+				<visible>player.hasmedia</visible>
+			</control>
+			<control Style="Video">
+                <description>play logo</description>
+                <type>image</type>
+                <id>3</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_play.png</texture>
+                <visible>player.playing</visible>
+            </control>
+			<control Style="Video">
+                <description>Pause logo</description>
+                <type>image</type>
+                <id>4</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_pause.png</texture>
+                <visible>player.paused</visible>
+            </control>
+			<control Style="Video">
+                <description>FF logo</description>
+                <type>image</type>
+                <id>5</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_fastforward.png</texture>
+                <visible>player.forwarding</visible>
+            </control>
+			<control Style="Video">
+                <description>RW logo</description>
+                <type>image</type>
+                <id>6</id>
+                <posY>490</posY>
+                <width>26</width>
+                <height>26</height>
+                <texture>logo_rewind.png</texture>
+                <visible>player.rewinding</visible>
+            </control>
+			<control Style="Video">
+                <description>scrolling info label</description>
+                <type>fadelabel</type>
+                <id>0</id>
+                <posY>635</posY>
+				<width>200</width>
+                <height>30</height>
+                <align>left</align>
+                <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.Album\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
+                <textcolor>#amped.text2f.color</textcolor>
+                <visible>Player.hasmedia+!string.equals(#mvCentral.isPlaying,true)</visible>
+				<animation effect="zoom" time="10" start="100,100" end="90,90" condition="Player.hasmedia">conditional</animation>
+            </control>
+			<control Style="Video">
+                <description>scrolling info label (mvCentral)</description>
+                <type>fadelabel</type>
+                <id>0</id>
+                <posY>635</posY>
+				<width>200</width>
+                <height>30</height>
+                <align>left</align>
+                <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.mvArtist\r#Play.Current.Album\r#Play.Current.mvAlbum\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
+                <textcolor>#amped.text2f.color</textcolor>
+                <visible>Player.hasmedia+string.equals(#mvCentral.isPlaying,true)</visible>
+				<animation effect="zoom" time="10" start="100,100" end="90,90" condition="Player.hasmedia">conditional</animation>
+            </control>
+		</control>
+    </controls>
+</window>

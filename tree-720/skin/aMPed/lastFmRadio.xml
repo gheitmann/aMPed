@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>5678</id>
+  <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my music.png</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\backdrop_Music2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<control Style="Thumb">
+            <type>image</type>
+            <description>Artist image</description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>0</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <posY>190</posY>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<visible>!Control.hasfocus(50)</visible>
+                <control>
+                    <description>Recomended</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>Recomended</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>14</onup>
+                    <ondown>11</ondown>
+                </control>
+                <control>
+                    <description>Mix</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <label>Mix</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>12</ondown>
+                </control>
+                <control>
+                    <description>Library</description>
+                    <type>button</type>
+                    <id>12</id>
+                    <label>Library</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>11</onup>
+                    <ondown>13</ondown>
+                </control>
+                <control>
+                    <description>Artist</description>
+                    <type>button</type>
+                    <id>13</id>
+                    <label>Artist</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>12</onup>
+                    <ondown>14</ondown>
+                </control>
+                <control>
+                    <description>Tag</description>
+                    <type>button</type>
+                    <id>14</id>
+                    <label>Tag</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>13</onup>
+                    <ondown>2</ondown>
+                </control>
+            </control>
+        </control>	
+    <import>common.facade.music.xml</import>	 
+  </controls>
+</window>

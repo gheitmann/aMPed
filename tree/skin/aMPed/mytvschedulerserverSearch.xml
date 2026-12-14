@@ -21,8 +21,8 @@
             <description>status</description>
             <type>label</type>
             <id>2</id>
-            <posX>250</posX>
-            <posY>70</posY>
+            <posX>375</posX>
+            <posY>105</posY>
             <label>6035</label>
             <font>font16</font>
             <align>right</align>
@@ -93,4 +93,4 @@
 		</control>
 	  <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

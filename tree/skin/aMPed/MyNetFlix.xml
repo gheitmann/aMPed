@@ -30,8 +30,8 @@
 		  <description>Instant Queue</description>
 		  <type>fadelabel</type>
 		  <id>1</id>
-		  <posX>30</posX>
-		  <posY>110</posY>
+		  <posX>45</posX>
+		  <posY>165</posY>
           <label>Instant Queue</label>
 		  <visible>facadeview.list+Control.hasfocus(50)+string.equals(#instantvideo,True)</visible>
 		</control> -->
@@ -106,7 +106,7 @@
 				  <onleft>50</onleft>
 				  <onup>3</onup>
 				  <ondown>6</ondown>
-				  <height>40</height>
+				  <height>60</height>
 				</control>
 				<control>
 				  <description>View History</description>
@@ -185,8 +185,8 @@
 				  <description>Sort Button</description>
 				  <type>sortbutton</type>
 				  <id>14</id>
-				  <posX>2005</posX>
-				  <posY>1505</posY>
+				  <posX>3007</posX>
+				  <posY>2257</posY>
 				  <label></label>
 				  <textXOff>30</textXOff>
 				  <onright>50</onright>
@@ -198,8 +198,8 @@
 				  <description>Sort Button</description>
 				  <type>sortbutton</type>
 				  <id>9</id>
-				  <posX>2005</posX>
-				  <posY>1535</posY>
+				  <posX>3007</posX>
+				  <posY>2302</posY>
 				  <label></label>
 				  <textXOff>30</textXOff>
 				  <onleft>50</onleft>
@@ -233,7 +233,7 @@
 			<type>image</type>
 			<description>DVD Logo</description>
 			<id>0</id>
-			<width>55</width>
+			<width>82</width>
 			<keepaspectratio>yes</keepaspectratio>
 		    <texture>logos/dvd.png</texture>
 			<visible>string.equals(#dvdvideo,True)</visible>
@@ -242,7 +242,7 @@
 			<type>image</type>
 			<description>BluRayLogo</description>
 			<id>0</id>
-			<width>55</width>
+			<width>82</width>
 			<keepaspectratio>yes</keepaspectratio>
 		    <texture>logos/BluRay.png</texture>
 			<visible>string.equals(#blurayvideo,True)</visible>
@@ -251,7 +251,7 @@
 			<type>image</type>
 			<description>Instant View Logo</description>
 			<id>0</id>
-			<width>55</width>
+			<width>82</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>netflix\InstantView.png</texture>
 			<visible>string.equals(#instantvideo,True)</visible>
@@ -263,8 +263,8 @@
       <type>label</type>
       <label>#movieof/#moviecount Movies</label>
       <id>0</id>
-      <posX>675</posX>
-      <posY>510</posY>
+      <posX>1012</posX>
+      <posY>765</posY>
       <align>right</align>
       <textcolor>6aa5cb</textcolor>
       <visible>facadeview.list+Control.IsVisible(50)</visible>
@@ -274,9 +274,9 @@
       <type>label</type>
       <label>#movieof/#moviecount Movies</label>
       <id>0</id>
-      <posX>310</posX>
-      <posY>545</posY>
-      <width>100</width>
+      <posX>465</posX>
+      <posY>817</posY>
+      <width>150</width>
       <align>center</align>
       <textcolor>ffffff</textcolor>
       <visible>[facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>

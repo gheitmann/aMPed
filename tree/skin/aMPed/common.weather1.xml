@@ -6,8 +6,8 @@
 			<description>Overlay for weather info</description>
 			<id>0</id>
 			<type>image</type>
-			<posY>50</posY>
-			<height>585</height>
+			<posY>75</posY>
+			<height>877</height>
 			<texture>overlay_bottom.png</texture>
 			<visible>Control.HasFocus(1111)+[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
 		</control>
@@ -33,7 +33,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>85</posY>
+			<posY>127</posY>
 			<textcolor>90ffffff</textcolor>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<visible>!string.equals(#WorldWeather.RefreshDate,)</visible>
@@ -59,8 +59,8 @@
 			<description>provider Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>10</posY>
-			<height>50</height>
+			<posY>15</posY>
+			<height>75</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastProviderImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -86,9 +86,9 @@
             <id>1</id>
             <description>Current static label</description>
             <type>label</type>
-			<posX>30</posX>
-            <posY>340</posY>
-			<width>165</width>
+			<posX>45</posX>
+            <posY>510</posY>
+			<width>247</width>
 			<label>#(string.rtrim(L(143),':'))</label>
 			<align>center</align>
         </control>
@@ -96,11 +96,11 @@
 			<description>Current provider logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>380</posY>
+			<posX>45</posX>
+			<posY>570</posY>
 			<align>center</align>
-			<height>30</height>
-			<width>160</width>
+			<height>45</height>
+			<width>240</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ProviderImage</texture>
 		</control>
@@ -108,9 +108,9 @@
 			<description>Current temp</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>30</posX>
-            <posY>415</posY>
-			<width>160</width>
+			<posX>45</posX>
+            <posY>622</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#WorldWeather.TodayTemperature</label>
 		</control>
@@ -118,11 +118,11 @@
 			<description>Current weather icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>460</posY>
+			<posX>45</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<height>70</height>
-			<width>160</width>
+			<height>105</height>
+			<width>240</width>
             <texture>-</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.TodayIconImage</texture>
@@ -131,9 +131,9 @@
 			<description>current condition label</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>20</posX>
-			<posY>505</posY>
-			<width>180</width>
+			<posX>30</posX>
+			<posY>757</posY>
+			<width>270</width>
 			<label>#WorldWeather.TodayCondition</label>
 			<align>center</align>
 			<textalign>center</textalign>
@@ -160,20 +160,20 @@
 			<description>day 0 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>340</posY>
+			<posX>300</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>165</width>
+			<width>247</width>
 			<label>#WorldWeather.ForecastDay0Day</label>
 		</control>
 		<control>
 			<description>day 0 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>370</posY>
+			<posX>300</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay0Date</label>
             <font>font12</font>
@@ -182,20 +182,20 @@
 			<description>day 0 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>400</posY>
+			<posX>300</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay0High</label>
 		</control>
 		<control>
 			<description>day 0 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>430</posY>
+			<posX>300</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay0Low</label>
 		</control>
@@ -203,11 +203,11 @@
 			<description>day 0 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>460</posY>
+			<posX>300</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay0IconImage</texture>
 		</control>
@@ -215,14 +215,14 @@
 			<description>day 0 condition label</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>185</posX>
-			<posY>505</posY>
+			<posX>277</posX>
+			<posY>757</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>180</width>
+			<width>270</width>
 			<label>#WorldWeather.ForecastDay0Condition</label>
 			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
 		</control>
@@ -232,20 +232,20 @@
 			<description>day 1 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>340</posY>
+			<posX>555</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>165</width>
+			<width>247</width>
 			<label>#WorldWeather.ForecastDay1Day</label>
 		</control>
 		<control>
 			<description>day 1 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>370</posY>
+			<posX>555</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay1Date</label>
             <font>font12</font>
@@ -254,20 +254,20 @@
 			<description>day 1 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>400</posY>
+			<posX>555</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay1High</label>
 		</control>
 		<control>
 			<description>day 1 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>430</posY>
+			<posX>555</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay1Low</label>
 		</control>
@@ -275,11 +275,11 @@
 			<description>day 1 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>460</posY>
+			<posX>555</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay1IconImage</texture>
 		</control>
@@ -287,14 +287,14 @@
 			<description>day 1 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>360</posX>
-			<posY>505</posY>
+			<posX>540</posX>
+			<posY>757</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>180</width>
+			<width>270</width>
 			<label>#WorldWeather.ForecastDay1Condition</label>
 			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
 		</control>
@@ -304,20 +304,20 @@
 			<description>day 2 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>340</posY>
+			<posX>810</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>165</width>
+			<width>247</width>
 			<label>#WorldWeather.ForecastDay2Day</label>
 		</control>
 		<control>
 			<description>day 2 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>370</posY>
+			<posX>810</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay2Date</label>
             <font>font12</font>
@@ -326,20 +326,20 @@
 			<description>day 2 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>400</posY>
+			<posX>810</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay2High</label>
 		</control>
 		<control>
 			<description>day 2 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>430</posY>
+			<posX>810</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay2Low</label>
 		</control>
@@ -347,11 +347,11 @@
 			<description>day 2 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>460</posY>
+			<posX>810</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay2IconImage</texture>
 		</control>
@@ -359,14 +359,14 @@
 			<description>day 2 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>530</posX>
-			<posY>505</posY>
+			<posX>795</posX>
+			<posY>757</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>180</width>
+			<width>270</width>
 			<label>#WorldWeather.ForecastDay2Condition</label>
 			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
 		</control>
@@ -376,20 +376,20 @@
 			<description>day 3 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>340</posY>
+			<posX>1065</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>170</width>
+			<width>255</width>
 			<label>#WorldWeather.ForecastDay3Day</label>
 		</control>
 		<control>
 			<description>day 3 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>370</posY>
+			<posX>1065</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay3Date</label>
             <font>font12</font>
@@ -398,20 +398,20 @@
 			<description>day 3 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>400</posY>
+			<posX>1065</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay3High</label>
 		</control>
 		<control>
 			<description>day 3 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>430</posY>
+			<posX>1065</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay3Low</label>
 		</control>
@@ -419,11 +419,11 @@
 			<description>day 3 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>460</posY>
+			<posX>1065</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay3IconImage</texture>
 		</control>
@@ -431,14 +431,14 @@
 			<description>day 3 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>700</posX>
-			<posY>505</posY>
+			<posX>1050</posX>
+			<posY>757</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>180</width>
+			<width>270</width>
 			<label>#WorldWeather.ForecastDay3Condition</label>
 			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
 		</control>
@@ -448,10 +448,10 @@
 			<description>day 4 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>340</posY>
+			<posX>1320</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>165</width>
+			<width>247</width>
 			<label>#WorldWeather.ForecastDay4Day</label>
 			<visible>Control.isvisible(10101)</visible>
 		</control>
@@ -459,10 +459,10 @@
 			<description>day 4 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>370</posY>
+			<posX>1320</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay4Date</label>
             <font>font12</font>
@@ -472,10 +472,10 @@
 			<description>day 4 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>400</posY>
+			<posX>1320</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay4High</label>
 			<visible>Control.isvisible(10101)</visible>
 		</control>
@@ -483,10 +483,10 @@
 			<description>day 4 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>430</posY>
+			<posX>1320</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay4Low</label>
 			<visible>Control.isvisible(10101)</visible>
@@ -495,11 +495,11 @@
 			<description>day 4 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>460</posY>
+			<posX>1320</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay4IconImage</texture>
 			<visible>Control.isvisible(10101)</visible>
@@ -508,14 +508,14 @@
 			<description>day 4 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>875</posX>
-			<posY>505</posY>
+			<posX>1312</posX>
+			<posY>757</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>180</width>
+			<width>270</width>
 			<label>#WorldWeather.ForecastDay4Condition</label>
 			<visible>Control.isvisible(10101)</visible>
 			<animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>

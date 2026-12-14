@@ -6,8 +6,8 @@
 			<description>Background Overlay for Filmstrip/Coverflow layouts</description>
             <id>0</id>
             <type>image</type>
-            <posY>127</posY>
-            <height>504</height>
+            <posY>190</posY>
+            <height>756</height>
             <dimColor>50ffffff</dimColor>
             <texture>background.png</texture>
             <keepaspectratio>no</keepaspectratio>
@@ -21,9 +21,9 @@
 			<description>Selected image for filmstrip</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>127</posY>
+			<posY>190</posY>
 			<align>center</align>
-            <height>380</height>
+            <height>570</height>
 			<texture>#WorldWeather.ImageSelectedThumb</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)</visible>
@@ -45,10 +45,10 @@
 			<description>Selected image for 4x3 Thumbnails</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>200</posY>
-			<width>540</width>
-            <height>380</height>
+			<posX>510</posX>
+			<posY>300</posY>
+			<width>810</width>
+            <height>570</height>
 			<texture>#WorldWeather.ImageSelectedThumb</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<visible>!control.isvisible(10101)+string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
@@ -182,10 +182,10 @@
 					<description>Thumbnail Panel</description>
 					<type>thumbnailpanel</type>
 					<id>50</id>
-                    <posX>25</posX>
-                    <posY>140</posY>
-					<width>350</width>
-					<height>500</height>
+                    <posX>37</posX>
+                    <posY>210</posY>
+					<width>525</width>
+					<height>750</height>
 					<itemWidthBig>156</itemWidthBig>
 					<itemHeightBig>120</itemHeightBig>
 					<textureWidthBig>156</textureWidthBig>
@@ -204,7 +204,7 @@
                     <description>Filmstrip</description>
                     <type>filmstrip</type>
                     <id>50</id>
-					<posY>515</posY>
+					<posY>772</posY>
 					<onup>5</onup>
 					<onleft>5</onleft>
 					<onright>5</onright>
@@ -218,7 +218,7 @@
 					<description>Coverflow view</description>
 					<type>coverflow</type>
 					<id>50</id>
-                    <posY>150</posY>
+                    <posY>225</posY>
 					<cardWidth>720</cardWidth>
 					<cardHeight>405</cardHeight>
 					<cards flipY="no" diffuse="Thumb_Mask.png" mask="Picturethumbmask.png"></cards>
@@ -241,7 +241,7 @@
 			<description>Label for filmstrip view</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<label>#WorldWeather.ImageSelectedLabel</label>
 			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(50)</visible>
@@ -258,10 +258,10 @@
             <description>Header Hover</description>
             <type>image</type>
             <id>0</id>
-            <posX>-10</posX>
-            <posY>35</posY>
-            <width>110</width>
-            <height>110</height>
+            <posX>-15</posX>
+            <posY>52</posY>
+            <width>165</width>
+            <height>165</height>
             <texture>#header.hover</texture>
             <keepaspectratio>yes</keepaspectratio>
             <colordiffuse>ffffffff</colordiffuse>
@@ -273,10 +273,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>0</id>
-			<posX>20</posX>
-            <posY>10</posY>
-			<width>40</width>
-            <height>40</height>
+			<posX>30</posX>
+            <posY>15</posY>
+			<width>60</width>
+            <height>60</height>
 			<align>right</align>
             <texture>#WorldWeather.TodayIconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -288,10 +288,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>0</id>
-			<posX>20</posX>
-            <posY>10</posY>
-			<width>40</width>
-            <height>40</height>
+			<posX>30</posX>
+            <posY>15</posY>
+			<width>60</width>
+            <height>60</height>
 			<align>right</align>
             <texture>#yrWeather.selectedLocation.weatherIcon</texture>
 			<keepaspectratio>yes</keepaspectratio>

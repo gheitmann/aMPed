@@ -1,0 +1,260 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>0</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <autohidetopbar>yes</autohidetopbar>
+  <define>#header.label:</define>
+  <define property="true">#header.hover:</define>
+  <define property="true">#weatherid:50</define>
+  <define>#useRandomGamesUserFanart:Yes</define>
+  <define>#useRandomMoviesUserFanart:Yes</define>
+  <define>#useRandomMoviesScraperFanart:Yes</define>
+  <define>#useRandomMovingPicturesFanart:Yes</define>
+  <define>#useRandomMusicUserFanart:Yes</define>
+  <define>#useRandomMusicScraperFanart:Yes</define>
+  <define>#useRandomPicturesUserFanart:Yes</define>
+  <define>#useRandomPluginsUserFanart:Yes</define>
+  <define>#useRandomTVSeriesFanart:Yes</define>
+  <define>#useRandomTVUserFanart:Yes</define>
+  <define>#useRandomScoreCenterUserFanart:Yes</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+
+    <!-- Compatibilty Controls Offscreen -->
+		<control>
+			<description>Date</description>
+			<type>label</type>
+			<id>200</id>
+            <posY>1200</posY>
+			<label>#date</label>
+			<width>350</width>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>90ffffff</textcolor>
+		    <visible>string.equals(#skin.amped.dateformat,false)</visible>
+			<animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="900,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Time</description>
+			<type>label</type>
+			<id>201</id>
+            <posY>1200</posY>
+			<width>250</width>
+			<label>#time</label>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>aaffffff</textcolor>
+			<animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="900,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+		</control>
+
+		<!-- Fanart Handler  Dummy Controls -->
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919297</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919298</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <!-- BACKDROPS -->
+	<control Style="Backdrop Wide">
+      <description>Backdrop350000</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>Canada</imagepath>
+      <timeperimage>10000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>false</randomize>
+      <visible>yes</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+    </control>
+    <!-- Overlays -->
+    <import>common.window.home.xml</import>
+    <control>
+      <description>Menu</description>
+      <type>menu</type>
+      <id>50</id>
+      <posX>1</posX>
+      <posY>190</posY>
+      <textcolor>#amped.textf.color</textcolor>
+      <textColorNoFocus>#amped.text2dim.color</textColorNoFocus>
+      <dimColor>80ffffff</dimColor>
+      <buttonTextXOff>30</buttonTextXOff>
+      <buttonOffset>20</buttonOffset>
+      <scrollOffset>3</scrollOffset>
+      <buttonFont>font18</buttonFont>
+      <buttonHeight>48</buttonHeight>
+      <spaceBetweenButtons>5</spaceBetweenButtons>
+      <numberOfButtons>7</numberOfButtons>
+      <textureButtonFocus>ledon.png</textureButtonFocus>
+      <textureButtonNoFocus>
+      </textureButtonNoFocus>
+      <colordiffuse>#amped.button.color</colordiffuse>
+      <hoverWidth>176</hoverWidth>
+      <hoverHeight>176</hoverHeight>
+      <hoverKeepAspectratio>yes</hoverKeepAspectratio>
+      <scrollTime>120</scrollTime>
+      <scrollTimeMin>60</scrollTimeMin>
+      <textureBackground>background_glass_menu_area.png-</textureBackground>
+      <onright>59</onright>
+      <onleft>1111</onleft>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <!-- TOPBAR Buttons -->
+    <control>
+      <description>Shutdown button</description>
+      <type>button</type>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <id>10</id>
+      <posX>45</posX>
+      <posY>150</posY>
+      <width>44</width>
+      <height>65</height>
+      <textureFocus>button_shutdown_focus.png</textureFocus>
+      <textureNoFocus>button_shutdown_nofocus.png</textureNoFocus>
+      <label>1030</label>
+      <textYOff>1000</textYOff>
+      <textvalign>bottom</textvalign>
+      <action>99</action>
+      <onleft>59</onleft>
+      <onright>11</onright>
+      <onup>10</onup>
+      <ondown>50</ondown>
+	  <colordiffuse>#amped.text1nf.color</colordiffuse>
+    </control>
+    <control>
+      <description>videowallpaper button</description>
+      <type>button</type>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <id>11</id>
+      <posX>95</posX>
+      <posY>150</posY>
+      <width>44</width>
+      <height>65</height>
+      <textureFocus>button_tvdesktop_focus.png</textureFocus>
+      <textureNoFocus>button_tvdesktop_nofocus.png</textureNoFocus>
+      <label>595</label>
+      <textYOff>1000</textYOff>
+      <textvalign>bottom</textvalign>
+      <action>18</action>
+      <onleft>10</onleft>
+      <onright>12</onright>
+      <onup>11</onup>
+      <ondown>50</ondown>
+	  <colordiffuse>#amped.text1nf.color</colordiffuse>
+    </control>
+    <control>
+      <description>Basichome button</description>
+      <type>button</type>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <id>12</id>
+      <posX>145</posX>
+      <posY>150</posY>
+      <width>44</width>
+      <height>65</height>
+      <textureFocus>Basic_focus.png</textureFocus>
+      <textureNoFocus>Basic_nofocus.png</textureNoFocus>
+      <label>100035</label>
+      <textYOff>1000</textYOff>
+      <textvalign>bottom</textvalign>
+      <action>115</action>
+      <onleft>11</onleft>
+      <onright>13</onright>
+      <onup>12</onup>
+      <ondown>50</ondown>
+	  <colordiffuse>#amped.text1nf.color</colordiffuse>
+    </control>
+    <control>
+      <description>Close button</description>
+      <type>button</type>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+      <id>13</id>
+      <posX>195</posX>
+      <posY>150</posY>
+      <width>44</width>
+      <height>65</height>
+      <textureFocus>button_close_focus.png</textureFocus>
+      <textureNoFocus>button_close_nofocus.png</textureNoFocus>
+      <label>4517</label>
+      <textYOff>1000</textYOff>
+      <textvalign>bottom</textvalign>
+      <action>97</action>
+      <onleft>12</onleft>
+      <onright>59</onright>
+      <onup>13</onup>
+      <ondown>50</ondown>
+	  <colordiffuse>#amped.text1nf.color</colordiffuse>
+    </control>
+    <control>
+      <description>Extension Update Available</description>
+      <type>button</type>
+      <id>59</id>
+      <posX>250</posX>
+      <posY>160</posY>
+      <width>34</width>
+      <height>34</height>
+      <textureFocus>extension_update.png</textureFocus>
+      <textureNoFocus>extension_update.png</textureNoFocus>
+      <hyperlink>801</hyperlink>
+      <hyperlinkParameter>view:updates</hyperlinkParameter>
+      <onleft>13</onleft>
+      <onright>10</onright>
+      <onup>59</onup>
+      <ondown>50</ondown>
+      <label>14015</label>
+      <textYOff>1000</textYOff>
+      <textvalign>bottom</textvalign>
+	  <colordiffuse>#amped.text1nf.color</colordiffuse>
+      <visible>!string.equals(#mpei.updates,)+plugin.isenabled(Extensions)+[Window.IsVisible(0)|Window.IsVisible(34)]</visible>
+      <animation effect="zoom" start="100,100" end="120,120" time="200" condition="Control.hasfocus(59)" pulse="true">conditional</animation>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control Style="Guide">
+      <description>Startup Guide</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>&lt;- #(L(9)) | #(L(498)) -&gt;</label>
+      <visible>plugin.isenabled(InfoService)+![Control.HasFocus(1111)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(12)|Control.HasFocus(13)|Control.HasFocus(59)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Startup Guide</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <width>240</width>
+      <label>#highlightedbutton</label>
+      <visible>Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(12)|Control.HasFocus(13)|Control.HasFocus(59)</visible>
+    </control>
+    <import>BasicHomeInfoRecentlyAdded.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

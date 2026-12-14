@@ -12,8 +12,8 @@
 			<description>Country label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>60</posX>
-			<posY>130</posY>
+			<posX>90</posX>
+			<posY>195</posY>
 			<label>200026</label>
             <textcolor>#amped.text3nf.color</textcolor>
 		</control>
@@ -21,8 +21,8 @@
 			<description>Countries</description>
 			<type>checklistcontrol</type>
 			<id>201</id>
-			<posX>30</posX>
-			<width>220</width>
+			<posX>45</posX>
+			<width>330</width>
             <MarkOffsetX>0</MarkOffsetX>
 			<spinPosX>60</spinPosX>
 			<spinPosY>640</spinPosY>
@@ -37,8 +37,8 @@
 			<description>City Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>130</posY>
+			<posX>450</posX>
+			<posY>195</posY>
 			<label>1028</label>
             <textcolor>#amped.text3nf.color</textcolor>
 		</control>
@@ -46,8 +46,8 @@
 			<description>Cities</description>
 			<type>checklistcontrol</type>
 			<id>202</id>
-			<posX>270</posX>
-			<width>220</width>
+			<posX>405</posX>
+			<width>330</width>
             <MarkOffsetX>0</MarkOffsetX>
 			<spinPosX>300</spinPosX>
 			<spinPosY>640</spinPosY>
@@ -62,8 +62,8 @@
 			<description>Genres header</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>540</posX>
-			<posY>130</posY>
+			<posX>810</posX>
+			<posY>195</posY>
 			<label>135</label>
             <textcolor>#amped.text3nf.color</textcolor>
 		</control>
@@ -71,8 +71,8 @@
 			<description>Genres</description>
 			<type>checklistcontrol</type>
 			<id>203</id>
-			<posX>510</posX>
-			<width>190</width>
+			<posX>765</posX>
+			<width>285</width>
             <MarkOffsetX>0</MarkOffsetX>
 			<spinPosX>540</spinPosX>
 			<spinPosY>640</spinPosY>
@@ -87,8 +87,8 @@
 			<description>Bitrate Header</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>750</posX>
-			<posY>130</posY>
+			<posX>1125</posX>
+			<posY>195</posY>
 			<label>670</label>
             <textcolor>#amped.text3nf.color</textcolor>
 		</control>
@@ -96,8 +96,8 @@
 			<description>Bitrate</description>
 			<type>checklistcontrol</type>
 			<id>204</id>
-			<posX>720</posX>
-			<width>190</width>
+			<posX>1080</posX>
+			<width>285</width>
             <MarkOffsetX>0</MarkOffsetX>
 			<spinPosX>750</spinPosX>
 			<spinPosY>640</spinPosY>

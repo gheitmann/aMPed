@@ -26,9 +26,9 @@
 	  <type>label</type>
 	  <description>Does the anime have any relations</description>
 	  <id>1301</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>5</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>7</width>
 	  <label>
 	  </label>
 	  <visible>false</visible>
@@ -37,9 +37,9 @@
 	  <type>label</type>
 	  <description>Does series info exist for selected relation</description>
 	  <id>1302</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>5</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>7</width>
 	  <label>
 	  </label>
 	  <visible>false</visible>
@@ -48,9 +48,9 @@
 	  <type>label</type>
 	  <description>Does files exist for selected relation</description>
 	  <id>1303</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>5</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>7</width>
 	  <label>
 	  </label>
 	  <visible>false</visible>

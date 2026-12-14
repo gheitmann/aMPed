@@ -37,7 +37,7 @@
 		<description>Skin Preview</description>
 		<type>image</type>
 		<id>20</id>
-        <posX>2000</posX>
+        <posX>3000</posX>
 		<texture />
 		<visible>!facadeview.playlist</visible>
 	</control>
@@ -52,7 +52,7 @@
 	<control Style="SettingsL">
 		<description>buttons</description>
 		<type>group</type>
-		<posY>150</posY>
+		<posY>225</posY>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -63,7 +63,7 @@
 			<description>General Heading</description>
             <type>label</type>
             <id>1</id>
-            <height>50</height>
+            <height>75</height>
             <label>101016</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -109,7 +109,7 @@
 			<description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>10</height>
+            <height>15</height>
             <width>#listwidth</width>
             <label>-</label>
         </control>
@@ -117,7 +117,7 @@
 			<description>Backdrops Heading</description>
             <type>label</type>
             <id>1</id>
-            <height>50</height>
+            <height>75</height>
             <label>Backdrops</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -154,7 +154,7 @@
 	<control Style="SettingsR">
 		<description>buttons</description>
 		<type>group</type>
-		<posY>150</posY>
+		<posY>225</posY>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
         <layout>StackLayout(0,Vertical,true)</layout>
@@ -163,7 +163,7 @@
             <type>label</type>
             <id>1</id>
             <width>300</width>
-            <height>50</height>
+            <height>75</height>
 			<label>#(string.rtrim(L(300074),':'))</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>

@@ -29,9 +29,9 @@
 			<description>Date</description>
 			<type>label</type>
 			<id>200</id>
-            <posY>1200</posY>
+            <posY>1800</posY>
 			<label>#date</label>
-			<width>350</width>
+			<width>525</width>
 			<align>right</align>
 			<font>font14</font>
 			<textcolor>90ffffff</textcolor>
@@ -43,8 +43,8 @@
 			<description>Time</description>
 			<type>label</type>
 			<id>201</id>
-            <posY>1200</posY>
-			<width>250</width>
+            <posY>1800</posY>
+			<width>375</width>
 			<label>#time</label>
 			<align>right</align>
 			<font>font14</font>
@@ -99,7 +99,7 @@
       <type>menu</type>
       <id>50</id>
       <posX>1</posX>
-      <posY>190</posY>
+      <posY>285</posY>
       <textcolor>#amped.textf.color</textcolor>
       <textColorNoFocus>#amped.text2dim.color</textColorNoFocus>
       <dimColor>80ffffff</dimColor>
@@ -132,10 +132,10 @@
       <animation effect="fade" time="200">WindowOpen</animation>
       <animation effect="fade" time="200">WindowClose</animation>
       <id>10</id>
-      <posX>45</posX>
-      <posY>150</posY>
-      <width>44</width>
-      <height>65</height>
+      <posX>67</posX>
+      <posY>225</posY>
+      <width>66</width>
+      <height>97</height>
       <textureFocus>button_shutdown_focus.png</textureFocus>
       <textureNoFocus>button_shutdown_nofocus.png</textureNoFocus>
       <label>1030</label>
@@ -154,10 +154,10 @@
       <animation effect="fade" time="200">WindowOpen</animation>
       <animation effect="fade" time="200">WindowClose</animation>
       <id>11</id>
-      <posX>95</posX>
-      <posY>150</posY>
-      <width>44</width>
-      <height>65</height>
+      <posX>142</posX>
+      <posY>225</posY>
+      <width>66</width>
+      <height>97</height>
       <textureFocus>button_tvdesktop_focus.png</textureFocus>
       <textureNoFocus>button_tvdesktop_nofocus.png</textureNoFocus>
       <label>595</label>
@@ -176,10 +176,10 @@
       <animation effect="fade" time="200">WindowOpen</animation>
       <animation effect="fade" time="200">WindowClose</animation>
       <id>12</id>
-      <posX>145</posX>
-      <posY>150</posY>
-      <width>44</width>
-      <height>65</height>
+      <posX>217</posX>
+      <posY>225</posY>
+      <width>66</width>
+      <height>97</height>
       <textureFocus>Basic_focus.png</textureFocus>
       <textureNoFocus>Basic_nofocus.png</textureNoFocus>
       <label>100035</label>
@@ -198,10 +198,10 @@
       <animation effect="fade" time="200">WindowOpen</animation>
       <animation effect="fade" time="200">WindowClose</animation>
       <id>13</id>
-      <posX>195</posX>
-      <posY>150</posY>
-      <width>44</width>
-      <height>65</height>
+      <posX>292</posX>
+      <posY>225</posY>
+      <width>66</width>
+      <height>97</height>
       <textureFocus>button_close_focus.png</textureFocus>
       <textureNoFocus>button_close_nofocus.png</textureNoFocus>
       <label>4517</label>
@@ -218,10 +218,10 @@
       <description>Extension Update Available</description>
       <type>button</type>
       <id>59</id>
-      <posX>250</posX>
-      <posY>160</posY>
-      <width>34</width>
-      <height>34</height>
+      <posX>375</posX>
+      <posY>240</posY>
+      <width>51</width>
+      <height>51</height>
       <textureFocus>extension_update.png</textureFocus>
       <textureNoFocus>extension_update.png</textureNoFocus>
       <hyperlink>801</hyperlink>
@@ -250,7 +250,7 @@
       <description>Startup Guide</description>
       <type>fadelabel</type>
       <id>1</id>
-      <width>240</width>
+      <width>360</width>
       <label>#highlightedbutton</label>
       <visible>Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(12)|Control.HasFocus(13)|Control.HasFocus(59)</visible>
     </control>

@@ -10,8 +10,8 @@
     10105 = Vintage BH ********* -->
 <controls>
     <skin>
-        <width>960</width>
-        <height>720</height>
+        <width>1440</width>
+        <height>1080</height>
         <version>1.4.0.0</version>
     </skin>
 <!-- ********* 18pt True 4x3 ********* -->
@@ -20,12 +20,12 @@
     <style Name="Background">
 		<description>Also used to center controls on the screen</description>
         <posX>0</posX>
-        <width>960</width>
+        <width>1440</width>
     </style>
     <style Name="Dialog Bg">
 		<description>Centers Dialog Background and blends color</description>
         <posX>0</posX>
-        <width>960</width>
+        <width>1440</width>
 		<keepaspectratio>yes</keepaspectratio>
 		<centered>yes</centered>
 		<colordiffuse>#amped.dialog.color</colordiffuse>
@@ -34,24 +34,24 @@
     </style>
     <style Name="Backdrop">
 		<description>Main style for all backdrops</description>
-        <posX>30</posX>
-		<posY>127</posY>
-		<width>900</width>
-		<height>504</height>
+        <posX>45</posX>
+		<posY>190</posY>
+		<width>1350</width>
+		<height>756</height>
     </style>
 	<style Name="Backdrop Wide">
 		<description>Used only for wide fanart layout and Basic Home</description>
-        <posX>-80</posX>
+        <posX>-120</posX>
 		<posY>0</posY>
-		<width>1120</width>
-		<height>630</height>
+		<width>1680</width>
+		<height>945</height>
     </style>
     <style Name="Backdrop Overlay">
 		<description>Main overlay for all backdrops</description>
         <posX>0</posX>
-		<posY>127</posY>
-		<width>960</width>
-		<height>504</height>
+		<posY>190</posY>
+		<width>1440</width>
+		<height>756</height>
 		<texture>backdrop_overlay.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
 		<animation effect="zoom" time="0" start="0,3200" end="0,3200" condition="[control.isvisible(10103)+!control.isvisible(10105)]">conditional</animation>
@@ -62,9 +62,9 @@
     <style Name="Backdrop Overlay Top">
 		<description>Sets height for Top overlay on all backdrops</description>
         <posX>0</posX>
-		<posY>127</posY>
-		<width>960</width>
-		<height>125</height>
+		<posY>190</posY>
+		<width>1440</width>
+		<height>187</height>
 		<colordiffuse>#amped.bg.color</colordiffuse>
 		<animation effect="zoom" time="0" start="150,150" end="150,150" condition="[control.isvisible(10103)|control.isvisible(10105)]|[string.contains(#amped.backdrop.overlay,text)+control.isvisible(10103)]">conditional</animation>
 		<animation effect="slide" time="0" end="-120,-83" condition="[control.isvisible(10103)|control.isvisible(10105)]|[string.contains(#amped.backdrop.overlay,text)+control.isvisible(10103)]">conditional</animation>
@@ -73,9 +73,9 @@
     <style Name="Backdrop Overlay Bottom">
 		<description>Sets height for bottom overlay for detail text</description>
         <posX>0</posX>
-		<posY>250</posY>
-		<width>960</width>
-		<height>383</height>
+		<posY>375</posY>
+		<width>1440</width>
+		<height>574</height>
 		<texture>overlay_bottom.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -83,34 +83,34 @@
 	<style Name="Vbar Left">
 		<description>Sides Overlay for Fanart Layout</description>
         <posX>0</posX>
-		<posY>127</posY>
-		<width>960</width>
-		<height>506</height>
+		<posY>190</posY>
+		<width>1440</width>
+		<height>759</height>
 		<texture>overlay_sides.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
     </style>
 	<style Name="Vbar Right">
 		<description>Sides Overlay for Fanart Layout (doubled to darken)</description>
         <posX>0</posX>
-		<posY>127</posY>
-		<width>960</width>
-		<height>506</height>
+		<posY>190</posY>
+		<width>1440</width>
+		<height>759</height>
 		<texture>overlay_sides.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
     </style>
     <style Name="Topbar BG">
 		<description>Sets position for Topbar Background on diff screen sizes</description>
-        <posX>205</posX>
-		<width>530</width>
+        <posX>307</posX>
+		<width>795</width>
     </style>
     <style Name="Topbar">
 		<description>Sets position for Topbar on diff screen sizes</description>
-        <posX>190</posX>
+        <posX>285</posX>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
     </style>
 	<style Name="Align Right">
 		<description>Aligns text controls to right margin</description>
-        <posX>930</posX>
+        <posX>1395</posX>
 		<align>right</align>
 	</style>
 	<style Name="Keybd">
@@ -120,9 +120,9 @@
     <style Name="Backslide">
 		<description>Menu Backdrop</description>
         <posX>0</posX>
-		<posY>127</posY>
-		<width>350</width>
-		<height>506</height>
+		<posY>190</posY>
+		<width>525</width>
+		<height>759</height>
 		<texture>Backslide.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
 		<visible>![Control.isvisible(10101)+Control.isvisible(10102)]+!Control.hasfocus(50)</visible>
@@ -135,19 +135,19 @@
 	<!-- ** Coverflow Card Back ** -->
 	<style Name="CardValue1">
 		<description>Actors on card back</description>
-		<height>19</height>
+		<height>28</height>
 		<lineSpacing>3.5</lineSpacing>
 		<textcolor>#amped.text1nf.color</textcolor>
     </style>
     <style Name="CardValue2">
 		<description>Plot on card back</description>
-		<height>41</height>
+		<height>61</height>
 		<lineSpacing>3.5</lineSpacing>
 		<textcolor>#amped.text1nf.color</textcolor>
     </style>
     <style Name="CardValue3">
 		<description>Game Desc in MyEmulators</description>
-		<height>65</height>
+		<height>97</height>
 		<lineSpacing>3.5</lineSpacing>
 		<textcolor>#amped.text1nf.color</textcolor>
     </style>
@@ -155,11 +155,11 @@
 	<!-- ** Hidden Menus/Info buttons ** -->
     <style Name="Info">
 		<description>Info Button on right</description>
-		<posY>40</posY>
-        <posX>915</posX>
+		<posY>60</posY>
+        <posX>1372</posX>
 		<align>right</align>
-		<width>45</width>
-		<height>720</height>
+		<width>67</width>
+		<height>1080</height>
 		<id>4444</id>
 		<onup>50</onup>
 		<ondown>50</ondown>
@@ -177,10 +177,10 @@
 		<description>Info down image for Coverflow</description>
 		<id>0</id>
         <posX>0</posX>
-		<posY>590</posY>
+		<posY>885</posY>
 		<align>center</align>
-		<width>900</width>
-		<height>36</height>
+		<width>1350</width>
+		<height>54</height>
 		<texture>info_down.png</texture>
 		<keepaspectratio>yes</keepaspectratio>
 		<colordiffuse>#amped.border.color</colordiffuse>
@@ -198,8 +198,8 @@
 		<buttonheight>720</buttonheight>
 		<textureFocus>Action_focus.png</textureFocus>
 		<textureNoFocus>Action_nofocus.png</textureNoFocus>
-		<width>320</width>
-		<height>720</height>
+		<width>480</width>
+		<height>1080</height>
 		<colordiffuse>#amped.border.color</colordiffuse>
 		<dimColor>ffffffff</dimColor>
 		<visible>!Control.HasFocus(50)</visible>
@@ -210,8 +210,8 @@
     </style>
 	<style Name="Menu Group">
 		<description>default position for Hidden/Sliding Menus</description>
-		<posX>30</posX>
-		<posY>180</posY>
+		<posX>45</posX>
+		<posY>270</posY>
 		<animation effect="slide" time="500" start="-300,0">visible</animation>
 		<animation effect="slide" time="500" end="-300,0">hidden</animation>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -224,13 +224,13 @@
     </style>
     <style Name="SettingsL">
 		<description>Left position for Settings windows</description>
-		<posX>40</posX>
-		<width>430</width>
+		<posX>60</posX>
+		<width>645</width>
     </style>
     <style Name="SettingsR">
 		<description>Right position for Settings windows</description>
-		<posX>490</posX>
-		<width>430</width>
+		<posX>735</posX>
+		<width>645</width>
     </style>
 
 	<!-- ********* Slides ********* -->
@@ -257,25 +257,25 @@
 
 	<!-- ********* Home Screens ********* -->
 	<style Name="aMPed logo">
-        <posX>810</posX>
-		<posY>150</posY>
-		<width>120</width>
+        <posX>1215</posX>
+		<posY>225</posY>
+		<width>180</width>
 		<keepaspectratio>yes</keepaspectratio>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="MP Logo">
 		<description>when no weather displayed</description>
-        <posX>70</posX>
+        <posX>105</posX>
 		<keepaspectratio>yes</keepaspectratio>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="Guide">
 		<description>Guide/Help text on revaMPed and my home/plugins</description>
-		<posX>10</posX>
-		<posY>595</posY>
-		<width>350</width>
+		<posX>15</posX>
+		<posY>892</posY>
+		<width>525</width>
 		<font>font14</font>
 		<textcolor>#amped.text3dim.color</textcolor>
 		<align>center</align>
@@ -287,10 +287,10 @@
 <!-- ********* revaMPed Basic Home ********* -->
     <style Name="Header">
 		<description>rotated menu header on revaMPed BH</description>
-		<posX>105</posX>
-		<posY>130</posY>
-		<width>300</width>
-		<height>460</height>
+		<posX>157</posX>
+		<posY>195</posY>
+		<width>450</width>
+		<height>690</height>
 		<align>center</align>
 		<font>font22</font>
 		<textcolor>#amped.text2dim.color</textcolor>
@@ -305,10 +305,10 @@
     </style>
     <style Name="Home Button">
 		<description>button and hover on revaMPed BH</description>
-        <posX>90</posX>
+        <posX>135</posX>
         <textYOff>1</textYOff>
-        <width>350</width>
-        <height>45</height>
+        <width>525</width>
+        <height>67</height>
 		<font>font18</font>
 		<textcolor>#amped.textf.color</textcolor>
 		<textcolorNoFocus>#amped.textdiff.color</textcolorNoFocus>
@@ -324,41 +324,41 @@
     </style>
 <!-- ********* Vintage Basic Home ********* -->
     <style Name="BH Button 2">
-        <posX>80</posX>
+        <posX>120</posX>
     </style>
     <style Name="BH Button 3">
-        <posX>245</posX>
+        <posX>367</posX>
     </style>
     <style Name="BH Button 4">
-        <posX>405</posX>
+        <posX>607</posX>
     </style>
     <style Name="BH Button 5">
-        <posX>565</posX>
+        <posX>847</posX>
     </style>
     <style Name="BH Button 6">
-        <posX>725</posX>
+        <posX>1087</posX>
     </style>
 <!-- ********* Vintage Basic Menus ********* -->
     <style Name="BM Col 1">
-        <posX>80</posX>
+        <posX>120</posX>
     </style>
     <style Name="BM Col 2">
-        <posX>280</posX>
+        <posX>420</posX>
     </style>
     <style Name="BM Col 3">
-        <posX>480</posX>
+        <posX>720</posX>
     </style>
     <style Name="BM Col 4">
-        <posX>680</posX>
+        <posX>1020</posX>
     </style>
 
 <!-- ********* Titles/Ratings/Tagline ********* -->
     <style Name="Title">
 		<description>Main title centered on most screens</description>
-        <posX>150</posX>
-        <posY>55</posY>
-        <height>60</height>
-        <width>640</width>
+        <posX>225</posX>
+        <posY>82</posY>
+        <height>90</height>
+        <width>960</width>
         <font>font22</font>
         <textalign>center</textalign>
 		<lineSpacing>.8</lineSpacing>
@@ -366,10 +366,10 @@
     </style>
 	<style Name="Title Label">
 		<description>used when title control cannot use textboxscrollup</description>
-        <posX>150</posX>
-        <posY>65</posY>
-        <height>50</height>
-        <width>660</width>
+        <posX>225</posX>
+        <posY>97</posY>
+        <height>75</height>
+        <width>990</width>
         <font>font22</font>
         <align>center</align>
         <textcolor>#amped.textf.color</textcolor>
@@ -379,10 +379,10 @@
     </style>
     <style Name="Title2">
 		<description>2nd level title - usually #selecteditem2</description>
-        <posX>150</posX>
-        <posY>130</posY>
-        <height>45</height>
-        <width>640</width>
+        <posX>225</posX>
+        <posY>195</posY>
+        <height>67</height>
+        <width>960</width>
         <font>font16</font>
         <textalign>center</textalign>
         <textcolor>#amped.text2f.color</textcolor>
@@ -397,10 +397,10 @@
     </style>
     <style Name="Title3">
 		<description>3rd level title - also used to center text</description>
-        <posX>150</posX>
-        <posY>165</posY>
-        <height>40</height>
-        <width>620</width>
+        <posX>225</posX>
+        <posY>247</posY>
+        <height>60</height>
+        <width>930</width>
         <font>font14</font>
         <textalign>center</textalign>
         <textcolor>#amped.textdim.color</textcolor>
@@ -415,9 +415,9 @@
     <style Name="Tagline">
 		<description>also used to center text full screen</description>
         <posX>1</posX>
-        <posY>130</posY>
-        <height>40</height>
-        <width>940</width>
+        <posY>195</posY>
+        <height>60</height>
+        <width>1410</width>
         <font>font14</font>
 		<textcolor>#amped.text1dim.color</textcolor>
 		<shadowAngle>45</shadowAngle>
@@ -428,21 +428,21 @@
     </style>
     <style Name="Imagelist">
 		<description>rating stars in most windows</description>
-        <posX>405</posX>
-        <posY>120</posY>
-        <width>250</width>
-        <height>15</height>
-        <textureWidth>15</textureWidth>
-        <textureHeight>15</textureHeight>
+        <posX>607</posX>
+        <posY>180</posY>
+        <width>375</width>
+        <height>22</height>
+        <textureWidth>22</textureWidth>
+        <textureHeight>22</textureHeight>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="Rating">
 		<description>rating stars TVS/MovPics</description>
-		<posX>405</posX>
-		<posY>120</posY>
-		<width>150</width>
-		<height>15</height>
+		<posX>607</posX>
+		<posY>180</posY>
+		<width>225</width>
+		<height>22</height>
 		<centered>yes</centered>
 		<keepaspectratio>yes</keepaspectratio>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -450,10 +450,10 @@
 	</style>
 	<style Name="Watched">
 		<description>watched/status icons top right</description>
-		<posX>840</posX>
-		<posY>115</posY>
-		<width>90</width>
-		<height>20</height>
+		<posX>1260</posX>
+		<posY>172</posY>
+		<width>135</width>
+		<height>30</height>
 		<valign>top</valign>
         <align>right</align>
 		<keepaspectratio>yes</keepaspectratio>
@@ -462,9 +462,9 @@
     </style>
 	<style Name="View">
 		<description>View level top left</description>
-		<posX>30</posX>
-		<posY>130</posY>
-		<width>310</width>
+		<posX>45</posX>
+		<posY>195</posY>
+		<width>465</width>
 		<align>left</align>
 		<textcolor>#amped.text3nf.color</textcolor>
 		<shadowAngle>135</shadowAngle>
@@ -476,10 +476,10 @@
     </style>
 	<style Name="Count">
 		<description>item counts bottom left</description>
-		<posX>30</posX>
-		<posY>635</posY>
-		<width>340</width>
-		<height>100</height>
+		<posX>45</posX>
+		<posY>952</posY>
+		<width>510</width>
+		<height>150</height>
 		<textalign>left</textalign>
 		<textcolor>#amped.text3nf.color</textcolor>
 		<shadowAngle>135</shadowAngle>
@@ -493,10 +493,10 @@
 <!-- ********* Images ********* -->
 	<style Name="Thumb">
 		<description>not cover size (wide or variable) images</description>
-		<posX>735</posX>
-		<posY>455</posY>
-		<width>200</width>
-		<height>200</height>
+		<posX>1102</posX>
+		<posY>682</posY>
+		<width>300</width>
+		<height>300</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -508,10 +508,10 @@
     </style>
 	<style Name="Thumb Album">
 		<description>Playlist/Album layout (left on wide, right on 4x3)</description>
-		<posX>735</posX>
-		<posY>455</posY>
-		<width>200</width>
-		<height>200</height>
+		<posX>1102</posX>
+		<posY>682</posY>
+		<width>300</width>
+		<height>300</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -524,10 +524,10 @@
     </style>
 	<style Name="Cover">
 		<description>Main Cover/Poster (zooms larger when Big Covers selected)</description>
-		<posX>760</posX>
-		<posY>420</posY>
-		<width>170</width>
-		<height>245</height>
+		<posX>1140</posX>
+		<posY>630</posY>
+		<width>255</width>
+		<height>367</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -543,10 +543,10 @@
     </style>
 	<style Name="Cover Icons">
 		<description>Cover/Thumb for Icons and Playlist Layouts</description>
-		<posX>40</posX>
-		<posY>180</posY>
-		<width>280</width>
-		<height>280</height>
+		<posX>60</posX>
+		<posY>270</posY>
+		<width>420</width>
+		<height>420</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <centered>yes</centered>
@@ -557,10 +557,10 @@
     </style>
 	<style Name="Icons Cover">
 		<description>Cover/Thumb for Wall Thumb Layouts (bottom center)</description>
-		<posX>361</posX>
-		<posY>520</posY>
-		<width>238</width>
-		<height>180</height>
+		<posX>541</posX>
+		<posY>780</posY>
+		<width>357</width>
+		<height>270</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
 		<centered>yes</centered>
@@ -572,10 +572,10 @@
 	</style>
 	<style Name="Logo">
 		<description>small images/logos (TV Channels, RSS Feeds, Playing Next covers,etc)</description>
-		<posX>820</posX>
-		<posY>550</posY>
-		<width>110</width>
-		<height>110</height>
+		<posX>1230</posX>
+		<posY>825</posY>
+		<width>165</width>
+		<height>165</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -587,10 +587,10 @@
     </style>
 	<style Name="Logo Small">
 		<description>smaller logos (genre logos, etc)</description>
-		<posX>850</posX>
-		<posY>575</posY>
-		<width>90</width>
-		<height>90</height>
+		<posX>1275</posX>
+		<posY>862</posY>
+		<width>135</width>
+		<height>135</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -601,10 +601,10 @@
     </style>
 	<style Name="Radio Logo">
 		<description>Radio Channel logos (wide)</description>
-		<posX>770</posX>
-		<posY>540</posY>
-		<width>160</width>
-		<height>120</height>
+		<posX>1155</posX>
+		<posY>810</posY>
+		<width>240</width>
+		<height>180</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
         <align>right</align>
@@ -615,8 +615,8 @@
     </style>
 	<style Name="Banner">
 		<description>TV Series/Daily Commics Banner Images</description>
-		<posX>285</posX>
-		<posY>50</posY>
+		<posX>427</posX>
+		<posY>75</posY>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
 		<centered>yes</centered>
@@ -626,10 +626,10 @@
     </style>
     <style Name="Fanart">
 		<description>Big Cover on Fanart only layouts i.e MyFilms</description>
-		<posX>30</posX>
-		<posY>190</posY>
-		<width>300</width>
-		<height>345</height>
+		<posX>45</posX>
+		<posY>285</posY>
+		<width>450</width>
+		<height>517</height>
 		<border colorKey="#amped.border.color" texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 		<keepaspectratio>yes</keepaspectratio>
 		<centered>yes</centered>
@@ -640,10 +640,10 @@
     </style>
 <!-- ********* Actors Lists ********* -->
 	<style Name="Actors List BG">
-		<posX>27</posX>
-		<posY>320</posY>
-		<width>310</width>
-		<height>160</height>
+		<posX>40</posX>
+		<posY>480</posY>
+		<width>465</width>
+		<height>240</height>
 		<texture>background_textbox.png</texture>
 		<colordiffuse>#amped.border.color</colordiffuse>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -651,10 +651,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
 	</style>
     <style Name="Actors List">
-		<posX>44</posX>
-		<posY>330</posY>
-		<width>290</width>
-        <height>135</height>
+		<posX>66</posX>
+		<posY>495</posY>
+		<width>435</width>
+        <height>202</height>
 		<lineSpacing>.8</lineSpacing>
 		<textcolor>#amped.text2dim.color</textcolor>
 		<seperator>_____________</seperator>
@@ -664,10 +664,10 @@
     </style>
 <!-- ********* Actors Icons/Filmstrips********* -->
 	<style Name="Actors BG">
-		<posX>27</posX>
-		<posY>475</posY>
-		<width>310</width>
-		<height>160</height>
+		<posX>40</posX>
+		<posY>712</posY>
+		<width>465</width>
+		<height>240</height>
 		<texture>background_textbox.png</texture>
 		<colordiffuse>#amped.border.color</colordiffuse>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -675,10 +675,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
 	</style>
     <style Name="Actors">
-		<posX>44</posX>
-		<posY>485</posY>
-		<width>290</width>
-		<height>137</height>
+		<posX>66</posX>
+		<posY>727</posY>
+		<width>435</width>
+		<height>205</height>
 		<lineSpacing>.8</lineSpacing>
 		<textcolor>#amped.text2dim.color</textcolor>
 		<seperator>_____________</seperator>
@@ -688,10 +688,10 @@
     </style>
 	<style Name="Actors Filmstrip">
 		<description>Centered Cast since cannot display details view</description>
-        <posX>150</posX>
-		<posY>580</posY>
-        <width>640</width>
-        <height>45</height>
+        <posX>225</posX>
+		<posY>870</posY>
+        <width>960</width>
+        <height>67</height>
         <font>font14</font>
         <textalign>center</textalign>
         <textcolor>#amped.textdim.color</textcolor>
@@ -706,10 +706,10 @@
     </style>
 <!-- ********* Plot ********* -->
     <style Name="Plot Icons">
-		<posX>350</posX>
-		<posY>485</posY>
-		<width>580</width>
-        <height>137</height>
+		<posX>525</posX>
+		<posY>727</posY>
+		<width>870</width>
+        <height>205</height>
 		<lineSpacing>.8</lineSpacing>
 		<font>font14</font>
 		<textcolor>#amped.text1f.color</textcolor>
@@ -719,10 +719,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
     <style Name="Plot List">
-		<posX>44</posX>
-		<posY>485</posY>
-		<width>695</width>
-        <height>137</height>
+		<posX>66</posX>
+		<posY>727</posY>
+		<width>1042</width>
+        <height>205</height>
 		<lineSpacing>.8</lineSpacing>
 		<font>font14</font>
 		<textcolor>#amped.text1f.color</textcolor>
@@ -732,10 +732,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
     <style Name="Plot Media">
-		<posX>350</posX>
-		<posY>485</posY>
-		<width>380</width>
-        <height>137</height>
+		<posX>525</posX>
+		<posY>727</posY>
+		<width>570</width>
+        <height>205</height>
 		<lineSpacing>.8</lineSpacing>
 		<font>font14</font>
 		<textcolor>#amped.text1f.color</textcolor>
@@ -746,10 +746,10 @@
     </style>
     <style Name="Plot Center">
 		<description>only Emulators2</description>
-		<posX>180</posX>
-		<posY>535</posY>
-		<width>660</width>
-		<height>105</height>
+		<posX>270</posX>
+		<posY>802</posY>
+		<width>990</width>
+		<height>157</height>
 		<lineSpacing>.8</lineSpacing>
 		<textalign>center</textalign>
 		<font>font14</font>
@@ -761,10 +761,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="TV Guide Desc">
-		<posX>230</posX>
-        <posY>530</posY>
-		<width>620</width>
-        <height>105</height>
+		<posX>345</posX>
+        <posY>795</posY>
+		<width>930</width>
+        <height>157</height>
 		<lineSpacing>.8</lineSpacing>
 		<seperator>_________________________</seperator>
 		<textcolor>#amped.text2nf.color</textcolor>
@@ -775,10 +775,10 @@
 	</style>
     <style Name="TV Home">
 		<description>Desc on TV Home windows, Argus Radio and Emulators2</description>
-		<posX>340</posX>
-		<posY>520</posY>
-		<width>590</width>
-		<height>105</height>
+		<posX>510</posX>
+		<posY>780</posY>
+		<width>885</width>
+		<height>157</height>
 		<lineSpacing>.8</lineSpacing>
 		<seperator>_________________________</seperator>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -787,10 +787,10 @@
     </style>
 	<style Name="OSD Title">
 		<description>Title on OSD and Play start</description>
-        <posX>235</posX>
-		<posY>530</posY>
-        <width>490</width>
-        <height>45</height>
+        <posX>352</posX>
+		<posY>795</posY>
+        <width>735</width>
+        <height>67</height>
         <font>font16</font>
         <textalign>center</textalign>
 		<lineSpacing>.8</lineSpacing>
@@ -801,10 +801,10 @@
 		<seperator> </seperator>
     </style>
     <style Name="OSD Plot">
-		<posX>235</posX>
-		<posY>595</posY>
-		<width>490</width>
-		<height>72</height>
+		<posX>352</posX>
+		<posY>892</posY>
+		<width>735</width>
+		<height>108</height>
 		<lineSpacing>.8</lineSpacing>
 		<textcolor>#amped.textdim.color</textcolor>
 		<textalign>center</textalign>
@@ -814,10 +814,10 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="OSD Plot Expanded">
-		<posX>235</posX>
-		<posY>535</posY>
-		<width>490</width>
-		<height>137</height>
+		<posX>352</posX>
+		<posY>802</posY>
+		<width>735</width>
+		<height>205</height>
 		<lineSpacing>.8</lineSpacing>
 		<textcolor>#amped.textdim.color</textcolor>
 		<textalign>center</textalign>
@@ -828,10 +828,10 @@
     </style>
 	<style Name="MVC OSD Plot">
 		<description>MVC and Youtube - where 'next' items display</description>
-		<posX>235</posX>
-		<posY>565</posY>
-		<width>490</width>
-		<height>105</height>
+		<posX>352</posX>
+		<posY>847</posY>
+		<width>735</width>
+		<height>157</height>
 		<lineSpacing>.8</lineSpacing>
 		<textcolor>#amped.textdim.color</textcolor>
 		<textalign>center</textalign>
@@ -841,28 +841,28 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
     <style Name="Lyric">
-		<posX>260</posX>
-		<width>550</width>
+		<posX>390</posX>
+		<width>825</width>
     </style>
 	<style Name="Lyric Wide">
-		<posX>260</posX>
-		<width>680</width>
+		<posX>390</posX>
+		<width>1020</width>
     </style>
     <style Name="Text">
 		<description>News and TVSeries Groups</description>
-		<posX>370</posX>
-		<posY>180</posY>
-		<width>570</width>
-		<height>405</height>
+		<posX>555</posX>
+		<posY>270</posY>
+		<width>855</width>
+		<height>607</height>
 		<lineSpacing>.9</lineSpacing>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
     </style>
 <!-- ********* Logos and Tickers ********* -->
 	<style Name="Logos">
-		<posX>300</posX>
-		<posY>635</posY>
-		<width>450</width>
-		<height>40</height>
+		<posX>450</posX>
+		<posY>952</posY>
+		<width>675</width>
+		<height>60</height>
 		<centered>yes</centered>
 		<keepaspectratio>yes</keepaspectratio>
 		<colordiffuse>#amped.textnf.color</colordiffuse>
@@ -872,9 +872,9 @@
 	</style>
 	<style Name="Ticker">
 		<description>Main Details Ticker</description>
-		<posX>30</posX>
-        <width>900</width>
-		<posY>670</posY>
+		<posX>45</posX>
+        <width>1350</width>
+		<posY>1005</posY>
 		<textcolor>#amped.text1nf.color</textcolor>
 		<scrollStartDelaySec>5</scrollStartDelaySec>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -883,9 +883,9 @@
 	<!-- ********* Latest Media on Home Screens ********* -->
 	<style Name="Ticker2">
 		<description>Latest Media on Home Screens</description>
-		<posX>150</posX>
-		<posY>635</posY>
-        <width>620</width>
+		<posX>225</posX>
+		<posY>952</posY>
+        <width>930</width>
         <textcolor>#amped.text2dim.color</textcolor>
 		<scrollStartDelaySec>5</scrollStartDelaySec>
 		<animation effect="slide" time="250" start="0,0" end="-50,0" condition="Player.hasmedia">conditional</animation>
@@ -895,9 +895,9 @@
     </style>
 	<style Name="Ticker3">
 		<description>RSS Feed on Home Screens, Now Playing Label on Play Start</description>
-		<posX>30</posX>
-		<posY>635</posY>
-        <width>820</width>
+		<posX>45</posX>
+		<posY>952</posY>
+        <width>1230</width>
 		<textcolor>#amped.text1nf.color</textcolor>
 		<scrollStartDelaySec>5</scrollStartDelaySec>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -905,9 +905,9 @@
     </style>
 	<style Name="Ticker4">
 		<description>Now Playing etc.</description>
-		<posX>30</posX>
-        <width>685</width>
-		<posY>635</posY>
+		<posX>45</posX>
+        <width>1027</width>
+		<posY>952</posY>
 		<valign>top</valign>
         <textcolor>#amped.text2dim.color</textcolor>
 		<scrollStartDelaySec>5</scrollStartDelaySec>
@@ -916,9 +916,9 @@
     </style>
 	<style Name="Ticker5">
 		<description>Centered (since centered fadelabel doesn't work)</description>
-		<posX>300</posX>
-		<posY>635</posY>
-        <width>410</width>
+		<posX>450</posX>
+		<posY>952</posY>
+        <width>615</width>
         <textcolor>#amped.text2dim.color</textcolor>
 		<scrollStartDelaySec>5</scrollStartDelaySec>
         <animation effect="fade" time="250">visiblechange</animation>
@@ -928,8 +928,8 @@
 <!-- ********* Facades ********* -->
     <style Name="Album">
 		<description>Wide List with #label2 center screen on widescreen</description>
-		<posX>30</posX>
-		<width>600</width>
+		<posX>45</posX>
+		<width>900</width>
         <textvisible2>yes</textvisible2>
         <textXOff2>590</textXOff2>
 		<textureFocus>menu_focus.png</textureFocus>
@@ -939,18 +939,18 @@
     </style>
 	<style Name="Playlist Left">
 		<description>Only for Rockstar on 4x3 screens</description>
-		<posX>30</posX>
-        <width>570</width>
+		<posX>45</posX>
+        <width>855</width>
         <upBtnXOffset>570</upBtnXOffset>
         <downBtnXOffset>605</downBtnXOffset>
         <deleteBtnXOffset>640</deleteBtnXOffset>
     </style>
     <style Name="Left">
 		<description>Only for FileExplorer</description>
-		<posX>40</posX>
-		<posY>495</posY>
-		<width>440</width>
-		<height>135</height>
+		<posX>60</posX>
+		<posY>742</posY>
+		<width>660</width>
+		<height>202</height>
 		<lineSpacing>.85</lineSpacing>
 		<font>font14</font>
 		<textcolor>#amped.text1f.color</textcolor>
@@ -961,10 +961,10 @@
     </style>
     <style Name="Right">
 		<description>Only for FileExplorer</description>
-		<posX>490</posX>
-		<posY>495</posY>
-		<width>440</width>
-		<height>135</height>
+		<posX>735</posX>
+		<posY>742</posY>
+		<width>660</width>
+		<height>202</height>
 		<lineSpacing>.85</lineSpacing>
 		<font>font14</font>
 		<textcolor>#amped.text1f.color</textcolor>
@@ -974,15 +974,15 @@
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
     <style Name="Cover Thumbs">
-		<posX>380</posX>
-		<posY>170</posY>
-		<width>550</width>
-		<height>380</height>
+		<posX>570</posX>
+		<posY>255</posY>
+		<width>825</width>
+		<height>570</height>
 		<textYOff>600</textYOff>
-		<itemWidth>58</itemWidth>
-		<itemHeight>80</itemHeight>
-		<textureWidth>54</textureWidth>
-		<textureHeight>78</textureHeight>
+		<itemWidth>87</itemWidth>
+		<itemHeight>120</itemHeight>
+		<textureWidth>81</textureWidth>
+		<textureHeight>117</textureHeight>
 		<thumbWidth>54</thumbWidth>
 		<thumbHeight>72</thumbHeight>
 		<thumbPosX>0</thumbPosX>
@@ -1007,8 +1007,8 @@
     </style>
 	<style Name="Trakt Thumbs Left">
 		<description>Only for Dashboard</description>
-		<posX>60</posX>
-		<posY>460</posY>
+		<posX>90</posX>
+		<posY>690</posY>
 		<dimColor>90FFFFFF</dimColor>
 		<itemWidthBig>134</itemWidthBig>
 		<itemHeightBig>175</itemHeightBig>
@@ -1019,8 +1019,8 @@
     </style>
 	<style Name="Trakt Thumbs Right">
 		<description>Only for Dashboard</description>
-		<posX>500</posX>
-		<posY>460</posY>
+		<posX>750</posX>
+		<posY>690</posY>
 		<dimColor>90FFFFFF</dimColor>
 		<itemWidthBig>134</itemWidthBig>
 		<itemHeightBig>175</itemHeightBig>
@@ -1030,15 +1030,15 @@
 		<thumbHeightBig>169</thumbHeightBig>
     </style>
 	<style Name="Wide Thumbs">
-		<posX>380</posX>
-		<posY>150</posY>
-		<width>520</width>
-		<height>380</height>
+		<posX>570</posX>
+		<posY>225</posY>
+		<width>780</width>
+		<height>570</height>
 		<textYOff>650</textYOff>
-		<itemWidth>74</itemWidth>
-		<itemHeight>54</itemHeight>
-		<textureWidth>74</textureWidth>
-		<textureHeight>54</textureHeight>
+		<itemWidth>111</itemWidth>
+		<itemHeight>81</itemHeight>
+		<textureWidth>111</textureWidth>
+		<textureHeight>81</textureHeight>
 		<thumbWidth>74</thumbWidth>
 		<thumbHeight>51</thumbHeight>
 		<thumbPosX>1</thumbPosX>
@@ -1054,15 +1054,15 @@
 	</style>
 	<style Name="Wall Thumbs">
 		<description>Pics, Video Shares Thumbs, Radio, Radiotime</description>
-		<posX>70</posX>
-		<posY>180</posY>
-		<width>860</width>
-		<height>360</height>
+		<posX>105</posX>
+		<posY>270</posY>
+		<width>1290</width>
+		<height>540</height>
 		<textYOff>650</textYOff>
-		<itemWidth>74</itemWidth>
-		<itemHeight>54</itemHeight>
-		<textureWidth>74</textureWidth>
-		<textureHeight>54</textureHeight>
+		<itemWidth>111</itemWidth>
+		<itemHeight>81</itemHeight>
+		<textureWidth>111</textureWidth>
+		<textureHeight>81</textureHeight>
 		<thumbWidth>74</thumbWidth>
 		<thumbHeight>51</thumbHeight>
 		<thumbPosX>1</thumbPosX>
@@ -1084,14 +1084,14 @@
 	</style>
 	<style Name="Banner Thumbs">
 		<description>For TVSeries and Anime</description>
-		<posX>380</posX>
-		<posY>150</posY>
-		<height>380</height>
+		<posX>570</posX>
+		<posY>225</posY>
+		<height>570</height>
 		<!-- Groups -->
-		<itemWidth>172</itemWidth>
-		<itemHeight>110</itemHeight>
-		<textureWidth>172</textureWidth>
-		<textureHeight>110</textureHeight>
+		<itemWidth>258</itemWidth>
+		<itemHeight>165</itemHeight>
+		<textureWidth>258</textureWidth>
+		<textureHeight>165</textureHeight>
 		<thumbWidth>172</thumbWidth>
 		<thumbHeight>110</thumbHeight>
 		<thumbPosX>1</thumbPosX>
@@ -1119,14 +1119,14 @@
 		<keepaspectratio>yes</keepaspectratio>
 	</style>
 	<style Name="Wide Filmstrip">
-		<posX>60</posX>
-		<posY>325</posY>
-		<width>900</width>
-		<height>720</height>
-		<itemWidth>168</itemWidth>
-		<itemHeight>129</itemHeight>
-		<textureWidth>160</textureWidth>
-		<textureHeight>120</textureHeight>
+		<posX>90</posX>
+		<posY>487</posY>
+		<width>1350</width>
+		<height>1080</height>
+		<itemWidth>252</itemWidth>
+		<itemHeight>193</itemHeight>
+		<textureWidth>240</textureWidth>
+		<textureHeight>180</textureHeight>
 		<thumbWidth>152</thumbWidth>
 		<thumbHeight>114</thumbHeight>
 		<thumbPosX>4</thumbPosX>
@@ -1141,14 +1141,14 @@
 		<thumbAnimation effect="zoom" start="150,150" end="100,100" time="200">unfocus</thumbAnimation>
 	</style>
 	<style Name="Square Filmstrip">
-		<posX>70</posX>
-		<posY>300</posY>
-		<width>840</width>
-		<height>720</height>
-		<itemWidth>168</itemWidth>
-		<itemHeight>168</itemHeight>
-		<textureWidth>154</textureWidth>
-		<textureHeight>154</textureHeight>
+		<posX>105</posX>
+		<posY>450</posY>
+		<width>1260</width>
+		<height>1080</height>
+		<itemWidth>252</itemWidth>
+		<itemHeight>252</itemHeight>
+		<textureWidth>231</textureWidth>
+		<textureHeight>231</textureHeight>
 		<thumbWidth>145</thumbWidth>
 		<thumbHeight>145</thumbHeight>
 		<thumbPosX>3</thumbPosX>
@@ -1162,17 +1162,17 @@
 	</style>
     <style Name="Fanart Filmstrip">
 		<description>MF CoverManager, Anime Relations</description>
-		<posY>440</posY>
+		<posY>660</posY>
     </style>
     <style Name="Fanart Coverflow">
 		<description>Trakt ListItems</description>
-		<posY>430</posY>
+		<posY>645</posY>
 		<offsetY>-30</offsetY>
 		<selectedOffsetY>-130</selectedOffsetY>
 		<scrollbarYOff>190</scrollbarYOff>
     </style>
 	<style Name="Square Coverflow">
-		<posY>220</posY>
+		<posY>330</posY>
 		<cardWidth>280</cardWidth>
 		<cardHeight>280</cardHeight>
 		<offsetY>0</offsetY>
@@ -1184,37 +1184,37 @@
 <!-- ********* Media Overlays ********* -->
     <style Name="Overlay BG">
 		<description>media overlay background/frame</description>
-        <posX>720</posX>
+        <posX>1080</posX>
     </style>
     <style Name="Video">
 		<description>media overlay videowindow/music images/play logos</description>
-        <posX>741</posX>
+        <posX>1111</posX>
     </style>
 <!-- ********* Waiting Animation ********* -->
 	<style Name="Wait">
-		<posX>465</posX>
-		<posY>340</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>697</posX>
+		<posY>510</posY>
+		<width>45</width>
+		<height>45</height>
 		<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
 		<Duration>0:0:01.5</Duration>
 		<keepaspectratio>yes</keepaspectratio>
     </style>
 	<style Name="Center">
 		<description>Center small image like Dialog buttons</description>
-		<posX>465</posX>
-		<posY>340</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>697</posX>
+		<posY>510</posY>
+		<width>45</width>
+		<height>45</height>
         <align>center</align>
 		<keepaspectratio>yes</keepaspectratio>
     </style>
 <!-- ********* Dialogs ********* -->
 	<style Name="Dialog List">
-		<posX>250</posX>
-		<posY>270</posY>
-		<width>460</width>
-		<height>320</height>
+		<posX>375</posX>
+		<posY>405</posY>
+		<width>690</width>
+		<height>480</height>
 		<textvisible2>yes</textvisible2>
 		<textvisible3>no</textvisible3>
 		<PinIconXOff>45</PinIconXOff>
@@ -1222,8 +1222,8 @@
 		<PinIconWidth>20</PinIconWidth>
 		<PinIconHeight>20</PinIconHeight>
 		<IconYOff>810</IconYOff>
-		<itemHeight>30</itemHeight>
-		<itemWidth>30</itemWidth>
+		<itemHeight>45</itemHeight>
+		<itemWidth>45</itemWidth>
 		<IconXOff>5</IconXOff>
 		<IconYOff>0</IconYOff>
         <scrollOffset>3</scrollOffset>
@@ -1232,43 +1232,43 @@
     </style>
 	<style Name="Dialog Text">
 		<description>also used for OSD buttons/logos</description>
-		<posX>280</posX>
-		<width>400</width>
-		<height>40</height>
+		<posX>420</posX>
+		<width>600</width>
+		<height>60</height>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
     </style>
 	<style Name="Dialog Left">
 		<description>Dialog headings, two column dialogs, some OSD labels</description>
-		<posX>260</posX>
-		<width>440</width>
-		<height>40</height>
+		<posX>390</posX>
+		<width>660</width>
+		<height>60</height>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
     </style>
 	<style Name="Dialog Right">
 		<description>two column dialogs, some OSD labels</description>
-		<posX>510</posX>
-		<width>400</width>
-		<height>40</height>
+		<posX>765</posX>
+		<width>600</width>
+		<height>60</height>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
     </style>
 	<style Name="Dialog Narrow">
 		<description>also used for some OSD buttons</description>
-		<posX>340</posX>
-		<width>400</width>
-		<height>40</height>
+		<posX>510</posX>
+		<width>600</width>
+		<height>60</height>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
     </style>
 <!-- ********* Progress (OSD/Now Playing) ********* -->
 	<style Name="Progress Image">
 		<description>common play for play/pause/ff/rew images</description>
-        <posX>820</posX>
-		<posY>60</posY>
-		<width>120</width>
-		<height>22</height>
+        <posX>1230</posX>
+		<posY>90</posY>
+		<width>180</width>
+		<height>33</height>
 		<align>right</align>
 		<valign>middle</valign>
 		<keepaspectratio>yes</keepaspectratio>
@@ -1277,9 +1277,9 @@
     </style>
 	<style Name="Progress PlayTime">
 		<description>Now Playing</description>
-        <posX>720</posX>
-		<posY>660</posY>
-		<width>220</width>
+        <posX>1080</posX>
+		<posY>990</posY>
+		<width>330</width>
 		<align>right</align>
 		<valign>middle</valign>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -1287,53 +1287,53 @@
     </style>
 	<style Name="Progress Right">
 		<description>Current PlayTime - Now Playing and Media Overlay</description>
-        <posX>920</posX>
-		<posY>635</posY>
+        <posX>1380</posX>
+		<posY>952</posY>
 		<align>right</align>
     </style>
 <!-- ********* TV ********* -->
 	<style Name="TV Background">
         <description>TV background on TV Home and youtube.fm info</description>
-		<posX>350</posX>
-		<posY>140</posY>
-        <width>500</width>
-		<height>380</height>
+		<posX>525</posX>
+		<posY>210</posY>
+        <width>750</width>
+		<height>570</height>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="TV Window">
         <description>TV window on TV Home and youtube.fm info</description>
-		<posX>375</posX>
-		<posY>164</posY>
-        <width>445</width>
-		<height>300</height>
+		<posX>562</posX>
+		<posY>246</posY>
+        <width>667</width>
+		<height>450</height>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="TV Multiimage">
         <description>TV Home</description>
-		<posX>375</posX>
-		<posY>164</posY>
-        <width>445</width>
-		<height>300</height>
+		<posX>562</posX>
+		<posY>246</posY>
+        <width>667</width>
+		<height>450</height>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="TV Guide">
         <description>main TV Guide panel and bg</description>
-        <width>720</width>
+        <width>1080</width>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="TV Right Menu">
 		<description>TV Home, widescreen only</description>
-		<posX>590</posX>
+		<posX>885</posX>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
 	<style Name="MiniGuide Right">
         <description>Groups Spin Control</description>
-		<posX>720</posX>
+		<posX>1080</posX>
 		<animation effect="fade" time="200">WindowOpen</animation>
 		<animation effect="fade" time="200">WindowClose</animation>
     </style>
@@ -1343,7 +1343,7 @@
         <type>menu</type>
         <id>0</id>
         <buttonTextYOff>-1</buttonTextYOff>
-        <width>365</width>
+        <width>547</width>
 		<hoverX>785</hoverX>
 		<hoverY>520</hoverY>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -1353,7 +1353,7 @@
         <description>default image</description>
         <type>image</type>
 		<id>0</id>
-        <posX>355</posX>
+        <posX>532</posX>
         <posY>0</posY>
         <texture>background.png</texture>
         <colorkey>0</colorkey>
@@ -1366,10 +1366,10 @@
         <description>default multiimage</description>
         <type>multiimage</type>
 		<id>0</id>
-        <posX>355</posX>
-        <posY>110</posY>
-        <width>900</width>
-        <height>504</height>
+        <posX>532</posX>
+        <posY>165</posY>
+        <width>1350</width>
+        <height>756</height>
         <timeperimage>10000</timeperimage>
         <fadetime>1000</fadetime>
         <loop>yes</loop>
@@ -1379,11 +1379,11 @@
         <description>default label</description>
         <type>label</type>
         <id>0</id>
-        <posX>80</posX>
-        <posY>60</posY>
+        <posX>120</posX>
+        <posY>90</posY>
         <label>6</label>
-        <width>400</width>
-		<height>40</height>
+        <width>600</width>
+		<height>60</height>
 		<textvalign>middle</textvalign>
         <font>font14</font>
         <textcolor>#amped.text1f.color</textcolor>
@@ -1395,10 +1395,10 @@
         <description>default fadelabel</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>55</posX>
-        <posY>530</posY>
-        <width>310</width>
-		<height>40</height>
+        <posX>82</posX>
+        <posY>795</posY>
+        <width>465</width>
+		<height>60</height>
         <align>left</align>
         <font>font14</font>
 		<textvalign>middle</textvalign>
@@ -1412,10 +1412,10 @@
         <description>default textbox</description>
         <type>textbox</type>
         <id>0</id>
-        <posX>220</posX>
-        <posY>220</posY>
-        <width>410</width>
-        <height>300</height>
+        <posX>330</posX>
+        <posY>330</posY>
+        <width>615</width>
+        <height>450</height>
         <spinWidth>26</spinWidth>
         <spinHeight>26</spinHeight>
         <spinPosX>490</spinPosX>
@@ -1437,11 +1437,11 @@
 		<description>default Text Scrollup</description>
         <type>textboxscrollup</type>
         <id>0</id>
-        <posX>95</posX>
-        <posY>20</posY>
-        <width>460</width>
+        <posX>142</posX>
+        <posY>30</posY>
+        <width>690</width>
         <font>font14</font>
-        <height>40</height>
+        <height>60</height>
         <textcolor>#amped.text1f.color</textcolor>
         <colordiffuse>ffffffff</colordiffuse>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
@@ -1452,10 +1452,10 @@
         <description>default button</description>
         <type>button</type>
         <id>0</id>
-        <posX>30</posX>
-        <posY>200</posY>
-        <width>280</width>
-        <height>40</height>
+        <posX>45</posX>
+        <posY>300</posY>
+        <width>420</width>
+        <height>60</height>
         <textXOff>10</textXOff>
 		<textvalign>middle</textvalign>
         <textureFocus>menu_list_focus.png</textureFocus>
@@ -1477,10 +1477,10 @@
 		<type>menubutton</type>
 		<id>0</id>
 		<mode>spinlist</mode>
-        <posX>30</posX>
-        <posY>200</posY>
-		<width>280</width>
-		<height>40</height>
+        <posX>45</posX>
+        <posY>300</posY>
+		<width>420</width>
+		<height>60</height>
 		<textXOff>10</textXOff>
 		<textvalign>middle</textvalign>
 		<textureUp>arrow_round_up_nofocus.png</textureUp>
@@ -1517,10 +1517,10 @@
         <description>default updownbutton</description>
         <type>updownbutton</type>
         <id>0</id>
-        <posX>300</posX>
-        <posY>250</posY>
-        <width>280</width>
-        <height>40</height>
+        <posX>450</posX>
+        <posY>375</posY>
+        <width>420</width>
+        <height>60</height>
         <textXOff>10</textXOff>
 		<textvalign>middle</textvalign>
         <textureFocus>menu_list_focus.png</textureFocus>
@@ -1541,10 +1541,10 @@
         <description>playlist item button</description>
         <type>playlistbutton</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>100</posY>
-        <width>425</width>
-        <height>38</height>
+        <posX>150</posX>
+        <posY>150</posY>
+        <width>637</width>
+        <height>57</height>
         <textXOff>10</textXOff>
 		<textvalign>middle</textvalign>
         <upBtnWidth>25</upBtnWidth>
@@ -1581,8 +1581,8 @@
         <description>default sort button</description>
         <type>sortbutton</type>
         <id>0</id>
-        <width>280</width>
-        <height>40</height>
+        <width>420</width>
+        <height>60</height>
         <textXOff>10</textXOff>
 		<textvalign>middle</textvalign>
         <textureFocus>menu_list_focus.png</textureFocus>
@@ -1612,10 +1612,10 @@
         <description>default select button</description>
         <type>selectbutton</type>
         <id>0</id>
-        <posX>55</posX>
-        <posY>230</posY>
-        <width>280</width>
-        <height>40</height>
+        <posX>82</posX>
+        <posY>345</posY>
+        <width>420</width>
+        <height>60</height>
         <label>457</label>
         <textXOff>10</textXOff>
         <textXOff2>10</textXOff2>
@@ -1644,9 +1644,9 @@
 		<type>checkbutton</type>
 		<id>0</id>
 		<label>-</label>
-		<posX>55</posX>
-        <width>280</width>
-		<height>40</height>
+		<posX>82</posX>
+        <width>420</width>
+		<height>60</height>
 		<textXOff>10</textXOff>
 		<textXOff2>10</textXOff2>
 		<textureFocus>menu_list_focus.png</textureFocus>
@@ -1674,10 +1674,10 @@
         <description>default listcontrol</description>
         <type>listcontrol</type>
         <id>0</id>
-        <posX>30</posX>
-        <posY>180</posY>
+        <posX>45</posX>
+        <posY>270</posY>
         <width>#listwidth</width>
-        <height>480</height>
+        <height>720</height>
         <spinWidth>26</spinWidth>
         <spinHeight>27</spinHeight>
         <spinPosX>-200</spinPosX>
@@ -1691,7 +1691,7 @@
         <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
         <textureFocus>menu_focus.png</textureFocus>
         <textureNoFocus>-</textureNoFocus>
-        <textureHeight>40</textureHeight>
+        <textureHeight>60</textureHeight>
         <spaceBetweenItems>4</spaceBetweenItems>
         <scrollOffset>4</scrollOffset>
         <image>folder_focus.png</image>
@@ -1722,8 +1722,8 @@
         <textYOff2>-2</textYOff2>
         <textXOff3>40</textXOff3>
         <textYOff3>-2</textYOff3>
-		<itemWidth>32</itemWidth>
-		<itemHeight>32</itemHeight>
+		<itemWidth>48</itemWidth>
+		<itemHeight>48</itemHeight>
         <IconXOff>5</IconXOff>
         <IconYOff>810</IconYOff>
 		<PinIconXOff>0</PinIconXOff>
@@ -1740,10 +1740,10 @@
         <description>default checklistcontrol</description>
         <type>checklistcontrol</type>
         <id>0</id>
-        <posX>30</posX>
-        <posY>170</posY>
-        <width>375</width>
-        <height>500</height>
+        <posX>45</posX>
+        <posY>255</posY>
+        <width>562</width>
+        <height>750</height>
         <spinWidth>26</spinWidth>
         <spinHeight>27</spinHeight>
         <spinPosX>-200</spinPosX>
@@ -1757,7 +1757,7 @@
         <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
         <textureFocus>list_sub_focus.png</textureFocus>
         <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
-        <textureHeight>40</textureHeight>
+        <textureHeight>60</textureHeight>
         <image>folder_focus.png</image>
         <font>font14</font>
         <shadedColor>#amped.shadow.color</shadedColor>
@@ -1794,10 +1794,10 @@
         <description>default up/downlistcontrol</description>
         <type>updownlistcontrol</type>
         <id>0</id>
-        <posX>30</posX>
-        <posY>180</posY>
-        <width>375</width>
-        <height>480</height>
+        <posX>45</posX>
+        <posY>270</posY>
+        <width>562</width>
+        <height>720</height>
         <spinWidth>26</spinWidth>
         <spinHeight>27</spinHeight>
         <spinPosX>-200</spinPosX>
@@ -1811,7 +1811,7 @@
         <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
         <textureFocus>menu_focus.png</textureFocus>
         <textureNoFocus>-</textureNoFocus>
-        <textureHeight>40</textureHeight>
+        <textureHeight>60</textureHeight>
         <image>folder_focus.png</image>
         <font>font14</font>
         <shadedColor>#amped.shadow.color</shadedColor>
@@ -1846,10 +1846,10 @@
         <description>default playlist item listcontrol</description>
         <type>playlistcontrol</type>
         <id>0</id>
-        <posX>350</posX>
-        <posY>140</posY>
-        <width>450</width>
-        <height>380</height>
+        <posX>525</posX>
+        <posY>210</posY>
+        <width>675</width>
+        <height>570</height>
         <spinWidth>26</spinWidth>
         <spinHeight>27</spinHeight>
         <spinPosX>-200</spinPosX>
@@ -1863,7 +1863,7 @@
         <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
         <textureFocus>menu_focus.png</textureFocus>
         <textureNoFocus>-</textureNoFocus>
-        <textureHeight>40</textureHeight>
+        <textureHeight>60</textureHeight>
         <scrollOffset>3</scrollOffset>
         <spaceBetweenItems>3</spaceBetweenItems>
         <image>folder_focus.png</image>
@@ -1916,10 +1916,10 @@
 		<description>default thumbnail panel</description>
 		<type>thumbnailpanel</type>
 		<id>0</id>
-		<posX>350</posX>
-		<posY>180</posY>
-		<width>580</width>
-		<height>320</height>
+		<posX>525</posX>
+		<posY>270</posY>
+		<width>870</width>
+		<height>480</height>
 		<scrollOffset>1</scrollOffset>
 		<spinWidth>26</spinWidth>
 		<spinHeight>27</spinHeight>
@@ -1932,10 +1932,10 @@
 		<textureDown>arrow_round_down_nofocus.png</textureDown>
 		<textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
 		<textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
-		<itemWidth>80</itemWidth>
-		<itemHeight>74</itemHeight>
-		<textureWidth>76</textureWidth>
-		<textureHeight>71</textureHeight>
+		<itemWidth>120</itemWidth>
+		<itemHeight>111</itemHeight>
+		<textureWidth>114</textureWidth>
+		<textureHeight>106</textureHeight>
 		<thumbWidth>70</thumbWidth>
 		<thumbHeight>66</thumbHeight>
 		<thumbPosX>2</thumbPosX>
@@ -1984,11 +1984,11 @@
 		<description>default filmstrip</description>
 		<type>filmstrip</type>
 		<id>0</id>
-		<posX>30</posX>
-		<posY>305</posY>
+		<posX>45</posX>
+		<posY>457</posY>
 		<scrollOffset>3</scrollOffset>
-		<width>900</width>
-		<height>720</height>
+		<width>1350</width>
+		<height>1080</height>
 		<spinWidth>26</spinWidth>
 		<spinHeight>27</spinHeight>
 		<spinPosX>-200</spinPosX>
@@ -2000,10 +2000,10 @@
 		<textureDown>arrow_round_down_nofocus.png</textureDown>
 		<textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
 		<textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
-		<itemWidth>128</itemWidth>
-		<itemHeight>174</itemHeight>
-		<textureWidth>128</textureWidth>
-		<textureHeight>174</textureHeight>
+		<itemWidth>192</itemWidth>
+		<itemHeight>261</itemHeight>
+		<textureWidth>192</textureWidth>
+		<textureHeight>261</textureHeight>
 		<thumbWidth>108</thumbWidth>
 		<thumbHeight>154</thumbHeight>
 		<thumbPosX>9</thumbPosX>
@@ -2070,10 +2070,10 @@
 		<description>Default Coverflow</description>
 		<type>coverflow</type>
 		<id>0</id>
-		<posX>60</posX>
-		<posY>210</posY>
-		<width>840</width>
-		<height>504</height>
+		<posX>90</posX>
+		<posY>315</posY>
+		<width>1260</width>
+		<height>756</height>
 		<onup>2</onup>
 		<onleft>2</onleft>
 		<onright>50</onright>
@@ -2143,9 +2143,9 @@
         <description>default progress control</description>
         <type>progress</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>325</posY>
-        <height>25</height>
+        <posX>150</posX>
+        <posY>487</posY>
+        <height>37</height>
         <texturebg>progress_back.png</texturebg>
         <lefttexture>osd_progress_left.png</lefttexture>
         <midtexture>osd_progress_mid.png</midtexture>
@@ -2158,8 +2158,8 @@
         <description>default horizontal scrollbar control</description>
         <type>hscrollbar</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>325</posY>
+        <posX>150</posX>
+        <posY>487</posY>
         <texturebg>bar_hor.png</texturebg>
         <lefttexture>mouse_left_horizontal.png</lefttexture>
         <righttexture>mouse_right_horizontal.png</righttexture>
@@ -2172,8 +2172,8 @@
         <description>default vertical scrollbar control</description>
         <type>vscrollbar</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>25</posY>
+        <posX>150</posX>
+        <posY>37</posY>
         <scrollbarbg>bar_vert.png</scrollbarbg>
         <scrollbartop>mouse_left_vertical.png</scrollbartop>
         <scrollbarbottom>mouse_right_vertical.png</scrollbarbottom>
@@ -2186,10 +2186,10 @@
         <description>default spin control</description>
         <type>spincontrol</type>
         <id>0</id>
-        <posX>330</posX>
-        <posY>126</posY>
-        <width>22</width>
-        <height>22</height>
+        <posX>495</posX>
+        <posY>189</posY>
+        <width>33</width>
+        <height>33</height>
         <textureUp>arrow_round_up_nofocus.png</textureUp>
         <textureDown>arrow_round_down_nofocus.png</textureDown>
         <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
@@ -2210,9 +2210,9 @@
         <description>default checkmark</description>
         <type>checkmark</type>
         <id>0</id>
-        <posX>208</posX>
-        <posY>166</posY>
-		<width>280</width>
+        <posX>312</posX>
+        <posY>249</posY>
+		<width>420</width>
         <label>167</label>
         <font>font14</font>
         <textcolor>#amped.text1f.color</textcolor>

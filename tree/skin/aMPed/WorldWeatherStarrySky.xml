@@ -11,9 +11,9 @@
       <type>image</type>
       <id>0</id>
       <posX>0</posX>
-      <posY>100</posY>
-      <width>720</width>
-      <height>405</height>
+      <posY>150</posY>
+      <width>1080</width>
+      <height>607</height>
       <texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1.gif</texture>
 	  <keepaspectratio>yes</keepaspectratio>
       <visible>string.equals(#WorldWeather.View,StarrySky)</visible>
@@ -31,9 +31,9 @@
 		  <type>image</type>
 		  <id>0</id>
 		  <posX>0</posX>
-		  <posY>130</posY>
-		  <width>360</width>
-		  <height>360</height>
+		  <posY>195</posY>
+		  <width>540</width>
+		  <height>540</height>
 		  <texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1.gif</texture>
 		  <keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -41,10 +41,10 @@
 		  <description>Starry sky image</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posX>360</posX>
-		  <posY>130</posY>
-		  <width>360</width>
-		  <height>360</height>
+		  <posX>540</posX>
+		  <posY>195</posY>
+		  <width>540</width>
+		  <height>540</height>
 		  <texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1b.gif</texture>
 		  <keepaspectratio>yes</keepaspectratio>
 		  <visible>string.equals(#WorldWeather.View,StarrySky)</visible>

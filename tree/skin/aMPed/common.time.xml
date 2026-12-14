@@ -5,7 +5,7 @@
 	<control Style="Align Right">
 		<description>Date/Time</description>
 		<type>group</type>
-		<posY>10</posY>
+		<posY>15</posY>
 		<layout>StackLayout(3,Vertical,true)</layout>
 		<dimColor>ffffffff</dimColor>
 		<control>
@@ -13,7 +13,7 @@
 			<type>fadelabel</type>
 			<id>0</id>
 			<label>#(string.format('{0:ddd dd MMM}', cdate(#date.local)))</label>
-			<width>250</width>
+			<width>375</width>
 			<align>right</align>
 			<font>font14</font>
 			<textcolor>#amped.textdim.color</textcolor>
@@ -26,7 +26,7 @@
 			<type>fadelabel</type>
 			<id>0</id>
 			<label>#date</label>
-			<width>350</width>
+			<width>525</width>
 			<align>right</align>
 			<font>font14</font>
 			<textcolor>#amped.textdim.color</textcolor>
@@ -39,7 +39,7 @@
 			<description>Time</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<width>250</width>
+			<width>375</width>
 			<label>#time</label>
 			<align>right</align>
 			<font>font14</font>
@@ -53,10 +53,10 @@
 			<description>Extension Update Available (When no weather enabled)</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>20</posX>
-            <posY>10</posY>
-			<width>40</width>
-            <height>40</height>
+			<posX>30</posX>
+            <posY>15</posY>
+			<width>60</width>
+            <height>60</height>
 			<align>right</align>
 			<texture>extension_update.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -69,9 +69,9 @@
             <description>Temperature</description>
             <type>label</type>
             <id>0</id>
-			<posX>70</posX>
-            <posY>10</posY>
-			<width>250</width>
+			<posX>105</posX>
+            <posY>15</posY>
+			<width>375</width>
             <textcolor>#amped.textdim.color</textcolor>
             <label>#WorldWeather.TodayTemperature</label>
             <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
@@ -82,10 +82,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>0</id>
-			<posX>20</posX>
-            <posY>10</posY>
-			<width>40</width>
-            <height>40</height>
+			<posX>30</posX>
+            <posY>15</posY>
+			<width>60</width>
+            <height>60</height>
 			<align>right</align>
             <texture>#WorldWeather.TodayIconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -97,7 +97,7 @@
             <description>Temperature</description>
             <type>label</type>
             <id>89563</id>
-            <posY>60</posY>
+            <posY>90</posY>
             <textcolor>#amped.textdim.color</textcolor>
             <label>#WorldWeather.TodayTemperature</label>
             <animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
@@ -108,8 +108,8 @@
             <description>Weather image</description>
             <type>image</type>
             <id>89561</id>
-            <posY>32</posY>
-            <height>35</height>
+            <posY>48</posY>
+            <height>52</height>
 			<align>right</align>
             <texture>#WorldWeather.TodayIconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -123,8 +123,8 @@
             <description>Temperature</description>
             <type>label</type>
             <id>0</id>
-			<posX>70</posX>
-            <posY>10</posY>
+			<posX>105</posX>
+            <posY>15</posY>
             <textcolor>#amped.textdim.color</textcolor>
             <label>#yrWeather.selectedLocation.temperature</label>
             <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
@@ -135,10 +135,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>0</id>
-			<posX>20</posX>
-            <posY>10</posY>
-			<width>40</width>
-            <height>40</height>
+			<posX>30</posX>
+            <posY>15</posY>
+			<width>60</width>
+            <height>60</height>
 			<align>right</align>
             <texture>#yrWeather.selectedLocation.weatherIcon</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -150,8 +150,8 @@
             <description>Temperature</description>
             <type>label</type>
             <id>89563</id>
-            <posY>75</posY>
-			<width>60</width>
+            <posY>112</posY>
+			<width>90</width>
 			<align>left</align>
             <textcolor>#amped.textdim.color</textcolor>
             <label>#yrWeather.selectedLocation.temperature</label>
@@ -163,9 +163,9 @@
             <description>Weather image</description>
             <type>image</type>
             <id>89561</id>
-            <posY>75</posY>
-			<width>45</width>
-            <height>45</height>
+            <posY>112</posY>
+			<width>67</width>
+            <height>67</height>
             <texture>#yrWeather.selectedLocation.weatherIcon</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <animation effect="slide" start="900,0" end="-30,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
@@ -173,4 +173,4 @@
             <visible>Plugin.IsEnabled(yrWeather)+string.equals(#yrWeather.selectedLocation.location)+!Window.IsVisible(0)+!Window.IsVisible(34)+!Window.IsVisible(35)+!Window.IsVisible(8888)+!Window.IsVisible(88883)+!Window.IsVisible(88884)+!Window.IsVisible(88885)+!Window.IsVisible(88886)+!Window.IsVisible(88887)+!Window.IsVisible(888811)+!Window.IsVisible(600)</visible>
         </control> -->
     </controls>
-</window>
+</window>

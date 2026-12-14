@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>7988</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <control Style="Background">
+            <type>image</type>
+            <id>0</id>
+            <posY>0</posY>
+            <height>720</height>
+            <texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+            <colordiffuse>60ffffff</colordiffuse>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Dialog Bg">
+            <type>image</type>
+            <id>0</id>
+            <posY>190</posY>
+            <height>230</height>
+            <texture>dialog_background.png</texture>
+        </control>
+		<control Style="Title Label">
+            <description>dialog Heading</description>
+            <type>fadelabel</type>
+            <id>2</id>
+            <posY>220</posY>
+			<height>35</height>
+            <label>934</label>
+            <font>font16</font>
+        </control>
+		<control Style="Background">
+            <description>Rating value</description>
+            <type>label</type>
+            <id>4</id>
+            <posY>270</posY>
+            <label>#myfilms.rating</label>
+			<align>center</align>
+            <textcolor>FFFFC70F</textcolor>
+        </control>
+		<control Style="Center">
+            <description>OK button</description>
+            <type>button</type>
+            <id>12</id>
+            <posY>360</posY>
+            <textYOff>7</textYOff>
+            <textureFocus>dialogue_ok_focus.png</textureFocus>
+            <textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+            <label>-</label>
+            <onleft>11</onleft>
+            <onright>10</onright>
+            <onup>11</onup>
+            <ondown>10</ondown>
+        </control>
+      </control>
+		<control Style="Dialog Narrow">
+		<type>group</type>
+		<description>rating/button group</description>
+		<posY>320</posY>
+		<dimColor>ffffffff</dimColor>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <control>
+            <description>left button</description>
+            <type>button</type>
+            <id>11</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_left_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>12</onleft>
+            <onright>10</onright>
+            <onup>12</onup>
+            <ondown>12</ondown>
+        </control>
+		<control>
+            <type>imagelist</type>
+            <id>100</id>
+            <width>200</width>
+            <height>27</height>
+            <textureWidth>20</textureWidth>
+            <textureHeight>20</textureHeight>
+            <subitems>
+                <subitem>greystar.png</subitem>
+                <subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <percentage>#myfilms.rating</percentage>
+            <imagesToDraw>10</imagesToDraw>
+        </control>
+		<control>
+            <description>right button</description>
+            <type>button</type>
+            <id>10</id>
+            <width>26</width>
+            <height>27</height>
+            <textureFocus>arrow_round_right_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+            <label />
+            <onleft>11</onleft>
+            <onright>12</onright>
+            <onup>12</onup>
+            <ondown>12</ondown>
+        </control>
+      </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

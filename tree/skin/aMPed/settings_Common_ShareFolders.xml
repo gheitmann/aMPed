@@ -28,7 +28,7 @@
             <type>image</type>
             <description>Logo Image</description>
             <id>0</id>
-            <posY>485</posY>
+            <posY>727</posY>
 			<texture>DefaultFolderBig.png</texture>
             <border></border>
             <animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
@@ -45,7 +45,7 @@
 	<control Style="SettingsL">
 		<description>buttons</description>
 		<type>group</type>
-		<posY>160</posY>
+		<posY>240</posY>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -65,7 +65,7 @@
         <label>300063</label>
         <onright>43</onright>
         <onup>6</onup>
-        <width>180</width>
+        <width>270</width>
         <onright>43</onright>
       </control>
       <control>
@@ -74,7 +74,7 @@
         <id>4</id>
         <label>300064</label>
         <onright>43</onright>
-        <width>180</width>
+        <width>270</width>
         <onright>43</onright>
       </control>
       <control>
@@ -83,7 +83,7 @@
         <id>5</id>
         <label>2076</label>
         <onright>43</onright>
-        <width>180</width>
+        <width>270</width>
         <onright>43</onright>
       </control>
       <control>
@@ -93,7 +93,7 @@
         <label>868</label>
         <onright>43</onright>
         <ondown>40</ondown>
-        <width>180</width>
+        <width>270</width>
         <onright>43</onright>
       </control>
 		<control Style="Title2">
@@ -133,7 +133,7 @@
 	<control Style="SettingsR">
       <description>Folders Group</description>
       <type>group</type>
-		<posY>160</posY>
+		<posY>240</posY>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
         <layout>StackLayout(0,Vertical,true)</layout>
@@ -156,8 +156,8 @@
 		  <description>Folder info label</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>20</posX>
-		  <posY>635</posY>
+		  <posX>30</posX>
+		  <posY>952</posY>
 		  <label>#(L(300072)):</label>
           <font>font16</font>
 		</control>
@@ -175,8 +175,8 @@
 		  <description>Folder info label</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>320</posX>
-		  <posY>510</posY>
+		  <posX>480</posX>
+		  <posY>765</posY>
 		  <label>#(L(300072))</label>
           <font>font16</font>
 			<align>right</align>

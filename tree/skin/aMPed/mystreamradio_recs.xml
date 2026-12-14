@@ -56,10 +56,10 @@
 			<description>Recording Channel</description>
 			<type>image</type>
 			<id>21</id>
-			<posX>90</posX>
-			<posY>425</posY>
-			<width>80</width>
-			<height>80</height>
+			<posX>135</posX>
+			<posY>637</posY>
+			<width>120</width>
+			<height>120</height>
 			<texture>#DBOX.Record.Prev</texture>
 			<onleft>50</onleft>
 			<onright>50</onright>

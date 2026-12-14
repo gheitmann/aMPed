@@ -35,9 +35,9 @@
 			<description>Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>470</posY>
-			<width>238</width>
-			<height>225</height>
+			<posY>705</posY>
+			<width>357</width>
+			<height>337</height>
 			<texture>basic_button_nofocus.png</texture>
 			<colordiffuse>#amped.bg.color</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -47,9 +47,9 @@
 			<description>Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>470</posY>
-			<width>238</width>
-			<height>225</height>
+			<posY>705</posY>
+			<width>357</width>
+			<height>337</height>
 			<texture>basic_button_focus.png</texture>
 			<colordiffuse>#amped.button.color</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -61,9 +61,9 @@
 			<description>CD Cover</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>514</posY>
-			<width>200</width>
-			<height>127</height>
+			<posY>771</posY>
+			<width>300</width>
+			<height>190</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>CDcover.png</texture>
@@ -74,9 +74,9 @@
 			<description>music logo</description>
 			<type>image</type>
 			<id>3336</id>
-			<posY>520</posY>
-			<width>210</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>315</width>
+			<height>168</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>#Play.Current.Thumb</texture>
@@ -87,9 +87,9 @@
 			<description>music logo</description>
 			<type>image</type>
 			<id>3336</id>
-			<posY>520</posY>
-			<width>192</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>288</width>
+			<height>168</height>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">7</border>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
@@ -100,9 +100,9 @@
 			<description>music logo</description>
 			<type>image</type>
 			<id>3339</id>
-			<posY>520</posY>
-			<width>210</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>315</width>
+			<height>168</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>#Play.Current.ArtistThumb</texture>
@@ -112,9 +112,9 @@
 			<description>Missing music logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>520</posY>
-			<width>210</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>315</width>
+			<height>168</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>missing_coverart_music.png</texture>
@@ -124,9 +124,9 @@
 			<description>Missing Radio logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>520</posY>
-			<width>210</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>315</width>
+			<height>168</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>hover_my Streamradio.png</texture>
@@ -136,9 +136,9 @@
 			<description>CD Cover Shine</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>520</posY>
-			<width>197</width>
-			<height>123</height>
+			<posY>780</posY>
+			<width>295</width>
+			<height>184</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
 			<texture>CDcover_shine.png</texture>
@@ -149,9 +149,9 @@
             <description>FANART PLAYING IMAGE 1</description>
             <id>897688</id>
             <type>image</type>
-			<posY>520</posY>
-			<width>192</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>288</width>
+			<height>168</height>
             <texture>#fanarthandler.music.backdrop1.play</texture>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
             <visible>Player.hasmedia+control.isvisible(91919295)+control.isvisible(91919294)</visible>
@@ -163,9 +163,9 @@
             <description>FANART PLAYING IMAGE 2</description>
             <id>897689</id>
             <type>image</type>
-			<posY>520</posY>
-			<width>192</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>288</width>
+			<height>168</height>
             <texture>#fanarthandler.music.backdrop2.play</texture>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
             <visible>Player.hasmedia+control.isvisible(91919296)+control.isvisible(91919294)</visible>
@@ -179,9 +179,9 @@
 			<description>video preview window</description>
 			<type>videowindow</type>
 			<id>99</id>
-			<posY>520</posY>
-			<width>192</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>288</width>
+			<height>168</height>
 			<action>18</action>
 			<textureFocus>tv_green_border.png</textureFocus>
 			<keepaspectratio>yes</keepaspectratio>
@@ -198,9 +198,9 @@
 				<type>label</type>
 				<description>Current PlayTime</description>
 				<id>3338</id>
-				<posY>487</posY>
-				<width>230</width>
-				<height>30</height>
+				<posY>730</posY>
+				<width>345</width>
+				<height>45</height>
 				<label>#currentplaytime</label>
 				<textcolor>#amped.textf.color</textcolor>
 				<valign>middle</valign>
@@ -213,9 +213,9 @@
                 <description>play logo</description>
                 <type>image</type>
                 <id>0</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_play.png</texture>
                 <visible>player.playing</visible>
             </control>
@@ -223,9 +223,9 @@
                 <description>Pause logo</description>
                 <type>image</type>
                 <id>0</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_pause.png</texture>
                 <visible>player.paused</visible>
             </control>
@@ -233,9 +233,9 @@
                 <description>FF logo</description>
                 <type>image</type>
                 <id>0</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_fastforward.png</texture>
                 <visible>player.forwarding</visible>
             </control>
@@ -243,9 +243,9 @@
                 <description>RW logo</description>
                 <type>image</type>
                 <id>0</id>
-                <posY>490</posY>
-                <width>26</width>
-                <height>26</height>
+                <posY>735</posY>
+                <width>39</width>
+                <height>38</height>
                 <texture>logo_rewind.png</texture>
                 <visible>player.rewinding</visible>
             </control>
@@ -253,9 +253,9 @@
                 <description>scrolling info label</description>
                 <type>fadelabel</type>
                 <id>0</id>
-                <posY>635</posY>
-				<width>200</width>
-                <height>30</height>
+                <posY>952</posY>
+				<width>300</width>
+                <height>45</height>
                 <align>left</align>
                 <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.Album\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
                 <textcolor>#amped.text2f.color</textcolor>
@@ -266,9 +266,9 @@
                 <description>scrolling info label (mvCentral)</description>
                 <type>fadelabel</type>
                 <id>0</id>
-                <posY>635</posY>
-				<width>200</width>
-                <height>30</height>
+                <posY>952</posY>
+				<width>300</width>
+                <height>45</height>
                 <align>left</align>
                 <label>#Play.Current.Title\r#Play.Current.Artist\r#Play.Current.mvArtist\r#Play.Current.Album\r#Play.Current.mvAlbum\r#Play.Current.Track\r#Play.Current.Duration\r#Play.Current.Genre\r#Play.Current.Year\r#Play.Current.Director</label>
                 <textcolor>#amped.text2f.color</textcolor>

@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>29054</id>
+  <defaultcontrol>13</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>true</disabletopbar>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+   <!--
+         *******************************************************************************
+   NOTE: *** DO NOT USE Animations in controls that use #mvCentral.Play.Started,true ***
+         *******************************************************************************
+   -->
+    <!-- ********************   Video / Artist Intro   ************************ -->
+	<control>
+		<description>Now Playing group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<visible>[string.equals(#Youtube.fm.FullScreen.ShowTitle,true)|player.paused]+!window.isosdvisible</visible>
+		<control Style="Background">
+            <description>background</description>
+            <type>image</type>
+			<id>117</id>
+            <posX>0</posX>
+			<posY>390</posY>
+            <height>330</height>
+            <texture>overlay_bottom.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+        </control>
+ 		<control>
+			<description>Youtube.fm Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>550</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>hover_youtubefm.png</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+       <control Style="Ticker3">
+			<id>171</id>
+			<description>Now Playing Label</description>
+			<type>fadelabel</type>
+			<posX>100</posX>
+			<posY>585</posY>
+			<textcolor>#amped.text2f.color</textcolor>            
+			<label>4540</label>
+			<font>font16</font>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>620</posY>
+			<font>font16</font>
+			<label>#Youtube.fm.NowPlaying.Video.Title</label>
+			<textcolor>#amped.textf.color</textcolor>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <posX>30</posX>
+			<posY>660</posY>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+        </control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Artist Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>670</posY>
+			<label>#Youtube.fm.NowPlaying.Artist.Name</label>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Artist Image</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Artist.Image</texture>
+			<border></border>
+            <animation effect="fade" start="100" end="0" time="250" delay="2500" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="100,100" end="1,1" time="500" delay="2500" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Video Image</description>
+			<type>image</type>
+			<posY>480</posY>
+            <keepaspectratio>yes</keepaspectratio>
+ 			<texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Video.Image</texture>
+			<border></border>
+			<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle,true)+!player.paused+!window.isosdvisible</visible>
+            <animation effect="fade" start="100" end="0" time="250" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="2500" condition="string.equals(#Youtube.fm.FullScreen.ShowTitle,true)">conditional</animation>
+		</control>
+	</control>
+	<control>
+		<description>Playing Next group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)+!window.isosdvisible</visible>
+		<control>
+			<id>1</id>
+			<description>Playing Next Label</description>
+			<type>fadelabel</type>
+			<posX>100</posX>
+			<posY>585</posY>
+			<textcolor>#amped.text2f.color</textcolor>            
+			<label>209</label>
+			<font>font16</font>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+		</control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Next Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>635</posY>
+			<font>font16</font>
+			<textcolor>#amped.textf.color</textcolor>            
+			<label>#Youtube.fm.Next.Video.Title</label>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+		</control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <posX>30</posX>
+			<posY>660</posY>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#Youtube.fm.Next.Video.Rating</percentage>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+        </control>
+		<control Style="OSD Title">
+			<id>1</id>
+			<description>Next Artist Title Value</description>
+			<type>fadelabel</type>
+			<posX>30</posX>
+			<posY>670</posY>
+			<label>#Youtube.fm.Next.Artist.Name</label>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Next Artist Image</description>
+			<type>image</type>
+			<posY>480</posY>
+			<texture mask="Picturethumbmask.png">#Youtube.fm.Next.Artist.Image</texture>
+			<border></border>
+			<animation effect="fade" start="100" end="0" time="250" delay="7500" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+		</control>
+		<control Style="Thumb">
+			<id>1</id>
+			<description>Next Video Image</description>
+			<type>image</type>
+			<posY>480</posY>
+            <keepaspectratio>yes</keepaspectratio>
+			<visible>string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)+!window.isosdvisible+!player.paused</visible>
+			<border></border>
+ 			<texture mask="Picturethumbmask.png">#Youtube.fm.Next.Video.Image</texture>
+            <animation effect="fade" start="100" end="0" time="250" delay="10000" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+            <animation effect="zoom" start="1,1" end="100,100" time="500" delay="7500" condition="string.equals(#Youtube.fm.FullScreen.ShowNextTitle,true)">conditional</animation>
+		</control>
+	</control>
+
+	<!-- ********************   Progress Bar Top   ************************ -->
+        <control Style="Background">
+            <description>osd top overlay</description>
+            <type>image</type>
+            <id>111</id>
+            <height>150</height>
+            <texture>overlay_top.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <control Style="Background">
+            <description>progress bar background</description>
+            <type>image</type>
+            <id>104</id>
+            <posY>2</posY>
+            <height>20</height>
+            <texture>osd_progress_background.png</texture>
+			<colordiffuse>#amped.button.color</colordiffuse>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Background">
+            <description>TV Progress Bar</description>
+            <type>tvprogress</type>
+            <id>105</id>
+            <posY>8</posY>
+            <height>10</height>
+            <toptexture>osd_progress_indicator.png</toptexture>
+            <TextureOffsetY>16</TextureOffsetY>
+            <bottomtexture>-</bottomtexture>
+            <texturetick>-</texturetick>
+            <lefttexture>-</lefttexture>
+            <midtexture>-</midtexture>
+            <righttexture>-</righttexture>
+            <logotexture>-</logotexture>
+            <fillbackgroundtexture>-</fillbackgroundtexture>
+            <fillbgxoff>0</fillbgxoff>
+            <fillbgyoff>0</fillbgyoff>
+            <filltexture1>osd_progress_mid.png</filltexture1>
+            <filltexture2>osd_progress_mid_red.png</filltexture2>
+            <filltexture3>osd_progress_mid_orange.png</filltexture3>
+            <fillheight>8</fillheight>
+            <label>#percentage</label>
+            <label1>#percentage</label1>
+            <startlabel />
+            <endlabel />
+            <toplabel />
+            <textcolor>#amped.textf.color</textcolor>
+		    <visible>[window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)]+!window.isvisible(602)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control>
+            <description>Start Time Info</description>
+			<id>101</id>
+            <type>label</type>
+            <posX>20</posX>
+            <posY>20</posY>
+			<height>35</height>
+            <label>#currentplaytime</label>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+		<control Style="Align Right">
+            <description>End Time Info</description>
+			<id>102</id>
+            <type>label</type>
+            <posY>20</posY>
+			<height>35</height>
+            <label>#currentremaining</label>
+            <align>right</align>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+            <visible>window.isosdvisible|player.paused|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+            <animation effect="fade" time="250">windowopen</animation>
+        </control>
+        <!-- END OF these elements need condition visibility for OSD IS VISIBLE -->
+		<control Style="Background">
+            <description>row 1 label</description>
+            <type>label</type>
+            <id>10</id>
+            <posY>20</posY>
+			<height>35</height>
+            <label>-</label>
+            <align>center</align>
+            <font>font14</font>
+            <textcolor>white</textcolor>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+		<control Style="Background">
+            <description>row 2 label</description>
+            <type>label</type>
+            <id>11</id>
+            <posY>80</posY>
+			<height>35</height>
+            <label>-</label>
+            <font>font14</font>
+            <align>center</align>
+            <textcolor>black</textcolor>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+		<control Style="Background">
+            <description>row 3 label</description>
+            <type>label</type>
+            <id>12</id>
+            <posY>140</posY>
+			<height>35</height>
+            <label>-</label>
+            <font>font14</font>
+            <textcolor>black</textcolor>
+            <align>center</align>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <control>
+            <type>image</type>
+            <id>502</id>
+            <posX>526</posX>
+            <posY>96</posY>
+            <texture>video.action.forbidden.png</texture>
+            <colorkey>0</colorkey>
+            <colordiffuse>White</colordiffuse>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <!-- common volume gfx -->
+        <control>
+            <type>image</type>
+            <id>500</id>
+            <posX>130</posX>
+            <posY>60</posY>
+			<width>25</width>
+			<height>25</height>
+            <texture>volume.states.mute.png</texture>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <control>
+            <type>volumebar</type>
+            <id>501</id>
+            <posX>20</posX>
+            <posY>65</posY>
+            <align>left</align>
+            <height>16</height>
+            <imageHeight>3</imageHeight>
+            <texture>volume.states.png</texture>
+            <colordiffuse>White</colordiffuse>
+            <visible>no</visible>
+            <animation effect="fade" time="250">visiblechange</animation>
+        </control>
+        <import>common.play.xml</import>
+    </controls>
+</window>

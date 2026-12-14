@@ -198,7 +198,7 @@
         <control Style="Cover Icons">
             <description>Artist Image (Icons View)</description>
             <id>500</id>
-			<posY>220</posY>
+			<posY>330</posY>
             <type>image</type>
             <texture>#selectedthumb</texture>
         </control>
@@ -208,10 +208,10 @@
             <description>Progress Bar Like/Dislike Percent</description>
             <type>progress</type>
             <id>20</id>
-            <posX>30</posX>
-            <posY>505</posY>
-            <width>200</width>
-            <height>21</height>
+            <posX>45</posX>
+            <posY>757</posY>
+            <width>300</width>
+            <height>31</height>
             <texturebg>osd_progress_background.png</texturebg>
             <label>#Youtube.fm.Curent.Video.PercentLike</label>            
             <onlymidtexture>yes</onlymidtexture>
@@ -227,7 +227,7 @@
 			<type>fadelabel</type>
 			<description>Likes</description>
 			<id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<label>#(iif(neq(#Youtube.fm.Curent.Video.NumLike ,' '),'#Youtube.fm.Translation.Like.Label: #Youtube.fm.Curent.Video.NumLike #Youtube.fm.Translation.Dislike.Label: #Youtube.fm.Curent.Video.NumDisLike',''))</label>
 			<visible>!string.equals(#Youtube.fm.Curent.Video.NumLike,)+![facadeview.smallicons|facadeview.largeicons]</visible>

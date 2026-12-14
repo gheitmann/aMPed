@@ -6,8 +6,8 @@
       <description>BG</description>
       <type>image</type>
       <id>1</id>
-      <width>1920</width>
-      <height>1080</height>
+      <width>2880</width>
+      <height>1620</height>
       <texture>background.png</texture>
     </control>
     
@@ -15,19 +15,19 @@
       <description>panel</description>
       <type>image</type>
       <id>0</id>
-      <posX>5</posX>
-      <posY>140</posY>
-      <width>618</width>
-      <height>940</height>
+      <posX>7</posX>
+      <posY>210</posY>
+      <width>927</width>
+      <height>1410</height>
       <texture>background_glass_menu_area.png</texture>
     </control>
     
     <control>
       <type>label</type>
       <id>1</id>
-      <posX>152</posX>
-      <posY>225</posY>
-      <width>500</width>
+      <posX>228</posX>
+      <posY>337</posY>
+      <width>750</width>
       <label>Extras</label>
       <textcolor>00b7ff</textcolor>
       <font>font18</font>
@@ -36,8 +36,8 @@
     <control>
       <description>buttons</description>
       <type>group</type>
-      <posX>122</posX>
-      <posY>321</posY>
+      <posX>183</posX>
+      <posY>481</posY>
       <dimColor>ffffffff</dimColor>
       <layout>StackLayout(7, Vertical, true)</layout>
       <control Style="SettingsButton">

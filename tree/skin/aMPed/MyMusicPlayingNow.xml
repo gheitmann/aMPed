@@ -26,7 +26,7 @@
       <type>label</type>
       <description>Dummy label to cause focus on top tracks / related tracks</description>
       <id>888</id>
-      <posX>1158</posX>
+      <posX>1737</posX>
       <label>-</label>
     </control>
 
@@ -57,7 +57,7 @@
             <type>fadelabel</type>
             <description>Song label</description>
             <id>0</id>
-            <posY>130</posY>
+            <posY>195</posY>
 			<label>#(L(435)) #Play.Current.Track</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -91,7 +91,7 @@
             <type>progress</type>
             <description>track progress</description>
             <id>118</id>
-            <height>10</height>
+            <height>15</height>
             <innerheight>6</innerheight>
 			<label>#percentage</label>
 			<visible>player.hasmedia</visible>
@@ -101,7 +101,7 @@
             <description>Progress background</description>
             <type>image</type>
             <id>117</id>
-            <height>10</height>
+            <height>15</height>
             <texture>osd_progress_background.png</texture>
             <colordiffuse>#amped.button.color</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -121,8 +121,8 @@
             <type>label</type>
             <description>PlayTime / track duration</description>
             <id>1</id>
-			<posY>665</posY>
-            <height>30</height>
+			<posY>997</posY>
+            <height>45</height>
             <label>#currentplaytime/#duration</label>
             <textcolor>#amped.textf.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -137,10 +137,10 @@
 			<type>image</type>
 			<overlay>yes</overlay>
 			<id>601</id>
-			<posX>30</posX>
-			<posY>575</posY>
-			<width>90</width>
-			<height>90</height>
+			<posX>45</posX>
+			<posY>862</posY>
+			<width>135</width>
+			<height>135</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<valign>bottom</valign>
 			<align>center</align>
@@ -151,8 +151,8 @@
             <type>label</type>
             <description>Playing next label</description>
             <id>1</id>
-            <posX>130</posX>
-            <posY>635</posY>
+            <posX>195</posX>
+            <posY>952</posY>
             <label>4541</label>
             <font>font14</font>
              <textcolor>#amped.text2dim.color</textcolor>
@@ -164,18 +164,18 @@
             <type>fadelabel</type>
             <description>Dummy for next track (do not remove)</description>
             <id>121</id>
-            <posX>1225</posX>
-            <posY>1285</posY>
-            <width>380</width>
+            <posX>1837</posX>
+            <posY>1927</posY>
+            <width>570</width>
             <label>#Play.Next.Title</label>
         </control>
         <control>
             <type>fadelabel</type>
             <description>Dummy for Next Artist</description>
             <id>123</id>
-            <posX>1225</posX>
-            <posY>1169</posY>
-            <width>194</width>
+            <posX>1837</posX>
+            <posY>1753</posY>
+            <width>291</width>
             <label>#Play.Next.Artist</label>
             <align>left</align>
             <textcolor>80ffffff</textcolor>
@@ -184,8 +184,8 @@
             <type>label</type>
             <description>Playing next label</description>
             <id>20</id>
-            <posX>130</posX>
-            <posY>635</posY>
+            <posX>195</posX>
+            <posY>952</posY>
             <label>4541</label>
             <font>font14</font>
             <label>209</label>
@@ -198,9 +198,9 @@
             <type>fadelabel</type>
             <description>next artist label</description>
             <id>0</id>
-            <posX>25</posX>
-            <posY>670</posY>
-            <width>480</width>
+            <posX>37</posX>
+            <posY>1005</posY>
+            <width>720</width>
             <label>#Play.Next.Artist - #Play.Next.Title</label>
             <textcolor>#amped.textdiff.color</textcolor>
 			<visible>string.equals(#Play.Next.Artist)+!Control.hasfocus(4445)+!Control.hasfocus(4446)+![Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>0
@@ -211,8 +211,8 @@
 				<type>fadelabel</type>
 				<description>best album tracks label</description>
 				<id>29</id>
-				<posX>40</posX>
-				<posY>200</posY>
+				<posX>60</posX>
+				<posY>300</posY>
 				<label>33030</label>
 				<textcolor>#amped.text3f.color</textcolor>
 				<shadowAngle>45</shadowAngle>
@@ -225,10 +225,10 @@
 				<type>listcontrol</type>
 				<description>list of best album tracks</description>
 				<id>166</id>
-				<posX>30</posX>
-				<posY>240</posY>
-				<width>330</width>
-				<height>160</height>
+				<posX>45</posX>
+				<posY>360</posY>
+				<width>495</width>
+				<height>240</height>
 				<onright>4445</onright>
 				<ondown>155</ondown>
 				<onleft>1141</onleft>
@@ -241,7 +241,7 @@
 				<textureDownFocus>-</textureDownFocus>
 				<textureFocus>led.png</textureFocus>
 				<textureNoFocus>-</textureNoFocus>
-				<textureHeight>35</textureHeight>
+				<textureHeight>52</textureHeight>
 				<visible allowhiddenfocus="true">Control.hasfocus(166)|Control.hasfocus(155)</visible>
 				<animation effect="fade" time="250">visiblechange</animation>
 			</control>
@@ -250,8 +250,8 @@
 				<type>fadelabel</type>
 				<description>Similar tracks label</description>
 				<id>1</id>
-				<posX>40</posX>
-				<posY>380</posY>
+				<posX>60</posX>
+				<posY>570</posY>
 				<label>Similar tracks</label>
 				<textcolor>#amped.text3f.color</textcolor>
 				<shadowAngle>45</shadowAngle>
@@ -268,10 +268,10 @@
 				<onleft>1141</onleft>
 				<onright>4445</onright>
 				<ondown>166</ondown>
-				<posX>30</posX>
-				<posY>420</posY>
-				<width>330</width>
-				<height>160</height>
+				<posX>45</posX>
+				<posY>630</posY>
+				<width>495</width>
+				<height>240</height>
 				<textXOff>0</textXOff>
 				<image>-</image>
 				<textureUp>-</textureUp>
@@ -293,12 +293,12 @@
 			  <description>unknown rating1</description>
 			  <type>imagelist</type>
 			  <id>77</id>
-			  <posX>60</posX>
-			  <posY>250</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>375</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbad.png</subitem>
@@ -313,12 +313,12 @@
 			  <description>unknown rating2</description>
 			  <type>imagelist</type>
 			  <id>78</id>
-			  <posX>60</posX>
-			  <posY>290</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>435</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbad.png</subitem>
@@ -333,12 +333,12 @@
 			  <description>unknown rating3</description>
 			  <type>imagelist</type>
 			  <id>79</id>
-			  <posX>60</posX>
-			  <posY>330</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>495</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbad.png</subitem>
@@ -353,12 +353,12 @@
 			  <description>existent rating1</description>
 			  <type>imagelist</type>
 			  <id>80</id>
-			  <posX>60</posX>
-			  <posY>250</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>375</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -373,12 +373,12 @@
 			  <description>existent rating2</description>
 			  <type>imagelist</type>
 			  <id>81</id>
-			  <posX>60</posX>
-			  <posY>290</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>435</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -393,12 +393,12 @@
 			  <description>existent rating3</description>
 			  <type>imagelist</type>
 			  <id>82</id>
-			  <posX>60</posX>
-			  <posY>330</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>495</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -413,12 +413,12 @@
 			  <description>known rating1</description>
 			  <type>imagelist</type>
 			  <id>83</id>
-			  <posX>60</posX>
-			  <posY>250</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>375</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbetter.png</subitem>
@@ -433,12 +433,12 @@
 			  <description>known rating2</description>
 			  <type>imagelist</type>
 			  <id>84</id>
-			  <posX>60</posX>
-			  <posY>290</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>435</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbetter.png</subitem>
@@ -453,12 +453,12 @@
 			  <description>known rating3</description>
 			  <type>imagelist</type>
 			  <id>85</id>
-			  <posX>60</posX>
-			  <posY>330</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>495</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>starbetter.png</subitem>
@@ -473,12 +473,12 @@
 			  <description>famous rating1</description>
 			  <type>imagelist</type>
 			  <id>87</id>
-			  <posX>60</posX>
-			  <posY>250</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>375</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -493,12 +493,12 @@
 			  <description>famous rating2</description>
 			  <type>imagelist</type>
 			  <id>88</id>
-			  <posX>60</posX>
-			  <posY>290</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>435</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -513,12 +513,12 @@
 			  <description>famous rating3</description>
 			  <type>imagelist</type>
 			  <id>89</id>
-			  <posX>60</posX>
-			  <posY>330</posY>
-			  <width>142</width>
-			  <height>35</height>
-			  <textureWidth>10</textureWidth>
-			  <textureHeight>10</textureHeight>
+			  <posX>90</posX>
+			  <posY>495</posY>
+			  <width>213</width>
+			  <height>52</height>
+			  <textureWidth>15</textureWidth>
+			  <textureHeight>15</textureHeight>
 			  <subitems>
 				<subitem>greystar.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -541,10 +541,10 @@
             <control>
                 <description>group element</description>
                 <type>group</type>
-                <posX>40</posX>
-                <posY>190</posY>
+                <posX>60</posX>
+                <posY>285</posY>
 				<layout>StackLayout(0,Vertical,true)</layout>
-				<width>230</width>
+				<width>345</width>
                 <visible>!Control.hasfocus(166)+!Control.hasfocus(155)</visible>
 				<animation effect="fade" time="250">visiblechange</animation>
 				<animation effect="fade" time="200">WindowOpen</animation>
@@ -557,8 +557,8 @@
 				<textureNoFocus>-</textureNoFocus>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>136</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -574,8 +574,8 @@
 				<textureNoFocus>-</textureNoFocus>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>5</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -591,8 +591,8 @@
 				<textureNoFocus>-</textureNoFocus>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>Lyrics</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -609,8 +609,8 @@
 				<textureNoFocus>-</textureNoFocus>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>137</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -627,8 +627,8 @@
 				<textureNoFocus>-</textureNoFocus>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
 				<hyperlink>29050</hyperlink>
 				<hyperlinkParameter>ARTISTVIDEOS:#Play.Current.Title</hyperlinkParameter>
 				<label>Youtube.fm</label>
@@ -647,8 +647,8 @@
 			    <colordiffuse>ffffffff</colordiffuse>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>484</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -665,8 +665,8 @@
 			    <colordiffuse>ffffffff</colordiffuse>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
                 <label>483</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -683,8 +683,8 @@
 			    <colordiffuse>ffffffff</colordiffuse>
 				<textXOff>25</textXOff>
 				<textYOff>5</textYOff>
-				<width>230</width>
-				<height>33</height>
+				<width>345</width>
+				<height>49</height>
 				<label>#(string.rtrim(L(435),':'))</label>
                 <onleft>166</onleft>
                 <onright>166</onright>
@@ -713,7 +713,7 @@
 			<description>Artist Born (4x3)</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posY>450</posY>
+			<posY>675</posY>
             <label>#(L(686)) #Play.ArtistInfo.Born</label>
 			<textcolor>#amped.text2dim.color</textcolor>
             <visible>!control.isvisible(10101)+string.equals(#Play.ArtistInfo.Born)+Control.hasfocus(4445)</visible>
@@ -745,7 +745,7 @@
             <type>fadelabel</type>
             <description>Detail ticker</description>
             <id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
             <label>#(L(175)) #Play.ArtistInfo.Tones</label>
 			<textcolor>#amped.text1nf.color</textcolor>
             <visible>Control.hasfocus(4445)+string.equals(#Play.ArtistInfo.Tones)</visible>
@@ -769,16 +769,16 @@
             <type>imagelist</type>
             <description>Album Rating</description>
             <id>1</id>
-			<posY>470</posY>
+			<posY>705</posY>
             <subitems>
                 <subitem>starbad.png</subitem>
                 <subitem>stargood.png</subitem>
             </subitems>
             <imagesToDraw>10</imagesToDraw>
-			<width>200</width>
-			<height>12</height>
-			<textureWidth>12</textureWidth>
-			<textureHeight>12</textureHeight>
+			<width>300</width>
+			<height>18</height>
+			<textureWidth>18</textureWidth>
+			<textureHeight>18</textureHeight>
             <percentage>#Play.AlbumInfo.Rating</percentage>
             <visible>string.equals(#Play.AlbumInfo.Rating)+Control.hasfocus(4446)</visible>
         </control>
@@ -810,7 +810,7 @@
             <type>fadelabel</type>
             <description>Detail ticker</description>
             <id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
             <label>#(L(175)) #Play.AlbumInfo.Tones</label>
 			<textcolor>#amped.text1nf.color</textcolor>
             <visible>Control.hasfocus(4446)+string.equals(#Play.AlbumInfo.Tones)</visible>
@@ -834,7 +834,7 @@
 			<description>Genre (4x3)</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posY>450</posY>
+			<posY>675</posY>
             <label>#(L(174)) #Play.Current.Genre #(iif(neq(#Play.Current.Composer,''),'Composer: #Play.Current.Composer','')) #(iif(neq( #Play.Current.Conductor,''),'Conductor: #Play.Current.Conductor',''))</label>
 			<textcolor>#amped.text2dim.color</textcolor>
             <visible>!control.isvisible(10101)+string.equals(#Play.Current.Genre)+[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>
@@ -868,7 +868,7 @@
             <type>fadelabel</type>
             <description>Detail ticker</description>
             <id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
             <label>#(iif(neq(#Play.Current.DateAdded,''),string.format('{0} {1} | ', L(1230), #Play.Current.DateAdded),''))#(iif(neq(#Play.Current.TimesPlayed,''),'Played: #Play.Current.TimesPlayedx | ',''))#(iif(neq(#Play.Current.DateLastPlayed,''),string.format('{0} {1} | ', L(1231), #Play.Current.DateLastPlayed),''))</label>
 			<textcolor>#amped.text1nf.color</textcolor>
             <visible>[Control.hasfocus(4447)|Control.hasfocus(4448)]</visible>

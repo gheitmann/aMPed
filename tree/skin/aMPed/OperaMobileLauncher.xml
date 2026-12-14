@@ -15,35 +15,35 @@
       <type>label</type>
       <label>Press Back to leave this window.</label>
       <id>0</id>
-      <posY>200</posY>
+      <posY>300</posY>
       <align>center</align>
     </control>
 	<control Style="Background">
       <type>label</type>
       <label>Opera Mobile is probably closed.</label>
       <id>0</id>
-      <posY>230</posY>
+      <posY>345</posY>
       <align>center</align>
     </control>
 	<control Style="Background">
       <type>label</type>
       <label>This screen will only show when</label>
       <id>0</id>
-      <posY>290</posY>
+      <posY>435</posY>
       <align>center</align>
     </control>
 	<control Style="Background">
       <type>label</type>
       <label>you have button forwarding enabled</label>
       <id>0</id>
-      <posY>320</posY>
+      <posY>480</posY>
       <align>center</align>
     </control>
 	<control Style="Background">
       <type>label</type>
       <label>Key forwarded: #keypressed</label>
       <id>0</id>
-      <posY>380</posY>
+      <posY>570</posY>
       <align>center</align>
     </control>
   </controls>

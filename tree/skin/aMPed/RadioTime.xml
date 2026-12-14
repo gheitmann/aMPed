@@ -22,8 +22,8 @@
 			<description>Background Overlay for Wall Thumbs</description>
             <id>0</id>
             <type>image</type>
-            <posY>127</posY>
-            <height>504</height>
+            <posY>190</posY>
+            <height>756</height>
             <dimColor>50ffffff</dimColor>
             <texture>background.png</texture>
             <keepaspectratio>no</keepaspectratio>
@@ -62,8 +62,8 @@
 			<description>meta label</description>
 			<type>label</type>
 			<id>47</id>
-			<posX>30</posX>
-			<posY>635</posY>
+			<posX>45</posX>
+			<posY>952</posY>
 			<label>Playing: #RadioTime.Selected.NowPlaying</label>
 			<textcolor>#amped.text1dim.color</textcolor>
 			<visible>string.equals(#RadioTime.Selected.NowPlaying,true)</visible>
@@ -72,7 +72,7 @@
 			<description>Bit Rate</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 		    <font>font14</font>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<label>#selecteditem2 kb</label>
@@ -82,7 +82,7 @@
 			<description>Format</description>
 			<type>textboxscrollup</type>
 			<id>47</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<font>font14</font>
 			<label>#RadioTime.Selected.Format</label>
 			<textcolor>#amped.textdim.color</textcolor>

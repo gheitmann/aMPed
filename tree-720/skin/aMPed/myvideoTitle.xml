@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>25</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my videos.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #view</define>
+    <define>#topitem:#itemcount #view</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>string.equals(#groupmovielist)+facadeview.list</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+        <import>common.facade.video.title.xml</import>
+        <!-- Dummy Control 1011 in common.window.backdrop.xml determines visibility of big or small cover -->
+
+        <!-- Info Button/Menu -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+[string.equals(#plot)|string.equals(#cast)|!string.equals(#Actor.DateOfBirth.unknown)|string.equals(#Actor.Biography)]</visible>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+                <control>
+					<description>Change Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>9111</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <label>103</label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                </control>
+                <control>
+                    <description>Switch View</description>
+                    <type>menubutton</type>
+                    <id>5</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>6</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <description>Play DVD</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>341</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>7</ondown>
+                </control>
+				<control>
+					<description>Scan new videos</description>
+					<type>button</type>
+					<id>7</id>
+					<label>102</label>
+					<onright>50</onright>
+					<onup>6</onup>
+					<ondown>20</ondown>
+				</control>
+                <control>
+                    <description>Current Playlist</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>4555</label>
+                    <action>33</action>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>9</ondown>
+                    <onup>7</onup>
+                </control>
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>983</label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>10</ondown>
+                    <onup>20</onup>
+                    <ondown>10</ondown>
+                </control>
+				<control Style="Link">
+                    <description>Video Settings</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>5</label>
+                    <hyperlink>703</hyperlink>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>11</ondown>
+                    <onup>9</onup>
+                    <ondown>11</ondown>
+                </control>
+				<control Style="Link">
+                    <description>TV Shows</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <hyperlink>9811</hyperlink>
+                    <label>1300</label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10</onup>
+                    <ondown>8</ondown>
+                    <visible>plugin.isenabled(MP-TV Series)</visible>
+                </control>
+				<control Style="Link">
+					<description>Trailer (OnlineVideos)</description>
+					<type>button</type>
+					<id>8</id>
+					<label>5906</label>
+					<hyperlink>4755</hyperlink>
+					<hyperlinkParameter>site:IMDb Movie Trailers|search:#(iif(neq(#imdbnumber,''),#imdbnumber,#selecteditem))|return:Locked</hyperlinkParameter>
+					<onup>11</onup>
+					<ondown>9111</ondown>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<visible>plugin.isenabled(OnlineVideos)+string.equals(#selectedindex)</visible>
+				  </control>
+				  <control Style="Link">
+					<description>SubCentral</description>
+					<type>button</type>
+					<id>9111</id>
+					<label>Sub Central</label>
+					<hyperlink>84623</hyperlink>
+					<visible>plugin.isenabled(SubCentral)</visible>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<ondown>2</ondown>
+					<onup>8</onup>
+				  </control>
+            </control>
+        </control>
+		<control Style="Menu Group">
+			<description>Last Update group</description>
+			<type>group</type>
+			<posY>570</posY>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<dimColor>ffffffff</dimColor>
+			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+			<control>
+				<id>0</id>
+				<description>Last DB Update Label</description>
+				<label>1279</label>
+				<type>fadelabel</type>
+				<width>300</width>
+				<height>30</height>
+				<textcolor>#amped.textdiff.color</textcolor>
+			</control>
+			<control>
+				<id>0</id>
+				<description>Last DB Update Value</description>
+				<label>#lastupdate</label>
+				<type>fadelabel</type>
+				<width>300</width>
+				<height>30</height>
+				<textcolor>#amped.text2dim.color</textcolor>
+			</control>
+        </control>
+	<!-- Thumb/Cover Image  -->
+		<control Style="Cover">
+            <description>Cover - List View</description>
+            <type>image</type>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+			<visible>[facadeview.list|facadeview.album|control.hasfocus(4444)]</visible>
+        </control>
+		<control Style="Cover Icons">
+            <description>Cover - Icons View</description>
+            <type>image</type>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+		
+	<!-- Title/Rating Stars -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+		
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#rating</percentage>
+            <visible>!string.equals(#rating,0)</visible>
+        </control>
+		
+		<!-- Watched Icons -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>UnWatched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlayunwatched.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+            <visible>string.equals(#iswatched,no)+string.equals(#director)</visible>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Watched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlaywatched.png</texture>
+			<colordiffuse>#amped.played.color</colordiffuse>
+            <visible>string.equals(#iswatched,yes)+string.equals(#director)</visible>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'0'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+            <textcolor>#amped.played.color</textcolor>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,yes)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<!-- Actors Lists-->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#cast)+Control.hasfocus(4444)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#cast</label>
+            <visible>Control.hasfocus(4444)</visible>
+        </control>
+		<!-- Actors Icons -->
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#cast)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#cast</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+        </control>
+        <!--  Plot -->
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>Control.hasfocus(4444)</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Plot (Icons/Filmstrip no Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+        </control>
+        <control Style="Plot Media">
+            <description>Plot (Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+        </control>
+        <!--  Group/Actors Movie list -->
+        <control Style="Title2">
+            <description>Movies Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <posY>635</posY>
+            <label>#(L(342)): #(L(107))</label>
+            <visible>!string.equals(#groupmovielist,)</visible>
+        </control>
+        <!--  <control Style="Tagline">
+            <description>Movielist(List Layout)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <posY>670</posY>
+            <label>#groupmovielist</label>
+			<animation effect="slide" time="0" start="50,0" end="50,0" condition="!control.isvisible(10101)">conditional</animation>
+        </control>
+        <control Style="Plot Icons">
+            <description>Movielist (Icons/Filmstrip no Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(342)): #groupmovielist</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia+!string.equals(#Actor.Biography)+!string.equals(#groupmovielist,)</visible>
+        </control>
+        <control Style="Plot Media">
+            <description>Movielist (Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(342)): #groupmovielist</label>
+            <visible>[[facadeview.smallicons|facadeview.largeicons]|[facadeview.filmstrip+!Control.hasfocus(50)]]+Player.hasmedia+!string.equals(#Actor.Biography)+!string.equals(#groupmovielist,)</visible>
+        </control>
+        <control Style="Title3">
+			<description>Movielist (Filmstrip)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<posY>580</posY>
+            <label>#(L(342)): #groupmovielist</label>
+			<seperator>_____________</seperator>
+            <visible>[facadeview.filmstrip|facadeview.coverflow]+Control.hasfocus(50)+!string.equals(#Actor.Biography)+!string.equals(#groupmovielist,)</visible>
+        </control> -->
+
+    <!-- ********** Actor /Director  Info (View Only In Actors View)  ********** -->
+        <control Style="Actors List BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Actor.DateOfBirth)+Control.hasfocus(4444)</visible>
+        </control>
+        <control Style="Actors List">
+			<description>Person Date of Birth</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(686)) #Actor.DateOfBirth, #Actor.PlaceOfBirth</label>
+            <visible>string.equals(#Actor.DateOfBirth)+Control.hasfocus(4444)</visible>
+       </control>
+	   <!-- Actors Icons/Filmstrip/Coverflow Details-->
+        <control Style="Actors BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#Actor.DateOfBirth)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#(L(686)) #Actor.DateOfBirth, #Actor.PlaceOfBirth</label>
+            <visible>string.equals(#Actor.DateOfBirth)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+       </control>
+
+      <!-- Bio -->
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.Biography</label>
+            <visible>Control.hasfocus(4444)</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot Icons/Filmstrip/Coverflow No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.Biography</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#Actor.Biography</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+       </control>
+			  
+	<!--  Logos -->
+		<control Style="Logos">
+			<description>Logos group</description>
+			<type>group</type>
+			<layout>StackLayout(0, Horizontal, true)</layout>
+            <control>
+                <description>Certification (MPAA) Logo</description>
+                <type>image</type>
+                <id>0</id>
+                <width>57</width>
+                <height>37</height>
+                <texture>logos\ratings\#mpaarating.png</texture>
+                <keepaspectratio>yes</keepaspectratio>
+            </control>
+			<control>
+			  <description>Video codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Video resolution</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoResolution.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Aspect ratio</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AspectRatio.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio channels</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioChannels.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Subtitles</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\subtitles.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			  <visible>string.equals(#HasSubtitles,True)</visible>
+			</control>
+		 </control>
+        <!-- Detail ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>| #(iif(neq(#runtime,''),'#runtime | ',''))#(iif(neq(#year,''),'#year | ',''))#(iif(neq(#mpaarating ,'unknown'),'#mpaarating | ',''))#(iif(neq(#strrating ,'0'),'#strrating | ',''))#(iif(neq(#votes,''),string.format('{0} {1} | ', L(205), #votes),''))#(iif(neq(#genre,''),'#genre | ',''))#(iif(neq(#country,'unknown'),'#country | ',''))#(iif(neq(#director,''),string.format('{0} {1} | ', L(199), #director),''))#(iif(neq(#credits,'unknown'),string.format('{0} {1} | ', L(200), #credits),''))#(iif(neq(#studios,'unknown'),string.format('{0} {1} | ', L(1274), #studios),''))#(iif(neq(#language,'unknown'),string.format('{0} {1} | ', L(1275), #language),''))</label>
+            <visible>string.equals(#hideinfo,False)</visible>
+        </control>
+        <!-- <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>MovieList ticker</description>
+            <id>1</id>
+			<label>#(iif(neq(#groupmovielist,''),'#groupmovielist',''))</label>
+        </control> -->
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

@@ -7,9 +7,9 @@
 			<description>TV GUIDE Panel</description>
             <type>image</type>
             <id>2</id>
-            <posX>225</posX>
-            <posY>131</posY>
-            <height>392</height>
+            <posX>337</posX>
+            <posY>196</posY>
+            <height>588</height>
             <texture>-</texture>
         </control>
 		<control Style="Title Label">
@@ -21,10 +21,10 @@
             <description>Single Channel Image</description>
             <type>image</type>
             <id>33</id>
-			<posX>1699</posX>
-            <posY>1447</posY>
-            <width>80</width>
-            <height>80</height>
+			<posX>2548</posX>
+            <posY>2170</posY>
+            <width>120</width>
+            <height>120</height>
             <texture>-</texture>
 			<keepaspectratio>no</keepaspectratio>
             <visible>!Player.hasmedia</visible>
@@ -34,8 +34,8 @@
 			<description>TvGroup button</description>
 			<type>button</type>
 			<id>100</id>
-			<posY>50</posY>
-            <height>30</height>
+			<posY>75</posY>
+            <height>45</height>
 			<onleft>26</onleft>
 			<onup>100</onup>
 			<ondown>8</ondown>
@@ -58,11 +58,11 @@
             <description>time header background</description>
             <type>image</type>
             <id>0</id>
-            <posX>20</posX>
-            <posY>140</posY>
-            <width>1238</width>
-            <posY>85</posY>
-            <height>38</height>
+            <posX>30</posX>
+            <posY>210</posY>
+            <width>1857</width>
+            <posY>127</posY>
+            <height>57</height>
             <texture>-</texture>
             <colordiffuse>ccffffff</colordiffuse>
         </control>
@@ -70,9 +70,9 @@
             <description>time header background image template</description>
             <type>image</type>
             <id>90</id>
-            <posX>245</posX>
-            <posY>85</posY>
-            <height>40</height>
+            <posX>367</posX>
+            <posY>127</posY>
+            <height>60</height>
             <texture>menu_list_nofocus.png</texture>
         </control>
         <control>
@@ -80,9 +80,9 @@
             <description>time header label template</description>
             <type>label</type>
             <id>40</id>
-            <posX>225</posX>
-            <posY>85</posY>
-            <height>40</height>
+            <posX>337</posX>
+            <posY>127</posY>
+            <height>60</height>
 			<valign>middle</valign>
             <textcolor>#amped.text2f.color</textcolor>
             <animation effect="fade" time="0">WindowOpen</animation>
@@ -92,10 +92,10 @@
             <description>day spin control</description>
             <type>spincontrol</type>
             <id>6</id>
-            <posX>20</posX>
-            <posY>90</posY>
-            <width>20</width>
-            <height>30</height>
+            <posX>30</posX>
+            <posY>135</posY>
+            <width>30</width>
+            <height>45</height>
             <textcolor>#amped.text2f.color</textcolor>
             <showrange>no</showrange>
             <orientation>horizontal</orientation>
@@ -118,10 +118,10 @@
             <description>time interval spin control</description>
             <type>spincontrol</type>
             <id>8</id>
-            <posX>185</posX>
-            <posY>90</posY>
-            <width>20</width>
-            <height>30</height>
+            <posX>277</posX>
+            <posY>135</posY>
+            <width>30</width>
+            <height>45</height>
             <showrange>no</showrange>
             <orientation>horizontal</orientation>
             <align>center</align>
@@ -142,19 +142,19 @@
             <description>Channel template</description>
             <type>image</type>
             <id>20</id>
-            <posX>20</posX>
-            <posY>132</posY>
-            <width>207</width>
-            <height>39</height>
+            <posX>30</posX>
+            <posY>198</posY>
+            <width>310</width>
+            <height>58</height>
         </control>
         <control>
             <description>Channel image template</description>
             <type>image</type>
             <id>7</id>
-            <posX>4</posX>
-            <posY>6</posY>
-            <width>24</width>
-            <height>24</height>
+            <posX>6</posX>
+            <posY>9</posY>
+            <width>36</width>
+            <height>36</height>
             <zoom>no</zoom>
             <texture>defaultVideoBig.png</texture>
         </control>
@@ -162,10 +162,10 @@
             <description>channel Label template</description>
             <type>label</type>
             <id>18</id>
-            <posX>36</posX>
-            <posY>2</posY>
-            <width>200</width>
-            <height>25</height>
+            <posX>54</posX>
+            <posY>3</posY>
+            <width>300</width>
+            <height>37</height>
             <textcolor>#amped.textf.color</textcolor>
         </control>
         <!--        <control>
@@ -179,8 +179,8 @@
             <description>template for program title light area (not on now)</description>
             <type>label</type>
             <id>24</id>
-			<posX>5</posX>
-			<posY>2</posY>
+			<posX>7</posX>
+			<posY>3</posY>
             <visible>no</visible>
             <label>-</label>
             <font>font14</font>
@@ -191,8 +191,8 @@
             <description>vertical timeline arrows</description>
             <type>image</type>
             <id>25</id>
-            <posY>125</posY>
-            <width>40</width>
+            <posY>187</posY>
+            <width>60</width>
             <texture>tvguide_slider.png</texture>
             <colordiffuse>#amped.text2f.color</colordiffuse>
         </control>
@@ -201,8 +201,8 @@
             <type>label</type>
             <visible>no</visible>
             <id>26</id>
-			<posX>5</posX>
-			<posY>2</posY>
+			<posX>7</posX>
+			<posY>3</posY>
             <label>-</label>
             <font>font14</font>
             <textcolor>#amped.textf.color</textcolor>
@@ -218,10 +218,10 @@
             <description>Channel Logo</description>
             <type>image</type>
             <id>1</id>
-            <posX>60</posX>
-			<posY>570</posY>
-			<width>120</width>
-			<height>120</height>
+            <posX>90</posX>
+			<posY>855</posY>
+			<width>180</width>
+			<height>180</height>
             <texture>#TV.Guide.thumb</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
@@ -229,7 +229,7 @@
             <description>Current program title</description>
             <type>fadelabel</type>
             <id>13</id>
-            <posY>630</posY>
+            <posY>945</posY>
             <label>#TV.Guide.CompositeTitle</label>
             <font>font18</font>
             <textcolor>#amped.textf.color</textcolor>
@@ -246,7 +246,7 @@
             <description>Current program time</description>
             <type>label</type>
             <id>14</id>
-            <posY>670</posY>
+            <posY>1005</posY>
             <label>#TV.Guide.Time</label>
             <textcolor>#amped.text2f.color</textcolor>
         </control>
@@ -262,8 +262,8 @@
             <description>Current program genre</description>
             <type>fadelabel</type>
             <id>27</id>
-            <posY>670</posY>
-            <width>430</width>
+            <posY>1005</posY>
+            <width>645</width>
             <label>#TV.Guide.Genre</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -273,8 +273,8 @@
             <description>record pin</description>
             <type>image</type>
             <id>31</id>
-            <posX>180</posX>
-            <posY>650</posY>
+            <posX>270</posX>
+            <posY>975</posY>
             <texture>tvguide_record_button.png</texture>
             <visible>no</visible>
 			<animation effect="slide" time="250" start="0,0" end="-170,0" condition="Player.hasmedia+!control.hasfocus(10101)">conditional</animation>
@@ -285,10 +285,10 @@
             <description>TV Channel BG Panel - No Colors</description>
             <type>image</type>
             <id>0</id>
-            <posX>18</posX>
-            <posY>131</posY>
-            <height>388</height>
-            <width>207</width>
+            <posX>27</posX>
+            <posY>196</posY>
+            <height>582</height>
+            <width>310</width>
             <texture>backdrop_overlay.png</texture>
             <colordiffuse>#amped.button.color</colordiffuse>
 		    <visible>!skin.hassetting(#skin.tvguide.usecolorsforbuttons)</visible>
@@ -298,9 +298,9 @@
             <description>TV Guide BG Panel - No Colors</description>
             <type>image</type>
             <id>0</id>
-            <posX>224</posX>
-            <posY>131</posY>
-            <height>388</height>
+            <posX>336</posX>
+            <posY>196</posY>
+            <height>582</height>
             <texture>backdrop_overlay.png</texture>
             <colordiffuse>#amped.glass.color</colordiffuse>
 		    <visible>!skin.hassetting(#skin.tvguide.usecolorsforbuttons)</visible>

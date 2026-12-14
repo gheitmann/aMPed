@@ -59,7 +59,7 @@
             <description>Thumb</description>
             <type>image</type>
             <id>11111</id>
-            <posY>530</posY>
+            <posY>795</posY>
             <texture>#selectedthumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -74,8 +74,8 @@
             <description>Current program channel</description>
             <type>fadelabel</type>
             <id>17</id>
-            <posY>640</posY>
-            <width>330</width>
+            <posY>960</posY>
+            <width>495</width>
             <label>#TV.Scheduled.Channel</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -86,8 +86,8 @@
             <description>genre</description>
             <type>label</type>
             <id>17</id>
-            <posY>670</posY>
-            <width>330</width>
+            <posY>1005</posY>
+            <width>495</width>
             <label>#TV.Scheduled.Genre</label>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
@@ -95,4 +95,4 @@
         </control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

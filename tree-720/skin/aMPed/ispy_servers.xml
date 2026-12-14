@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<window>
+    <id>157800</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:iSpy</define>
+    <define property="true">#header.hover:hover_iSpy.png</define>
+    <define>#itemtext:#selectedindex/#itemcount #currentmodule</define>
+    <define>#topitem:#itemcount #currentmodule</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+
+	<!-- Image displaying a rolling snapshot of the selected servers cameras -->
+		<control Style="Backdrop Overlay">
+			<description>Image Overlay</description>
+            <id>500</id>
+			<type>image</type>
+            <texture>#selectedthumb</texture>
+            <zoom>yes</zoom>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+			<colordiffuse>ffffffff</colordiffuse>
+			<visible>!Control.isvisible(10103)</visible>
+            <animation effect="fade" time="450">WindowOpen</animation>
+            <animation effect="fade" time="450">WindowClose</animation>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+		</control>
+		<control Style="Backdrop Wide">
+			<description>Background for Text</description>
+            <id>500</id>
+			<type>image</type>
+            <texture>#selectedthumb</texture>
+            <zoom>yes</zoom>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+			<colordiffuse>ffffffff</colordiffuse>
+			<visible>Control.isvisible(10103)</visible>
+            <animation effect="fade" time="450">WindowOpen</animation>
+            <animation effect="fade" time="450">WindowClose</animation>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+		</control>
+        <import>common.window.backdrop.overlays.xml</import>
+       
+        <!-- List of servers -->
+        <control>
+            <type>group</type>
+            <visible>yes</visible>
+            <control>
+                <description>list of servers</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control>
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+                    <id>50</id>
+                    <onright>2</onright>
+                    <onleft>2</onleft>
+                </control>
+            </control>
+        </control>
+
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>group element</description>
+			<type>group</type>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+			<control>
+				<description>Show cameras</description>
+				<type>button</type>
+				<id>2</id>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<label>Show Cameras</label>
+			</control>
+		</control>
+	</control>
+        <import>common.mediaoverlay.xml</import>
+	</controls>
+</window>

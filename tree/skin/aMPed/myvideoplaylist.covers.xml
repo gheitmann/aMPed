@@ -179,8 +179,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'0'),' | #watchedcountx',''))</label>
             <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
@@ -192,8 +192,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
             <textcolor>#amped.played.color</textcolor>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
@@ -263,8 +263,8 @@
 			  <description>Video codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -272,8 +272,8 @@
 			  <description>Video resolution</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoResolution.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -281,8 +281,8 @@
 			  <description>Aspect ratio</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AspectRatio.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -290,8 +290,8 @@
 			  <description>Audio codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -299,8 +299,8 @@
 			  <description>Audio channels</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioChannels.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -308,8 +308,8 @@
 			  <description>Subtitles</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\subtitles.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			  <visible>string.equals(#HasSubtitles,True)</visible>

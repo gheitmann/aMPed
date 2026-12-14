@@ -99,7 +99,7 @@
 			<description>Subtitle</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>#selecteditem</label>
 			<visible>Control.hasfocus(50)+string.contains(#itemcount,#(L(462)))+!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)</visible>
 		</control>
@@ -107,7 +107,7 @@
 		<control Style="Ticker">
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>#SubCentral.Search.Source.Text, #SubCentral.Search.SearchType.Text, #(iif(eq(#SubCentral.Search.SearchType.Type,'IMDb'),'#SubCentral.Search.Media.IMDb.ID.Text',''))#(iif(eq(#SubCentral.Search.SearchType.Type,'Movie'),'#selecteditem2',''))</label>
 			<visible>![control.hasfocus(50)+string.contains(#itemcount,#(L(462)))]+Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>

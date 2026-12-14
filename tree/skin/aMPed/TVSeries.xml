@@ -78,8 +78,8 @@
             <type>image</type>
             <description>Channel/Genre Icons Layout</description>
             <id>0</id>
-			<posX>50</posX>
-            <width>250</width>
+			<posX>75</posX>
+            <width>375</width>
             <texture>#TVSeries.Logos</texture>
             <visible>Control.IsVisible(1240)+facadeview.smallicons+Control.hasfocus(50)</visible>
         </control> 
@@ -88,8 +88,8 @@
             <description>Series Banner</description>
             <type>image</type>
             <id>47</id>
-            <width>400</width>
-            <height>65</height>
+            <width>600</width>
+            <height>97</height>
             <texture>#TVSeries.SeriesBanner</texture>
 			<animation effect="fade" time="200">WindowClose</animation>
             <visible>Control.IsVisible(1237)+facadeview.list+!Control.IsVisible(1242)</visible>
@@ -193,10 +193,10 @@
             <description>Unwatched Icon (Series)</description>
             <type>image</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>643</posY>
-            <height>20</height>
-            <width>20</width>
+            <posX>30</posX>
+            <posY>964</posY>
+            <height>30</height>
+            <width>30</width>
             <texture>tvseries_UnWatched.png</texture>
             <visible>Control.IsVisible(1237)</visible>
             <textalign>right</textalign>
@@ -208,8 +208,8 @@
             <description>Series Episode Count (Series)</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posX>50</posX>
-            <width>340</width>
+            <posX>75</posX>
+            <width>510</width>
             <label>#TVSeries.Series.InfoPanelLine11Value</label>
             <visible>Control.IsVisible(1237)</visible>
         </control>
@@ -217,10 +217,10 @@
             <description>Unwatched Icon (Episodes)</description>
             <type>image</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>643</posY>
-            <height>20</height>
-            <width>20</width>
+            <posX>30</posX>
+            <posY>964</posY>
+            <height>30</height>
+            <width>30</width>
             <texture>tvseries_UnWatched.png</texture>
             <visible>Control.IsVisible(1239)</visible>
             <textalign>right</textalign>
@@ -232,8 +232,8 @@
             <description>Season Episode Count (Episodes)</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posX>50</posX>
-            <width>340</width>
+            <posX>75</posX>
+            <width>510</width>
             <label>#TVSeries.Episode.InfoPanelLine17Value</label>
             <visible>Control.IsVisible(1239)</visible>
         </control>
@@ -241,8 +241,8 @@
             <description>Season Episode Count (Season List)</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posX>50</posX>
-            <width>340</width>
+            <posX>75</posX>
+            <width>510</width>
             <label>#TVSeries.Season.InfoPanelLine1Value</label>
             <visible>Control.IsVisible(1238)</visible>
         </control>
@@ -250,10 +250,10 @@
             <description>Unwatched Icon (Season)</description>
             <type>image</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>643</posY>
-            <height>20</height>
-            <width>20</width>
+            <posX>30</posX>
+            <posY>964</posY>
+            <height>30</height>
+            <width>30</width>
             <texture>tvseries_UnWatched.png</texture>
             <visible>Control.IsVisible(1238)</visible>
             <textalign>right</textalign>
@@ -293,8 +293,8 @@
             <description>Current (Simple) View on Groups (List)</description>
             <type>fadelabel</type>
             <id>77</id>
-            <posX>30</posX>
-            <width>340</width>
+            <posX>45</posX>
+            <width>510</width>
             <label>#TVSeries.GroupCount #TVSeries.SimpleCurrentView</label>
             <visible>Control.isvisible(1240)</visible>
         </control>
@@ -302,8 +302,8 @@
             <description>Series Count (Groups)</description>
             <type>fadelabel</type>
             <id>77</id>
-            <posY>635</posY>
-            <width>340</width>
+            <posY>952</posY>
+            <width>510</width>
 			<label>#TVSeries.SeriesCount #(L(3019))</label>
             <font>font14</font>
             <textcolor>#amped.textdiff.color</textcolor>
@@ -395,7 +395,7 @@
 			<control Style="Menu Group">
                 <description>button group</description>
                 <type>group</type>
-                <posY>160</posY>
+                <posY>240</posY>
                 <layout>StackLayout(0,Vertical,true)</layout>
                 <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
                 <control>
@@ -521,7 +521,7 @@
 		<control Style="Menu Group">
 			<description>Last Update group</description>
 			<type>group</type>
-			<posY>570</posY>
+			<posY>855</posY>
 			<layout>StackLayout(0,Vertical,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
@@ -530,8 +530,8 @@
 				<description>Last Online Update Label</description>
 				<label>#TVSeries.Translation.LastOnlineUpdate.Label</label>
 				<type>fadelabel</type>
-				<width>300</width>
-				<height>30</height>
+				<width>450</width>
+				<height>45</height>
 				<textcolor>#amped.textdiff.color</textcolor>
 			</control>
 			<control>
@@ -539,8 +539,8 @@
 				<description>Last Online Update Value</description>
 				<label>#TVSeries.LastOnlineUpdate</label>
 				<type>fadelabel</type>
-				<width>300</width>
-				<height>30</height>
+				<width>450</width>
+				<height>45</height>
 				<textcolor>#amped.text2dim.color</textcolor>
 			</control>
         </control>
@@ -549,10 +549,10 @@
             <description>Big Episode Thumb</description>
             <type>image</type>
             <id>67</id>
-            <posX>35</posX>
-            <posY>255</posY>
-            <width>300</width>
-            <height>180</height>
+            <posX>52</posX>
+            <posY>382</posY>
+            <width>450</width>
+            <height>270</height>
             <keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#TVSeries.EpisodeImage</texture>
@@ -609,7 +609,7 @@
 			<description>Dummy for Guest Stars label</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posY>1255</posY>
+            <posY>1882</posY>
             <label> #TVSeries.Episode.InfoPanelLine15Key</label>
         </control>
         <!--  ********** LOGOS  ********** -->
@@ -626,7 +626,7 @@
             <description>Logos (GROUP LIST LAYOUT)</description>
             <type>image</type>
             <id>0</id>
-            <posY>560</posY>
+            <posY>840</posY>
             <texture>#TVSeries.Logos</texture>
             <keepaspectratio>yes</keepaspectratio>
             <visible>Control.IsVisible(1240)+facadeview.list+!control.isvisible(10103)</visible>
@@ -660,8 +660,8 @@
             <description>My Series Rating Stars (All Series List Views)</description>
             <type>image</type>
             <id>1</id>
-            <posY>170</posY>
-			<height>10</height>
+            <posY>255</posY>
+			<height>15</height>
             <texture>#TVSeries.Series.myRatingPath</texture>
             <visible>string.equals(#TVSeries.Series.myRatingPath)+[Control.IsVisible(1237)|Control.IsVisible(1238)]+!Control.IsVisible(1240)</visible>
             <colordiffuse>#amped.played.color</colordiffuse>
@@ -670,8 +670,8 @@
             <description>My Episode Rating Stars (Episodes)</description>
             <type>image</type>
             <id>1</id>
-            <posY>170</posY>
-			<height>10</height>
+            <posY>255</posY>
+			<height>15</height>
             <texture>#TVSeries.Episode.myRatingPath</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <visible>string.equals(#TVSeries.Episode.myRatingPath)+Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
@@ -683,8 +683,8 @@
             <type>group</type>
             <id>28</id>
             <layout>StackLayout</layout>
-            <posX>60</posX>
-            <posY>97</posY>
+            <posX>90</posX>
+            <posY>145</posY>
             <control>
                 <description>composite control consisting of a list control and a thumbnail panel</description>
                 <type>facadeview</type>

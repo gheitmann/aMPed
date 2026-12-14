@@ -46,7 +46,7 @@
         </control> -->
 		<control Style="Watched">
             <type>image</type>
-			<width>30</width>
+			<width>45</width>
 			<valign>top</valign>
             <description>Update Image</description>
             <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
@@ -56,30 +56,30 @@
 		<control Style="Logos">
 			<description>MP Repo Icons group</description>
 			<type>group</type>
-			<posY>640</posY>
+			<posY>960</posY>
 			<layout>StackLayout(2,Horizontal,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<visible>string.contains(#MPE.View.Name,Website)</visible>
 			<control>
 				<type>image</type>
-				<width>100</width>
-				<height>25</height>
+				<width>150</width>
+				<height>37</height>
 				<visible>string.equals(#MPE.Selected.JustAded,true)</visible>
 				<texture>status_new.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
 			<control>
 				<type>image</type>
-				<width>85</width>
-				<height>25</height>
+				<width>127</width>
+				<height>37</height>
 				<visible>string.equals(#MPE.Selected.Popular,true)</visible>			
 				<texture>status_popular.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
 			<control>
 				<type>image</type>
-				<width>145</width>
-				<height>25</height>
+				<width>217</width>
+				<height>37</height>
 				<visible>string.equals(#MPE.Selected.DeveloperPick,true)</visible>
 				<texture>status_editorpick.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
@@ -90,7 +90,7 @@
 	<control Style="Menu Group">
 		<description>group element</description>
 		<type>group</type>
-		<posY>200</posY>
+		<posY>300</posY>
 		<layout>StackLayout(5,Vertical,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -214,7 +214,7 @@
 			<description>ID</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-            <posY>505</posY>
+            <posY>757</posY>
 			<label>#MPEI.Translation.Id.Label: #MPE.Selected.Id</label>
 			<visible>!string.equals(#MPE.Selected.Id,)</visible>
 		</control> -->

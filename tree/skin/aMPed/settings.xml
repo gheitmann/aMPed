@@ -30,7 +30,7 @@
 		<type>image</type>
 		<description>Logo Image</description>
 		<id>0</id>
-		<posY>485</posY>
+		<posY>727</posY>
 		<texture>hover_settings.png</texture>
 		<border></border>
 		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
@@ -42,7 +42,7 @@
 	<control Style="Menu Group">
       <description>buttons</description>
       <type>group</type>
-	  <posY>150</posY>
+	  <posY>225</posY>
 	  <animation effect="fade" time="250">WindowOpen</animation>
 	  <animation effect="fade" time="250">WindowClose</animation>
       <layout>StackLayout(0, Vertical, true)</layout>
@@ -50,7 +50,7 @@
 			<description>Menu Heading</description>
             <type>label</type>
             <id>1</id>
-            <height>50</height>
+            <height>75</height>
             <label>#(L(5)) #(L(924))</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>

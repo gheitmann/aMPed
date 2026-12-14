@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>601</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:646</define>
+    <define>#itemtype:603</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tvseries.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(603))</define>
+    <define>#topitem:#itemcount #(L(603))</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nolist</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>control.hasfocus(50)</visible>
+        </control>
+		<control Style="Count">
+            <description>Number of Files Label (Do Not Remove)</description>
+            <type>label</type>
+            <id>12</id>
+			<label>-</label>
+            <visible>string.equals(#selectedindex)</visible>
+        </control>
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Current Program Title</description>
+            <id>13</id>
+            <label>#TV.Scheduled.Title</label>
+        </control>
+		<control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Current program time</description>
+            <id>13</id>
+            <label>#(L(603)): #TV.Scheduled.Time</label>
+            <visible>string.equals(#TV.Scheduled.Time)</visible>
+        </control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>6</defaultcontrol>
+            <onexit>10</onexit>
+            <buttonX>0</buttonX>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+				<posY>190</posY>
+                <visible>!Control.HasFocus(10)|control.isvisible(10101)</visible>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <animation effect="fade" start="0" end="100" time="250" condition="!control.isvisible(10101)+!control.hasfocus(10)">conditional</animation>
+                <animation effect="fade" time="200">WindowOpen</animation>
+                <animation effect="fade" time="200">WindowClose</animation>
+                <control>
+                    <type>sortbutton</type>
+                    <id>2</id>
+                    <label>620</label>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>8</onup>
+                    <ondown>11</ondown>
+                </control>
+                <control>
+                    <description>Checkbutton series</description>
+                    <type>checkbutton</type>
+                    <id>11</id>
+                    <label>3019</label>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>2</onup>
+                    <ondown>6</ondown>
+                </control>
+                <control>
+                    <description>New button</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>617</label>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>11</onup>
+                    <ondown>7</ondown>
+                </control>
+                <control>
+                    <description>Cleanup</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label>624</label>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>6</onup>
+                    <ondown>8</ondown>
+                </control>
+				<control>
+					<description>Priorities</description>
+					<type>button</type>
+					<id>8</id>
+					<label>877</label>
+					<hyperlink>607</hyperlink>
+					<onleft>10</onleft>
+					<onright>10</onright>
+					<onup>7</onup>
+					<ondown>2</ondown>
+                    <visible>control.isvisible(8)</visible>
+				</control>
+                <control>
+                    <description>Conflicts</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>892</label>
+                    <hyperlink>608</hyperlink>
+                    <onleft>10</onleft>
+                    <onright>10</onright>
+                    <onup>8</onup>
+                    <ondown>2</ondown>
+                    <visible>control.isvisible(9)</visible>
+                </control>
+            </control>
+        </control>
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <type>group</type>
+			<dimColor>ffffffff</dimColor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<visible>Control.hasfocus(10)|control.isvisible(10101)</visible>
+            <animation effect="fade" time="250">visible</animation>
+            <animation effect="fade" time="250">hidden</animation>
+			<control Style="Album">
+                <description>scheduler recordings listcontrol</description>
+                <type>listcontrol</type>
+                <id>10</id>
+                <height>350</height>
+				<textXOff>0</textXOff>
+                <font2>font12</font2>
+                <onleft>6</onleft>
+                <onright>6</onright>
+            </control>
+        </control>
+        <control Style="Plot List">
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>15</id>
+			<label>#TV.Scheduled.Description</label>
+		</control>
+		<!-- <control>
+			<description>Current program time (Dummy)</description>
+			<type>fadelabel</type>
+			<id>14</id>
+			<posX>30</posX>
+			<posY>1535</posY>
+			<width>450</width>
+			<label>#TV.Scheduled.Time</label>
+			<animation effect="slide" time="450" start="-450,0">visiblechange</animation>
+		</control> -->
+        <control Style="Icons Cover">
+            <description>Thumb</description>
+            <type>image</type>
+            <id>500</id>
+            <posY>640</posY>
+            <height>65</height>
+            <border></border>
+            <texture>#selectedthumb</texture>
+        </control>
+        <control Style="Icons Cover">
+            <description>Thumb</description>
+            <type>image</type>
+            <id>11111</id>
+            <posY>640</posY>
+            <height>65</height>
+            <border></border>
+            <texture>#TV.Scheduled.thumb</texture>
+            <visible>!Control.hasthumb(500)</visible>
+        </control>
+		<control Style="Logo">
+			<description>Genre Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <border></border>
+            <texture>Logos\Genres\#TV.Scheduled.Genre.png</texture>
+            <visible>string.equals(#TV.Scheduled.Genre)</visible>
+        </control>
+		<control Style="BH Button 4">
+            <description>Current program channel</description>
+            <type>fadelabel</type>
+            <id>16</id>
+            <posY>660</posY>
+            <width>330</width>
+            <align>right</align>
+            <label>#TV.Scheduled.Channel</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="BH Button 5">
+            <description>genre</description>
+            <type>label</type>
+            <id>17</id>
+            <posY>660</posY>
+            <width>330</width>
+            <label>#TV.Scheduled.Genre</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="slide" time="0" end="-10,0" condition="true">conditional</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

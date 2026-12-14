@@ -182,11 +182,11 @@
 		<!-- <control Style="Cover Icons">
             <description>Left Big Picture</description>
             <id>502</id>
-			<posY>220</posY>
+			<posY>330</posY>
             <type>image</type>
             <texture>#selectedthumb</texture>
 			<textureMask>Picturethumbmask.png</textureMask>
         </control> -->
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

@@ -38,8 +38,8 @@ multiple view modes.
 			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
-			<width>1920</width>
-			<height>1080</height>
+			<width>2880</width>
+			<height>1620</height>
 			<texture>background.png</texture>
 			<shouldCache>true</shouldCache>
 		</control>
@@ -47,10 +47,10 @@ multiple view modes.
 		<control>
 			<id>0</id>
 			<type>image</type>
-			<posX>70</posX>
-			<posY>102</posY>
-			<width>1770</width>
-			<height>770</height>
+			<posX>105</posX>
+			<posY>153</posY>
+			<width>2655</width>
+			<height>1155</height>
 			<texture>background_glass_overlay.png</texture>
 			<visible>Control.IsVisible(50)</visible>
 			<animation effect="fade" time="250">WindowOpen</animation>
@@ -63,8 +63,8 @@ multiple view modes.
 			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
-			<width>1920</width>
-			<height>273</height>
+			<width>2880</width>
+			<height>409</height>
 			<texture>Fanart_overlay.png</texture>
 			<visible>Control.IsVisible(50)</visible>
 			<animation effect="fade" time="250">WindowOpen</animation>

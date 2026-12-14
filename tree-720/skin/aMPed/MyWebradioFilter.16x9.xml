@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+	<!-- ********* WebRadio Filters 16x9 *********  -->
+    <control>
+        <description>group element</description>
+        <type>group</type>
+        <dimColor>bbffffff</dimColor>
+        <visible>Control.isvisible(10101)|Control.hasfocus(201)|Control.hasfocus(202)|Control.hasfocus(203)|Control.hasfocus(204)</visible>
+		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
+		<control>
+			<description>Country label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>400</posX>
+			<posY>130</posY>
+			<label>200026</label>
+            <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+		<control>
+			<description>Countries</description>
+			<type>checklistcontrol</type>
+			<id>201</id>
+			<posX>370</posX>
+			<width>220</width>
+            <MarkOffsetX>0</MarkOffsetX>
+			<spinPosX>400</spinPosX>
+			<spinPosY>640</spinPosY>
+			<spinAlign>Left</spinAlign>
+			<spinColor>ffffffff</spinColor>
+            <textureFocus>menu_focus.png</textureFocus>
+			<onright>202</onright>
+			<onleft>5</onleft>
+		</control>
+
+		<control>
+			<description>City Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>640</posX>
+			<posY>130</posY>
+			<label>1028</label>
+            <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+		<control>
+			<description>Cities</description>
+			<type>checklistcontrol</type>
+			<id>202</id>
+			<posX>610</posX>
+			<width>220</width>
+            <MarkOffsetX>0</MarkOffsetX>
+			<spinPosX>640</spinPosX>
+			<spinPosY>640</spinPosY>
+			<spinAlign>Left</spinAlign>
+			<spinColor>ffffffff</spinColor>
+            <textureFocus>menu_focus.png</textureFocus>
+			<onleft>201</onleft>
+			<onright>203</onright>
+		</control>	
+
+		<control>
+			<description>Genres header</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>130</posY>
+			<label>135</label>
+            <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+		<control>
+			<description>Genres</description>
+			<type>checklistcontrol</type>
+			<id>203</id>
+			<posX>850</posX>
+			<width>190</width>
+            <MarkOffsetX>0</MarkOffsetX>
+			<spinPosX>880</spinPosX>
+			<spinPosY>640</spinPosY>
+			<spinAlign>Left</spinAlign>
+			<spinColor>ffffffff</spinColor>
+            <textureFocus>menu_focus.png</textureFocus>
+			<onleft>202</onleft>
+			<onright>204</onright>
+		</control>	
+
+		<control>
+			<description>Bitrate Header</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1090</posX>
+			<posY>130</posY>
+			<label>670</label>
+            <textcolor>#amped.text3nf.color</textcolor>
+		</control>
+		<control>
+			<description>Bitrate</description>
+			<type>checklistcontrol</type>
+			<id>204</id>
+			<posX>1060</posX>
+			<width>190</width>
+            <MarkOffsetX>0</MarkOffsetX>
+			<spinPosX>1090</spinPosX>
+			<spinPosY>640</spinPosY>
+			<spinAlign>Left</spinAlign>
+			<spinColor>ffffffff</spinColor>
+            <textureFocus>menu_focus.png</textureFocus>
+			<onleft>203</onleft>
+			<onright>201</onright>
+		</control>
+      </control>
+    </controls>
+</window>

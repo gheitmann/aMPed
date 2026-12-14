@@ -1,0 +1,69 @@
+<window>
+    <id>10234</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <disabletopbar>yes</disabletopbar>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <control>
+            <type>image</type>
+            <id>25</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>720</width>
+            <height>160</height>
+            <texture>osd_bg.png</texture>
+			<colordiffuse>#amped.dialog.color</colordiffuse>
+        </control>
+        <control>
+            <description>Longitude</description>
+            <type>label</type>
+            <id>3</id>
+            <posX>60</posX>
+            <posY>30</posY>
+            <label>Longitude</label>
+            <font>font16</font>
+        </control>
+        <control>
+            <description>Latitude</description>
+            <type>label</type>
+            <id>4</id>
+            <posX>60</posX>
+            <posY>60</posY>
+            <label>Latitude</label>
+            <font>font16</font>
+        </control>
+        <control>
+            <description>MapType</description>
+            <type>label</type>
+            <id>2</id>
+            <posX>644</posX>
+            <posY>30</posY>
+            <label>Map type</label>
+            <font>font16</font>
+            <align>right</align>
+        </control>
+        <control>
+            <description>Zoom Mode</description>
+            <type>label</type>
+            <id>5</id>
+            <posX>644</posX>
+            <posY>90</posY>
+            <label>Zoom Mode</label>
+            <font>font16</font>
+            <align>right</align>
+        </control>
+        <control>
+            <description>Progressbar Placeholder (gives skinners the chance to define the position of the progressbar)</description>
+            <type>image</type>
+            <id>99</id>
+            <posX>25</posX>
+            <posY>515</posY>
+            <width>25</width>
+            <height>25</height>
+            <texture>WMprogressDummy.png</texture>
+        </control>
+    </controls>
+</window>

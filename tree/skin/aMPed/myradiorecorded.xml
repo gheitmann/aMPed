@@ -28,7 +28,7 @@
 		<description>Number of Files Label (Do Not Remove)</description>
 		<type>label</type>
 		<id>12</id>
-		<posY>640</posY>
+		<posY>960</posY>
 		<label>-</label>
 		<visible>string.equals(#selectedindex)</visible>
 	</control>
@@ -127,7 +127,7 @@
             <description>Video Thumb - List Layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>260</posY>
+            <posY>390</posY>
             <keepaspectratio>yes</keepaspectratio>
             <texture>#selectedthumb</texture>
             <visible>facadeview.list</visible>
@@ -140,7 +140,7 @@
 			<description>Video Thumb - Big List layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>220</posY>
+            <posY>330</posY>
             <texture>#selectedthumb</texture>
 			<visible>facadeview.album+[Control.HasFocus(50)|control.hasfocus(4444)]</visible>
 			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
@@ -151,14 +151,14 @@
 			<description>Video Thumb - Big List layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>220</posY>
+            <posY>330</posY>
             <texture>#selectedthumb</texture>
         </control>
 		<control Style="Logo">
             <description>Channel Logo</description>
             <type>image</type>
             <id>500</id>
-			<posY>530</posY>
+			<posY>795</posY>
             <texture>#Radio.Recorded.thumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -166,8 +166,8 @@
             <description>Current radio channel</description>
             <type>fadelabel</type>
             <id>17</id>
-            <posY>640</posY>
-            <width>330</width>
+            <posY>960</posY>
+            <width>495</width>
             <label>#Radio.Recorded.Channel</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -178,8 +178,8 @@
             <description>genre</description>
             <type>label</type>
             <id>17</id>
-            <posY>670</posY>
-            <width>330</width>
+            <posY>1005</posY>
+            <width>495</width>
             <label>#Radio.Recorded.Genre</label>
             <animation effect="fade" time="200">WindowOpen</animation>
             <animation effect="fade" time="200">WindowClose</animation>

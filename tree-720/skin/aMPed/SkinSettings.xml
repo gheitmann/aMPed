@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="booleansettings">
+    <entry name="#skin.tvguide.usecolorsforbuttons">False</entry>
+    <entry name="#skin.tvguide.usecolorsforgenre">False</entry>
+    <entry name="#skin.tvguide.useborderhighlight">False</entry>
+    <entry name="#skin.tvguide.showgenrekey">False</entry>
+    <entry name="#skin.amped.dateformat">True</entry>
+    <entry name="#skin.amped.logo">True</entry>
+    <entry name="#amped.UseThumbAsBackdrop">False</entry>
+    <entry name="#amped.UseBigCovers">False</entry>
+    <entry name="#AlbumInfo.ShowTracks">False</entry>
+    <entry name="#ArtistInfo.ShowAlbums">True</entry>
+  </section>
+  <section name="theme">
+    <entry name="name">aMPed</entry>
+  </section>
+  <section name="tvguidecolors">
+    <!-- ***** Tip: Choose amped button and bg colors ***** -->
+    <entry name="guidecolorchannelbuttonselected">FF006E78</entry>
+    <entry name="guidecolorchannelbutton">FF00324B</entry>
+    <entry name="guidecolorgroupbuttonselected">FF006E78</entry>
+    <entry name="guidecolorgroupbutton">FF00324B</entry>
+    <entry name="guidecolorprogramselected">FF006E78</entry>
+    <!-- ***** Tip: Choose amped bg color ***** -->
+    <entry name="guidecolorprogramended">FF00324B</entry>
+    <!-- ***** Tip: Choose amped text2f color to match time and slider color ***** -->
+    <entry name="guidecolorborderhighlight">FF87CEFA</entry>
+    <!-- ***** Default applies to program not selected also ***** -->
+    <!-- ***** Tip: Choose amped bg and bar color ***** -->
+    <entry name="defaultgenre">FF00324B,5000324B</entry>
+    <!-- ***** On Now On Later ***** -->
+    <!-- Docu  -->
+    <entry name="genre0">FF774700,77774700</entry>
+    <!-- Action  -->
+    <entry name="genre1">FFFF7F50,77FF7F50</entry>
+    <!-- Movie  -->
+    <entry name="genre2">FF003077,77003077</entry>
+    <!-- Episode  -->
+    <entry name="genre3">FF770047,77770047</entry>
+    <!-- Comedy  -->
+    <entry name="genre4">FFC09E00,77C09E00</entry>
+    <!-- Drama  -->
+    <entry name="genre5">FF483D8B,77483D8B</entry>
+    <!-- Sports  -->
+    <entry name="genre6">FF808080,77808080</entry>
+  </section>
+  <section name="stringsettings">
+    <entry name="#amped.screensize">16x9</entry>
+    <entry name="#amped.fontsize">15pt</entry>
+    <entry name="#skin.tvguide.rows"> 10 lines</entry>
+    <entry name="#amped.listwidth">320</entry>
+    <entry name="#amped.VideoSharesLayout">Covers</entry>
+    <entry name="#amped.BackDropLayout">Multiple</entry>
+    <entry name="#amped.listslayout">Fanart</entry>
+  </section>
+</profile>

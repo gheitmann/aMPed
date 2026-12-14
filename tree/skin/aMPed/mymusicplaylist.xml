@@ -229,7 +229,7 @@
             <description>Genre, Composer, Conductor</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
             <label>#(iif(neq(#music.genre,''),string.format('{0} {1} | ', L(174), #music.genre),''))#(iif(neq(#music.composer,''),string.format('{0}: {1} | ', L(1214), #music.composer),''))#(iif(neq( #music.conductor,''),string.format('{0}: {1} | ', L(1215), #music.conductor),''))</label>
             <textcolor>#amped.text2dim.color</textcolor>
         </control>

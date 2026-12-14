@@ -90,10 +90,10 @@
             <description>album art image</description>
             <id>0</id>
 			<texture>#selectedthumb</texture>
-			<posX>675</posX>
-			<posY>465</posY>
-			<width>200</width>
-			<height>200</height>
+			<posX>1012</posX>
+			<posY>697</posY>
+			<width>300</width>
+			<height>300</height>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
 			<keepaspectratio>yes</keepaspectratio>
 			<align>right</align>
@@ -110,10 +110,10 @@
             <description>album art image</description>
             <id>0</id>
 			<texture>#selectedthumb</texture>
-			<posX>50</posX>
-			<posY>220</posY>
-			<width>280</width>
-			<height>280</height>
+			<posX>75</posX>
+			<posY>330</posY>
+			<width>420</width>
+			<height>420</height>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
@@ -142,11 +142,11 @@
 			<description>Total Duration</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>#(L(136)) #(L(180)): #runtime</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 		</control>
 		<import>common.facade.radio.xml</import>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

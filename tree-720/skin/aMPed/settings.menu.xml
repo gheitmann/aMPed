@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+    <control>
+        <type>image</type>
+		<description>Menu button on left (not on widescreen)</description>
+		<posY>40</posY>
+        <posX>5</posX>
+		<align>left</align>
+		<width>45</width>
+		<height>720</height>
+		<id>0</id>
+        <texture>Action_nofocus.png</texture>
+		<colordiffuse>#amped.border.color</colordiffuse>
+        <visible>string.contains(#amped.backdrop.overlay,text)+![control.isvisible(10101)|control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+        <type>image</type>
+		<description>Menu button on left (not on widescreen)</description>
+		<posY>40</posY>
+        <posX>-15</posX>
+		<align>left</align>
+		<width>45</width>
+		<height>720</height>
+		<id>0</id>
+        <texture>info.png</texture>
+		<colordiffuse>#amped.border.color</colordiffuse>
+        <visible>string.contains(#amped.backdrop.overlay,text)+!control.isvisible(10101)+[control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control Style="Menu Group">
+        <type>group</type>
+        <description>group element</description>
+        <layout>StackLayout(0,Vertical,true)</layout>
+		<posY>150</posY>
+		<dimColor>bbffffff</dimColor>
+        <visible allowhiddenfocus="true">string.contains(#amped.backdrop.overlay,text)+[control.isvisible(10101)|control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <control>
+			<description>Menu Heading</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>#(L(5)) #(L(924))</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+        <control>
+            <description>General Main setttings</description>
+            <type>button</type>
+            <id>9991</id>
+            <label>128</label>
+            <onup>350000</onup>
+            <ondown>9992</ondown>
+            <hyperlink>1016</hyperlink>
+        </control>
+        <control>
+            <description>GUI settings</description>
+            <type>button</type>
+            <id>9992</id>
+            <label>101021</label>
+            <hyperlink>1021</hyperlink>
+            <onup>9991</onup>
+            <ondown>9993</ondown>
+        </control>
+        <control>
+            <description>Scroll Speed</description>
+            <type>button</type>
+            <id>9993</id>
+            <label>673</label>
+            <hyperlink>31</hyperlink>
+            <onup>9992</onup>
+            <ondown>9994</ondown>
+        </control>
+        <control>
+            <description>TV</description>
+            <type>button</type>
+            <id>9994</id>
+            <label>605</label>
+            <hyperlink>700</hyperlink>
+            <onup>9993</onup>
+            <ondown>9995</ondown>
+        </control>
+        <control>
+            <description>Videos</description>
+            <type>button</type>
+            <id>9995</id>
+            <label>3</label>
+            <hyperlink>703</hyperlink>
+            <onup>9994</onup>
+            <ondown>9996</ondown>
+        </control>
+        <control>
+            <description>Music</description>
+            <type>button</type>
+            <id>9996</id>
+            <label>2</label>
+            <hyperlink>14</hyperlink>
+            <onup>9995</onup>
+            <ondown>9997</ondown>
+        </control>
+        <control>
+            <description>Pictures</description>
+            <type>button</type>
+            <id>9997</id>
+            <label>1</label>
+            <hyperlink>12</hyperlink>
+            <onup>9996</onup>
+            <ondown>9998</ondown>
+        </control>
+        <control>
+            <description>My DVD</description>
+            <type>button</type>
+            <id>9998</id>
+            <label>1027</label>
+            <hyperlink>704</hyperlink>
+            <onup>9997</onup>
+            <ondown>9999</ondown>
+        </control>
+        <control>
+            <description>BluRay</description>
+            <type>button</type>
+            <id>9999</id>
+            <label>300217</label>
+            <hyperlink>1024</hyperlink>
+            <onup>9998</onup>
+            <ondown>99910</ondown>
+        </control>
+        <control>
+            <description>MiniDisplay</description>
+            <type>button</type>
+            <id>99910</id>
+            <label>9100</label>
+            <hyperlink>9000</hyperlink>
+            <onup>9999</onup>
+            <ondown>350000</ondown>
+            <visible>plugin.isenabled(MiniDisplay)</visible>
+        </control>
+		<control>
+		  <description>Extensions</description>
+		  <type>button</type>
+		  <id>350000</id>
+		  <hyperlink>801</hyperlink>
+          <hyperlinkParameter>view:local</hyperlinkParameter>
+		  <label>14001</label>
+          <onup>99910</onup>
+		  <ondown>9991</ondown>
+		  <visible>plugin.isenabled(Extensions)</visible>
+		</control>
+    </control>
+</controls>
+</window>

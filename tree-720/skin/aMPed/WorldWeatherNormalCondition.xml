@@ -1,0 +1,500 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+
+	<!-- *** DAY FORECAST *** -->
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+		<animation effect="slide" time="5" end="50,0" condition="Control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+		<!-- *** Forecast (Current) *** -->
+        <control>
+            <id>1</id>
+            <description>Current static label</description>
+            <type>label</type>
+			<posX>30</posX>
+            <posY>340</posY>
+			<width>160</width>
+			<label>#(string.rtrim(L(143),':'))</label>
+			<align>center</align>
+        </control>
+		<control>
+			<description>Current provider logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>380</posY>
+			<align>center</align>
+			<height>30</height>
+			<width>160</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ProviderImage</texture>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Current temp</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>30</posX>
+            <posY>415</posY>
+			<width>160</width>
+			<align>center</align>
+			<label>#WorldWeather.TodayTemperature</label>
+		</control>
+		<control>
+			<description>Current weather icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<height>70</height>
+			<width>160</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.TodayIconImage</texture>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+        <control>
+			<description>current condition label</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>530</posY>
+			<width>150</width>
+			<label>#WorldWeather.TodayCondition</label>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<lineSpacing>0.75</lineSpacing>
+		</control>
+	  </control>
+	</control>
+
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+        <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		<animation effect="slide" time="5" end="55,0" condition="Control.isvisible(10101)+Control.isvisible(10103)">conditional</animation>
+		<animation effect="slide" time="5" end="90,0" condition="Control.isvisible(10101)+!Control.isvisible(10103)">conditional</animation>
+		<animation effect="slide" time="5" end="10,0" condition="Control.isvisible(10106)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+		<!-- *** Forecast (Today) *** -->
+		<control>
+			<description>day 0 day label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>340</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay0Day</label>
+		</control>
+		<control>
+			<description>day 0 date label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>370</posY>
+			<font>font12</font>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#WorldWeather.ForecastDay0Date</label>
+		</control>
+		<control>
+			<description>day 0 Hi label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>400</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay0High</label>
+		</control>
+		<control>
+			<description>day 0 low label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>430</posY>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>99dddddd</textcolor>
+			<label>#WorldWeather.ForecastDay0Low</label>
+		</control>
+		<control>
+			<description>day 0 icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ForecastDay0IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>day 0 condition label</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>200</posX>
+			<posY>530</posY>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastDay0Condition</label>
+		</control>
+
+		<!-- *** Forecast (Today + 1) *** -->
+		<control>
+			<description>day 1 day label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>340</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay1Day</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 1 date label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>370</posY>
+			<font>font12</font>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#WorldWeather.ForecastDay1Date</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 1 Hi label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>400</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay1High</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 1 low label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>430</posY>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>99dddddd</textcolor>
+			<label>#WorldWeather.ForecastDay1Low</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 1 icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>370</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ForecastDay1IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>day 1 condition label</description>
+			<id>0</id>
+			<type>textbox</type>
+			<posX>370</posX>
+			<posY>530</posY>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastDay1Condition</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+
+		<!-- *** Forecast (Today + 2) *** -->
+		<control>
+			<description>day 2 day label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>340</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay2Day</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 2 date label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>370</posY>
+			<font>font12</font>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#WorldWeather.ForecastDay2Date</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 2 Hi label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>400</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay2High</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 2 low label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>430</posY>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>99dddddd</textcolor>
+			<label>#WorldWeather.ForecastDay2Low</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 2 icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ForecastDay2IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>day 2 condition label</description>
+			<id>0</id>
+			<type>textbox</type>
+			<posX>540</posX>
+			<posY>530</posY>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastDay2Condition</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+
+		<!-- *** Forecast (Today + 3) *** -->
+		<control>
+			<description>day 3 day label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>340</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay3Day</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 3 date label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>370</posY>
+			<font>font12</font>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#WorldWeather.ForecastDay3Date</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 3 Hi label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>400</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay3High</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 3 low label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>430</posY>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>99dddddd</textcolor>
+			<label>#WorldWeather.ForecastDay3Low</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+		<control>
+			<description>day 3 icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ForecastDay3IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>day 3 condition label</description>
+			<id>0</id>
+			<type>textbox</type>
+			<posX>710</posX>
+			<posY>530</posY>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastDay3Condition</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>
+
+		<!-- *** Forecast (Today + 4) *** -->
+		<control>
+			<description>day 4 day label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>340</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay4Day</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+		</control>
+		<control>
+			<description>day 4 date label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>370</posY>
+			<font>font12</font>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<label>#WorldWeather.ForecastDay4Date</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+		</control>
+		<control>
+			<description>day 4 Hi label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>400</posY>
+			<align>center</align>
+			<width>160</width>
+			<label>#WorldWeather.ForecastDay4High</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+		</control>
+		<control>
+			<description>day 4 low label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>430</posY>
+			<align>center</align>
+			<width>160</width>
+			<textcolor>99dddddd</textcolor>
+			<label>#WorldWeather.ForecastDay4Low</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+		</control>
+		<control>
+			<description>day 4 icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>880</posX>
+			<posY>460</posY>
+			<align>center</align>
+			<width>160</width>
+			<height>70</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.ForecastDay4IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>day 4 condition label</description>
+			<id>0</id>
+			<type>textbox</type>
+			<posX>880</posX>
+			<posY>530</posY>
+			<spinPosY>1710</spinPosY>
+			<spincanfocus>no</spincanfocus>
+			<font>font12</font>
+			<align>center</align>
+			<textalign>center</textalign>
+			<lineSpacing>0.75</lineSpacing>
+			<width>150</width>
+			<label>#WorldWeather.ForecastDay4Condition</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
+		</control>
+	  </control>
+	 </control>
+	</controls>
+</window>

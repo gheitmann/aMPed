@@ -1,0 +1,29 @@
+﻿<window>
+	<id>557312</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:File Explorer Preview</define>
+    <define property="true">#header.hover:hover_my explorer.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+       <control Style="Ticker2">
+			<type>textbox</type>
+			<id>2</id>
+			<posY>130</posY>
+		<textcolor>#amped.textnf.color</textcolor>
+			<height>530</height>
+			<spinPosX>370</spinPosX>
+			<spinPosY>640</spinPosY>
+		</control>
+	</controls>
+</window>

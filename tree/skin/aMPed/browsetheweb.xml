@@ -24,7 +24,7 @@
       <description>Status label</description>
       <type>label</type>
       <id>545376891</id>
-      <posY>685</posY>
+      <posY>1027</posY>
       <label>#btWeb.status</label>
       <visible>string.equals(#btWeb.statusvisible, true)</visible>
     </control>
@@ -32,7 +32,7 @@
       <description>Link id label</description>
       <type>label</type>
       <id>9</id>
-      <posY>700</posY>
+      <posY>1050</posY>
       <font>font9</font>
       <align>right</align>
       <label>#btWeb.linkid</label>

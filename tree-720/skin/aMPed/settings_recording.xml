@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>701</id>
+    <defaultcontrol>4</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:5</define>
+    <define>#header.hover:hover_my tv.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_myvideos.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title Label">
+            <description>Title</description>
+            <type>label</type>
+            <id>1</id>
+            <label>6007</label>
+        </control>
+		<control Style="Logo Small">
+			<type>image</type>
+			<description>Logo Image</description>
+			<id>0</id>
+			<texture>remote_red.png</texture>
+			<border></border>
+		</control> 
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<dimColor>ffffffff</dimColor>
+			<control Style="Plot List">
+                <type>checkmark</type>
+                <id>4</id>
+                <posY>170</posY>
+                <label>6016</label>
+                <align>left</align>
+                <onup>30</onup>
+                <ondown>5</ondown>
+            </control>
+			<control Style="Plot List">
+                <type>checkmark</type>
+                <id>5</id>
+                <posY>220</posY>
+                <label>6017</label>
+                <align>left</align>
+                <onup>4</onup>
+                <ondown>27</ondown>
+            </control>
+			<control>
+                <type>label</type>
+                <id>26</id>
+                <posX>40</posX>
+                <posY>270</posY>
+                <label>1444</label>
+                <onup>5</onup>
+                <ondown>27</ondown>
+            </control>
+            <control>
+                <type>spincontrol</type>
+                <id>27</id>
+                <posX>260</posX>
+                <posY>275</posY>
+                <digits>2</digits>
+                <spintype>int</spintype>
+                <showrange>no</showrange>
+                <onup>5</onup>
+                <ondown>30</ondown>
+                <align>right</align>
+            </control>
+			<control Style="Plot Icons">
+                <type>label</type>
+                <id>28</id>
+                <posY>270</posY>
+                <label>6018</label>
+            </control>
+			<control>
+                <type>label</type>
+                <id>29</id>
+                <posX>40</posX>
+                <posY>320</posY>
+                <label>1445</label>
+            </control>
+            <control>
+                <type>spincontrol</type>
+                <id>30</id>
+                <posX>260</posX>
+                <posY>325</posY>
+                <digits>2</digits>
+                <spintype>int</spintype>
+                <showrange>no</showrange>
+                <onup>27</onup>
+                <ondown>4</ondown>
+                <align>right</align>
+            </control>
+			<control Style="Plot Icons">
+                <type>label</type>
+                <id>31</id>
+                <posY>320</posY>
+                <label>6019</label>
+            </control>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

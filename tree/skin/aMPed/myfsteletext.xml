@@ -8,28 +8,28 @@
             <description>tele-text rendering image</description>
             <type>image</type>
             <id>500</id>
-			<posY>50</posY>
-			<width>780</width>
-			<height>630</height>
+			<posY>75</posY>
+			<width>1170</width>
+			<height>945</height>
             <texture>-</texture>
         </control>
 		<control Style="BM Col 1">
             <description>tele-text rendering image 2</description>
             <type>image</type>
             <id>501</id>
-			<posY>50</posY>
-			<width>780</width>
-			<height>630</height>
+			<posY>75</posY>
+			<width>1170</width>
+			<height>945</height>
             <texture>-</texture>
         </control>
         <control>
             <description>Current channel</description>
             <type>label</type>
             <id>27</id>
-            <posX>146</posX>
-            <posY>452</posY>
+            <posX>219</posX>
+            <posY>678</posY>
             <label>-</label>
             <font>font16</font>
         </control>
     </controls>
-</window>
+</window>

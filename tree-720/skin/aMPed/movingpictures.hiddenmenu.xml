@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--            :: HIDDEN MENU ::            -->
+<window>
+	<controls>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]]+control.isvisible(50)+[string.equals(#MovingPictures.SelectedMovie.actors)|string.equals(#MovingPictures.SelectedMovie.summary]</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Filmstrip/Coverflow</description>
+		</control>
+        <control Style="Menu">
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>3</defaultcontrol>
+		  <onexit>50</onexit>
+		  <visible>!Control.HasFocus(50)+Control.IsVisible(50)+!Control.hasfocus(4444)</visible>     			
+		  <control Style="Menu Group">
+			  <description>button group</description>
+			  <type>group</type>
+              <layout>StackLayout(0,Vertical,true)</layout>
+			  <visible>!Control.HasFocus(50)+Control.IsVisible(50)+!Control.hasfocus(4444)</visible>     			
+			  <control>
+				<description>Filter By</description>
+				<type>button</type>
+				<id>4</id>
+				<label>#MovingPictures.Translation.FilterBy.Label</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>31415</onup>
+				<ondown>19</ondown>
+			  </control>
+			  <control>
+				<description>Search</description>
+				<type>button</type>
+				<id>19</id>
+				<label>#MovingPictures.Translation.SearchBy.Label ...</label>
+				<onright>50</onright>
+				<onup>4</onup>
+				<ondown>20</ondown>
+			  </control>
+			  <control>
+				<description>Scan</description>
+				<type>button</type>
+				<id>20</id>
+				<label>#MovingPictures.Translation.ScanForNewMovies.Label</label>
+				<onright>50</onright>
+				<onup>19</onup>
+				<ondown>3</ondown>
+				<visible>!string.equals(#MovingPictures.ScanForNewMovies.Visible, false)</visible>
+			  </control>
+			  <control>
+				<description>Change Layout</description>
+				<type>button</type>
+				<id>3</id>
+				<label>#MovingPictures.Translation.ChangeView.Label</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>20</onup>
+				<ondown>14</ondown>
+			  </control>
+			  <control>
+				<description>Sort By</description>
+				<type>button</type>
+				<id>14</id>
+				<label>#MovingPictures.Translation.SortBy.Label: #MovingPictures.Sort.Field</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>3</onup>
+				<ondown>15</ondown>
+			  </control>
+			  <control>
+				<description>Parental Controls</description>
+				<type>button</type>
+				<id>15</id>
+				<label>#MovingPictures.Translation.ToggleParentalLock.Label</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<ondown>999</ondown>
+				<onup>14</onup>
+			  </control>
+			  <control>
+				<description>Importer</description>
+				<type>button</type>
+				<id>999</id>
+				<label>Importer (#MovingPictures.Importer.NeedInput.Count Pending)</label>
+				<hyperlink>96743</hyperlink>
+				<onup>15</onup>
+				<ondown>66610</ondown>
+				<onright>50</onright>
+				<onleft>50</onleft>
+			  </control>
+			  <control Style="Link">
+				<description>Video Settings</description>
+				<type>button</type>
+				<id>66610</id>
+				<hyperlink>703</hyperlink>
+				<label>100703</label>
+				<onup>999</onup>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<ondown>66611</ondown>
+			  </control>
+			  <control Style="Link">
+				<description>Trailer (OnlineVideos)</description>
+				<type>button</type>
+				<id>66611</id>
+				<label>5906</label>
+				<hyperlink>4755</hyperlink>
+			    <hyperlinkParameter>site:IMDb Movie Trailers|search:#(iif(neq(#MovingPictures.SelectedMovie.imdb_id,''),#MovingPictures.SelectedMovie.imdb_id,#MovingPictures.SelectedMovie.title))|return:Locked</hyperlinkParameter>
+				<onup>66610</onup>
+				<ondown>9111</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<visible>plugin.isenabled(OnlineVideos)+string.equals(#selectedindex)</visible>
+			  </control>
+			  <control Style="Link">
+				<description>SubCentral</description>
+				<type>button</type>
+				<id>9111</id>
+				<label>Sub Central</label>
+				<hyperlink>84623</hyperlink>
+				<visible>plugin.isenabled(SubCentral)</visible>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<ondown>98111</ondown>
+				<onup>66611</onup>
+			  </control>
+			  <control Style="Link">
+				<description>TV-Series</description>
+				<type>button</type>
+				<id>98111</id>
+				<hyperlink>9811</hyperlink>
+				<label>1300</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>9111</onup>
+				<ondown>99992</ondown>
+				<visible>plugin.isenabled(MP-TV Series)</visible>
+			  </control>
+			  <control Style="Link">
+				<description>Trakt</description>
+				<type>button</type>
+				<id>99992</id>
+				<label>Trakt</label>
+				<hyperlink>87258</hyperlink>
+				<onup>98111</onup>
+				<ondown>31415</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<visible>plugin.isenabled(Trakt)</visible>
+			</control>
+			<control Style="Link">
+				<description>IMDB+</description>
+				<type>button</type>
+				<id>31415</id>
+				<label>IMDB+</label>
+				<hyperlink>31415</hyperlink>
+				<visible>plugin.isenabled(IMDbPlus)</visible>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<ondown>4</ondown>
+				<onup>99992</onup>
+			  </control>
+			</control>
+        </control>
+	</controls>
+</window>

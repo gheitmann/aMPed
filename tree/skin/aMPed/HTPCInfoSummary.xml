@@ -9,10 +9,10 @@
 			<description>TV</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>130</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>195</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_tvcard.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
@@ -22,8 +22,8 @@
 			<description>TV</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>80</posX>
-			<posY>130</posY>
+			<posX>120</posX>
+			<posY>195</posY>
 			<label>TV Cards</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -32,8 +32,8 @@
 			<description>TVCard</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>130</posY>
+			<posX>450</posX>
+			<posY>195</posY>
 			<label>(#HTPCInfo.TVDeviceCount):</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -44,7 +44,7 @@
 			<description>TVCard Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>130</posY>
+			<posY>195</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on #HTPCInfo.TVServerIPAddress</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -53,8 +53,8 @@
 			<description>TVCard Signal Quality</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>160</posY>
+			<posX>450</posX>
+			<posY>240</posY>
 			<label>Signal Quality:</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -65,7 +65,7 @@
 			<description>TVCard Signal Quality Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>160</posY>
+			<posY>240</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice1SignalQuality</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -74,8 +74,8 @@
 			<description>TVCard Signal Level</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>190</posY>
+			<posX>450</posX>
+			<posY>285</posY>
 			<label>Signal Level:</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -86,7 +86,7 @@
 			<description>TVCard Signal Level Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>190</posY>
+			<posY>285</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice1SignalLevel</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -95,8 +95,8 @@
 			<description>TVCard 2</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>220</posY>
+			<posX>450</posX>
+			<posY>330</posY>
 			<label>Type:</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -107,7 +107,7 @@
 			<description>TVCard Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type), #HTPCInfo.TVDevice2Enabled on #HTPCInfo.TVServerIPAddress</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -116,8 +116,8 @@
 			<description>TVCard Signal Quality</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>250</posY>
+			<posX>450</posX>
+			<posY>375</posY>
 			<label>Signal Quality:</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -128,7 +128,7 @@
 			<description>TVCard Signal Quality Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>250</posY>
+			<posY>375</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice2SignalQuality</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -137,8 +137,8 @@
 			<description>TVCard Signal Level</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>280</posY>
+			<posX>450</posX>
+			<posY>420</posY>
 			<label>Signal Level:</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -149,7 +149,7 @@
 			<description>TVCard Signal Level Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>280</posY>
+			<posY>420</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVDevice2SignalLevel</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -160,10 +160,10 @@
 			<description>Clients Image</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>320</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>480</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_client.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
@@ -173,8 +173,8 @@
 			<description>Clients</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>80</posX>
-			<posY>320</posY>
+			<posX>120</posX>
+			<posY>480</posY>
 			<label>Clients</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -183,8 +183,8 @@
 			<description>Client Name</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>320</posY>
+			<posX>450</posX>
+			<posY>480</posY>
 			<label>(#HTPCInfo.TVClientCount):</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -195,7 +195,7 @@
 			<description>Client Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>320</posY>
+			<posY>480</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -204,7 +204,7 @@
 			<description>Client Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>350</posY>
+			<posY>525</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -215,10 +215,10 @@
 			<description>Codecs Image</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>385</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>577</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_codec.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
@@ -228,8 +228,8 @@
 			<description>Codecs</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>80</posX>
-			<posY>385</posY>
+			<posX>120</posX>
+			<posY>577</posY>
 			<label>Codecs</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -238,8 +238,8 @@
 			<description>Codec Name</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>385</posY>
+			<posX>450</posX>
+			<posY>577</posY>
 			<label>(#HTPCInfo.CodecCount):</label>
             <align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -250,7 +250,7 @@
 			<description>Codec Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>385</posY>
+			<posY>577</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Codec1Description (#HTPCInfo.Codec1Manufacturer) Version #HTPCInfo.Codec1Version</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -259,7 +259,7 @@
 			<description>Codec Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>415</posY>
+			<posY>622</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Codec2Description (#HTPCInfo.Codec2Manufacturer) Version #HTPCInfo.Codec2Version</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -268,7 +268,7 @@
 			<description>Codec Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>445</posY>
+			<posY>667</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Codec3Description (#HTPCInfo.Codec3Manufacturer) Version #HTPCInfo.Codec3Version</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -277,7 +277,7 @@
 			<description>Codec Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>475</posY>
+			<posY>712</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Codec4Description (#HTPCInfo.Codec4Manufacturer) Version #HTPCInfo.Codec4Version</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -288,10 +288,10 @@
 			<description>Sensor</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>510</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>765</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_sensor.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
@@ -301,8 +301,8 @@
 			<description>Sensor</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>80</posX>
-			<posY>510</posY>
+			<posX>120</posX>
+			<posY>765</posY>
 			<label>Sensors</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -311,8 +311,8 @@
 			<description>Temperature Sensors</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>510</posY>
+			<posX>450</posX>
+			<posY>765</posY>
 			<label>Tmp:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -323,7 +323,7 @@
 			<description>Temperature Sensors Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>510</posY>
+			<posY>765</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.SensorTemperature0, #HTPCInfo.SensorTemperature1, #HTPCInfo.SensorTemperature2, #HTPCInfo.SensorTemperature3, #HTPCInfo.SensorTemperature4, #HTPCInfo.SensorTemperature5</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -332,8 +332,8 @@
 			<description>Fan Sensors</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>540</posY>
+			<posX>450</posX>
+			<posY>810</posY>
 			<label>Fans:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -344,7 +344,7 @@
 			<description>Fan Sensors Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>540</posY>
+			<posY>810</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.SensorFan0, #HTPCInfo.SensorFan1, #HTPCInfo.SensorFan2</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
@@ -353,8 +353,8 @@
 			<description>Voltage Sensors</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>570</posY>
+			<posX>450</posX>
+			<posY>855</posY>
 			<label>Voltage:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -365,7 +365,7 @@
 			<description>Voltage Sensors Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>570</posY>
+			<posY>855</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.SensorVoltage0, #HTPCInfo.SensorVoltage1, #HTPCInfo.SensorVoltage2</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>

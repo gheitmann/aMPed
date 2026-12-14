@@ -14,8 +14,8 @@
 		<description>Dummy Control for Widescreen</description>
 		<type>label</type>
 		<id>10101</id>
-		<posX>180</posX>
-        <posY>1690</posY>
+		<posX>270</posX>
+        <posY>2535</posY>
         <label>#amped.screensize</label>
         <visible>string.equals(#amped.screensize,16x9)</visible>
 	</control>
@@ -23,8 +23,8 @@
         <description>Dummy Control for True 4x3</description>
         <type>label</type>
         <id>10106</id>
-        <posX>180</posX>
-        <posY>1690</posY>
+        <posX>270</posX>
+        <posY>2535</posY>
         <label>#amped.screensize</label>
         <visible>string.equals(#amped.screensize,True 4x3)</visible>
     </control>
@@ -32,8 +32,8 @@
 		<description>background</description>
 		<type>image</type>
 		<posX>0</posX>
-		<posY>300</posY>
-		<height>430</height>
+		<posY>450</posY>
+		<height>645</height>
 		<texture>overlay_bottom.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
 		<animation effect="fade" time="250">visiblechange</animation>
@@ -43,8 +43,8 @@
 		<description>background</description>
 		<type>image</type>
 		<posX>0</posX>
-		<posY>300</posY>
-		<height>430</height>
+		<posY>450</posY>
+		<height>645</height>
 		<texture>overlay_bottom.png</texture>
 		<colordiffuse>#amped.overlay.color</colordiffuse>
 		<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
@@ -55,9 +55,9 @@
             <description>Channel Logo</description>
 			<id>1</id>
             <type>image</type>
-            <posX>30</posX>
-            <posY>560</posY>
-			<width>160</width>
+            <posX>45</posX>
+            <posY>840</posY>
+			<width>240</width>
             <texture>#TV.View.thumb</texture>
             <keepaspectratio>yes</keepaspectratio>
             <centered>yes</centered>
@@ -70,8 +70,8 @@
 			<id>1</id>
             <type>label</type>
             <posX>1</posX>
-            <posY>675</posY>
-			<width>280</width>
+            <posY>1012</posY>
+			<width>420</width>
             <label>#TV.View.channel</label>
 			<align>center</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -88,9 +88,9 @@
             <description>Duration</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posX>55</posX>
-			<posY>520</posY>
-			<width>125</width>
+			<posX>82</posX>
+			<posY>780</posY>
+			<width>187</width>
 			<label>#duration</label>
 			<align>center</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -105,9 +105,9 @@
             <description>rec logo</description>
             <type>image</type>
             <id>39</id>
-			<posX>175</posX>
-			<posY>590</posY>
-			<height>30</height>
+			<posX>262</posX>
+			<posY>885</posY>
+			<height>45</height>
             <texture>rec.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
@@ -118,10 +118,10 @@
 			<description>Genre Logo</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>20</posX>
-			<posY>515</posY>
-			<width>70</width>
-			<height>110</height>
+			<posX>30</posX>
+			<posY>772</posY>
+			<width>105</width>
+			<height>165</height>
             <texture>Logos\Genres\#TV.View.genre.png</texture>
             <keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>
@@ -140,7 +140,7 @@
             <description>Recorded time</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>645</posY>
+			<posY>967</posY>
             <label>#TV.RecordedTV.Time</label>
             <textcolor>#amped.text2nf.color</textcolor>
 			<visible>!control.hastext(37)+[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
@@ -153,7 +153,7 @@
             <description>Description</description>
             <type>textboxscrollup</type>
             <id>38</id>
-            <posY>570</posY>
+            <posY>855</posY>
             <label>#TV.View.description</label>
 			<visible>[Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
 			<animation effect="slide" time="250" end="0,-35" condition="Control.hasfocus(1237)">conditional</animation>
@@ -163,7 +163,7 @@
             <description>On tv NEXT</description>
             <id>37</id>
             <type>textbox</type>
-            <posY>640</posY>
+            <posY>960</posY>
             <textcolor>#amped.text2f.color</textcolor>
 			<visible>[Control.HasFocus(213)|Control.HasFocus(1237)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]</visible>
 			<animation effect="slide" time="250" end="0,35" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
@@ -172,7 +172,7 @@
             <description>Genre</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>675</posY>
+            <posY>1012</posY>
             <label>#TV.View.genre</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -188,10 +188,10 @@
             <description>Video Thumb/Cover</description>
             <type>image</type>
             <id>0</id>
-            <posY>510</posY>
+            <posY>765</posY>
 		<!-- Set width/height not zoom as initial zoom does not work -->
-			<width>160</width>
-			<height>190</height>
+			<width>240</width>
+			<height>285</height>
             <texture>#Play.Current.Thumb</texture>
             <keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
@@ -213,8 +213,8 @@
             <description>TV Progress Bar</description>
             <type>tvprogress</type>
             <id>1</id>
-            <posY>1030</posY>
-            <height>10</height>
+            <posY>1545</posY>
+            <height>15</height>
             <toptexture>osd_progress_indicator.png</toptexture>
             <TextureOffsetY>16</TextureOffsetY>
             <bottomtexture>-</bottomtexture>
@@ -246,10 +246,10 @@
             <description>Program Button Up</description>
             <type>button</type>
             <id>33</id>
-            <posX>195</posX>
-            <posY>413</posY>
-            <width>20</width>
-            <height>20</height>
+            <posX>292</posX>
+            <posY>619</posY>
+            <width>30</width>
+            <height>30</height>
             <textureFocus>arrow_round_left_focus.png</textureFocus>
             <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -265,10 +265,10 @@
             <description>Program Button Down</description>
             <type>button</type>
             <id>34</id>
-            <posX>570</posX>
-            <posY>413</posY>
-            <width>20</width>
-            <height>20</height>
+            <posX>855</posX>
+            <posY>619</posY>
+            <width>30</width>
+            <height>30</height>
             <textureFocus>arrow_round_right_focus.png</textureFocus>
             <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -284,10 +284,10 @@
             <description>Channel Button Up</description>
             <type>button</type>
             <id>31</id>
-            <posX>620</posX>
-            <posY>520</posY>
-            <width>20</width>
-            <height>20</height>
+            <posX>930</posX>
+            <posY>780</posY>
+            <width>30</width>
+            <height>30</height>
             <textureFocus>arrow_round_up_focus.png</textureFocus>
             <textureNoFocus>arrow_round_up_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -303,10 +303,10 @@
             <description>Channel Button Down</description>
             <type>button</type>
             <id>32</id>
-            <posX>570</posX>
-            <posY>520</posY>
-            <width>20</width>
-            <height>20</height>
+            <posX>855</posX>
+            <posY>780</posY>
+            <width>30</width>
+            <height>30</height>
             <textureFocus>arrow_round_down_focus.png</textureFocus>
             <textureNoFocus>arrow_round_down_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -322,9 +322,9 @@
             <description>Current channel</description>
             <type>label</type>
             <id>35</id>
-            <posX>570</posX>
-            <posY>505</posY>
-            <width>90</width>
+            <posX>855</posX>
+            <posY>757</posY>
+            <width>135</width>
             <label>-</label>
             <visible>no</visible>
             <animation effect="fade" time="250">visiblechange</animation>
@@ -332,4 +332,4 @@
         </control>
     <import>common.osd.buttons.xml</import>
     </controls>
-</window>
+</window>

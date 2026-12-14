@@ -54,7 +54,7 @@
 		<description>Instant Available</description>
 		<type>label</type>
 		<id>72</id>
-		<posY>120</posY>
+		<posY>180</posY>
         <textcolor>ccFF6347</textcolor>
 		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
 		<label>From:    #detailinstavailablefrom</label>
@@ -63,7 +63,7 @@
 		<description>Instant Available</description>
 		<type>label</type>
 		<id>73</id>
-		<posY>150</posY>
+		<posY>225</posY>
         <textcolor>ccFF6347</textcolor>
 		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
 		<label>To:       #detailinstavailableto</label>
@@ -72,7 +72,7 @@
 		<description>DVD Available</description>
 		<type>label</type>
 		<id>70</id>
-		<posY>180</posY>
+		<posY>270</posY>
 		<visible>Control.IsVisible(1001)</visible>
 		<label>DVD:     #detaildvdavail</label>
 	</control>
@@ -80,7 +80,7 @@
 		<description>Bluray Available</description>
 		<type>fadelabel</type>
 		<id>71</id>
-		<posY>210</posY>
+		<posY>315</posY>
         <textcolor>85cffe</textcolor>
 		<visible>Control.IsVisible(1001)+!string.equals(#detailblurayavailable,N/A)</visible>
 		<label>Blu-ray: #detailblurayavailable</label>

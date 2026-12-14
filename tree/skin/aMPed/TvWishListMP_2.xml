@@ -123,8 +123,8 @@
             <id>22</id>
             <description>Mode</description>
             <type>fadelabel</type>
-            <posY>635</posY>
-            <width>350</width>
+            <posY>952</posY>
+            <width>525</width>
             <label>#modus.label</label>
         </control>
 		<control Style="Plot List">
@@ -142,7 +142,7 @@
         </control>
 		<control Style="Plot List">
             <id>61</id>
-			<posY>670</posY>
+			<posY>1005</posY>
             <type>fadelabel</type>
             <label>#status.label</label>
         </control>
@@ -158,40 +158,40 @@
             <id>21</id>
             <description>Header</description>
             <type>label</type>
-            <posX>217</posX>
-            <posY>1885</posY>
+            <posX>325</posX>
+            <posY>2827</posY>
             <font>font16</font>
             <label>#header.label</label>
         </control>
 		<!-- <control Style="Align Right">
             <id>75</id>
             <type>fadelabel</type>
-            <posY>130</posY>
+            <posY>195</posY>
             <label>#type.label</label>
         </control>
 		<control Style="Align Right">
             <id>71</id>
             <type>fadelabel</type>
-            <posY>180</posY>
+            <posY>270</posY>
             <label>#channel.label</label>
         </control>
 		<control Style="Align Right">
             <id>72</id>
             <type>fadelabel</type>
-            <posY>210</posY>
-            <width>149</width>
+            <posY>315</posY>
+            <width>223</width>
             <label>#duration.label</label>
         </control>
 		<control Style="Align Right">
             <id>73</id>
             <type>fadelabel</type>
-            <posY>240</posY>
+            <posY>360</posY>
             <label>#episodepart.label</label>
         </control>
 		<control Style="Align Right">
             <id>74</id>
             <type>fadelabel</type>
-            <posY>270</posY>
+            <posY>405</posY>
             <label>#episodename.label</label>
         </control> -->
     <import>common.mediaoverlay.xml</import>

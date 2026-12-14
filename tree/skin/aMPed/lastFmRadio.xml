@@ -38,7 +38,7 @@
 			<control Style="Menu Group">
                 <type>group</type>
                 <description>group element</description>
-                <posY>190</posY>
+                <posY>285</posY>
 				<layout>StackLayout(0,Vertical,true)</layout>
 				<visible>!Control.hasfocus(50)</visible>
                 <control>

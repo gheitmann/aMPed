@@ -26,7 +26,7 @@
 		<description>Birth</description>
 		<id>0</id>
 		<type>textboxscrollup</type>
-        <posY>635</posY>
+        <posY>952</posY>
 		<label>#(iif(neq(#Trakt.Person.Birthday,' '),'#Trakt.Translation.Born.Label: #Trakt.Person.Birthday | ',''))#(iif(neq(#Trakt.Person.Birthplace,' '),'#Trakt.Person.Birthplace | ',''))</label>
     </control> -->
 	<control Style="Info">

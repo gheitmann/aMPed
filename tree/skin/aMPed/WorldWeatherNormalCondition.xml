@@ -23,9 +23,9 @@
             <id>1</id>
             <description>Current static label</description>
             <type>label</type>
-			<posX>30</posX>
-            <posY>340</posY>
-			<width>160</width>
+			<posX>45</posX>
+            <posY>510</posY>
+			<width>240</width>
 			<label>#(string.rtrim(L(143),':'))</label>
 			<align>center</align>
         </control>
@@ -33,11 +33,11 @@
 			<description>Current provider logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>380</posY>
+			<posX>45</posX>
+			<posY>570</posY>
 			<align>center</align>
-			<height>30</height>
-			<width>160</width>
+			<height>45</height>
+			<width>240</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ProviderImage</texture>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -47,9 +47,9 @@
 			<description>Current temp</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>30</posX>
-            <posY>415</posY>
-			<width>160</width>
+			<posX>45</posX>
+            <posY>622</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#WorldWeather.TodayTemperature</label>
 		</control>
@@ -57,11 +57,11 @@
 			<description>Current weather icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>460</posY>
+			<posX>45</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<height>70</height>
-			<width>160</width>
+			<height>105</height>
+			<width>240</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.TodayIconImage</texture>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -71,9 +71,9 @@
 			<description>current condition label</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>530</posY>
-			<width>150</width>
+			<posX>45</posX>
+			<posY>795</posY>
+			<width>225</width>
 			<label>#WorldWeather.TodayCondition</label>
 			<font>font12</font>
 			<align>center</align>
@@ -105,21 +105,21 @@
 			<description>day 0 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>340</posY>
+			<posX>300</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay0Day</label>
 		</control>
 		<control>
 			<description>day 0 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>370</posY>
+			<posX>300</posX>
+			<posY>555</posY>
 			<font>font12</font>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay0Date</label>
 		</control>
@@ -127,20 +127,20 @@
 			<description>day 0 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>400</posY>
+			<posX>300</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay0High</label>
 		</control>
 		<control>
 			<description>day 0 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>430</posY>
+			<posX>300</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay0Low</label>
 		</control>
@@ -148,11 +148,11 @@
 			<description>day 0 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>460</posY>
+			<posX>300</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay0IconImage</texture>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -163,15 +163,15 @@
 			<description>day 0 condition label</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>200</posX>
-			<posY>530</posY>
+			<posX>300</posX>
+			<posY>795</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<font>font12</font>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<label>#WorldWeather.ForecastDay0Condition</label>
 		</control>
 
@@ -180,10 +180,10 @@
 			<description>day 1 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>340</posY>
+			<posX>555</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay1Day</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -191,11 +191,11 @@
 			<description>day 1 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>370</posY>
+			<posX>555</posX>
+			<posY>555</posY>
 			<font>font12</font>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay1Date</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -204,10 +204,10 @@
 			<description>day 1 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>400</posY>
+			<posX>555</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay1High</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -215,10 +215,10 @@
 			<description>day 1 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>430</posY>
+			<posX>555</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay1Low</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -227,11 +227,11 @@
 			<description>day 1 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>460</posY>
+			<posX>555</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay1IconImage</texture>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -242,15 +242,15 @@
 			<description>day 1 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>370</posX>
-			<posY>530</posY>
+			<posX>555</posX>
+			<posY>795</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<font>font12</font>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<label>#WorldWeather.ForecastDay1Condition</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -260,10 +260,10 @@
 			<description>day 2 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>340</posY>
+			<posX>810</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay2Day</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -271,11 +271,11 @@
 			<description>day 2 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>370</posY>
+			<posX>810</posX>
+			<posY>555</posY>
 			<font>font12</font>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay2Date</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -284,10 +284,10 @@
 			<description>day 2 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>400</posY>
+			<posX>810</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay2High</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -295,10 +295,10 @@
 			<description>day 2 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>430</posY>
+			<posX>810</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay2Low</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -307,11 +307,11 @@
 			<description>day 2 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>460</posY>
+			<posX>810</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay2IconImage</texture>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -322,15 +322,15 @@
 			<description>day 2 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>540</posX>
-			<posY>530</posY>
+			<posX>810</posX>
+			<posY>795</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<font>font12</font>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<label>#WorldWeather.ForecastDay2Condition</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -340,10 +340,10 @@
 			<description>day 3 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>340</posY>
+			<posX>1065</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay3Day</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -351,11 +351,11 @@
 			<description>day 3 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>370</posY>
+			<posX>1065</posX>
+			<posY>555</posY>
 			<font>font12</font>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay3Date</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -364,10 +364,10 @@
 			<description>day 3 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>400</posY>
+			<posX>1065</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay3High</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -375,10 +375,10 @@
 			<description>day 3 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>430</posY>
+			<posX>1065</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay3Low</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -387,11 +387,11 @@
 			<description>day 3 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>460</posY>
+			<posX>1065</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay3IconImage</texture>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
@@ -402,15 +402,15 @@
 			<description>day 3 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>710</posX>
-			<posY>530</posY>
+			<posX>1065</posX>
+			<posY>795</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<font>font12</font>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<label>#WorldWeather.ForecastDay3Condition</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control>
@@ -420,10 +420,10 @@
 			<description>day 4 day label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>340</posY>
+			<posX>1320</posX>
+			<posY>510</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay4Day</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
 		</control>
@@ -431,11 +431,11 @@
 			<description>day 4 date label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>370</posY>
+			<posX>1320</posX>
+			<posY>555</posY>
 			<font>font12</font>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#WorldWeather.ForecastDay4Date</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
@@ -444,10 +444,10 @@
 			<description>day 4 Hi label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>400</posY>
+			<posX>1320</posX>
+			<posY>600</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<label>#WorldWeather.ForecastDay4High</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
 		</control>
@@ -455,10 +455,10 @@
 			<description>day 4 low label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>430</posY>
+			<posX>1320</posX>
+			<posY>645</posY>
 			<align>center</align>
-			<width>160</width>
+			<width>240</width>
 			<textcolor>99dddddd</textcolor>
 			<label>#WorldWeather.ForecastDay4Low</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
@@ -467,11 +467,11 @@
 			<description>day 4 icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>880</posX>
-			<posY>460</posY>
+			<posX>1320</posX>
+			<posY>690</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ForecastDay4IconImage</texture>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
@@ -482,15 +482,15 @@
 			<description>day 4 condition label</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posX>880</posX>
-			<posY>530</posY>
+			<posX>1320</posX>
+			<posY>795</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<font>font12</font>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<label>#WorldWeather.ForecastDay4Condition</label>
 			<visible>string.equals(#WorldWeather.View,Condition)+Control.isvisible(10101)</visible>
 		</control>

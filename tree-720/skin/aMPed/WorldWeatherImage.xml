@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+        <control Style="Background">
+			<description>Background Overlay for Filmstrip/Coverflow layouts</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>127</posY>
+            <height>504</height>
+            <dimColor>50ffffff</dimColor>
+            <texture>background.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <visible>Control.isvisible(10101)+control.isvisible(10102)+[facadeview.filmstrip|facadeview.coverflow]+string.equals(#WorldWeather.View,Image)+[string.equals(#WorldWeather.ImageView,Filmstrip)|string.equals(#WorldWeather.ImageView,Coverflow)]</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+        </control>
+
+		<!-- *** Selected Image *** -->
+		<control Style="Title">
+			<description>Selected image for filmstrip</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>127</posY>
+			<align>center</align>
+            <height>380</height>
+			<texture>#WorldWeather.ImageSelectedThumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Selected image for thumbnails</description>
+			<type>image</type>
+			<id>0</id>
+			<texture>#WorldWeather.ImageSelectedThumb</texture>
+			<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<!-- <control>
+			<description>Selected image for 4x3 Thumbnails</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>340</posX>
+			<posY>200</posY>
+			<width>540</width>
+            <height>380</height>
+			<texture>#WorldWeather.ImageSelectedThumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>!control.isvisible(10101)+string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control> -->
+
+		<!-- *** Satellite Image *** -->
+		<control Style="Backdrop">
+			<description>Image 0</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather0</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)+[control.hasfocus(10)|control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(5)|control.hasfocus(4)|control.hasfocus(9)]</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 1</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather1</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(11)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 2</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather2</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(12)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 3</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather3</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(13)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 4</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather4</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(14)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 5</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather5</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(15)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 6</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather6</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(16)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 7</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather7</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(17)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 8</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather8</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(18)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 9</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather9</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(19)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+		</control>
+		<control Style="Backdrop">
+			<description>Image 10</description>
+			<type>image</type>
+			<id>0</id>
+		    <texture>#WorldWeather.ImageWeather10</texture>
+            <border texture="image_border.png" position="InsideControl" textureRotate="yes" textureRepeat="no">3</border>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(20)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+		</control>
+		<!-- *** Image Facade *** -->
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<visible>!control.HasFocus(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<description>Image facade</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+                    <posX>25</posX>
+                    <posY>140</posY>
+					<width>350</width>
+					<height>500</height>
+					<itemWidthBig>156</itemWidthBig>
+					<itemHeightBig>120</itemHeightBig>
+					<textureWidthBig>156</textureWidthBig>
+					<textureHeightBig>116</textureHeightBig>
+					<thumbWidthBig>150</thumbWidthBig>
+					<thumbHeightBig>104</thumbHeightBig>
+					<thumbPosXBig>4</thumbPosXBig>
+					<thumbPosYBig>3</thumbPosYBig>
+					<onleft>5</onleft>
+					<onright>5</onright>
+					<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+					<animation effect="fade" time="250">Focus</animation>
+					<animation effect="fade" time="250">UnFocus</animation>
+				</control>
+				<control Style="Wide Filmstrip">
+                    <description>Filmstrip</description>
+                    <type>filmstrip</type>
+                    <id>50</id>
+					<posY>515</posY>
+					<onup>5</onup>
+					<onleft>5</onleft>
+					<onright>5</onright>
+					<ondown>5</ondown>
+					<keepaspectratio>yes</keepaspectratio>
+					<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+					<thumbAnimation effect="zoom" start="100,100" end="110,110" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="110,110" end="100,100" time="200">unfocus</thumbAnimation>
+				</control>
+				<control Style="Square Coverflow">
+					<description>Coverflow view</description>
+					<type>coverflow</type>
+					<id>50</id>
+                    <posY>150</posY>
+					<cardWidth>720</cardWidth>
+					<cardHeight>405</cardHeight>
+					<cards flipY="no" diffuse="Thumb_Mask.png" mask="Picturethumbmask.png"></cards>
+					<thumbZoom>yes</thumbZoom>
+					<angle>85</angle>
+					<sideShift>200</sideShift>
+					<sideGap>100</sideGap>
+					<sideDepth>500</sideDepth>
+                    <scrollbarYOff>476</scrollbarYOff>
+					<onup>5</onup>
+					<onleft>5</onleft>
+					<onright>5</onright>
+					<ondown>5</ondown>
+					<keepaspectratio>yes</keepaspectratio>
+					<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Coverflow)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+				</control>
+			</control>
+		</control>
+        <control Style="Tagline">
+			<description>Label for filmstrip view</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>670</posY>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<label>#WorldWeather.ImageSelectedLabel</label>
+			<visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(50)</visible>
+		</control>
+
+        <control Style="Backslide">
+            <description>Background for Menu</description>
+			<type>image</type>
+            <id>0</id>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+            <visible>string.equals(#WorldWeather.View,Image)+!Control.hasfocus(50)+[!control.isvisible(10101)|control.isvisible(10103)]</visible>
+		</control>
+        <control>
+            <description>Header Hover</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>-10</posX>
+            <posY>35</posY>
+            <width>110</width>
+            <height>110</height>
+            <texture>#header.hover</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>ffffffff</colordiffuse>
+		    <visible>Control.isvisible(10103)</visible>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+        </control>
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>20</posX>
+            <posY>10</posY>
+			<width>40</width>
+            <height>40</height>
+			<align>right</align>
+            <texture>#WorldWeather.TodayIconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+            <visible>Control.isvisible(10103)+[Plugin.IsEnabled(World Weather Lite)|Plugin.IsEnabled(World Weather)]+!Plugin.IsEnabled(yrWeather)+string.equals(#WorldWeather.Location)</visible>
+        </control>
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>20</posX>
+            <posY>10</posY>
+			<width>40</width>
+            <height>40</height>
+			<align>right</align>
+            <texture>#yrWeather.selectedLocation.weatherIcon</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+            <visible>Control.isvisible(10103)+Plugin.IsEnabled(yrWeather)+string.equals(#yrWeather.selectedLocation.location)</visible>
+        </control>
+	</controls>
+</window>

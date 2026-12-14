@@ -22,7 +22,7 @@
       <description>Rating Icon</description>
       <type>image</type>
       <id>1</id>
-      <height>25</height>
+      <height>37</height>
 	  <keepaspectratio>yes</keepaspectratio>
       <texture>#Trakt.Show.Ratings.Icon.png</texture>
       <visible>!string.equals(#Trakt.Show.Ratings.Votes,0)</visible>
@@ -87,8 +87,8 @@
           <description>Certification Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Ratings\#Trakt.Show.Certification.png</texture>
 		  <visible>string.equals(#Trakt.Show.Certification)</visible>
         </control>
@@ -96,8 +96,8 @@
           <description>Action Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\action.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,action)</visible>
         </control>
@@ -105,8 +105,8 @@
           <description>Adventure Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\adventure.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,adventure)</visible>
         </control>
@@ -114,8 +114,8 @@
           <description>Animation Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\animation.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,animation)</visible>
         </control>
@@ -123,8 +123,8 @@
           <description>Children Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Children.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Children)</visible>
         </control>
@@ -132,8 +132,8 @@
           <description>Comedy Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\comedy.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,comedy)</visible>
         </control>
@@ -141,8 +141,8 @@
           <description>Crime Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\crime.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,crime)</visible>
         </control>
@@ -150,8 +150,8 @@
           <description>Documentary Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\documentary.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,documentary)</visible>
         </control>
@@ -159,8 +159,8 @@
           <description>Drama Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Drama.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Drama)</visible>
         </control>
@@ -168,8 +168,8 @@
           <description>Family Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Family.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Family)</visible>
         </control>
@@ -177,8 +177,8 @@
           <description>Fantasy Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Fantasy.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Fantasy)</visible>
         </control>
@@ -186,8 +186,8 @@
           <description>Film-noir Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Film-noir.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Noir)</visible>
         </control>
@@ -195,8 +195,8 @@
           <description>Game Show Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Game-Show.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Game)</visible>
         </control>
@@ -204,8 +204,8 @@
           <description>History Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\History.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,History)</visible>
         </control>
@@ -213,8 +213,8 @@
           <description>Home and Garden Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\home and garden.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Home)</visible>
         </control>
@@ -222,8 +222,8 @@
           <description>Horror Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Horror.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Horror)</visible>
         </control>
@@ -231,8 +231,8 @@
           <description>Mini Series Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Mini-Series.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Mini Series)</visible>
         </control>
@@ -240,8 +240,8 @@
           <description>Music Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Music.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Music)</visible>
         </control>
@@ -249,8 +249,8 @@
           <description>Musical Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Musical.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Musical)</visible>
         </control>
@@ -258,8 +258,8 @@
           <description>Mystery Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Mystery.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Mystery)</visible>
         </control>
@@ -267,8 +267,8 @@
           <description>News Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\News.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,News)</visible>
         </control>
@@ -276,8 +276,8 @@
           <description>Reality Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Reality.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Reality)</visible>
         </control>
@@ -285,8 +285,8 @@
           <description>Romance Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Romance.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Romance)</visible>
         </control>
@@ -294,8 +294,8 @@
           <description>Science Fiction Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Science-Fiction.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Science Fiction)</visible>
         </control>
@@ -303,8 +303,8 @@
           <description>Soap Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Soap.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Soap)</visible>
         </control>
@@ -312,8 +312,8 @@
           <description>Special Interest Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Special Interest.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Special Interest)</visible>
         </control>
@@ -321,8 +321,8 @@
           <description>Sport Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Sport.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Sport)</visible>
         </control>
@@ -330,8 +330,8 @@
           <description>Suspense Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Thriller.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Suspense)|string.contains(#Trakt.Show.Genres,Thriller)</visible>
         </control>
@@ -339,8 +339,8 @@
           <description>Talk Show Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Talk Show.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Talk)</visible>
         </control>
@@ -348,8 +348,8 @@
           <description>War Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\War.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,War)</visible>
         </control>
@@ -357,8 +357,8 @@
           <description>Western Logo</description>
           <type>image</type>
           <id>0</id>
-          <width>55</width>
-          <height>40</height>
+          <width>82</width>
+          <height>60</height>
           <texture>Logos\Genres\Western.png</texture>
 		  <visible>string.contains(#Trakt.Show.Genres,Western)</visible>
         </control>

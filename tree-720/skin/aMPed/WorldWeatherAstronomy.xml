@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <allowoverlay>yes</allowoverlay>
+  <define>#selecteditem:</define>
+  <controls>
+    <!-- *** Background *** -->
+	<control Style="Backdrop">
+		<description>Background image</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>black.png</texture>
+		<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+		<visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    </control>
+	<!--<control>
+		<description>Background image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>210</posX>
+		<posY>220</posY>
+		<width>860</width>
+		<height>410</height>
+		<texture>black.png</texture>
+		<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+Control.isvisible(10103)+control.isvisible(10101)</visible>
+    </control>-->
+    <!-- *** Astronomy *** -->
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="slide" time="10" end="170,0" condition="control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="5" end="15,0" condition="Control.isvisible(10106)">conditional</animation>
+		<control>
+			<description>Starry sky image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>220</posY>
+			<width>410</width>
+			<height>410</height>
+			<texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1.gif</texture>
+			<visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+		</control>
+		<control>
+			<description>Starry sky image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>460</posX>
+			<posY>220</posY>
+			<width>410</width>
+			<height>410</height>
+			<texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1b.gif</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>string.equals(#WorldWeather.View,Astronomy)+!control.hasfocus(21)</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+		<control>
+			<description>Zodiac image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>475</posX>
+			<posY>235</posY>
+			<width>380</width>
+			<height>380</height>
+			<texture>#WorldWeather.ImageZodiac</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+		<control>
+			<description>Zodiac Today sky image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>410</posX>
+			<posY>520</posY>
+			<width>80</width>
+			<height>80</height>
+			<texture>#WorldWeather.TodayZodiacImage</texture>
+			<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+	</control>
+		<control Style="Title Label">
+			<description>Zodiac Today label</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>590</posY>
+			<align>center</align>
+			<font>font14</font>
+			<label>#WorldWeather.TodayZodiac</label>
+			<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+			<animation effect="slide" time="10" end="155,0" condition="control.isvisible(10101)">conditional</animation>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+  </controls>
+</window>

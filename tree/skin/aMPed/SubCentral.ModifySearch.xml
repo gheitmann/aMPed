@@ -12,9 +12,9 @@
 			<type>button</type>
 			<id>216</id>
 			<label>#SubCentral.Translation.Movie.Label</label>
-            <posX>25</posX>
-            <posY>150</posY>
-			<width>200</width>
+            <posX>37</posX>
+            <posY>225</posY>
+			<width>300</width>
 			<onleft>216</onleft>
 			<onright>222</onright>
 			<onup>217</onup>
@@ -27,10 +27,10 @@
 		<control>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>154</posY>
-			<width>24</width>
-			<height>24</height>
+			<posX>37</posX>
+			<posY>231</posY>
+			<width>36</width>
+			<height>36</height>
 			<texture>check-box.png</texture>
 			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -41,9 +41,9 @@
 			<type>button</type>
 			<id>217</id>
 			<label>#SubCentral.Translation.TVShow.Label</label>
-            <posX>25</posX>
-            <posY>195</posY>
-			<width>200</width>
+            <posX>37</posX>
+            <posY>292</posY>
+			<width>300</width>
 			<onleft>217</onleft>
 			<onright>222</onright>
 			<onup>216</onup>
@@ -56,10 +56,10 @@
 		<control>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>199</posY>
-			<width>24</width>
-			<height>24</height>
+			<posX>37</posX>
+			<posY>298</posY>
+			<width>36</width>
+			<height>36</height>
 			<texture>check-box.png</texture>
 			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -69,8 +69,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>240</posY>
+			<posX>510</posX>
+			<posY>360</posY>
 			<label>#SubCentral.Translation.Title.Label:</label>
 		    <align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -83,8 +83,8 @@
 			<type>button</type>
 			<id>222</id>
 			<label>#SubCentral.ManualSearch.Media.Title</label>
-			<posX>375</posX>
-			<posY>240</posY>
+			<posX>562</posX>
+			<posY>360</posY>
 			<onleft>216</onleft>
 			<onright>222</onright>
 			<onup>222</onup>
@@ -93,8 +93,8 @@
 			<textYOff>9</textYOff>
 			<font>font14</font>
 			<textalign>left</textalign>
-			<height>40</height>
-			<width>445</width>
+			<height>60</height>
+			<width>667</width>
 			<textureFocus>menu_list_focus.png</textureFocus>
 			<textureNoFocus>menu_list_nofocus.pngg</textureNoFocus>
 			<!--<scrollWrapString></scrollWrapString>-->
@@ -107,8 +107,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>283</posY>
+			<posX>510</posX>
+			<posY>424</posY>
 			<label>#SubCentral.Translation.Year.Label:</label>
 			<textcolor>#amped.text2f.color</textcolor>
 		    <align>right</align>
@@ -121,8 +121,8 @@
 			<type>button</type>
 			<id>223</id>
 			<label>#SubCentral.ManualSearch.Media.Year</label>
-			<posX>375</posX>
-			<posY>285</posY>
+			<posX>562</posX>
+			<posY>427</posY>
 			<onleft>216</onleft>
 			<onright>223</onright>
 			<onup>222</onup>
@@ -131,8 +131,8 @@
 			<textYOff>9</textYOff>
 			<font>font14</font>
 			<textalign>left</textalign>
-			<height>40</height>
-			<width>445</width>
+			<height>60</height>
+			<width>667</width>
 			<textureFocus>menu_list_focus.png</textureFocus>
 			<textureNoFocus>menu_list_nofocus.pngg</textureNoFocus>
 			<!--<scrollWrapString></scrollWrapString>-->
@@ -145,8 +145,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>331</posY>
+			<posX>510</posX>
+			<posY>496</posY>
 			<label>#SubCentral.Translation.IMDbID.Label:</label>
 			<textcolor>#amped.text2f.color</textcolor>
 		    <align>right</align>
@@ -159,8 +159,8 @@
 			<type>button</type>
 			<id>221</id>
 			<label>#SubCentral.ManualSearch.Media.IMDb.ID.Complete</label>
-			<posX>375</posX>
-			<posY>330</posY>
+			<posX>562</posX>
+			<posY>495</posY>
 			<onleft>216</onleft>
 			<onright>225</onright>
 			<onup>223</onup>
@@ -169,8 +169,8 @@
 			<textYOff>9</textYOff>
 			<font>font14</font>
 			<textalign>left</textalign>
-			<height>40</height>
-			<width>445</width>
+			<height>60</height>
+			<width>667</width>
 			<textureFocus>menu_list_focus.png</textureFocus>
 			<textureNoFocus>menu_list_nofocus.pngg</textureNoFocus>
 			<!--<scrollWrapString></scrollWrapString>-->
@@ -183,8 +183,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>283</posY>
+			<posX>510</posX>
+			<posY>424</posY>
 			<label>#SubCentral.Translation.Season.Label:</label>
 			<textcolor>#amped.text2f.color</textcolor>
 		    <align>right</align>
@@ -197,8 +197,8 @@
 			<type>button</type>
 			<id>224</id>
 			<label>#SubCentral.ManualSearch.Media.Season</label>
-			<posX>375</posX>
-			<posY>285</posY>
+			<posX>562</posX>
+			<posY>427</posY>
 			<onleft>216</onleft>
 			<onright>226</onright>
 			<onup>221</onup>
@@ -207,8 +207,8 @@
 			<textYOff>9</textYOff>
 			<font>font14</font>
 			<textalign>left</textalign>
-			<height>40</height>
-			<width>140</width>
+			<height>60</height>
+			<width>210</width>
 			<textureFocus>menu_list_focus.png</textureFocus>
 			<textureNoFocus>menu_list_nofocus.pngg</textureNoFocus>
 			<!--<scrollWrapString></scrollWrapString>-->
@@ -221,8 +221,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>331</posY>
+			<posX>510</posX>
+			<posY>496</posY>
 			<label>#SubCentral.Translation.Episode.Label:</label>
 			<textcolor>#amped.text2f.color</textcolor>
 		    <align>right</align>
@@ -235,8 +235,8 @@
 			<type>button</type>
 			<id>225</id>
 			<label>#SubCentral.ManualSearch.Media.Episode</label>
-			<posX>375</posX>
-			<posY>380</posY>
+			<posX>562</posX>
+			<posY>570</posY>
 			<onleft>221</onleft>
 			<onright>226</onright>
 			<onup>224</onup>
@@ -244,8 +244,8 @@
 			<textXOff>15</textXOff>
 			<textYOff>9</textYOff>
 			<textalign>left</textalign>
-			<height>40</height>
-			<width>140</width>
+			<height>60</height>
+			<width>210</width>
 			<textureFocus>menu_list_focus.png</textureFocus>
 			<textureNoFocus>menu_list_nofocus.pngg</textureNoFocus>
 			<!--<scrollWrapString></scrollWrapString>-->
@@ -268,8 +268,8 @@
 			<disabledcolor>#amped.text2f.color</disabledcolor>
 			<MarkWidth>22</MarkWidth>
 			<MarkHeight>22</MarkHeight>
-			<posX>540</posX>
-			<posY>330</posY>
+			<posX>810</posX>
+			<posY>495</posY>
 			<onup>224</onup>
 			<ondown>214</ondown>
 			<onleft>225</onleft>
@@ -282,8 +282,8 @@
 		<control>
 			<type>label</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>375</posY>
+			<posX>510</posX>
+			<posY>562</posY>
 			<label>#SubCentral.Translation.MediaFiles.Label:</label>
 			<textcolor>#amped.text2f.color</textcolor>
 		    <align>right</align>
@@ -297,10 +297,10 @@
 			<type>button</type>
 			<id>214</id>
 			<label>Clear files</label>
-			<posX>650</posX>
-			<posY>378</posY>
-			<width>200</width>
-			<height>35</height>
+			<posX>975</posX>
+			<posY>567</posY>
+			<width>300</width>
+			<height>52</height>
 			<onleft>226</onleft>
 			<onright>214</onright>
 			<onup>225</onup>
@@ -317,8 +317,8 @@
 			<description>Media Files</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>420</posY>
-			<height>115</height>
+			<posY>630</posY>
+			<height>172</height>
 			<textcolor>90ffffff</textcolor>
 			<label>#SubCentral.ManualSearch.Files.AllNames</label>
 			<seperator>--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
@@ -329,8 +329,8 @@
 	<control>
 		<type>group</type>
 		<description>Button group</description>
-		<posX>395</posX>
-		<posY>545</posY>
+		<posX>592</posX>
+		<posY>817</posY>
 		<layout>StackLayout(1,Horizontal,true)</layout>
 		<dimColor>ffffffff</dimColor>
 		<control>
@@ -338,8 +338,8 @@
 			<type>button</type>
 			<id>211</id>
 			<label>OK/Search</label>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<onleft>213</onleft>
 			<onright>212</onright>
 			<onup>214</onup>
@@ -356,8 +356,8 @@
 			<type>button</type>
 			<id>212</id>
 			<label>Cancel</label>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<onleft>211</onleft>
 			<onright>213</onright>
 			<onup>214</onup>
@@ -374,8 +374,8 @@
 			<type>button</type>
 			<id>213</id>
 			<label>Revert</label>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<onleft>212</onleft>
 			<onright>211</onright>
 			<onup>214</onup>
@@ -395,8 +395,8 @@
 			<type>button</type>
 			<id>215</id>
 			<label>Select download folder</label>
-			<posX>100</posX>
-			<posY>670</posY>
+			<posX>150</posX>
+			<posY>1005</posY>
 			<onup>214</onup>
 			<ondown>211</ondown>
 			<visible>Control.IsVisible(103)</visible>

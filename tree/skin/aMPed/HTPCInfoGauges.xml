@@ -9,8 +9,8 @@
 			<description>Processor Gauge Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>130</posY>
+			<posX>45</posX>
+			<posY>195</posY>
 			<label>Processor</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -19,10 +19,10 @@
 			<description>Processor Progressbar</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>140</posY>
-			<height>18</height>
+			<posY>210</posY>
+			<height>27</height>
 			<texture>#HTPCInfo.ProcessorGauge</texture>
-			<width>435</width>
+			<width>652</width>
 			<keepaspectratio>no</keepaspectratio>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
 		</control>
@@ -30,10 +30,10 @@
 			<description>Processor Gauge</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>165</posY>
-			<width>110</width>
-			<height>90</height>
+			<posX>45</posX>
+			<posY>247</posY>
+			<width>165</width>
+			<height>135</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#HTPCInfo.ProcessorGauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -44,8 +44,8 @@
 			<description>Processor Usage Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>160</posY>
+			<posX>450</posX>
+			<posY>240</posY>
 			<label>Usage:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -56,7 +56,7 @@
 			<description>Processor Usage</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>160</posY>
+			<posY>240</posY>
 			<label>#HTPCInfo.ProcessorUsage%</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -66,8 +66,8 @@
 			<description>Processor Core Count Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>190</posY>
+			<posX>450</posX>
+			<posY>285</posY>
 			<label>Core:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -78,7 +78,7 @@
 			<description>Processor Core Count</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>190</posY>
+			<posY>285</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.SensorTemperature0/#HTPCInfo.SensorVoltage0/#HTPCInfo.SensorFan0)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -88,8 +88,8 @@
 			<description>Processor Usage Gauge Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>220</posY>
+			<posX>450</posX>
+			<posY>330</posY>
 			<label>Type:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -100,7 +100,7 @@
 			<description>Processor Core Count</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<label>#HTPCInfo.ProcessorVersion</label>
 			<align>left</align>
 			<font>font14</font>
@@ -112,8 +112,8 @@
 			<description>Memory Gauge Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>260</posY>
+			<posX>45</posX>
+			<posY>390</posY>
 			<label>Memory</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -122,9 +122,9 @@
 			<description>Memory Progressbar</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>270</posY>
-			<height>18</height>
-			<width>435</width>
+			<posY>405</posY>
+			<height>27</height>
+			<width>652</width>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#HTPCInfo.MemoryGauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -133,10 +133,10 @@
 			<description>Memory Gauge</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>295</posY>
-			<width>110</width>
-			<height>90</height>
+			<posX>45</posX>
+			<posY>442</posY>
+			<width>165</width>
+			<height>135</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#HTPCInfo.MemoryGauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -147,8 +147,8 @@
 			<description>Memory Usage Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>290</posY>
+			<posX>450</posX>
+			<posY>435</posY>
 			<label>Usage:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -159,7 +159,7 @@
 			<description>Memory Usage</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>290</posY>
+			<posY>435</posY>
 			<label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable free)</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -169,8 +169,8 @@
 			<description>Pagefile Usage Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>320</posY>
+			<posX>450</posX>
+			<posY>480</posY>
 			<label>Pagefile:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -181,7 +181,7 @@
 			<description>Pagefile Usage</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>320</posY>
+			<posY>480</posY>
 			<label>#HTPCInfo.PagefileUsed%</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -191,8 +191,8 @@
 			<description>Memory Size Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>350</posY>
+			<posX>450</posX>
+			<posY>525</posY>
 			<label>Size:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -203,7 +203,7 @@
 			<description>Memory Size</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>350</posY>
+			<posY>525</posY>
 			<label>#HTPCInfo.MemoryPhysical</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -215,8 +215,8 @@
 			<description>Drives Gauge Label</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>380</posY>
+			<posX>45</posX>
+			<posY>570</posY>
 			<label>Harddisks</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
 			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
@@ -226,9 +226,9 @@
 			<description>Drive1 Progressbar</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>410</posY>
-			<height>18</height>
-			<width>435</width>
+			<posY>615</posY>
+			<height>27</height>
+			<width>652</width>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#HTPCInfo.Drive1Gauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -237,10 +237,10 @@
 			<description>Drive1 Gauge</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>420</posY>
-			<width>65</width>
-			<height>60</height>
+			<posX>45</posX>
+			<posY>630</posY>
+			<width>97</width>
+			<height>90</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#HTPCInfo.Drive1Gauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -251,9 +251,9 @@
 			<description>Drive2 Progressbar</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>470</posY>
-			<height>18</height>
-			<width>435</width>
+			<posY>705</posY>
+			<height>27</height>
+			<width>652</width>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#HTPCInfo.Drive2Gauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -262,10 +262,10 @@
 			<description>Drive2 Gauge</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>490</posY>
-			<width>65</width>
-			<height>60</height>
+			<posX>45</posX>
+			<posY>735</posY>
+			<width>97</width>
+			<height>90</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#HTPCInfo.Drive2Gauge</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)+!string.contains(#HTPCInfo.ProcessorGauge,type3)</visible>
@@ -276,10 +276,10 @@
 			<description>Drive 1 Usage Label</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>430</posY>
+			<posX>450</posX>
+			<posY>645</posY>
 			<label>#HTPCInfo.Drive1Name:</label>
-			<width>150</width>
+			<width>225</width>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)+Control.hasfocus(5051)</visible>
@@ -289,7 +289,7 @@
 			<description>Drive 1 Usage</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>430</posY>
+			<posY>645</posY>
 			<label>#HTPCInfo.Drive1PercentUsedSpace% used (#HTPCInfo.Drive1FreeSpace free)</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
@@ -299,9 +299,9 @@
 			<description>Drive 2 Usage Label</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>490</posY>
-			<width>150</width>
+			<posX>450</posX>
+			<posY>735</posY>
+			<width>225</width>
 			<label>#HTPCInfo.Drive2Name:</label>
 			<align>right</align>
 			<textcolor>ff808080</textcolor>
@@ -312,7 +312,7 @@
 			<description>Drive 2 Usage</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>490</posY>
+			<posY>735</posY>
 			<label>#HTPCInfo.Drive2PercentUsedSpace% used (#HTPCInfo.Drive2FreeSpace free)</label>
 			<font>font14</font>
 			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>

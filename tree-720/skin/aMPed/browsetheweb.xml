@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>54537689</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>true</disabletopbar>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <colordiffuse>#amped.bg.color</colordiffuse>
+    </control>
+	<control Style="Background">
+      <description>Placeholder for browser component. If statusvisible=true, then bottom coordinate is decreased by the height of control with id of 545376891</description>
+      <type>image</type>
+      <id>545376890</id>
+      <colordiffuse>#amped.bg.color</colordiffuse>
+    </control>
+   
+	<control Style="Ticker">
+      <description>Status label</description>
+      <type>label</type>
+      <id>545376891</id>
+      <posY>685</posY>
+      <label>#btWeb.status</label>
+      <visible>string.equals(#btWeb.statusvisible, true)</visible>
+    </control>
+	<control Style="Align Right">
+      <description>Link id label</description>
+      <type>label</type>
+      <id>9</id>
+      <posY>700</posY>
+      <font>font9</font>
+      <align>right</align>
+      <label>#btWeb.linkid</label>
+      <textcolor>#amped.textf.color</textcolor>
+      <visible>string.equals(#btWeb.statusvisible, true)</visible>
+    </control>
+  </controls>
+</window>

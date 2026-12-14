@@ -20,9 +20,9 @@
 			<description>Menu left</description>
 			<type>button</type>
 			<id>11</id>
-			<posY>640</posY>
-			<width>250</width>
-			<height>40</height>
+			<posY>960</posY>
+			<width>375</width>
+			<height>60</height>
             <textXOff>15</textXOff>
 			<textureNoFocus>background_textbox_glass.png</textureNoFocus>
 			<label>Menu left</label>
@@ -35,7 +35,7 @@
 			<description>labeldir left</description>
 			<type>fadelabel</type>
 			<id>9</id>
-			<posY>160</posY>
+			<posY>240</posY>
 			<label>Test</label>
 			<font>font16</font>
 			<align>left</align>
@@ -45,8 +45,8 @@
 			<description>file listcontrol</description>
 			<type>listcontrol</type>
 			<id>3</id>
-			<posY>200</posY>
-			<height>320</height>
+			<posY>300</posY>
+			<height>480</height>
 			<onright>4</onright> 
 			<onleft>11</onleft>
 			<spaceBetweenItems>0</spaceBetweenItems>
@@ -55,7 +55,7 @@
             <description>Separator</description>
             <type>image</type>
             <id>0</id>
-			<posY>490</posY>
+			<posY>735</posY>
             <height>1</height>
 			<texture>hbar1white.png</texture>
             <keepaspectratio>no</keepaspectratio>
@@ -74,9 +74,9 @@
 			<description>Menu right</description>
 			<type>button</type>
 			<id>2</id>
-			<posY>640</posY>
-			<width>250</width>
-			<height>40</height>
+			<posY>960</posY>
+			<width>375</width>
+			<height>60</height>
 			<textureNoFocus>background_textbox_glass.png</textureNoFocus>
 			<label>Menu right</label>
             <textXOff>15</textXOff>
@@ -89,7 +89,7 @@
 			<description>labeldir right</description>
 			<type>fadelabel</type>
 			<id>10</id>
-			<posY>160</posY>
+			<posY>240</posY>
 			<label>Test</label>
 			<font>font16</font>
 			<align>left</align>
@@ -99,8 +99,8 @@
 			<description>file listcontrol</description>
 			<type>listcontrol</type>
 			<id>4</id>
-			<posY>200</posY>
-			<height>320</height>
+			<posY>300</posY>
+			<height>480</height>
 			<onright>2</onright>
 			<onleft>3</onleft>
 			<spaceBetweenItems>0</spaceBetweenItems>
@@ -109,7 +109,7 @@
             <description>Separator</description>
             <type>image</type>
             <id>0</id>
-			<posY>490</posY>
+			<posY>735</posY>
             <height>1</height>
 			<texture>hbar1white.png</texture>
             <keepaspectratio>no</keepaspectratio>

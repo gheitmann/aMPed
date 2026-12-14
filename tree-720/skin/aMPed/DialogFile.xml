@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>758</id>
+    <defaultcontrol>14</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <import>common.dialog.xml</import>
+        <!-- Override the definition in common.dialog.xml, as we need more space for the Always and Never buttons -->
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+            <control Style="Dialog Left">
+				<type>image</type>
+				<id>100</id>
+				<posY>370</posY>
+				<height>20</height>
+				<texture>osd_progress_background.png</texture>
+			</control>
+            <control Style="Dialog Left">
+				<description>progress control</description>
+				<type>progress</type>
+				<id>20</id>
+				<posY>371</posY>
+				<height>20</height>
+				<innerheight>12</innerheight>
+			</control>
+		</control>
+		<control Style="Dialog Text">
+			<type>group</type>
+			<description>Button group</description>
+			<posY>420</posY>
+			<layout>StackLayout(40,Horizontal,true)</layout>
+			<dimColor>ffffffff</dimColor>
+			<control>
+				<description>Yes button</description>
+				<type>button</type>
+				<id>11</id>
+				<width>115</width>
+				<textalign>center</textalign>
+				<label>107</label>
+				<onleft>14</onleft>
+				<onright>10</onright>
+				<onup>12</onup>
+				<ondown>12</ondown>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control>
+				<description>No button</description>
+				<type>button</type>
+				<id>10</id>
+				<width>115</width>
+				<textalign>center</textalign>
+				<label>106</label>
+				<onleft>11</onleft>
+				<onright>14</onright>
+				<onup>13</onup>
+				<ondown>13</ondown>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control>
+				<description>Cancel button</description>
+				<type>button</type>
+				<id>14</id>
+				<width>115</width>
+				<textalign>center</textalign>
+				<label>510</label>
+				<onleft>10</onleft>
+				<onright>11</onright>
+				<onup>14</onup>
+				<ondown>14</ondown>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+		</control>
+		<control Style="Dialog Narrow">
+			<type>group</type>
+			<description>Button group</description>
+			<posY>460</posY>
+			<layout>StackLayout(10,Horizontal,true)</layout>
+			<dimColor>ffffffff</dimColor>
+			<control>
+				<description>Always</description>
+				<type>button</type>
+				<id>12</id>
+				<width>115</width>
+				<textalign>center</textalign>
+				<label>511</label>
+				<onleft>13</onleft>
+				<onright>13</onright>
+				<onup>11</onup>
+				<ondown>11</ondown>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control>
+				<description>Never</description>
+				<type>button</type>
+				<id>13</id>
+				<width>115</width>
+				<textalign>center</textalign>
+				<label>512</label>
+				<onleft>12</onleft>
+				<onright>12</onright>
+				<onup>10</onup>
+				<ondown>10</ondown>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+		</control>
+    </controls>
+</window>

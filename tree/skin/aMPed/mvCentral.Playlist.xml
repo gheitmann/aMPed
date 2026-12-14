@@ -32,8 +32,8 @@
 		  <description>Number of Files Label</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>20</posX>
-          <width>500</width>
+		  <posX>30</posX>
+          <width>750</width>
 		  <label>#selectedindex/#mvCentral.Playlist.Count #mvCentral.Translation.Videos.Label</label>
 		</control>
 		<control Style="Info">
@@ -240,7 +240,7 @@
 			<description>Song Name</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>40</posY>
+			<posY>60</posY>
 			<font>font18</font>
 			<label>#selecteditem</label>
 		</control>
@@ -248,7 +248,7 @@
 			<description>Artist Name</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>80</posY>
+			<posY>120</posY>
 			<font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
 			<label>#mvCentral.ArtistName</label>
@@ -334,53 +334,53 @@
 		<description>Media Info group</description>
 		<type>group</type>
 		<layout>StackLayout(2,Horizontal,true)</layout>
-		<posY>635</posY>
+		<posY>952</posY>
         <control>
 			<description>Video Codec</description>
 			<type>image</type>
 			<id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
 			<texture>logos\mediainfo\#mvCentral.LocalMedia.videocodec.png</texture>
         </control>
         <control>
 			<description>Video Resolution</description>
 			<type>image</type>
 			<id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
 			<texture>logos\mediainfo\#mvCentral.LocalMedia.videoresolution.png</texture>
         </control>
         <control>
             <description>Video Aspect Ratio</description>
             <type>image</type>
             <id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
             <texture>logos\mediainfo\#mvCentral.LocalMedia.videoaspectratio.png</texture>
         </control>
         <control>
             <description>Audio Codec</description>
             <type>image</type>
             <id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
 			<texture>logos\mediainfo\#mvCentral.LocalMedia.audiocodec.png</texture>
         </control>
         <control>
             <description>Audio Channels</description>
             <type>image</type>
             <id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
 			<texture>logos\mediainfo\#mvCentral.LocalMedia.audiochannels.png</texture>
         </control>
 		<control>
 			<description>Subtitles</description>
 			<type>image</type>
 			<id>0</id>
-			<width>55</width>
-			<height>40</height>
+			<width>82</width>
+			<height>60</height>
 			<texture>Logos\#mvCentral.LocalMedia.audio.png</texture>
 		</control>
 		</control>
@@ -395,7 +395,7 @@
 			<description>Total Duration</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<label>#(iif(neq(#mvCentral.Playlist.Runtime,''),'#mvCentral.Playlist.Runtime',''))</label>
 		</control>
@@ -403,7 +403,7 @@
 			<type>fadelabel</type>
 			<description>Track ticker</description>
 			<id>1</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>| #(iif(neq(#mvCentral.Duration,''),'#mvCentral.Duration | ',''))#(iif(neq(#mvCentral.LocalMedia.videoframerate,''),'#mvCentral.LocalMedia.videoframerate fps| ',''))#(iif(neq(#mvCentral.LocalMedia.videowidth,''),'#mvCentral.LocalMedia.videowidthx#mvCentral.LocalMedia.videoheight | ',''))#(iif(neq(#mvCentral.Watched.Count,''),'Played: #mvCentral.Watched.Countx | ',''))#(iif(neq(#mvCentral.Genre,''),'#mvCentral.Genre | ',''))</label>
 			<textcolor>#amped.textdim.color</textcolor>
 			<shadowAngle>45</shadowAngle>

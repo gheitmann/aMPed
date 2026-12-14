@@ -19,8 +19,8 @@
             <description>Comic Banner</description>
             <type>image</type>
             <id>101</id>
-			<posY>50</posY>
-            <height>65</height>
+			<posY>75</posY>
+            <height>97</height>
 			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
@@ -32,9 +32,9 @@
             <description>Comic Image</description>
             <type>image</type>
             <id>100</id>
-			<posX>10</posX>
-            <posY>130</posY>
-            <height>500</height>
+			<posX>15</posX>
+            <posY>195</posY>
+            <height>750</height>
             <centered>true</centered>
             <keepaspectratio>yes</keepaspectratio>
         </control>
@@ -42,10 +42,10 @@
 		  <description>Language Flag</description>
 		  <type>image</type>
 		  <id>102</id>
-		  <posX>20</posX>
-		  <posY>640</posY>
-		  <width>80</width>
-		  <height>60</height>
+		  <posX>30</posX>
+		  <posY>960</posY>
+		  <width>120</width>
+		  <height>90</height>
 		  <centered>yes</centered>
 		  <texture></texture>
 		  <keepaspectratio>yes</keepaspectratio>
@@ -54,8 +54,8 @@
 		  <description>Title</description>
 		  <type>fadelabel</type>
 		  <id>0</id>
-		  <posY>650</posY>
-		  <width>313</width>
+		  <posY>975</posY>
+		  <width>469</width>
 		  <label>#MyDailyComics.Selected.Date</label>
 		</control>
 		<control Style="Banner">
@@ -63,9 +63,9 @@
 			<type>selectbutton</type>
 			<texturebg>menu_list_focus.png</texturebg>
 			<id>2</id>
-			<posY>630</posY>
+			<posY>945</posY>
 			<label>Comic</label>
-			<width>400</width>
+			<width>600</width>
 			<textvalign>bottom</textvalign>
 			<onup>5</onup>
 			<ondown>3</ondown>
@@ -73,14 +73,14 @@
 		<control Style="Banner">
             <type>group</type>
             <description>group element</description>
-			<posY>670</posY>
+			<posY>1005</posY>
             <layout>StackLayout(2,Horizontal)</layout>
 			<control>
 				<description>Previous button</description>
 				<type>button</type>
 				<id>4</id>
-				<width>30</width>
-				<height>30</height>
+				<width>45</width>
+				<height>45</height>
 				<label>-</label>
 				<textureFocus>arrow_round_left_focus.png</textureFocus>
 				<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
@@ -92,8 +92,8 @@
 				<description>Next button</description>
 				<type>button</type>
 				<id>5</id>
-				<width>30</width>
-				<height>30</height>
+				<width>45</width>
+				<height>45</height>
 				<label>-</label>
 				<textureFocus>arrow_round_right_focus.png</textureFocus>
 				<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
@@ -106,7 +106,7 @@
 				<description>Date button</description>
 				<type>selectbutton</type>
 				<id>3</id>
-				<width>220</width>
+				<width>330</width>
 				<label>636</label>
 				<textvalign>bottom</textvalign>
 				<onup>2</onup>
@@ -114,4 +114,4 @@
 			</control>
         </control>
     </controls>
-</window>
+</window>

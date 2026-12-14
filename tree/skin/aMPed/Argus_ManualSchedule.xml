@@ -84,7 +84,7 @@
 		  <description>Scheduled recordings</description>
 		  <type>label</type>
 		  <id>27</id>
-		  <posY>130</posY>
+		  <posY>195</posY>
 		  <label>646</label>
 		  <font>font16</font>
           <textcolor>#amped.text2f.color</textcolor>
@@ -96,7 +96,7 @@
 			<description>upcoming episodes listcontrol</description>
 			<type>listcontrol</type>
 			<id>26</id>
-			<height>230</height>
+			<height>345</height>
 			<textvisible1>no</textvisible1>
 			<textvisible2>no</textvisible2>
 			<textvisible3>yes</textvisible3>
@@ -117,8 +117,8 @@
 		  <description>Group</description>
 		  <type>label</type>
 		  <id>0</id>
-		  <posX>60</posX>
-		  <posY>485</posY>
+		  <posX>90</posX>
+		  <posY>727</posY>
 		  <label>971</label>
           <textcolor>#amped.text2f.color</textcolor>
 		</control>
@@ -126,8 +126,8 @@
 		  <description>Group Select</description>
 		  <type>spincontrol</type>
 		  <id>12</id>
-		  <posX>60</posX>
-		  <posY>525</posY>
+		  <posX>90</posX>
+		  <posY>787</posY>
 		  <showrange>no</showrange>
 		  <digits>6</digits>
 		  <orientation>vertical</orientation>
@@ -140,8 +140,8 @@
 		  <description>Channel</description>
 		  <type>label</type>
 		  <id>0</id>
-		  <posX>370</posX>
-		  <posY>485</posY>
+		  <posX>555</posX>
+		  <posY>727</posY>
 		  <label>602</label>
           <textcolor>#amped.text2f.color</textcolor>
 		</control>
@@ -149,8 +149,8 @@
 		  <description>Channel Select</description>
 		  <type>spincontrol</type>
 		  <id>13</id>
-		  <posX>370</posX>
-		  <posY>525</posY>
+		  <posX>555</posX>
+		  <posY>787</posY>
 		  <showrange>no</showrange>
 		  <digits>6</digits>
 		  <orientation>vertical</orientation>
@@ -163,8 +163,8 @@
 		  <description>date</description>
 		  <type>label</type>
 		  <id>23</id>
-		  <posX>60</posX>
-		  <posY>555</posY>
+		  <posX>90</posX>
+		  <posY>832</posY>
 		  <label>636</label>
           <textcolor>#amped.text2f.color</textcolor>
 		</control> 
@@ -172,8 +172,8 @@
 		  <description>Day Select</description>
 		  <type>spincontrol</type>
 		  <id>16</id>
-		  <posX>60</posX>
-		  <posY>595</posY>
+		  <posX>90</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>3</digits>
 		  <orientation>vertical</orientation>
@@ -186,8 +186,8 @@
 		  <description>Month Select</description>
 		  <type>spincontrol</type>
 		  <id>17</id>
-		  <posX>130</posX>
-		  <posY>595</posY>
+		  <posX>195</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>3</digits>
 		  <orientation>vertical</orientation>
@@ -200,8 +200,8 @@
 		  <description>Year Select</description>
 		  <type>spincontrol</type>
 		  <id>18</id>
-		  <posX>200</posX>
-		  <posY>595</posY>
+		  <posX>300</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>3</digits>
 		  <orientation>vertical</orientation>
@@ -214,8 +214,8 @@
 		  <description>starttime</description>
 		  <type>label</type>
 		  <id>0</id>
-		  <posX>370</posX>
-		  <posY>555</posY>
+		  <posX>555</posX>
+		  <posY>832</posY>
 		  <label>635</label>
           <textcolor>#amped.text2f.color</textcolor>
 		</control>
@@ -223,8 +223,8 @@
 		  <description>Hours Select</description>
 		  <type>spincontrol</type>
 		  <id>15</id>
-		  <posX>370</posX>
-		  <posY>595</posY>
+		  <posX>555</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>2</digits>
 		  <orientation>vertical</orientation>
@@ -237,8 +237,8 @@
 		  <description>Minutes Select</description>
 		  <type>spincontrol</type>
 		  <id>14</id>
-		  <posX>440</posX>
-		  <posY>595</posY>
+		  <posX>660</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>2</digits>
 		  <orientation>vertical</orientation>
@@ -251,8 +251,8 @@
 		  <description>duration</description>
 		  <type>label</type>
 		  <id>0</id>
-		  <posX>620</posX>
-		  <posY>555</posY>
+		  <posX>930</posX>
+		  <posY>832</posY>
 		  <label>180</label>
           <textcolor>#amped.text2f.color</textcolor>
 		</control>  
@@ -260,8 +260,8 @@
 		  <description>Duration Hours</description>
 		  <type>spincontrol</type>
 		  <id>20</id>
-		  <posX>620</posX>
-		  <posY>595</posY>
+		  <posX>930</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>2</digits>
 		  <orientation>vertical</orientation>	
@@ -274,8 +274,8 @@
 		  <description>Duration Minutes</description>
 		  <type>spincontrol</type>
 		  <id>19</id>
-		  <posX>690</posX>
-		  <posY>595</posY>
+		  <posX>1035</posX>
+		  <posY>892</posY>
 		  <showrange>no</showrange>
 		  <digits>2</digits>
 		  <orientation>vertical</orientation>
@@ -291,7 +291,7 @@
 		  <description>select days</description>
 		  <type>fadelabel</type>
 		  <id>24</id>
-		  <posY>635</posY>
+		  <posY>952</posY>
 		  <label>3015</label>
           <textcolor>#amped.text2f.color</textcolor>
 		  <font>font14</font>
@@ -299,14 +299,14 @@
 		<control Style="Plot List">
 		  <type>group</type>
 		  <layout>StackLayout(Horizontal,0,true)</layout>
-		  <posY>670</posY>
+		  <posY>1005</posY>
 		  <font>font14</font>
 		  <dimColor>ffffffff</dimColor>
 		<control>
 		  <description>monday</description>
 		  <type>checkbutton</type>
 		  <id>3</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>657</label>
 		  <onleft>9</onleft>
 		  <onup>15</onup>
@@ -317,7 +317,7 @@
 		  <description>tuesday</description>
 		  <type>checkbutton</type>
 		  <id>4</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>658</label>
 		  <onleft>3</onleft>
 		  <onup>15</onup>
@@ -328,7 +328,7 @@
 		  <description>wednesday</description>
 		  <type>checkbutton</type>
 		  <id>5</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>659</label>
 		  <onleft>4</onleft>
 		  <onup>15</onup>
@@ -339,7 +339,7 @@
 		  <description>thursday</description>
 		  <type>checkbutton</type>
 		  <id>6</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>660</label>
 		  <onleft>5</onleft>
 		  <onup>15</onup>
@@ -350,7 +350,7 @@
 		  <description>friday</description>
 		  <type>checkbutton</type>
 		  <id>7</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>661</label>
 		  <onleft>6</onleft>
 		  <onup>15</onup>
@@ -361,7 +361,7 @@
 		  <description>saturday</description>
 		  <type>checkbutton</type>
 		  <id>8</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>662</label>
 		  <onleft>7</onleft>
 		  <onup>15</onup>
@@ -372,7 +372,7 @@
 		  <description>sunday</description>
 		  <type>checkbutton</type>
 		  <id>9</id>
-		  <width>95</width>
+		  <width>142</width>
 		  <label>663</label>
 		  <onleft>8</onleft>
 		  <onup>15</onup>

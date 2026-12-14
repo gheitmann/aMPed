@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>7676</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Daily Comics</define>
+    <define>#header.image:comics_logo.png</define>
+    <define property="true">#header.hover:hover_My Daily Comics.png</define>
+    <define>#selecteditem:-</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<control Style="Background">
+            <description>Comic Banner</description>
+            <type>image</type>
+            <id>101</id>
+			<posY>50</posY>
+            <height>65</height>
+			<border texture="image_border.png" textureRotate="yes" textureRepeat="no">3</border>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="Tagline">
+            <description>Comic Image</description>
+            <type>image</type>
+            <id>100</id>
+			<posX>10</posX>
+            <posY>130</posY>
+            <height>500</height>
+            <centered>true</centered>
+            <keepaspectratio>yes</keepaspectratio>
+        </control>
+		<control>
+		  <description>Language Flag</description>
+		  <type>image</type>
+		  <id>102</id>
+		  <posX>20</posX>
+		  <posY>640</posY>
+		  <width>80</width>
+		  <height>60</height>
+		  <centered>yes</centered>
+		  <texture></texture>
+		  <keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control Style="Align Right">
+		  <description>Title</description>
+		  <type>fadelabel</type>
+		  <id>0</id>
+		  <posY>650</posY>
+		  <width>313</width>
+		  <label>#MyDailyComics.Selected.Date</label>
+		</control>
+		<control Style="Banner">
+			<description>Comic button</description>
+			<type>selectbutton</type>
+			<texturebg>menu_list_focus.png</texturebg>
+			<id>2</id>
+			<posY>630</posY>
+			<label>Comic</label>
+			<width>400</width>
+			<textvalign>bottom</textvalign>
+			<onup>5</onup>
+			<ondown>3</ondown>
+		</control>
+		<control Style="Banner">
+            <type>group</type>
+            <description>group element</description>
+			<posY>670</posY>
+            <layout>StackLayout(2,Horizontal)</layout>
+			<control>
+				<description>Previous button</description>
+				<type>button</type>
+				<id>4</id>
+				<width>30</width>
+				<height>30</height>
+				<label>-</label>
+				<textureFocus>arrow_round_left_focus.png</textureFocus>
+				<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+				<onup>3</onup>
+				<onleft>5</onleft>
+				<onright>5</onright>
+			</control>
+			<control>
+				<description>Next button</description>
+				<type>button</type>
+				<id>5</id>
+				<width>30</width>
+				<height>30</height>
+				<label>-</label>
+				<textureFocus>arrow_round_right_focus.png</textureFocus>
+				<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+				<onup>3</onup>
+				<ondown>2</ondown>
+				<onleft>4</onleft>
+				<onright>4</onright>
+			</control>
+			<control>
+				<description>Date button</description>
+				<type>selectbutton</type>
+				<id>3</id>
+				<width>220</width>
+				<label>636</label>
+				<textvalign>bottom</textvalign>
+				<onup>2</onup>
+				<ondown>4</ondown>
+			</control>
+        </control>
+    </controls>
+</window>

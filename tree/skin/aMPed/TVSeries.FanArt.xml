@@ -58,22 +58,22 @@
             <description>Download Status</description>
             <type>label</type>
             <id>0</id>
-            <posY>675</posY>
+            <posY>1012</posY>
             <label>#TVSeries.FanArt.DownloadingStatus</label>
         </control>
         <control>
             <description>Loading Status</description>
             <type>label</type>
             <id>0</id>
-            <posX>20</posX>
-            <posY>675</posY>
+            <posX>30</posX>
+            <posY>1012</posY>
             <label>#TVSeries.FanArt.LoadingStatus</label>
         </control>
         <control Style="Title Label">
             <description>FanArt Resolution</description>
             <type>label</type>
             <id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
             <label>#TVSeries.Translation.LabelResolution.Label: #TVSeries.FanArt.SelectedFanartResolution</label>
             <font>font16</font>
             <textcolor>#amped.textdim.color</textcolor>
@@ -82,7 +82,7 @@
             <description>Thumbnail Text</description>
             <type>label</type>
             <id>0</id>
-            <posY>670</posY>
+            <posY>1005</posY>
             <font>font16</font>
             <textcolor>#amped.text2dim.color</textcolor>
             <label>#selecteditem</label>
@@ -92,9 +92,9 @@
 			<type>label</type>
 			<label>#TVSeries.Translation.LabelDisabled.Label: #TVSeries.FanArt.SelectedFanartIsDisabled</label>
 			<id>0</id>
-			<posX>28</posX>
-			<posY>650</posY>
-			<width>300</width>
+			<posX>42</posX>
+			<posY>975</posY>
+			<width>450</width>
 			<textcolor>#amped.text2f.color</textcolor>
 			<animation effect="fade" time="250">WindowOpen</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
@@ -104,8 +104,8 @@
 			<type>label</type>
 			<label>#TVSeries.Translation.LabelChosen.Label: #TVSeries.FanArt.SelectedFanartIsChosen</label>
 			<id>0</id>
-			<posY>650</posY>
-			<width>300</width>
+			<posY>975</posY>
+			<width>450</width>
 			<animation effect="fade" time="250">WindowOpen</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -161,8 +161,8 @@
             <id>28</id>
             <visible>Control.HasFocus(50)</visible>
             <layout>StackLayout</layout>
-            <posX>50</posX>
-            <posY>90</posY>
+            <posX>75</posX>
+            <posY>135</posY>
 			<control>
                 <description>composite control consisting of a list control and a thumbnail panel</description>
                 <type>facadeview</type>
@@ -174,14 +174,14 @@
                 <control Style="Wide Thumbs">
                     <description>Thumbnail Panel</description>
                     <type>thumbnailpanel</type>
-                    <posX>50</posX>
-                    <posY>180</posY>
-					<width>310</width>
-					<height>450</height>
-					<itemWidth>144</itemWidth>
-					<itemHeight>81</itemHeight>
-					<textureWidth>144</textureWidth>
-					<textureHeight>81</textureHeight>
+                    <posX>75</posX>
+                    <posY>270</posY>
+					<width>465</width>
+					<height>675</height>
+					<itemWidth>216</itemWidth>
+					<itemHeight>121</itemHeight>
+					<textureWidth>216</textureWidth>
+					<textureHeight>121</textureHeight>
 					<thumbWidth>138</thumbWidth>
 					<thumbHeight>75</thumbHeight>
 					<itemWidthBig>260</itemWidthBig>
@@ -198,9 +198,9 @@
                     <type>filmstrip</type>
                     <dimColor>90ffffff</dimColor>
                     <id>50</id>
-                    <posY>530</posY>
-					<itemHeight>96</itemHeight>
-					<textureHeight>90</textureHeight>
+                    <posY>795</posY>
+					<itemHeight>144</itemHeight>
+					<textureHeight>135</textureHeight>
 					<thumbHeight>84</thumbHeight>
                     <onup>2</onup>
                     <onleft>2</onleft>
@@ -214,4 +214,4 @@
             </control>
         </control>
     </controls>
-</window>
+</window>

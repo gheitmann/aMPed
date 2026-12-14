@@ -15,8 +15,8 @@
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
             <layout>GridLayout(2, 6, 52, 8, 1)</layout>
-            <posX>56</posX>
-            <posY>151</posY>
+            <posX>84</posX>
+            <posY>226</posY>
             <control>
                 <type>button</type>
                 <id>24</id>
@@ -28,8 +28,8 @@
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
             <layout>GridLayout(2, 6, 52, 8, 1)</layout>
-            <posX>56</posX>
-            <posY>191</posY>
+            <posX>84</posX>
+            <posY>286</posY>
             <control>
                 <type>button</type>
                 <id>25</id>
@@ -40,35 +40,35 @@
             <type>label</type>
             <description>Please specify the IP address or hostname</description>
             <id>1</id>
-            <posX>260</posX>
-            <posY>96</posY>
+            <posX>390</posX>
+            <posY>144</posY>
             <label>6026</label>
         </control>
         <control>
             <type>label</type>
             <description>of the master TV-Server</description>
             <id>1</id>
-            <posX>260</posX>
-            <posY>112</posY>
+            <posX>390</posX>
+            <posY>168</posY>
             <label>6027</label>
         </control>
         <control>
             <type>label</type>
             <description>Current setting:</description>
             <id>1</id>
-            <posX>260</posX>
-            <posY>160</posY>
+            <posX>390</posX>
+            <posY>240</posY>
             <label>6028</label>
         </control>
         <control>
             <type>label</type>
             <description>:</description>
             <id>30</id>
-            <posX>260</posX>
-            <posY>180</posY>
+            <posX>390</posX>
+            <posY>270</posY>
             <font>font16</font>
             <label>-</label>
         </control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!-- People Info -->
+	<control Style="Title">
+      <description>Person's Name</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <label>#Trakt.Person.Name</label>
+      <visible>!string.equals(#Trakt.Person.Name,)</visible>
+    </control>
+	<control Style="Cover">
+		<description>Cover - List Layout</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+        <visible>[facadeview.list|control.hasfocus(4444)]</visible>
+    </control>
+	<control Style="Cover Icons">
+		<description>Cover - List Layout</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<!-- <control Style="Tagline">
+		<description>Birth</description>
+		<id>0</id>
+		<type>textboxscrollup</type>
+        <posY>635</posY>
+		<label>#(iif(neq(#Trakt.Person.Birthday,' '),'#Trakt.Translation.Born.Label: #Trakt.Person.Birthday | ',''))#(iif(neq(#Trakt.Person.Birthplace,' '),'#Trakt.Person.Birthplace | ',''))</label>
+    </control> -->
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+        <visible>!string.equals(#Trakt.Person.Birthday,)</visible>
+	</control>
+	<control Style="Info Down">
+		<type>image</type>
+		<description>Info Button button for Coverflow/Filmstrip</description>
+	</control>
+       <control Style="Actors List BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#Trakt.Person.Birthday,)+Control.hasfocus(4444)+[facadeview.list|facadeview.filmstrip|facadeview.coverflow]</visible>
+        </control>
+        <control Style="Actors List">
+			<description>Person Date of Birth</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Trakt.Translation.Born.Label: #Trakt.Person.Birthday, #Trakt.Person.Birthplace</label>
+            <visible>!string.equals(#Trakt.Person.Birthday,)+Control.hasfocus(4444)+[facadeview.list|facadeview.filmstrip|facadeview.coverflow]</visible>
+       </control>
+        <control Style="Actors BG">
+            <description>Persons Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#Trakt.Person.Birthday,)+[facadeview.smallicons|facadeview.largeicons]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#Trakt.Translation.Born.Label: #Trakt.Person.Birthday, #Trakt.Person.Birthplace</label>
+            <visible>!string.equals(#Trakt.Person.Birthday,)+[facadeview.smallicons|facadeview.largeicons]</visible>
+       </control>
+    <control Style="Plot List">
+      <description>Biography value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <label>#Trakt.Person.Biography</label>
+      <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.filmstrip]</visible>
+    </control>
+    <control Style="Plot Icons">
+      <description>Biography value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <label>#Trakt.Person.Biography</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+    </control>
+	<control Style="Plot Media">
+		<description>Plot (List)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+      <label>#Trakt.Person.Biography</label>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+	</control>
+  </controls>
+</window>

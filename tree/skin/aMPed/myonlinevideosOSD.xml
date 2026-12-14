@@ -10,8 +10,8 @@
 		<description>Dummy Control for Widescreen</description>
 		<type>label</type>
 		<id>10101</id>
-		<posX>180</posX>
-        <posY>1690</posY>
+		<posX>270</posX>
+        <posY>2535</posY>
         <label>#amped.screensize</label>
         <visible>string.equals(#amped.screensize,16x9)</visible>
 	</control>
@@ -19,8 +19,8 @@
             <description>background</description>
             <type>image</type>
             <posX>0</posX>
-			<posY>300</posY>
-			<height>430</height>
+			<posY>450</posY>
+			<height>645</height>
             <texture>overlay_bottom.png</texture>
             <colordiffuse>#amped.overlay.color</colordiffuse>
             <animation effect="fade" time="250">visiblechange</animation>
@@ -30,8 +30,8 @@
 			<description>background</description>
 			<type>image</type>
 			<posX>0</posX>
-			<posY>300</posY>
-			<height>430</height>
+			<posY>450</posY>
+			<height>645</height>
 			<texture>overlay_bottom.png</texture>
             <colordiffuse>#amped.overlay.color</colordiffuse>
 			<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
@@ -42,9 +42,9 @@
             <description>Video Thumb</description>
             <type>image</type>
             <id>102</id>
-            <posY>510</posY>
-			<width>200</width>
-			<height>200</height>
+            <posY>765</posY>
+			<width>300</width>
+			<height>300</height>
 			<texture mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
 			<border></border>
             <keepaspectratio>yes</keepaspectratio>
@@ -58,9 +58,9 @@
             <description>Video Thumb</description>
             <type>image</type>
             <id>102</id>
-            <posY>510</posY>
-			<width>200</width>
-			<height>200</height>
+            <posY>765</posY>
+			<width>300</width>
+			<height>300</height>
             <texture mask="Picturethumbmask.png">#OnlineVideos.Details.Poster</texture>
 			<border></border>
             <keepaspectratio>yes</keepaspectratio>
@@ -85,7 +85,7 @@
         <control Style="Imagelist">
             <type>imagelist</type>
             <id>1</id>
-            <posY>575</posY>
+            <posY>862</posY>
             <subitems>
 				<subitem>starbad.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -127,8 +127,8 @@
             <description>Genre</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posX>30</posX>
-            <posY>675</posY>
+            <posX>45</posX>
+            <posY>1012</posY>
             <label>#Play.Current.Genre</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<visible>Control.hasfocus(1237)+!string.equals(#mvCentral.isPlaying,true)</visible>
@@ -141,9 +141,9 @@
             <description>Runtime</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>680</posY>
-			<width>195</width>
+            <posX>30</posX>
+            <posY>1020</posY>
+			<width>292</width>
 			<label>#Play.Current.Runtime#(iif(neq(#OnlineVideos.length,''),'#OnlineVideos.length',''))</label>
 			<align>center</align>
 			<textcolor>#amped.textdim.color</textcolor>
@@ -159,7 +159,7 @@
             <type>image</type>
             <id>0</id>
 			<posX>0</posX>
-            <posY>540</posY>
+            <posY>810</posY>
 			<visible>!control.isvisible(304)+![[control.isvisible(302)|control.isvisible(305)]+!control.isvisible(10101)]</visible>
 			<animation effect="zoom" time="0" end="80,80" condition="true">conditional</animation>
 			<animation effect="slide" time="0" end="-40,0" condition="true">conditional</animation>
@@ -170,8 +170,8 @@
             <description>Actors</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posX>20</posX>
-            <posY>550</posY>
+			<posX>30</posX>
+            <posY>825</posY>
             <label>#OnlineVideos.Details.Actors</label>
             <textcolor>#amped.text2dim.color</textcolor>
             <seperator>_____________</seperator>
@@ -185,8 +185,8 @@
             <description>Video Details</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posX>20</posX>
-            <posY>550</posY>
+			<posX>30</posX>
+            <posY>825</posY>
 			<label>#(iif(neq(#OnlineVideos.aired,''),' #OnlineVideos.Translation.Airdate.Label: #OnlineVideos.aired',''))#(iif(neq(#OnlineVideos.Details.Rating,''),' | Rating: #OnlineVideos.Details.Rating/#OnlineVideos.Details.NumRaters',''))#(iif(neq(#OnlineVideos.Details.FavoriteCount,''),' | Views: #OnlineVideos.Details.ViewCount',''))</label>
             <textcolor>#amped.text2dim.color</textcolor>
             <seperator>_____________</seperator>
@@ -202,10 +202,10 @@
 			<description>Site Logo</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>90</posX>
-		    <posY>510</posY>
-			<height>50</height>
-			<width>50</width>
+			<posX>135</posX>
+		    <posY>765</posY>
+			<height>75</height>
+			<width>75</width>
 			<texture>#Play.Current.OnlineVideos.SiteIcon</texture>
             <keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>

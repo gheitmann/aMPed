@@ -1,0 +1,551 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>112011</id>
+  <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define property="true">#header.hover:hover_mvCentral.png</define>
+    <define>#header.label:#mvCentral.Settings.HomeScreenName</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Musicvids.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	
+    <!-- Titles -->
+	<control Style="Title">
+		<description>Artist</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.ArtistName</label>
+		<visible>string.equals(#mvCentral.ArtistView,true)</visible>
+		<animation effect="fade" time="450" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title">
+		<description>Artist</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.Hierachy</label>
+		<visible>string.equals(#mvCentral.GenreView,true)</visible>
+		<animation effect="fade" time="450" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title">
+		<description>Title</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#selecteditem</label>
+		<visible>!string.equals(#mvCentral.ArtistView,true)+!string.equals(#mvCentral.GenreView,true)</visible>
+		<animation effect="fade" time="450" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title2">
+		<description>Title</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.Hierachy</label>
+		<visible>!string.equals(#mvCentral.ArtistView,true)+!string.equals(#mvCentral.GenreView,true)</visible>
+		<animation effect="fade" time="450" reversible="true">visiblechange</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<!-- Watched Icons -->
+	<control Style="Watched">
+		<type>image</type>
+		<description>Watched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlaywatched.png</texture>
+		<colordiffuse>#amped.played.color</colordiffuse>
+		<visible>string.equals(#iswatched,yes)+string.equals(#mvCentral.TrackView,true)</visible>
+	</control>
+	<control Style="Watched">
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlayunwatched.png</texture>
+		<colordiffuse>ffffffff</colordiffuse>
+		<visible>!string.equals(#iswatched,yes)+string.equals(#mvCentral.TrackView,true)</visible>
+	</control>
+    <!-- # Artists/Videos -->
+	<control Style="Title3">
+		<type>textboxscrollup</type>
+		<description>Number Artists\Videos Label</description>
+		<id>0</id>
+		<posY>635</posY>
+		<label>#mvCentral.TotalArtists #mvCentral.TotalVideos</label>
+		<textcolor>#amped.text2dim.color</textcolor>
+		<visible>!string.equals(#mvCentral.TrackView,true)</visible>
+    </control>
+	
+	<!-- View Level -->
+	<control Style="View">
+		<description>Artists View Lists</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#itemtype</label>
+		<visible>Control.HasFocus(50)|Control.hasfocus(4444)</visible>
+	</control>
+			
+	<!-- SIDE MENU -->
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.album|facadeview.filmstrip]+[string.equals(#mvCentral.BornOrFormed)|string.equals(#mvCentral.ArtistBio)|string.equals(#mvCentral.TrackInfo)]</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Coverflow</description>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+				<layout>StackLayout(2,Vertical,true)</layout>
+			  <control>
+				<description>Layout</description>
+				<type>menubutton</type>
+				<id>2</id>
+				<label></label>
+				<mode>dialoglist</mode>
+				<valueTextInButton>yes</valueTextInButton>
+				<valuePrefixText>95</valuePrefixText>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>66619</onup>
+				<ondown>5</ondown>
+			  </control>
+			  <control>
+				<description>Switch View</description>
+				<type>menubutton</type>
+				<id>5</id>
+				<label></label>
+				<mode>dialoglist</mode>
+				<valueTextInButton>yes</valueTextInButton>
+				<valuePrefixText>97</valuePrefixText>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>2</onup>
+				<ondown>3</ondown>
+			  </control>
+			  <control>
+				<description>Sort</description>
+				<type>sortbutton</type>
+				<id>3</id>
+				<label>103</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>5</onup>
+				<ondown>6</ondown>
+			  </control>
+			  <control>
+				<description>Play All Random</description>
+				<type>button</type>
+				<id>6</id>
+				<onup>5</onup>
+				<ondown>7</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.PlayAllRandom.Label</label>
+			  </control>
+			  <control>
+				<description>Smart Playlists</description>
+				<type>button</type>
+				<id>7</id>
+				<onup>6</onup>
+				<ondown>8</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.SmartPlaylistOptions.Label</label>
+			  </control>
+			  <control>
+				<description>Playlist</description>
+				<type>button</type>
+				<id>8</id>
+				<onup>7</onup>
+				<ondown>9</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.Playlist.Label</label>
+			  </control>        
+			  <control>
+				<description>Viewing and DB Stats</description>
+				<type>button</type>
+				<id>9</id>
+				<onup>8</onup>
+				<ondown>10</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.StatsAndInfo.Label</label>
+			  </control>
+			  <control>
+				<description>Configure Genres from tags</description>
+				<type>button</type>
+				<id>10</id>
+				<onup>9</onup>
+				<ondown>11</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.ConfigGenre.Label</label>
+			  </control>
+			  <control>
+				<description>Search for Artist</description>
+				<type>button</type>
+				<id>11</id>
+				<onup>10</onup>
+				<ondown>66619</ondown> 
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<label>#mvCentral.Translation.Search.Label</label>
+			  </control>
+			  <control Style="Link">
+				<description>youtube.fm Related Artist videos</description>
+				<type>button</type>
+				<id>66619</id>
+				<hyperlink>29050</hyperlink>
+				<hyperlinkParameter>ARTISTVIDEOS:#mvCentral.ArtistName</hyperlinkParameter>
+				<label>Youtube.fm</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<ondown>2</ondown>
+				<onup>11</onup>
+				<visible>plugin.isenabled(YouTube.fm)</visible>
+			  </control>
+			</control>
+		</control>
+ 
+	<!-- :: Artist Info :: -->
+	<!-- List/Coverflow -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#mvCentral.ArtistView, true)+!string.equals(#mvCentral.BornOrFormed,)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.BornOrFormed</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#mvCentral.ArtistView, true)</visible>
+        </control>
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.ArtistBio</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#mvCentral.ArtistView, true)</visible>
+       </control>
+	<!-- Icons -->
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#mvCentral.ArtistView, true)+!string.equals(#mvCentral.BornOrFormed,)+[[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.BornOrFormed</label>
+            <visible>string.equals(#mvCentral.ArtistView, true)+!string.equals(#mvCentral.BornOrFormed,)+[[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+        </control>
+        <control Style="Plot Icons">
+			<description>Artist Bio No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.ArtistBio</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!string.equals(#mvCentral.ArtistBio,)+string.equals(#mvCentral.ArtistView, true)+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+			<description>Artist Bio Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.ArtistBio</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!string.equals(#mvCentral.ArtistBio,)+string.equals(#mvCentral.ArtistView, true)+Player.hasmedia</visible>
+       </control>
+	   
+      <!-- Artist/Genre ticker -->
+	  <control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Track ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#mvCentral.VideosByArtist,''),'#mvCentral.Translation.Videos.Label: #mvCentral.VideosByArtist (#mvCentral.ArtistTracksRuntime) | ',''))#(iif(neq(#mvCentral.ArtistTags,''),'#mvCentral.Genre | ',''))#(iif(neq(#mvCentral.Genre,''),'#mvCentral.ArtistTags | ',''))</label>
+         <visible>[string.equals(#mvCentral.ArtistView,true)|string.equals(#mvCentral.GenreView,true)]</visible>
+        </control>
+
+	<!-- :: Album/Track Info :: -->
+        <control Style="Plot List">
+            <description>Plot List Details</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.TrackInfo</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+[string.equals(#mvCentral.TrackView, true)|string.equals(#mvCentral.AlbumView, true)]</visible>
+       </control>
+        <control Style="Plot Icons">
+            <description>Plot Icons/Filmstrip No Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.TrackInfo</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.TrackView,true)|string.equals(#mvCentral.AlbumView,true)]+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot Media">
+            <description>Plot (Icons/Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.TrackInfo</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+[string.equals(#mvCentral.TrackView,true)|string.equals(#mvCentral.AlbumView,true)]+Player.hasmedia</visible>
+       </control>
+	   
+      <!-- Album Info -->
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#mvCentral.Album.Rating</percentage>
+            <visible>string.equals(#mvCentral.AlbumView,true)</visible>
+        </control>
+	  <control Style="Ticker">
+         <type>fadelabel</type>
+         <description>Track ticker</description>
+         <id>1</id>
+		 <label>| #(iif(neq(#mvCentral.TracksForAlbum,''),'#mvCentral.Translation.Tracks.Label #mvCentral.TracksForAlbum (#mvCentral.AlbumTracksRuntime) | ',''))#(iif(neq(#mvCentral.Genre,''),'#mvCentral.Genre | ',''))</label>
+         <visible>string.equals(#mvCentral.AlbumView,true)</visible>
+        </control>
+
+      <!-- Track info -->
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#mvCentral.Track.Rating</percentage>
+            <visible>string.equals(#mvCentral.TrackView,true)</visible>
+        </control>
+         <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#mvCentral.TrackView,true)+!string.equals(#mvCentral.Composers,)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Composers</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#mvCentral.Translation.Composers.Label: #mvCentral.Composers</label>
+            <visible>Control.hasfocus(4444)+[facadeview.list|facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#mvCentral.TrackView,true)+!string.equals(#mvCentral.Composers,)</visible>
+        </control>
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>[[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]+string.equals(#mvCentral.TrackView,true)+!string.equals(#mvCentral.Composers,)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#mvCentral.Translation.Composers.Label: #mvCentral.Composers</label>
+            <visible>[[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]+string.equals(#mvCentral.TrackView, true)+!string.equals(#mvCentral.Composers,)</visible>
+        </control>
+		<control Style="Plot List">
+			<type>fadelabel</type>
+			<description>Track ticker</description>
+			<id>1</id>
+			<posY>670</posY>
+			<textcolor>#amped.textdim.color</textcolor>
+			<shadowAngle>45</shadowAngle>
+			<shadowDistance>2</shadowDistance>
+			<shadowColor>#amped.shadow.color</shadowColor>
+			<label>| #(iif(neq(#mvCentral.Duration,''),'#mvCentral.Duration | ',''))#(iif(neq(#mvCentral.LocalMedia.videoframerate,''),'#mvCentral.LocalMedia.videoframerate fps| ',''))#(iif(neq(#mvCentral.LocalMedia.videowidth,''),'#mvCentral.LocalMedia.videowidthx#mvCentral.LocalMedia.videoheight | ',''))#(iif(neq(#mvCentral.Watched.Count,''),'Played: #mvCentral.Watched.Countx | ',''))#(iif(neq(#mvCentral.Genre,''),'#mvCentral.Genre | ',''))</label>
+			<visible>string.equals(#mvCentral.TrackView,true)</visible>
+		</control>
+		
+	<!-- Media Info logos -->
+	<control Style="Logos">
+		<description>Media Info group</description>
+		<type>group</type>
+		<layout>StackLayout(2,Horizontal,true)</layout>
+		<visible>Control.IsVisible(50)</visible>
+        <control>
+			<description>Video Codec</description>
+			<type>image</type>
+			<id>0</id>
+			<width>55</width>
+			<height>40</height>
+			<texture>logos\mediainfo\#mvCentral.LocalMedia.videocodec.png</texture>
+        </control>
+        <control>
+			<description>Video Resolution</description>
+			<type>image</type>
+			<id>0</id>
+			<width>55</width>
+			<height>40</height>
+			<texture>logos\mediainfo\#mvCentral.LocalMedia.videoresolution.png</texture>
+        </control>
+        <control>
+            <description>Video Aspect Ratio</description>
+            <type>image</type>
+            <id>0</id>
+			<width>55</width>
+			<height>40</height>
+            <texture>logos\mediainfo\#mvCentral.LocalMedia.videoaspectratio.png</texture>
+        </control>
+        <control>
+            <description>Audio Codec</description>
+            <type>image</type>
+            <id>0</id>
+			<width>55</width>
+			<height>40</height>
+			<texture>logos\mediainfo\#mvCentral.LocalMedia.audiocodec.png</texture>
+        </control>
+        <control>
+            <description>Audio Channels</description>
+            <type>image</type>
+            <id>0</id>
+			<width>55</width>
+			<height>40</height>
+			<texture>logos\mediainfo\#mvCentral.LocalMedia.audiochannels.png</texture>
+        </control>
+		<control>
+			<description>Subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<width>55</width>
+			<height>40</height>
+			<texture>Logos\#mvCentral.LocalMedia.audio.png</texture>
+		</control>
+	  </control>
+
+    <!-- Facade -->
+	<control>
+		<type>group</type>
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+			<id>50</id>
+			<control>
+				<type>listcontrol</type>
+				<description>listcontrol</description>
+				<onleft>2</onleft>
+				<onright>4444</onright>
+			</control>
+			<control Style="Album">
+				<description>album view listcontrol</description>
+				<type>listcontrol</type>
+				<subtype>album</subtype>
+				<textvisible3>yes</textvisible3>
+				<onleft>2</onleft>
+				<onright>4444</onright>
+			</control>
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control Style="Square Filmstrip">
+				<description>Filmstrip</description>
+				<type>filmstrip</type>
+				<onup>2</onup>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<ondown>4444</ondown>
+			</control>
+			<control Style="Square Coverflow">
+				<description>Cover Flow</description>
+				<type>coverflow</type>
+				<onup>2</onup>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<ondown>4444</ondown>
+			</control>
+		</control>
+	</control>
+	<!-- Artist/album/Track images -->
+	<control Style="Thumb Album">
+		<description>Thumb Image (Artist, Album, Video)</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<control Style="Cover">
+		<description>Thumb Image (Artist, Album, Video)</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+		<visible>facadeview.list|[control.isvisible(10101)+Control.HasFocus(4444)]</visible>
+	</control>
+	<control Style="Cover Icons">
+		<description>Thumb Image (Artist, Album, Video)</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<control Style="Plot List">
+		<description>Rescan Completed</description>
+		<type>progress</type>
+		<id>12</id>
+		<posY>128</posY>
+		<height>5</height>
+		<label>-</label>
+		<texturebg>osd_progress_background.png</texturebg>
+		<onlymidtexture>yes</onlymidtexture>
+		<midwidth>430</midwidth>
+		<midheight>5</midheight>
+		<midoffsetX>0</midoffsetX>
+		<midoffsetY>0</midoffsetY>
+		<midtexture>osd_progress_mid_red.png</midtexture>
+        <visible>string.equals(#mvCentral.Metadata.Scan.Active,true)+!Control.hasfocus(50)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+  	<control Style="Plot List">
+		<type>label</type>
+		<description>Background Refresh</description>
+		<id>0</id>
+		<posY>130</posY>
+		<label>Metadata Refresh: #mvCentral.Metadata.Update.Progress</label>
+		<font>font14</font>
+		<textcolor>#amped.text2dim.color</textcolor>
+		<visible>control.isvisible(12)+!control.hasfocus(50)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+    </control>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

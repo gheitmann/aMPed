@@ -24,7 +24,7 @@
 			<type>textboxscrollup</type>
 			<description>Title</description>
 			<id>1</id>
-			<posY>45</posY>
+			<posY>67</posY>
 			<textcolor>#amped.textf.color</textcolor>
 			<label>#UpdateControl.UpdateTitle</label>
 		</control>
@@ -32,8 +32,8 @@
 		<control Style="Background">
 			<type>image</type>
 			<id>0</id>
-			<posY>110</posY> 
-			<height>30</height>
+			<posY>165</posY> 
+			<height>45</height>
 			<align>center</align>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#UpdateControl.UpdateSeverityImage</texture>
@@ -44,8 +44,8 @@
 			<description>Action</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>130</posY>
-			<width>500</width>
+			<posY>195</posY>
+			<width>750</width>
 			<label>#UpdateControl.Action</label>
 		</control>
 
@@ -53,7 +53,7 @@
 		<control Style="Menu Group">
 			<description>Buttons</description>
 			<type>group</type>
-			<posY>150</posY>
+			<posY>225</posY>
 			<layout>StackLayout(0, Vertical, true)</layout>
 			<visible>[!control.hasfocus(50)+!control.hasfocus(4444)]|control.isvisible(10101)</visible>
 			<control>
@@ -133,8 +133,8 @@
 			<description>listcontrol</description>
 			<type>listcontrol</type>
 			<id>50</id>
-			<posY>150</posY>
-			<height>380</height>
+			<posY>225</posY>
+			<height>570</height>
 			<textXOff>4</textXOff>
 			<IconYOff>4</IconYOff>
 			<spaceBetweenItems>1</spaceBetweenItems>
@@ -148,7 +148,7 @@
 		<control Style="Align Right">
 			<type>label</type>
 			<id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>Progress: #UpdateControl.DownloadOverallProgress%, #UpdateControl.InstallOverallProgress% done.</label>
 			<visible>!string.equals(#UpdateControl.DownloadOverallProgress,0)</visible>
 		</control>
@@ -158,7 +158,7 @@
 			<type>fadelabel</type>
 			<description>Count</description>
 			<id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#UpdateControl.AvailableUpdateSelectionSize selected</label>
 			<visible>!string.equals(#UpdateControl.AvailableUpdateCount,0)</visible>
 		</control>
@@ -174,7 +174,7 @@
 			<type>textboxscrollup</type>
 			<description>Update Info</description>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>#UpdateControl.UpdateDate, #UpdateControl.UpdateSize, #UpdateControl.UpdateSeverity, #UpdateControl.UpdateType (#UpdateControl.UpdateInstallType)</label>
 			<visible>!string.equals(#UpdateControl.UpdateTitle, )</visible>
 		</control>

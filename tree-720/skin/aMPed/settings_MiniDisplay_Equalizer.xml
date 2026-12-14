@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>9004</id>
+  <defaultcontrol>20</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:109000</define>
+  <define property="true">#header.hover:hover_settings.png</define>
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <define>#multiimagepath:Canada</define>
+  <define>#backdrop:animations\Plugins\Montreal.jpg</define>
+  <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>9106</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+        <texture>hover_myEmulators.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
+		<animation effect="slide" time="0" end="25,0" condition="control.isvisible(10101)">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+    <control Style="SettingsL">
+        <description>buttons</description>
+        <type>group</type>
+        <posY>150</posY>
+        <layout>StackLayout(0,Vertical,true)</layout>
+        <dimColor>bbffffff</dimColor>
+        <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+	  <control Style="SettingsL">
+        <description>Use Equalizer</description>
+        <type>checkbutton</type>
+        <id>20</id>
+        <label>9132</label>
+        <onright>20</onright>
+        <onup>27</onup>
+      </control>
+	  <control>
+        <description>Equalizer Style</description>
+        <type>selectbutton</type>
+        <id>21</id>
+        <label>9133</label>
+      </control>
+	  <control Style="SettingsL">
+        <description>Use Equalizer Smoothing</description>
+        <type>checkbutton</type>
+        <id>22</id>
+        <label>9134</label>
+        <onright>22</onright>
+      </control>
+	  <control Style="SettingsL">
+        <description>Delay Start</description>
+        <type>checkbutton</type>
+        <id>23</id>
+        <label>9135</label>
+        <onright>23</onright>
+      </control>
+	  <control>
+        <description>Delay Time</description>
+        <type>selectbutton</type>
+        <id>24</id>
+        <label>9136</label>
+        <onright>24</onright>
+      </control>
+	  <control Style="SettingsL">
+        <description>Show Title</description>
+        <type>checkbutton</type>
+        <id>25</id>
+        <label>9137</label>
+        <onright>25</onright>
+      </control>
+	  <control>
+        <description>Title Time</description>
+        <type>selectbutton</type>
+        <id>26</id>
+        <label>9138</label>
+        <onright>26</onright>
+      </control>
+	  <control>
+        <description>Title Frequency</description>
+        <type>selectbutton</type>
+        <id>27</id>
+        <label>9139</label>
+        <onright>27</onright>
+        <ondown>20</ondown>
+      </control>
+    </control>
+    <import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

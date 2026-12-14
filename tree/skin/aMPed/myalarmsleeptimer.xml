@@ -17,8 +17,8 @@
             <description>sleep time label</description>
             <type>label</type>
             <id>1</id>
-            <posX>270</posX>
-            <posY>510</posY>
+            <posX>405</posX>
+            <posY>765</posY>
             <label>#currentsleeptime</label>
             <font>font22</font>
             <textcolor>20ffffff</textcolor>
@@ -27,8 +27,8 @@
             <description>SleepTimer On/Off button</description>
             <type>checkbutton</type>
             <id>3</id>
-            <posX>30</posX>
-            <posY>150</posY>
+            <posX>45</posX>
+            <posY>225</posY>
             <label>856</label>
             <onright>4</onright>
             <onup>17</onup>
@@ -38,8 +38,8 @@
             <description>Reset Button</description>
             <type>button</type>
             <id>7</id>
-            <posX>30</posX>
-            <posY>200</posY>
+            <posX>45</posX>
+            <posY>300</posY>
             <label>868</label>
             <onright>4</onright>
             <onup>3</onup>
@@ -49,8 +49,8 @@
             <description>label1</description>
             <type>label</type>
             <id>1</id>
-            <posX>270</posX>
-            <posY>150</posY>
+            <posX>405</posX>
+            <posY>225</posY>
             <label>865</label>
         </control>
         <control>
@@ -60,8 +60,8 @@
             <orientation>vertical</orientation>
             <digits>2</digits>
             <id>4</id>
-            <posX>640</posX>
-            <posY>158</posY>
+            <posX>960</posX>
+            <posY>237</posY>
             <showrange>no</showrange>
             <onup>6</onup>
             <ondown>5</ondown>
@@ -76,10 +76,10 @@
             <description>fade out volume</description>
             <type>checkmark</type>
             <id>5</id>
-            <posX>270</posX>
-            <posY>200</posY>
-            <width>200</width>
-            <height>30</height>
+            <posX>405</posX>
+            <posY>300</posY>
+            <width>300</width>
+            <height>45</height>
             <label>866</label>
             <onup>4</onup>
             <onleft>3</onleft>
@@ -91,10 +91,10 @@
             <description>shutdown pc</description>
             <type>checkmark</type>
             <id>6</id>
-            <posX>270</posX>
-            <posY>250</posY>
-            <width>200</width>
-            <height>20</height>
+            <posX>405</posX>
+            <posY>375</posY>
+            <width>300</width>
+            <height>30</height>
             <label>867</label>
             <onleft>3</onleft>
             <onup>5</onup>
@@ -103,4 +103,4 @@
             <textureNoFocus>check-boxNF.png</textureNoFocus>
         </control>
     </controls>
-</window>
+</window>

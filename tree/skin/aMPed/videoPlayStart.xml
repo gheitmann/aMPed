@@ -12,8 +12,8 @@
 			<type>image</type>
 			<id>117</id>
 			<posX>0</posX>
-			<posY>390</posY>
-			<height>330</height>
+			<posY>585</posY>
+			<height>495</height>
 			<texture>overlay_bottom.png</texture>
 			<colordiffuse>#amped.overlay.color</colordiffuse>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
@@ -23,9 +23,9 @@
 			<type>image</type>
 			<id>0</id>
 			<posX>0</posX>
-			<posY>550</posY>
-			<height>100</height>
-			<width>100</width>
+			<posY>825</posY>
+			<height>150</height>
+			<width>150</width>
 			<texture>#header.hover</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
@@ -34,8 +34,8 @@
 			<id>171</id>
 			<description>Now Playing Label</description>
 			<type>fadelabel</type>
-			<posX>100</posX>
-			<posY>585</posY>
+			<posX>150</posX>
+			<posY>877</posY>
 			<textcolor>#amped.text2f.color</textcolor>            
 			<label>4540</label>
 			<font>font16</font>
@@ -46,8 +46,8 @@
 			<id>1</id>
 			<description>Video Title Value</description>
 			<type>fadelabel</type>
-			<posX>30</posX>
-			<posY>620</posY>
+			<posX>45</posX>
+			<posY>930</posY>
 			<label>#Play.Current.Title#(iif(neq(#Play.Current.Year,''),' (#Play.Current.Year)',''))#(iif(neq(#Play.Current.Runtime,''),' - #Play.Current.Runtime #(L(2998))',''))</label>
 			<textcolor>#amped.textf.color</textcolor>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
@@ -56,8 +56,8 @@
 		<control Style="Imagelist">
 			<type>imagelist</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>660</posY>
+			<posX>45</posX>
+			<posY>990</posY>
 			<subitems>
 				<subitem>starbad.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -73,8 +73,8 @@
 			<id>1</id>
 			<description>Artist Title Value</description>
 			<type>fadelabel</type>
-			<posX>30</posX>
-			<posY>675</posY>
+			<posX>45</posX>
+			<posY>1012</posY>
 			<label>#(iif(neq(#Play.Current.Director,''),'#(L(199)) #Play.Current.Director',''))</label>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
 			<animation effect="zoom" start="100,100" end="1,1" time="500" delay="5000">WindowOpen</animation>
@@ -83,7 +83,7 @@
 			<id>1</id>
 			<description>Current Thumb</description>
 			<type>image</type>
-			<posY>480</posY>
+			<posY>720</posY>
 			<texture mask="Picturethumbmask.png">#Play.Current.Thumb</texture>
 			<border></border>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
@@ -93,8 +93,8 @@
 			<id>1</id>
 			<description>Playing Next Label</description>
 			<type>fadelabel</type>
-			<posX>100</posX>
-			<posY>585</posY>
+			<posX>150</posX>
+			<posY>877</posY>
 			<textcolor>#amped.text2f.color</textcolor>            
 			<label>209</label>
 			<font>font16</font>
@@ -106,8 +106,8 @@
 			<id>1</id>
 			<description>Next Video Title Value</description>
 			<type>fadelabel</type>
-			<posX>30</posX>
-			<posY>635</posY>
+			<posX>45</posX>
+			<posY>952</posY>
 			<font>font16</font>
 			<textcolor>#amped.textf.color</textcolor>            
 			<label>#Play.Next.Title#(iif(neq(#Play.Next.Year,''),' (#Play.Next.Year)',''))#(iif(neq(#Play.Next.Runtime,''),' - #Play.Next.Runtime #(L(2998))',''))</label>
@@ -118,8 +118,8 @@
 			<id>1</id>
 			<description>Next Artist Title Value</description>
 			<type>fadelabel</type>
-			<posX>30</posX>
-			<posY>665</posY>
+			<posX>45</posX>
+			<posY>997</posY>
 			<label>#Play.Next.Artist</label>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>
 			<animation effect="zoom" start="1,1" end="100,100" time="500" delay="5000">WindowOpen</animation>
@@ -128,7 +128,7 @@
 			<id>1</id>
 			<description>Next Thumb Image</description>
 			<type>image</type>
-			<posY>480</posY>
+			<posY>720</posY>
 			<texture mask="Picturethumbmask.png">#Play.Next.Thumb</texture>
 			<border></border>
 			<animation effect="fade" start="100" end="0" time="250" delay="5000">windowopen</animation>

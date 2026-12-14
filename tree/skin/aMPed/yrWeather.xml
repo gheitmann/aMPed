@@ -22,7 +22,7 @@
 			<type>group</type>           
 			<description>group element</description>
 			<layout>StackLayout</layout>
-			<posY>140</posY>
+			<posY>210</posY>
 			<control>
 				<description>Forecast Selection</description>
 				<type>button</type>
@@ -46,8 +46,8 @@
         <control>
             <description>group element</description>
             <type>group</type>
-            <posX>30</posX>
-            <posY>220</posY>
+            <posX>45</posX>
+            <posY>330</posY>
             <layout>StackLayout(0, Horizontal, true)</layout>
             <dimColor>ffffffff</dimColor>
             <animation effect="fade" time="250">WindowClose</animation>
@@ -64,13 +64,13 @@
 				<ondown>2</ondown>
 				<onleft>5</onleft>
 				<onright>5</onright>
-                <width>30</width>
+                <width>45</width>
             </control>
             <control>
                 <id>5</id>
                 <description>Switch To Previous Day</description>
                 <type>button</type>
-                <width>30</width>
+                <width>45</width>
                 <label>-</label>
 				<textureFocus>arrow_round_right_focus.png</textureFocus>
 				<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
@@ -93,9 +93,9 @@
 			<description>Provider Info</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>120</posY>
-			<width>220</width>
+			<posX>45</posX>
+			<posY>180</posY>
+			<width>330</width>
 			<align>center</align>
 			<label>Data from:</label>
 			<textcolor>ff808080</textcolor>
@@ -106,8 +106,8 @@
 			<description>yr.no Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>140</posY>
-            <height>40</height>
+			<posY>210</posY>
+            <height>60</height>
 			<align>center</align>
 			<texture>yr.no\yr.no.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -119,10 +119,10 @@
 			<description>met.no Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>630</posY>
-			<width>270</width>
-			<height>75</height>
+			<posX>45</posX>
+			<posY>945</posY>
+			<width>405</width>
+			<height>112</height>
 			<align>center</align>
 			<texture>yr.no\met.no_logo.png</texture>
             <colordiffuse>ccffffff</colordiffuse>
@@ -138,8 +138,8 @@
 		<description>group element</description>
 		<layout>StackLayout(0,Vertical,true)</layout>
 		<dimColor>ffffffff</dimColor>
-		<posY>135</posY>
-		<width>170</width>
+		<posY>202</posY>
+		<width>255</width>
         <control>
 			<description>Current Condition</description>
 			<type>fadelabel</type>
@@ -171,8 +171,8 @@
             <id>101</id>
             <description>Night Temp static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -180,8 +180,8 @@
             <id>105</id>
             <description>Night Preciptation static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -189,8 +189,8 @@
             <id>103</id>
             <description>Night Wind static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -198,8 +198,8 @@
             <id>110</id>
             <description>AM Temp static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -207,8 +207,8 @@
             <id>114</id>
             <description>AM Preciptation static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -216,8 +216,8 @@
             <id>112</id>
             <description>AM Wind static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -225,8 +225,8 @@
             <id>119</id>
             <description>PM Temp static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -234,8 +234,8 @@
             <id>123</id>
             <description>PM Preciptation static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -243,8 +243,8 @@
             <id>121</id>
             <description>PM Wind static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -252,8 +252,8 @@
             <id>128</id>
             <description>Evening Temp static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2270</posY>
+            <posX>45</posX>
+            <posY>3405</posY>
             <label>-</label>
 			<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
         </control>
@@ -261,16 +261,16 @@
             <id>132</id>
             <description>Evening Preciptation static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2320</posY>
+            <posX>45</posX>
+            <posY>3480</posY>
             <label>-</label>
         </control>
         <control>
             <id>130</id>
             <description>Evening Wind static label</description>
             <type>label</type>
-            <posX>30</posX>
-            <posY>2370</posY>
+            <posX>45</posX>
+            <posY>3555</posY>
             <label>-</label>
         </control>
 
@@ -288,10 +288,10 @@
 			<description>Temp Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>320</posY>
-			<width>220</width>
-			<height>48</height>
+			<posX>37</posX>
+			<posY>480</posY>
+			<width>330</width>
+			<height>72</height>
 			<texture>yr.no\temperature.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -302,10 +302,10 @@
 			<description>Precip Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>500</posY>
-			<width>220</width>
-			<height>48</height>
+			<posX>37</posX>
+			<posY>750</posY>
+			<width>330</width>
+			<height>72</height>
 			<texture>yr.no\precipitation.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -316,10 +316,10 @@
 			<description>Wind Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>550</posY>
-			<width>220</width>
-			<height>48</height>
+			<posX>37</posX>
+			<posY>825</posY>
+			<width>330</width>
+			<height>72</height>
 			<texture>yr.no\wind.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -345,9 +345,9 @@
             <id>1</id>
             <description>Current static label</description>
             <type>label</type>
-			<posX>50</posX>
-            <posY>290</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>435</posY>
+			<width>240</width>
 			<label>#(string.rtrim(L(143),':'))</label>
 			<align>center</align>
             <font>font16</font>
@@ -357,9 +357,9 @@
 			<description>Current Temperature</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>50</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#yrWeather.selectedLocation.temperature</label>
 		</control>
@@ -367,11 +367,11 @@
 			<description>Current Icon Image</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>50</posX>
-			<posY>370</posY>
+			<posX>75</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<height>70</height>
-			<width>160</width>
+			<height>105</height>
+			<width>240</width>
             <texture>-</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#yrWeather.selectedLocation.weatherIcon</texture>
@@ -382,23 +382,23 @@
 			<description>Current Condition Label</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posX>50</posX>
-			<posY>440</posY>
+			<posX>75</posX>
+			<posY>660</posY>
 			<label>#yrWeather.selectedLocation.weatherDescription</label>
 			<textalign>center</textalign>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <font>font12</font>
 		</control>
         <control>
             <id>1</id>
             <description>Current Preciptation</description>
             <type>label</type>
-			<posX>50</posX>
-            <posY>510</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>765</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#yrWeather.selectedLocation.precipitation</label>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -407,14 +407,14 @@
 			<description>Current Wind Speed </description>
 			<type>textbox</type>
 			<id>1</id>
-			<posX>50</posX>
-			<posY>540</posY>
+			<posX>75</posX>
+			<posY>810</posY>
 			<label>#yrWeather.selectedLocation.windSpeed #yrWeather.selectedLocation.windDir</label>
 			<textalign>center</textalign>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<textcolor>90dddddd</textcolor>
             <font>font12</font>
 		</control>
@@ -423,9 +423,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>275</posY>
-			<height>340</height>
+			<posX>315</posX>
+			<posY>412</posY>
+			<height>510</height>
 			<width>1</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>90ffffff</colordiffuse>
@@ -434,9 +434,9 @@
             <id>108</id>
             <description>Night static label</description>
             <type>label</type>
-			<posX>220</posX>
-            <posY>290</posY>
-			<width>160</width>
+			<posX>330</posX>
+            <posY>435</posY>
+			<width>240</width>
 			<label>???</label>
 			<align>center</align>
             <font>font16</font>
@@ -446,9 +446,9 @@
             <id>102</id>
             <description>Night Current Temp</description>
             <type>label</type>
-			<posX>220</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>330</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
         </control>
@@ -456,11 +456,11 @@
             <id>107</id>
             <description>Night current weather icon</description>
             <type>image</type>
-			<posX>220</posX>
-			<posY>370</posY>
+			<posX>330</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<height>70</height>
-			<width>160</width>
+			<height>105</height>
+			<width>240</width>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -469,23 +469,23 @@
             <id>109</id>
             <description>Night Condition</description>
 			<type>textbox</type>
-			<posX>220</posX>
-			<posY>440</posY>
+			<posX>330</posX>
+			<posY>660</posY>
 			<label>???</label>
 			<textalign>center</textalign>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <font>font12</font>
         </control>
         <control>
             <id>106</id>
             <description>Night Current Preciptation</description>
             <type>label</type>
-			<posX>220</posX>
-            <posY>510</posY>
-			<width>160</width>
+			<posX>330</posX>
+            <posY>765</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -494,14 +494,14 @@
             <id>104</id>
             <description>Night Current Wind</description>
 			<type>textbox</type>
-			<posX>220</posX>
-			<posY>540</posY>
+			<posX>330</posX>
+			<posY>810</posY>
 			<label>???</label>
 			<textalign>center</textalign>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
 			<textcolor>90dddddd</textcolor>
             <font>font12</font>
         </control>
@@ -511,9 +511,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>385</posX>
-			<posY>275</posY>
-			<height>340</height>
+			<posX>577</posX>
+			<posY>412</posY>
+			<height>510</height>
 			<width>1</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>90ffffff</colordiffuse>      
@@ -522,9 +522,9 @@
             <id>117</id>
             <description>AM label</description>
             <type>label</type>
-			<posX>390</posX>
-            <posY>290</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>435</posY>
+			<width>240</width>
             <font>font16</font>
 			<label>???</label>
 			<align>center</align>
@@ -534,9 +534,9 @@
             <id>111</id>
             <description>AM Temp</description>
             <type>label</type>
-			<posX>390</posX>
-			<posY>335</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>502</posY>
+			<width>240</width>
 			<label>???</label>
 			<align>center</align>
         </control>
@@ -544,11 +544,11 @@
             <id>116</id>
             <description>AM weather icon</description>
             <type>image</type>
-			<posX>390</posX>
-			<posY>370</posY>
+			<posX>585</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -557,12 +557,12 @@
             <id>118</id>
             <description>AM Condition</description>
 			<type>textbox</type>
-			<posX>390</posX>
-			<posY>440</posY>
+			<posX>585</posX>
+			<posY>660</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -571,9 +571,9 @@
             <id>115</id>
             <description>AM Preciptation</description>
             <type>label</type>
-			<posX>390</posX>
-            <posY>510</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>765</posY>
+			<width>240</width>
 			<label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -582,12 +582,12 @@
             <id>113</id>
             <description>AM Wind</description>
 			<type>textbox</type>
-			<posX>390</posX>
-            <posY>540</posY>
+			<posX>585</posX>
+            <posY>810</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
 			<textcolor>90dddddd</textcolor>
@@ -599,9 +599,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>555</posX>
-			<posY>275</posY>
-			<height>340</height>
+			<posX>832</posX>
+			<posY>412</posY>
+			<height>510</height>
 			<width>1</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>90ffffff</colordiffuse>      
@@ -610,9 +610,9 @@
             <id>126</id>
             <description>PM label</description>
             <type>label</type>
-			<posX>560</posX>
-            <posY>290</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>435</posY>
+			<width>240</width>
             <font>font16</font>
 			<align>center</align>
             <label>???</label>
@@ -622,9 +622,9 @@
             <id>120</id>
             <description>PM Temp</description>
             <type>label</type>
-			<posX>560</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>502</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
         </control>
@@ -633,11 +633,11 @@
             <description>PM weather icon</description>
             <type>image</type>
             <colordiffuse>ffffffff</colordiffuse>
-			<posX>560</posX>
-			<posY>370</posY>
+			<posX>840</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -646,12 +646,12 @@
             <id>127</id>
             <description>PM Condition</description>
 			<type>textbox</type>
-			<posX>560</posX>
-			<posY>440</posY>
+			<posX>840</posX>
+			<posY>660</posY>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -660,9 +660,9 @@
             <id>124</id>
             <description>PM Preciptation</description>
             <type>label</type>
-			<posX>560</posX>
-            <posY>510</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -671,9 +671,9 @@
             <id>122</id>
             <description>PM Wind</description>
 			<type>textbox</type>
-			<posX>560</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>840</posX>
+            <posY>810</posY>
+			<width>225</width>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
@@ -687,9 +687,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>725</posX>
-			<posY>275</posY>
-			<height>340</height>
+			<posX>1087</posX>
+			<posY>412</posY>
+			<height>510</height>
 			<width>1</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>90ffffff</colordiffuse>      
@@ -698,9 +698,9 @@
             <id>135</id>
             <description>Evening label</description>
             <type>label</type>
-			<posX>730</posX>
-            <posY>290</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>435</posY>
+			<width>240</width>
             <font>font18</font>
             <textcolor>#amped.textf.color</textcolor>
             <label>???</label>
@@ -711,9 +711,9 @@
             <id>129</id>
             <description>Evening Temp</description>
             <type>label</type>
-			<posX>730</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>502</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
         </control>
@@ -722,11 +722,11 @@
             <description>Evening weather icon</description>
             <type>image</type>
             <colordiffuse>ffffffff</colordiffuse>
-			<posX>730</posX>
-			<posY>370</posY>
+			<posX>1095</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -735,10 +735,10 @@
             <id>136</id>
             <description>Evening Condition</description>
 			<type>textbox</type>
-			<posX>730</posX>
-			<posY>440</posY>
+			<posX>1095</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -747,9 +747,9 @@
             <id>133</id>
             <description>Evening Preciptation</description>
             <type>label</type>
-			<posX>730</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -758,9 +758,9 @@
             <id>131</id>
             <description>Evening Wind</description>
 			<type>textbox</type>
-			<posX>730</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>1095</posX>
+            <posY>810</posY>
+			<width>225</width>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
 			<lineSpacing>0.75</lineSpacing>
@@ -772,9 +772,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>141</id>
-			<posX>820</posX>
-			<posY>275</posY>
-			<height>340</height>
+			<posX>1230</posX>
+			<posY>412</posY>
+			<height>510</height>
 			<width>1</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>90ffffff</colordiffuse>      
@@ -794,9 +794,9 @@
 			<description>Divider</description>
 			<type>image</type>
 			<id>11555</id>
-			<posX>690</posX>
-            <posY>2270</posY>
-			<height>250</height>
+			<posX>1035</posX>
+            <posY>3405</posY>
+			<height>375</height>
 			<width>0</width>
 			<texture>slider_vertical.png</texture>
 			<colordiffuse>20ffffff</colordiffuse>
@@ -805,8 +805,8 @@
 			<description>Temperature Label</description>
 			<type>label</type>
 			<id>201</id>
-			<posX>25</posX>
-			<posY>2270</posY>
+			<posX>37</posX>
+			<posY>3405</posY>
 			<label>???</label>
 			<textcolor>#amped.text1nf.color</textcolor>
 		</control>
@@ -814,8 +814,8 @@
 			<description>Preciptation Label</description>
 			<type>label</type>
 			<id>202</id>
-			<posX>25</posX>
-			<posY>2270</posY>
+			<posX>37</posX>
+			<posY>3405</posY>
 			<label>???</label>
 			<textcolor>#amped.text1nf.color</textcolor>
 		</control>
@@ -823,9 +823,9 @@
 			<description>Wind Label</description>
 			<type>label</type>
 			<id>203</id>
-			<posX>25</posX>
-			<posY>2270</posY>
-			<width>100</width>
+			<posX>37</posX>
+			<posY>3405</posY>
+			<width>150</width>
 			<label>???</label>
 			<textcolor>#amped.text1nf.color</textcolor>
 		</control>
@@ -848,9 +848,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>300</id>
-			<posX>50</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -859,9 +859,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>301</id>
-			<posX>50</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -872,9 +872,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>302</id>
-			<posX>50</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 		</control>
@@ -882,9 +882,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>303</id>
-			<posX>50</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -893,9 +893,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>304</id>
-			<posX>50</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>75</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -908,11 +908,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>305</id>
-			<posX>50</posX>
-			<posY>370</posY>
+			<posX>75</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -921,10 +921,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>306</id>
-			<posX>50</posX>
-			<posY>440</posY>
+			<posX>75</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -935,9 +935,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>310</id>
-			<posX>220</posX>
-			<posY>260</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -946,9 +946,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>311</id>
-			<posX>220</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -959,9 +959,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>312</id>
-			<posX>220</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>330</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 		</control>
@@ -969,9 +969,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>313</id>
-			<posX>220</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -980,9 +980,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>314</id>
-			<posX>220</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>330</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -995,11 +995,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>315</id>
-			<posX>220</posX>
-			<posY>370</posY>
+			<posX>330</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1008,10 +1008,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>316</id>
-			<posX>220</posX>
-			<posY>440</posY>
+			<posX>330</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -1022,9 +1022,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>320</id>
-			<posX>390</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -1033,9 +1033,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>321</id>
-			<posX>390</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -1046,9 +1046,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>322</id>
-			<posX>390</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 		</control>
@@ -1056,9 +1056,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>323</id>
-			<posX>390</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -1067,9 +1067,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>324</id>
-			<posX>390</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>585</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -1082,11 +1082,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>325</id>
-			<posX>390</posX>
-			<posY>370</posY>
+			<posX>585</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1095,10 +1095,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>326</id>
-			<posX>390</posX>
-			<posY>440</posY>
+			<posX>585</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -1109,9 +1109,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>330</id>
-			<posX>560</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -1120,9 +1120,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>331</id>
-			<posX>560</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -1133,9 +1133,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>332</id>
-			<posX>560</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 		</control>
@@ -1143,9 +1143,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>333</id>
-			<posX>560</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -1154,9 +1154,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>334</id>
-			<posX>560</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>840</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -1169,11 +1169,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>335</id>
-			<posX>560</posX>
-			<posY>370</posY>
+			<posX>840</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1182,10 +1182,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>336</id>
-			<posX>560</posX>
-			<posY>440</posY>
+			<posX>840</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -1196,9 +1196,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>340</id>
-			<posX>730</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -1207,9 +1207,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>341</id>
-			<posX>730</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -1220,9 +1220,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>342</id>
-			<posX>730</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 		</control>
@@ -1230,9 +1230,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>343</id>
-			<posX>730</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -1241,9 +1241,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>344</id>
-			<posX>730</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>1095</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -1256,11 +1256,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>345</id>
-			<posX>730</posX>
-			<posY>370</posY>
+			<posX>1095</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1269,10 +1269,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>346</id>
-			<posX>730</posX>
-			<posY>440</posY>
+			<posX>1095</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>
@@ -1283,9 +1283,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>350</id>
-			<posX>900</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1350</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<align>center</align>
@@ -1295,9 +1295,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>351</id>
-			<posX>900</posX>
-			<posY>290</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>435</posY>
+			<width>240</width>
 			<label>???</label>
             <font>font16</font>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -1309,9 +1309,9 @@
 			<description>Temperature Value</description>
 			<type>label</type>
 			<id>352</id>
-			<posX>900</posX>
-            <posY>335</posY>
-			<width>160</width>
+			<posX>1350</posX>
+            <posY>502</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>???</label>
 			<visible>control.isvisible(10101)+control.isvisible(10103)</visible>
@@ -1320,9 +1320,9 @@
 			<description>Preciptation Value</description>
 			<type>label</type>
 			<id>353</id>
-			<posX>900</posX>
-			<posY>510</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>765</posY>
+			<width>240</width>
             <label>???</label>
 			<align>center</align>
 			<textcolor>#amped.text2dim.color</textcolor>
@@ -1332,9 +1332,9 @@
 			<description>Wind Value</description>
 			<type>textbox</type>
 			<id>354</id>
-			<posX>900</posX>
-            <posY>540</posY>
-			<width>150</width>
+			<posX>1350</posX>
+            <posY>810</posY>
+			<width>225</width>
             <label>???</label>
 			<spinPosY>1710</spinPosY>
 			<spincanfocus>no</spincanfocus>
@@ -1348,11 +1348,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>355</id>
-			<posX>900</posX>
-			<posY>370</posY>
+			<posX>1350</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>70</height>
+			<width>240</width>
+			<height>105</height>
             <texture>-</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1362,10 +1362,10 @@
 			<description>Condition Value</description>
 			<type>textbox</type>
 			<id>356</id>
-			<posX>900</posX>
-			<posY>440</posY>
+			<posX>1350</posX>
+			<posY>660</posY>
 			<lineSpacing>0.75</lineSpacing>
-			<width>150</width>
+			<width>225</width>
             <label>???</label>
 			<textalign>center</textalign>
             <font>font12</font>

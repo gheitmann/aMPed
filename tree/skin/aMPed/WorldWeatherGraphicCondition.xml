@@ -6,7 +6,7 @@
 		<description>Weather provided by</description>
 		<type>textboxscrollup</type>
 		<id>0</id>
-		<posY>590</posY>
+		<posY>885</posY>
 		<label>#WorldWeather.TranslationProvider #WorldWeather.HourForecastProvider</label>
         <visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -16,8 +16,8 @@
 		<description>Hour Forecast provider Logo</description>
 		<type>image</type>
 		<id>0</id>
-		<posY>145</posY>
-		<height>40</height>
+		<posY>217</posY>
+		<height>60</height>
 		<align>center</align>
 		<texture>#WorldWeather.HourForecastProviderImage</texture>
 		<keepaspectratio>yes</keepaspectratio>
@@ -42,10 +42,10 @@
 			<description>Wind Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>370</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>555</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>yr.no\wind.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -56,10 +56,10 @@
 			<description>Temp Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>410</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>615</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>yr.no\temperature2.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -70,10 +70,10 @@
 			<description>Pressure Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>450</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>675</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>yr.no\barometer2.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -84,10 +84,10 @@
 			<description>Humidity Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>490</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>735</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>yr.no\humidity.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -99,10 +99,10 @@
 			<description>Precip Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>530</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>795</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>yr.no\precipitation.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -113,10 +113,10 @@
 			<description>Cloud Cover Icon</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>15</posX>
-			<posY>570</posY>
-			<width>220</width>
-			<height>40</height>
+			<posX>22</posX>
+			<posY>855</posY>
+			<width>330</width>
+			<height>60</height>
 			<texture>Weather\128x128\19.png</texture>
 			<centered>no</centered>
 			<keepaspectratio>yes</keepaspectratio>
@@ -142,9 +142,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour0StartDate</label>
 			<align>center</align>
@@ -153,9 +153,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour0StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -164,11 +164,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>330</posY>
+			<posX>75</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -177,11 +177,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>370</posY>
+			<posX>75</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -189,11 +189,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>410</posY>
+			<posX>75</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -201,11 +201,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>450</posY>
+			<posX>75</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -213,11 +213,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>490</posY>
+			<posX>75</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -225,11 +225,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>530</posY>
+			<posX>75</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour0PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -237,9 +237,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour0CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -250,9 +250,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>260</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour1StartDate</label>
 			<align>center</align>
@@ -261,9 +261,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour1StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -273,11 +273,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>330</posY>
+			<posX>330</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -286,11 +286,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>370</posY>
+			<posX>330</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -298,11 +298,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>410</posY>
+			<posX>330</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -310,11 +310,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>450</posY>
+			<posX>330</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -322,11 +322,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>490</posY>
+			<posX>330</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -334,11 +334,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>530</posY>
+			<posX>330</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour1PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -346,9 +346,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour1CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -359,9 +359,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour2StartDate</label>
 			<align>center</align>
@@ -370,9 +370,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour2StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -381,11 +381,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>330</posY>
+			<posX>585</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -394,11 +394,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>370</posY>
+			<posX>585</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -406,11 +406,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>410</posY>
+			<posX>585</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -418,11 +418,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>450</posY>
+			<posX>585</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -430,11 +430,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>490</posY>
+			<posX>585</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -442,11 +442,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>530</posY>
+			<posX>585</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour2PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -454,9 +454,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour2CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -467,9 +467,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour3StartDate</label>
 			<align>center</align>
@@ -478,9 +478,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour3StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -489,11 +489,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>330</posY>
+			<posX>840</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -502,11 +502,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>370</posY>
+			<posX>840</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -514,11 +514,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>410</posY>
+			<posX>840</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -526,11 +526,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>450</posY>
+			<posX>840</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -538,11 +538,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>490</posY>
+			<posX>840</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -550,11 +550,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>530</posY>
+			<posX>840</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour3PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -562,9 +562,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour3CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -575,9 +575,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour4StartDate</label>
 			<align>center</align>
@@ -586,9 +586,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour4StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -597,11 +597,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>330</posY>
+			<posX>1095</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -610,11 +610,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>370</posY>
+			<posX>1095</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -622,11 +622,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>410</posY>
+			<posX>1095</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -634,11 +634,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>450</posY>
+			<posX>1095</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -646,11 +646,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>490</posY>
+			<posX>1095</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -658,11 +658,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>530</posY>
+			<posX>1095</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour4PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -670,9 +670,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour4CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -683,9 +683,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1350</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour5StartDate</label>
 			<align>center</align>
 			<font>font12</font>
@@ -698,9 +698,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour5StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -713,11 +713,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>330</posY>
+			<posX>1350</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -730,11 +730,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>370</posY>
+			<posX>1350</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -746,11 +746,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>410</posY>
+			<posX>1350</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -762,11 +762,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>450</posY>
+			<posX>1350</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -778,11 +778,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>490</posY>
+			<posX>1350</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -794,11 +794,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>530</posY>
+			<posX>1350</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour5PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -810,9 +810,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour5CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -840,9 +840,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>75</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour6StartDate</label>
 			<align>center</align>
@@ -851,9 +851,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour6StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -862,11 +862,11 @@
 			<description>Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>330</posY>
+			<posX>75</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -875,11 +875,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>370</posY>
+			<posX>75</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -887,11 +887,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>410</posY>
+			<posX>75</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -899,11 +899,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>450</posY>
+			<posX>75</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -911,11 +911,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>490</posY>
+			<posX>75</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -923,11 +923,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>530</posY>
+			<posX>75</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour6PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -935,9 +935,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>75</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour6CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -948,9 +948,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>260</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour7StartDate</label>
 			<align>center</align>
@@ -959,9 +959,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour7StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -971,11 +971,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>330</posY>
+			<posX>330</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -984,11 +984,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>370</posY>
+			<posX>330</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -996,11 +996,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>410</posY>
+			<posX>330</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1008,11 +1008,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>450</posY>
+			<posX>330</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1020,11 +1020,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>490</posY>
+			<posX>330</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1032,11 +1032,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>530</posY>
+			<posX>330</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour7PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1044,9 +1044,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>220</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>330</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour7CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -1057,9 +1057,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>585</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour8StartDate</label>
 			<align>center</align>
@@ -1068,9 +1068,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour8StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -1079,11 +1079,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>330</posY>
+			<posX>585</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1092,11 +1092,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>370</posY>
+			<posX>585</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1104,11 +1104,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>410</posY>
+			<posX>585</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1116,11 +1116,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>450</posY>
+			<posX>585</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1128,11 +1128,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>490</posY>
+			<posX>585</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1140,11 +1140,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>530</posY>
+			<posX>585</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour8PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1152,9 +1152,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>390</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>585</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour8CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -1165,9 +1165,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>840</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour9StartDate</label>
 			<align>center</align>
@@ -1176,9 +1176,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour9StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -1187,11 +1187,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>330</posY>
+			<posX>840</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1200,11 +1200,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>370</posY>
+			<posX>840</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1212,11 +1212,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>410</posY>
+			<posX>840</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1224,11 +1224,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>450</posY>
+			<posX>840</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1236,11 +1236,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>490</posY>
+			<posX>840</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1248,11 +1248,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>530</posY>
+			<posX>840</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour9PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1260,9 +1260,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>560</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>840</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour9CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -1273,9 +1273,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1095</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour10StartDate</label>
 			<align>center</align>
@@ -1284,9 +1284,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour10StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -1295,11 +1295,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>330</posY>
+			<posX>1095</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1308,11 +1308,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>370</posY>
+			<posX>1095</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1320,11 +1320,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>410</posY>
+			<posX>1095</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1332,11 +1332,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>450</posY>
+			<posX>1095</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1344,11 +1344,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>490</posY>
+			<posX>1095</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1356,11 +1356,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>530</posY>
+			<posX>1095</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour10PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 		</control>
@@ -1368,9 +1368,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>730</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>1095</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour10CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -1381,9 +1381,9 @@
 			<description>Day Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-            <posY>260</posY>
-			<width>160</width>
+			<posX>1350</posX>
+            <posY>390</posY>
+			<width>240</width>
 			<font>font12</font>
 			<label>#WorldWeather.ForecastHour11StartDate</label>
 			<align>center</align>
@@ -1396,9 +1396,9 @@
 			<description>Time Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>292</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>438</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour11StartTime</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<align>center</align>
@@ -1411,11 +1411,11 @@
 			<description>Condition Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>330</posY>
+			<posX>1350</posX>
+			<posY>495</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11IconImage</texture>
             <colorkey>FFFF00FF</colorkey>
 			<keepaspectratio>yes</keepaspectratio>
@@ -1428,11 +1428,11 @@
 			<description>Wind Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>370</posY>
+			<posX>1350</posX>
+			<posY>555</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11WindDirectionImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -1444,11 +1444,11 @@
 			<description>Temp Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>410</posY>
+			<posX>1350</posX>
+			<posY>615</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11TemperatureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -1460,11 +1460,11 @@
 			<description>Pressure Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>450</posY>
+			<posX>1350</posX>
+			<posY>675</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11PressureImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -1476,11 +1476,11 @@
 			<description>Humidity Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>490</posY>
+			<posX>1350</posX>
+			<posY>735</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11HumidityImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -1492,11 +1492,11 @@
 			<description>Precipitation Icon Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>530</posY>
+			<posX>1350</posX>
+			<posY>795</posY>
 			<align>center</align>
-			<width>160</width>
-			<height>40</height>
+			<width>240</width>
+			<height>60</height>
 			<texture>#WorldWeather.ForecastHour11PrecipitationImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<animation effect="slide" time="5" end="60,0" condition="Control.isvisible(10106)">conditional</animation>
@@ -1508,9 +1508,9 @@
 			<description>Cloud Coverage Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>900</posX>
-			<posY>575</posY>
-			<width>160</width>
+			<posX>1350</posX>
+			<posY>862</posY>
+			<width>240</width>
 			<label>#WorldWeather.ForecastHour11CloudCoverage</label>
 			<align>center</align>
 			<textcolor>90dddddd</textcolor>
@@ -1534,7 +1534,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>330</posY>
+		  <posY>495</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1543,7 +1543,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>370</posY>
+		  <posY>555</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1552,7 +1552,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>410</posY>
+		  <posY>615</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1561,7 +1561,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>450</posY>
+		  <posY>675</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1570,7 +1570,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>490</posY>
+		  <posY>735</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1579,7 +1579,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>530</posY>
+		  <posY>795</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>
@@ -1588,7 +1588,7 @@
 		  <description>divider horizontal</description>
 		  <type>image</type>
 		  <id>0</id>
-		  <posY>570</posY>
+		  <posY>855</posY>
 		  <height>1</height>
 		  <texture>hbar1white.png</texture>
 		  <colordiffuse>60ffffff</colordiffuse>

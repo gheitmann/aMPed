@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>4755</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#OnlineVideos.HomeScreenName</define>
+    <define property="true">#header.hover:hover_onlinevideos.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #OnlineVideos.state</define>
+    <define>#topitem:#itemcount #OnlineVideos.state</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>myonlinevideos.details.xml</import>
+		<import>myonlinevideos.facade.xml</import>
+		
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+        <visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)</visible>
+	</control>
+    
+    <!-- *** HIDDEN MENU *** -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<dimColor>00ffffff</dimColor>
+		<control Style="Menu Group">
+			<description>button group</description>
+			<type>group</type>
+			<animation effect="slide" time="450" start="-300,0">visiblechange</animation>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+        <control>
+          <description>Layout</description>
+          <type>button</type>
+          <id>2</id>
+          <label>#OnlineVideos.Translation.LayoutList.Label</label>  
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>47016</onup>
+       </control>
+        <control>
+          <type>button</type>
+          <description>Search</description>
+          <id>10</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>2</onup>
+          <label>#OnlineVideos.Translation.Search.Label</label>
+        </control>
+        <control>
+          <description>select category</description>
+          <type>selectbutton</type>
+          <id>9</id>
+          <onright>50</onright>
+          <onup>10</onup>
+          <label>#OnlineVideos.Translation.Category.Label</label>
+        </control>               
+        <control>
+          <type>selectbutton</type>
+          <description>Max Results</description>
+          <id>5</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>9</onup>
+          <label>#OnlineVideos.Translation.MaxResults.Label</label>
+        </control>
+        <control>
+          <type>selectbutton</type>
+          <description>Order By</description>
+          <id>6</id>
+          <onright>50</onright>
+          <onup>5</onup>
+          <label>#OnlineVideos.Translation.SortOptions.Label</label>
+        </control>
+        <control>
+          <type>selectbutton</type>
+          <description>TimeFrame button</description>
+          <id>7</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>6</onup>
+          <label>#OnlineVideos.Translation.Timeframe.Label</label>
+        </control>
+        <control>
+          <type>button</type>
+          <description>Update button</description>
+          <id>8</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>7</onup>
+          <label>#OnlineVideos.Translation.Refresh.Label</label>
+        </control>
+        <control>
+          <type>button</type>
+          <description>Do Age Check</description>
+          <id>12</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>8</onup>          
+          <label>#OnlineVideos.Translation.EnterPin.Label</label>
+        </control>        
+        <control>
+          <type>button</type>
+          <description>Update Sites</description>
+          <id>13</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>12</onup>
+          <ondown>14</ondown>
+          <label>#OnlineVideos.Translation.ManageSites.Label</label>          
+          <textYOff>3</textYOff>
+          <hyperlink>4757</hyperlink>
+		  <visible>!Control.HasFocus(50)</visible>
+        </control>
+		<control>
+          <description>MPEICONFIGURE:269bd257_7ce5_450a_b786_1c2834c81849</description>
+          <type>button</type>
+          <id>14</id>
+		  <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>13</onup>
+          <ondown>47016</ondown>
+          <label>5</label>
+          <visible>string.equals(#mpei.269bd257_7ce5_450a_b786_1c2834c81849.isinstalled, true)</visible>
+        </control>
+		<control>
+			<description>number of current downloads</description>
+			<type>button</type>
+			<id>47016</id>
+			<label>#OnlineVideos.Translation.Downloading.Label #OnlineVideos.currentDownloads</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>14</onup>
+			<ondown>2</ondown>
+			<visible>!string.equals(#OnlineVideos.currentDownloads, 0)</visible>
+		</control>    
+      </control>
+    </control>
+	
+	<!-- Download Icon -->
+	<control Style="Watched">
+		<type>image</type>
+		<description>IsDownloaded Icon</description>
+		<id>0</id>
+		<texture>isupdate.png</texture>	  
+		<colordiffuse>ffffffff</colordiffuse>
+		<visible>!string.equals(#OnlineVideos.currentDownloads, 0)</visible>
+		<animation effect="zoom" start="100,100" end="120,120" time="250" condition="true" pulse="true">conditional</animation>
+	</control>
+
+	<!-- Title and Data -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#selecteditem#(iif(neq(#selecteditem2,''),' (#selecteditem2)',''))</label>
+            <visible>!Control.IsVisible(51)+!string.equals(#OnlineVideos.state, videos)</visible>
+        </control>
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#selecteditem</label>
+            <visible>!Control.IsVisible(51)+string.equals(#OnlineVideos.state, videos)</visible>
+        </control>
+        <control>
+            <description>Site Logo</description>
+            <id>1</id>
+            <type>image</type>
+            <posX>20</posX>
+            <posY>130</posY>
+            <width>150</width>
+            <height>50</height>
+            <texture>#OnlineVideos.HeaderImage</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <visible>!Control.isvisible(51)</visible>
+			<animation effect="fade" time="300" condition="Control.hasfocus(50)">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control>
+            <description>Site Logo</description>
+            <id>1</id>
+            <type>image</type>
+            <posX>25</posX>
+            <posY>130</posY>
+            <width>75</width>
+            <height>25</height>
+            <texture>#OnlineVideos.HeaderImage</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <visible>Control.isvisible(51)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+
+        <control Style="Title Label">
+		  <description>Buffering Label</description>
+		  <type>label</type>
+		  <id>0</id>
+		  <posY>275</posY>
+		  <font>font14</font>
+		  <label>#OnlineVideos.buffered % #OnlineVideos.Translation.Buffered.Label</label>
+		  <visible>string.equals(#OnlineVideos.IsBuffering, true)+!player.hasmedia</visible>
+		</control>
+        <control Style="Imagelist">
+			<type>imagelist</type>
+			<id>1</id>
+			<subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+			</subitems>
+			<percentage>#OnlineVideos.Details.Rating</percentage>
+			<imagesToDraw>10</imagesToDraw>
+			<visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)</visible>
+		</control>
+
+        <!-- Thumb/Logo - Icons Views -->
+       <control Style="Cover Icons">
+			<description>Video Thumb or Site Logo</description>
+            <id>602</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)+Control.HasFocus(50)</visible>
+        </control>
+        <control Style="Cover">
+            <description>Thumb - List View - Backdrop</description>
+            <id>500</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+            <visible>!string.equals(#OnlineVideos.state, details)+facadeview.list</visible>
+        </control>
+		
+	<!-- Extended Details View (Youtube) -->
+      <!-- Actors List Layout -->
+        <control Style="Actors List BG">
+            <description>Uploader Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#OnlineVideos.Details.Uploader)+string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube) +Control.hasfocus(4444)+facadeview.list</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Uploader</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#OnlineVideos.Details.Uploader</label>
+            <visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)+Control.hasfocus(4444)</visible>
+       </control>
+	   <!-- Actors Icons -->
+        <control Style="Actors BG">
+            <description>Uploader Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube) +string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube) +string.equals(#OnlineVideos.Details.Uploader)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+        </control>
+        <control Style="Actors">
+            <description>Uploader</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#OnlineVideos.Details.Uploader</label>
+            <visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube) +string.equals(#OnlineVideos.Details.Uploader)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]</visible>
+       </control>
+		<control Style="Plot List">
+			<type>textboxscrollup</type>
+			<description>Plot value</description>
+			<id>0</id>
+			<label>#OnlineVideos.desc</label>
+			<visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)+control.hasfocus(4444)</visible>
+		</control>
+		<control Style="Plot Icons">
+			<type>textboxscrollup</type>
+			<description>Plot value</description>
+			<id>0</id>
+			<label>#OnlineVideos.desc</label>
+			<visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)+[facadeview.smallicons|facadeview.largeicons]</visible>
+		</control>
+        <!-- Tickers -->
+        <control Style="Ticker">
+			<description>Latest Videos on Site</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <label>#(L(617)): #(iif(neq(#OnlineVideos.LatestVideo1.Title,''),'#OnlineVideos.LatestVideo1.Site (#OnlineVideos.LatestVideo1.Aired) | #OnlineVideos.LatestVideo1.Title (#OnlineVideos.LatestVideo1.Duration)',''))</label>
+            <visible>string.equals(#OnlineVideos.state, groups)</visible>
+        </control>
+        <control Style="Ticker5">
+			<description>Video Details</description>
+            <type>fadelabel</type>
+            <id>0</id>
+			<label>#(iif(neq(#OnlineVideos.length,''),'#OnlineVideos.length',''))#(iif(neq(#OnlineVideos.aired,''),' | #OnlineVideos.Translation.Airdate.Label: #OnlineVideos.aired',''))</label>
+            <visible>string.equals(#OnlineVideos.state, videos)</visible>
+        </control>
+        <control Style="Ticker">
+			<description>Description (not Youtube,IMDB or ITunes)</description>
+            <type>fadelabel</type>
+            <id>0</id>
+            <label>#OnlineVideos.desc</label>
+            <visible>!Control.IsVisible(51)+![string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil, IMDb)|string.equals(#OnlineVideos.selectedSiteUtil, YouTube)]</visible>
+        </control>
+		<control Style="Ticker">
+			<description>Extended Video Details</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<label>#(iif(neq(#OnlineVideos.Details.Rating,''),'Rating: #OnlineVideos.Details.Rating/#OnlineVideos.Details.NumRaters Raters',''))#(iif(neq(#OnlineVideos.Details.FavoriteCount,''),' | Likes: #OnlineVideos.Details.FavoriteCount/#OnlineVideos.Details.ViewCount',''))#(iif(neq(#OnlineVideos.Details.Uploader,''),' | Uploader: #OnlineVideos.Details.Uploader',''))</label>
+			<visible>string.equals(#OnlineVideos.state, videos)+string.equals(#OnlineVideos.selectedSiteUtil, YouTube)</visible>
+		</control>		
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

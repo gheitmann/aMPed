@@ -7,15 +7,15 @@
     <control>
       <id>0</id>
       <type>image</type>
-      <width>720</width>
-      <height>576</height>
+      <width>1080</width>
+      <height>864</height>
       <texture>background.png</texture>
     </control>
     <control>
       <id>0</id>
       <type>label</type>
-      <posX>33</posX>
-      <posY>21</posY>
+      <posX>49</posX>
+      <posY>31</posY>
       <font>font16</font>
       <textcolor>#amped.textf.color</textcolor>
       <align>LEFT</align>
@@ -24,8 +24,8 @@
     <control>
       <id>0</id>
       <type>image</type>
-      <posX>232</posX>
-      <posY>160</posY>
+      <posX>348</posX>
+      <posY>240</posY>
       <colordiffuse>d0d0d0d0</colordiffuse>
       <texture>warning-icon.png</texture>
     </control>
@@ -33,10 +33,10 @@
       <id>0</id>
       <description>dialog line 1</description>
       <type>textbox</type>
-      <posX>90</posX>
-      <posY>80</posY>
-      <width>540</width>
-      <height>256</height>
+      <posX>135</posX>
+      <posY>120</posY>
+      <width>810</width>
+      <height>384</height>
       <textcolor>#amped.textf.color</textcolor>
       <align>center</align>
       <label>#(string.format(1901, #userskin))</label>
@@ -49,10 +49,10 @@
       <onright>3</onright>
       <onup>2</onup>
       <ondown>3</ondown>
-      <posX>46</posX>
-      <posY>505</posY>
-      <width>291</width>
-      <height>21</height>
+      <posX>69</posX>
+      <posY>757</posY>
+      <width>436</width>
+      <height>31</height>
       <label>1902</label>
     </control>
     <control>
@@ -63,10 +63,10 @@
       <onright>3</onright>
       <onup>2</onup>
       <ondown>3</ondown>
-      <posX>376</posX>
-      <posY>502</posY>
-      <width>300</width>
-      <height>32</height>
+      <posX>564</posX>
+      <posY>753</posY>
+      <width>450</width>
+      <height>48</height>
       <textureFocus>button_focus.png</textureFocus>
       <textureNoFocus>button_nofocus.png</textureNoFocus>
       <label>#(string.format(1903,#countdownseconds))</label>

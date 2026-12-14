@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <define property="true">#amped.backdrop.overlay:text nolist nomenu</define>
+	<controls>
+		<!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the search view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(102)</visible>". 
+		-->
+
+		<control Style="Count">
+			<type>fadelabel</type>
+			<description>Number of Files Label</description>
+			<id>0</id>
+			<label>#itemcount</label>
+			<visible>Control.IsVisible(102)</visible>
+		</control>
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control Style="Album">
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<textvisible2>no</textvisible2>
+				<textvisible3>yes</textvisible3>
+				<textcolor3>#amped.text2nf.color</textcolor3>
+				<textcolorNoFocus3>#amped.text2dim.color</textcolorNoFocus3>
+				<textXOff>110</textXOff>
+				<textXOff3>1</textXOff3>
+				<onleft>202</onleft>
+				<onright>202</onright>
+				<visible>Control.IsVisible(102)</visible>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+			</control>
+		</control>
+
+		<control Style="Thumb Album">
+            <description>Cover</description>
+            <type>image</type>
+            <id>911</id>
+            <texture>#SubCentral.Search.Media.Thumb</texture>
+			<visible>[Control.IsVisible(102)+!control.isvisible(10101)]|[Control.IsVisible(102)+control.isvisible(10101)+control.hasfocus(50)]</visible>
+        </control>
+		
+        <control Style="Title">
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#SubCentral.Search.Media.Title</label>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Title">
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#SubCentral.Search.Media.TitleWithYear</label>
+			<visible>Control.IsVisible(102)+[String.Equals(#SubCentral.Search.SearchType.Type,MOVIE)|String.Equals(#SubCentral.Search.SearchType.Type,IMDb)]</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Title">
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#SubCentral.Search.Media.TitleWithSE</label>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <!-- <control Style="Title3">
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#SubCentral.Search.Media.IMDb.ID.Text</label>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,IMDb)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Title3">
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#selecteditem2</label>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,Movie)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control> -->
+		<control Style="Plot List">
+			<description>Media Files</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#(iif(neq(#SubCentral.Search.Files.AllNames,''),'#SubCentral.Translation.MediaFiles.Label: #SubCentral.Search.Files.AllNames',''))#(iif(neq(#SubCentral.Search.Files.Tags,' '),' #SubCentral.Translation.MediaTags.Label: #SubCentral.Search.Files.Tags',''))</label>
+			<visible>!Control.hasfocus(50)+!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)</visible>
+		</control>
+
+
+      <!-- Detail Ticker -->
+		<control Style="Plot List">
+			<description>Subtitle</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>670</posY>
+			<label>#selecteditem</label>
+			<visible>Control.hasfocus(50)+string.contains(#itemcount,#(L(462)))+!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)</visible>
+		</control>
+
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>670</posY>
+			<label>#SubCentral.Search.Source.Text, #SubCentral.Search.SearchType.Text, #(iif(eq(#SubCentral.Search.SearchType.Type,'IMDb'),'#SubCentral.Search.Media.IMDb.ID.Text',''))#(iif(eq(#SubCentral.Search.SearchType.Type,'Movie'),'#selecteditem2',''))</label>
+			<visible>![control.hasfocus(50)+string.contains(#itemcount,#(L(462)))]+Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	</controls>
+</window>

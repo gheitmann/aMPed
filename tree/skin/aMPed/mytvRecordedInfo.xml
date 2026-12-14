@@ -23,8 +23,8 @@
             <type>group</type>
             <description>group element</description>
             <id>0</id>
-            <posX>30</posX>
-            <posY>170</posY>
+            <posX>45</posX>
+            <posY>255</posY>
             <layout>StackLayout</layout>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
@@ -42,7 +42,7 @@
             <description>Thumb</description>
             <type>image</type>
             <id>11111</id>
-			<posY>530</posY>
+			<posY>795</posY>
             <texture>#TV.RecordedTV.thumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -68,9 +68,9 @@
             <type>label</type>
             <description>genre</description>
             <id>17</id>
-            <posY>640</posY>
+            <posY>960</posY>
 		    <label>#TV.RecordedTV.Genre</label>
-            <width>330</width>
+            <width>495</width>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
         </control>
@@ -78,8 +78,8 @@
             <description>Current program channel</description>
             <type>fadelabel</type>
             <id>16</id>
-            <posY>670</posY>
-            <width>330</width>
+            <posY>1005</posY>
+            <width>495</width>
             <label>#TV.Record.channel</label>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
@@ -87,4 +87,4 @@
         </control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

@@ -19,9 +19,9 @@
       <type>label</type>
       <description>Does any data exist</description>
       <id>1461</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -30,9 +30,9 @@
       <type>label</type>
       <description>in Watch Mode</description>
       <id>1462</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -41,9 +41,9 @@
       <type>label</type>
       <description>in Download Mode</description>
       <id>1463</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -52,9 +52,9 @@
       <type>label</type>
       <description>Downloading Missing Data</description>
       <id>1464</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -165,7 +165,7 @@
 		<description>Filmstrip view (only visible when posters and graphical is selected)</description>
 		<type>filmstrip</type>
 		<id>50</id>
-		<posY>240</posY>
+		<posY>360</posY>
 		<onup>801</onup>
 		<ondown>801</ondown>
 		<onleft>801</onleft>
@@ -185,7 +185,7 @@
     </control>
 	<control Style="Align Right">
       <type>label</type>
-	  <posY>130</posY>
+	  <posY>195</posY>
 	  <label>#(iif(neq(#Anime3.Recommendations.DownloadStatus,'-'),'#Anime3.Recommendations.DownloadStatus',''))</label>
   	  <animation effect="zoom" time="250" start="75,75" end="75,75" condition="string.contains(#Anime3.Recommendations.DownloadStatus)">conditional</animation>
 	  <animation effect="slide" time="250" start="-80,0" end="-80,0" condition="string.contains(#Anime3.Recommendations.DownloadStatus)">conditional</animation>
@@ -212,7 +212,7 @@
 	  <description>Recommended Anime Image (widescreen only)</description>
 	  <type>image</type>
 	  <id>60</id>
-      <posX>10</posX>
+      <posX>15</posX>
 	  <texture>#Anime3.Recommendations.Rec.Image</texture>
 	  <visible>Control.IsVisible(1461)+control.isvisible(10101)+control.hasfocus(50)</visible>
 	</control>  -->
@@ -220,7 +220,7 @@
 	  <description>Based On Anime Image</description>
 	  <type>image</type>
 	  <id>60</id>
-	  <posY>450</posY>
+	  <posY>675</posY>
 	  <texture>#Anime3.Recommendations.BasedOn.Image</texture>
 	  <visible>Control.IsVisible(1461)+control.hasfocus(50)</visible>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -237,7 +237,7 @@
       <description>Based On</description>
 	  <type>textboxscrollup</type>
       <label>Based on your vote of #Anime3.Recommendations.BasedOn.VoteValue - #Anime3.Recommendations.BasedOn.Title</label>
-	  <posY>635</posY>
+	  <posY>952</posY>
 	  <textcolor>#amped.text2f.color</textcolor>
       <visible>Control.IsVisible(1461)</visible>
     </control>
@@ -258,7 +258,7 @@
 		<description>Approval/Ratings Ticker</description>
 		<type>fadelabel</type>
 		<id>0</id>
-		<posY>670</posY>
+		<posY>1005</posY>
 		<label>| #(iif(neq(#Anime3.Recommendations.Rec.ApprovalRating,''),'Approval: #Anime3.Recommendations.Rec.ApprovalRating | ',''))#(iif(neq(#Anime3.Recommendations.Rec.AniDBRating,''),'Rating: #Anime3.Recommendations.Rec.AniDBRating | ',''))</label>
 		<visible>Control.IsVisible(1461)</visible>
 	</control>

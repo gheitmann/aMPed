@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>GROUP: recently.added Movies/TVSeries</description>
+      <type>group</type>
+      <dimColor>0xffffffff</dimColor>
+        <visible>plugin.isenabled(InfoService)+!Control.hasfocus(1111)</visible>
+	<control Style="Ticker2">
+        <description>Recently Added Ticker (TVSeries, Movies)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle ::: Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
+        <visible>!Player.hasmedia+plugin.isenabled(MP-TV Series)+plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)+string.equals(#infoservice.recently.added.movie1.title)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+	<control Style="Ticker4">
+        <description>Recently Added Ticker (TVSeries, Movies)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle ::: Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
+        <visible>Player.hasmedia+plugin.isenabled(MP-TV Series)+plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title,true)+string.equals(#infoservice.recently.added.movie1.title,true)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+	<control Style="Ticker2">
+        <description>Recently Added Ticker (TV Series only)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle</label>
+        <visible>!Player.hasmedia+plugin.isenabled(MP-TV Series)+!plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+	<control Style="Ticker4">
+        <description>Recently Added Ticker (TV Series only)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle</label>
+        <visible>Player.hasmedia+plugin.isenabled(MP-TV Series)+!plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+	<control Style="Ticker2">
+        <description>Recently Added Ticker (Movies only)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
+        <visible>!Player.hasmedia+plugin.isenabled(Moving Pictures)+!plugin.isenabled(MP-TV Series)+string.equals(#infoservice.recently.added.movie1.title)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+		<control Style="Ticker4">
+        <description>Recently Added Ticker (Movies only)</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>100</posX>
+        <posY>505</posY>
+		<textcolor>50ffffff</textcolor>
+        <label>Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
+        <visible>Player.hasmedia+plugin.isenabled(Moving Pictures)+!plugin.isenabled(MP-TV Series)+string.equals(#infoservice.recently.added.movie1.title)</visible>
+		<animation effect="zoom" start="20,20" end="100,100" center="384,288" time="500">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="384,288" time="500">WindowClose</animation>
+    </control>
+  </control>
+  </controls>
+</window>

@@ -1,0 +1,203 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- Thumbs -->
+<window>
+    <controls>
+		<control Style="Backdrop Overlay">
+			<description>Image Overlay</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>backdrop_overlay.png</texture>
+            <colordiffuse>#amped.overlay.color</colordiffuse>
+			<visible>Control.HasFocus(50)+facadeview.list</visible>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+					<description>Change Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>11</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <label>103</label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                </control>
+                <control>
+                    <description>Switch View</description>
+                    <type>menubutton</type>
+                    <id>5</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>6</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <description>Play DVD</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>341</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>7</ondown>
+                </control>
+				<control>
+					<description>Scan new videos</description>
+					<type>button</type>
+					<id>7</id>
+					<label>102</label>
+					<onright>50</onright>
+					<onup>6</onup>
+					<ondown>20</ondown>
+				</control>
+                <control>
+                    <description>Current Playlist</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>4555</label>
+                    <action>33</action>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>9</ondown>
+                    <onup>7</onup>
+                </control>
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>983</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>100013</ondown>
+                    <onup>20</onup>
+                </control>
+				<control>
+					<description>Thumb Backdrop</description>
+					<type>checkbutton</type>
+					<id>100013</id>
+					<label>Thumb backdrop</label>
+					<selected>#(skin.hassetting('#amped.UseThumbAsBackdrop'))</selected>
+					<onclick>#(skin.togglesetting('#amped.UseThumbAsBackdrop'))</onclick>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>10</ondown>
+                    <onup>9</onup>
+				</control>
+				<control Style="Link">
+                    <description>Video Settings</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>5</label>
+                    <hyperlink>703</hyperlink>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>11</ondown>
+                    <onup>100013</onup>
+                    <ondown>11</ondown>
+                </control>
+				<control Style="Link">
+                    <description>TV Shows</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <hyperlink>9811</hyperlink>
+                    <label>1300</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>2</ondown>
+                    <onup>10</onup>
+                    <visible>plugin.isenabled(MP-TV Series)</visible>
+                </control>
+            </control>
+        </control>
+        <!-- Video Thumbs -->
+        <!-- Video Thumb - List View  -->
+       <control Style="Cover Icons">
+            <type>image</type>
+            <description>Thumb - List View - widescreen</description>
+            <id>501</id>
+			<posY>220</posY>
+            <texture>#selectedthumb</texture>
+            <visible>control.isvisible(10101)+facadeview.list+Control.hasfocus(50)</visible>
+        </control>
+       <control Style="Thumb">
+            <type>image</type>
+            <description>Thumb - List View - 4x3</description>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+            <visible>!control.isvisible(10101)+facadeview.list</visible>
+        </control>
+        <!-- Video Thumb - Icons Views -->
+       <control Style="Icons Cover">
+            <description>Picture</description>
+            <id>500</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+        </control>
+
+		<!-- Title/Data -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+		<!-- Played Color Title - now use watched icon -->
+        <!-- <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+            <textcolor>#amped.played.color</textcolor>
+            <visible>string.equals(#iswatched,yes)</visible>
+        </control> -->
+        <control Style="Tagline">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <label>#selecteditem2</label>
+        </control>
+		<!-- Watched Icons -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>UnWatched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlayunwatched.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+            <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Watched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlaywatched.png</texture>
+			<colordiffuse>#amped.played.color</colordiffuse>
+            <visible>string.equals(#iswatched,yes)+string.equals(#hideinfo,False)</visible>
+		</control>
+    </controls>
+</window>

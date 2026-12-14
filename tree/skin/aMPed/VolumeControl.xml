@@ -108,10 +108,10 @@
 		<description>Master Mute Button</description>
 		<type>button</type>
 		<id>12</id>
-		<posX>560</posX>
-		<posY>632</posY>
-		<width>40</width>
-		<height>40</height>
+		<posX>840</posX>
+		<posY>948</posY>
+		<width>60</width>
+		<height>60</height>
 		<onleft>7</onleft>
 		<onright>10</onright>
 		<ondown>2</ondown>
@@ -123,10 +123,10 @@
 		<description>Master Volume Up Button</description>
 		<type>button</type>
 		<id>10</id>
-		<posX>625</posX>
-		<posY>632</posY>
-		<width>40</width>
-		<height>40</height>
+		<posX>937</posX>
+		<posY>948</posY>
+		<width>60</width>
+		<height>60</height>
 		<onleft>12</onleft>
 		<onright>11</onright>
 		<onup>7</onup>
@@ -140,10 +140,10 @@
 		<description>Master Volume Down Button</description>
 		<type>button</type>
 		<id>11</id>
-		<posX>690</posX>
-		<posY>632</posY>
-		<width>40</width>
-		<height>40</height>
+		<posX>1035</posX>
+		<posY>948</posY>
+		<width>60</width>
+		<height>60</height>
 		<onleft>10</onleft>
 		<onright>12</onright>
 		<onup>7</onup>
@@ -159,10 +159,10 @@
 		<description>Channel 0 Volume Up Button</description>
 		<type>button</type>
 		<id>20</id>
-		<posX>515</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>772</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>12</onleft>
 		<onright>21</onright>
 		<onup>30</onup>
@@ -176,10 +176,10 @@
 		<description>Channel 0 Volume Down Button</description>
 		<type>button</type>
 		<id>21</id>
-		<posX>605</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>907</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>20</onleft>
 		<onright>40</onright>
 		<onup>31</onup>
@@ -195,10 +195,10 @@
 		<description>Channel 1 Volume Up Button</description>
 		<type>button</type>
 		<id>30</id>
-		<posX>515</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>772</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>12</onleft>
 		<onright>31</onright>
 		<onup>20</onup>
@@ -212,10 +212,10 @@
 		<description>Channel 1 Volume Down Button</description>
 		<type>button</type>
 		<id>31</id>
-		<posX>605</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>907</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>30</onleft>
 		<onright>50</onright>
 		<onup>21</onup>
@@ -231,10 +231,10 @@
 		<description>Channel 2 Volume Up Button</description>
 		<type>button</type>
 		<id>40</id>
-		<posX>650</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>975</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>21</onleft>
 		<onright>41</onright>
 		<onup>50</onup>
@@ -248,10 +248,10 @@
 		<description>Channel 2 Volume Down Button</description>
 		<type>button</type>
 		<id>41</id>
-		<posX>735</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1102</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>40</onleft>
 		<onright>60</onright>
 		<onup>51</onup>
@@ -267,10 +267,10 @@
 		<description>Channel 3 Volume Up Button</description>
 		<type>button</type>
 		<id>50</id>
-		<posX>650</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>975</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>31</onleft>
 		<onright>51</onright>
 		<onup>40</onup>
@@ -284,10 +284,10 @@
 		<description>Channel 3 Volume Down Button</description>
 		<type>button</type>
 		<id>51</id>
-		<posX>735</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1102</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>50</onleft>
 		<onright>70</onright>
 		<onup>41</onup>
@@ -303,10 +303,10 @@
 		<description>Channel 4 Volume Up Button</description>
 		<type>button</type>
 		<id>60</id>
-		<posX>777</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1165</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>41</onleft>
 		<onright>61</onright>
 		<onup>70</onup>
@@ -320,10 +320,10 @@
 		<description>Channel 4 Volume Down Button</description>
 		<type>button</type>
 		<id>61</id>
-		<posX>862</posX>
-		<posY>260</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1293</posX>
+		<posY>390</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>60</onleft>
 		<onright>20</onright>
 		<onup>71</onup>
@@ -339,10 +339,10 @@
 		<description>Channel 5 Volume Up Button</description>
 		<type>button</type>
 		<id>70</id>
-		<posX>777</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1165</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>51</onleft>
 		<onright>71</onright>
 		<onup>60</onup>
@@ -356,10 +356,10 @@
 		<description>Channel 5 Volume Down Button</description>
 		<type>button</type>
 		<id>71</id>
-		<posX>862</posX>
-		<posY>500</posY>
-		<width>30</width>
-		<height>30</height>
+		<posX>1293</posX>
+		<posY>750</posY>
+		<width>45</width>
+		<height>45</height>
 		<onleft>70</onleft>
 		<onright>30</onright>
 		<onup>61</onup>

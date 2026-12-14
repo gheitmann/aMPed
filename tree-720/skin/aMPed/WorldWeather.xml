@@ -1,0 +1,759 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7977</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <define>#header.label:World Weather</define>
+    <define>#selecteditem:-</define>
+    <define>#fanart:animations\weather\#WorldWeather.TodayIconNumber.jpg</define>
+    <define>#backdrop:animations\Weather\na.jpg</define>
+    <define property="true">#header.hover:hover_worldweather.png</define>
+    <define property="true">#amped.backdrop.overlay:nomenu</define>
+
+	<controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<control Style="Backdrop Overlay">
+            <description>Background for Text</description>
+            <type>image</type>
+			<visible>!string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.View,GeoClock)</visible>
+        </control>
+		<control Style="Backdrop Overlay">
+			<description>No Fanart Overlay</description>
+            <type>image</type>
+            <texture>background.png</texture>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+			<visible>control.isvisible(10104)</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+        <import>common.time.xml</import>
+		<!-- *** Imports *** -->
+		<import>WorldWeatherNormalCondition.xml</import>
+		<import>WorldWeatherHourCondition.xml</import>
+		<import>WorldWeatherGraphicCondition.xml</import>
+		<import>WorldWeatherHolidays.xml</import>
+		<import>WorldWeatherImage.xml</import>
+		<import>WorldWeatherGeoClock.xml</import>
+		<import>WorldWeatherStarrySky.xml</import>
+		<import>WorldWeatherAstronomy.xml</import>
+		<control Style="Vbar Left">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+			<visible>[[control.isvisible(10101)+control.isvisible(10102)]|[control.isvisible(10106)+!control.isvisible(10103)]]+!facadeview.filmstrip+!facadeview.coverflow</visible>
+        </control>
+		<control Style="Vbar Right">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+			<visible>[[control.isvisible(10101)+control.isvisible(10102)]|[control.isvisible(10106)+!control.isvisible(10103)]]+!facadeview.filmstrip+!facadeview.coverflow</visible>
+        </control>
+		<!-- <control Style="Tagline">
+			<description>Icon Number</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+            <posY>540</posY>
+			<label>#WorldWeather.TodayIconNumber #WorldWeather.TodayIconDescription</label>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control> -->
+		<!-- *** Location *** -->
+		<control Style="Title">
+			<description>location label</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#WorldWeather.Location</label>
+			<visible>!string.equals(#WorldWeather.View,Calendar)</visible>
+		</control>
+		<!-- View -->
+		<control Style="Title3">
+			<description>Action</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#WorldWeather.Action</label>
+			<posY>635</posY>
+			<visible>!string.equals(#WorldWeather.View,Condition)+!string.equals(#WorldWeather.View,Calendar)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+		</control>
+		<!-- Feed -->
+		<control Style="Ticker">
+			<description>Weather Feed</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<label>#WorldWeather.Feed</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.FeedEnabled,true)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<!-- *** Provider Info *** -->
+		<!-- <control Style="Title3">
+			<description>Weather provided by</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>590</posY>
+			<label>#WorldWeather.TranslationProvider #WorldWeather.ForecastProvider</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control> -->
+		<control Style="Background">
+			<description>provider Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posY>145</posY>
+			<height>40</height>
+			<align>center</align>
+			<texture>#WorldWeather.ForecastProviderImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<colordiffuse>ccffffff</colordiffuse>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<!-- *** Refresh Info ***
+		<control Style="Title3">
+			<description>Lsst Refresh</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>590</posY>
+			<label>#(L(184)): #WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+			<animation effect="zoom" time="5" end="95,95" condition="true">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="View">
+			<description>Refresh Label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>190</posY>
+			<label>#(L(184)):</label>
+			<shadowColor>00083556</shadowColor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)|Control.hasfocus(44449)]</visible>
+		</control>
+		<control Style="View">
+			<description>Lsst Refresh</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>220</posY>
+			<textcolor>90ffffff</textcolor>
+			<shadowColor>00083556</shadowColor>
+			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)|Control.hasfocus(44449)]</visible>
+		</control> -->
+		<control Style="View">
+			<description>Refresh Date/Time</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>190</posY>
+			<label>#(L(397)):</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<shadowColor>00083556</shadowColor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)|Control.hasfocus(44449)]</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="View">
+			<description>Refresh Date/Time</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posY>220</posY>
+			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
+			<textcolor>90ffffff</textcolor>
+			<shadowColor>00083556</shadowColor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)|Control.hasfocus(44449)]</visible>
+			<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<!-- *** Current Details Ticker *** -->
+		<control Style="Ticker">
+			<description>Current Details</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>635</posY>
+			<label>#(iif(neq(#WorldWeather.TodayWind,''),'#WorldWeather.TranslationWind: #WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection',''))#(iif(neq(#WorldWeather.TodayPressure,' '),' | #WorldWeather.TranslationPressure: #WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayBarometricPressure,' '),' #WorldWeather.TodayBarometricPressure',''))#(iif(neq(#WorldWeather.TodayPrecipitation,' '),' | #WorldWeather.TranslationPrecipitation: #WorldWeather.TodayPrecipitation',''))#(iif(neq(#WorldWeather.TodayHumidity,''),' | #WorldWeather.TranslationHumidity: #WorldWeather.TodayHumidity',''))#(iif(neq(#WorldWeather.TodayDewPoint,''),' | #WorldWeather.TranslationDewPoint: #WorldWeather.TodayDewPoint',''))#(iif(neq(#WorldWeather.TodayVisibility,' '),' | #WorldWeather.TranslationVisibility: #WorldWeather.TodayVisibility',''))#(iif(neq(#WorldWeather.TodayCloudCoverage,' '),' | #WorldWeather.TranslationCloudCoverage: #WorldWeather.TodayCloudCoverage',''))</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+            <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<!-- *** Buttons *** -->
+		<control Style="Menu">
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<textureFocus>Action_nofocus.png</textureFocus>
+			<textureNoFocus>Action_focus.png</textureNoFocus>
+			<onexit>44442</onexit>
+			<dimColor>00ffffff</dimColor>
+			<control Style="Menu Group">
+				<type>group</type>
+				<description>group element</description>
+				<layout>StackLayout(0,Vertical,true)</layout>
+				<posY>140</posY>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<control>
+					<description>Display</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Switch View</label>
+					<onleft>44442</onleft>
+					<onup>19</onup>
+					<ondown>3</ondown>
+					<visible>!string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ConditionView,Hour)</visible>
+				</control>
+				<control>
+					<description>Location</description>
+					<type>button</type>
+					<id>3</id>
+					<label>Location</label>
+					<onleft>44443</onleft>
+					<onup>2</onup>
+					<ondown>4</ondown>
+					<visible>[string.equals(#WorldWeather.View,Condition)|string.equals(#WorldWeather.View,Image)]</visible>
+				</control>
+				<control>
+					<description>Browser Map</description>
+					<type>button</type>
+					<id>4</id>
+					<label>Browser Map</label>
+					<onup>3</onup>
+					<ondown>5</ondown>
+					<onleft>44444</onleft>
+					<onright>44444</onright>
+					<visible>string.equals(#WorldWeather.View,Condition)+!string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ConditionView,Hour)</visible>
+				</control>
+				<control>
+					<description>View</description>
+					<type>button</type>
+					<id>5</id>
+					<label>Change View</label>
+					<onup>4</onup>
+					<ondown>797704</ondown>
+					<onright>50</onright>
+					<visible allowhiddenfocus="true">string.equals(#WorldWeather.View,Condition)|string.equals(#WorldWeather.View,Image)</visible>
+				</control>
+				<control>
+					<id>797704</id>
+					<description>Switch To Next hrs in Hour View</description>
+					<type>button</type>
+					<label>209</label>
+					<onup>5</onup>
+					<ondown>9</ondown>
+					<onleft>44445</onleft>
+					<onright>44445</onright>
+					<visible>string.equals(#WorldWeather.View,Condition)+[string.equals(#WorldWeather.ConditionView,Hour)|string.equals(#WorldWeather.ConditionView,Graphic)]</visible>
+				</control>
+				<control>
+					<description>Refresh</description>
+					<type>button</type>
+					<id>9</id>
+					<label>184</label>
+					<onleft>44449</onleft>
+					<onup>797704</onup>
+					<ondown>10</ondown>
+					<visible>string.equals(#WorldWeather.View,Condition)+!string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ConditionView,Hour)</visible>
+				</control>
+			  <control>
+				<description>Satellite image 0</description>
+				<type>button</type>
+				<id>10</id>
+				<onup>9</onup>
+				<ondown>11</ondown>
+				<label>#WorldWeather.ImageWeather0Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather0Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 1</description>
+				<type>button</type>
+				<id>11</id>
+				<label>#WorldWeather.ImageWeather1Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather1Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+				<onup>10</onup>
+				<ondown>12</ondown>
+			  </control>
+			  <control>
+				<description>Satellite image 2</description>
+				<type>button</type>
+				<id>12</id>
+				<onup>11</onup>
+				<ondown>13</ondown>
+				<label>#WorldWeather.ImageWeather2Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather2Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 3</description>
+				<type>button</type>
+				<id>13</id>
+				<onup>12</onup>
+				<ondown>14</ondown>
+				<label>#WorldWeather.ImageWeather3Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather3Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 4</description>
+				<type>button</type>
+				<id>14</id>
+				<onup>13</onup>
+				<ondown>15</ondown>
+				<label>#WorldWeather.ImageWeather4Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather4Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 5</description>
+				<type>button</type>
+				<id>15</id>
+				<onup>14</onup>
+				<ondown>16</ondown>
+				<label>#WorldWeather.ImageWeather5Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather5Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 6</description>
+				<type>button</type>
+				<id>16</id>
+				<onup>15</onup>
+				<ondown>17</ondown>
+				<label>#WorldWeather.ImageWeather6Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather6Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 7</description>
+				<type>button</type>
+				<id>17</id>
+				<onup>16</onup>
+				<ondown>18</ondown>
+				<label>#WorldWeather.ImageWeather7Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather7Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 8</description>
+				<type>button</type>
+				<id>18</id>
+				<onup>17</onup>
+				<ondown>19</ondown>
+				<label>#WorldWeather.ImageWeather8Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather8Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 9</description>
+				<type>button</type>
+				<id>19</id>
+				<onup>18</onup>
+				<ondown>20</ondown>
+				<label>#WorldWeather.ImageWeather9Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather9Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>Satellite image 10</description>
+				<type>button</type>
+				<id>20</id>
+				<onup>19</onup>
+				<ondown>21</ondown>
+				<label>#WorldWeather.ImageWeather10Description</label>
+				<visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageWeather10Enabled,true)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+			  </control>
+			  <control>
+				<description>View Zodiac Image</description>
+				<type>button</type>
+				<id>21</id>
+				<onup>20</onup>
+				<ondown>2</ondown>
+				<label>#WorldWeather.TranslationZodiac</label>
+				<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+			  </control>
+			</control>
+        </control>
+
+		<!-- *** Current Sunrise/Sunset/Moonphase *** -->
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)</visible>
+		<animation effect="slide" time="5" end="72,0" condition="Control.isvisible(10101)">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		<control>
+			<description>current sunrise static label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>500</posX>
+			<posY>190</posY>
+			<label>744</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current sunrise label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>510</posX>
+			<posY>190</posY>
+			<label>#WorldWeather.LocationSunriseTime</label>
+		</control>
+		<control>
+			<description>current sunset static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>500</posX>
+			<posY>220</posY>
+			<label>745</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current sunset label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>510</posX>
+			<posY>220</posY>
+			<label>#WorldWeather.LocationSunsetTime</label>
+		</control>
+		<control>
+			<description>current moonphase static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>500</posX>
+			<posY>250</posY>
+			<label>#WorldWeather.TranslationMoonPhase</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current moonphase label</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>510</posX>
+			<posY>250</posY>
+			<width>250</width>
+			<label>#WorldWeather.LocationMoonPhase</label>
+		</control>
+		<control>
+			<description>current Moonphase image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>680</posX>
+			<posY>190</posY>
+			<width>160</width>
+			<height>50</height>
+			<align>right</align>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#WorldWeather.LocationMoonPhaseImage</texture>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+	</control>
+	
+	<!-- *** Extra Data on Widescreen *** -->
+	<control Style="Ticker">
+		<description>Location Details</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>#(iif(neq(#WorldWeather.LocationPostalCode,''),'#WorldWeather.LocationPostalCode',''))#(iif(neq(#WorldWeather.LocationCityCode,' '),' | #WorldWeather.LocationCityCode',''))#(iif(neq(#WorldWeather.LocationCoordinates,' '),' | #WorldWeather.LocationCoordinates',''))#(iif(neq(#WorldWeather.LocationDaylightDescription,' '),' | #WorldWeather.LocationDaylightDescription',''))#(iif(neq(#WorldWeather.LocationDaylightStart,' '),' | DST: #WorldWeather.LocationDaylightStart - #WorldWeather.LocationDaylightEnd',''))#(iif(neq(#WorldWeather.LocationTimezoneDescription,' '),' | #WorldWeather.LocationTimezoneDescription',''))</label>
+		<visible>[string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.Feed,)]</visible>
+	</control>
+	<!-- <control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Normal)+Control.isvisible(10101)+[Control.hasfocus(44442)|Control.hasfocus(44443)|Control.hasfocus(44444)]</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		<control Style="View">
+			<description>current Location</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>150</posY>
+			<label>#WorldWeather.Location</label>
+            <font>font16</font>
+		</control>
+		<control>
+			<description>current Location info</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>35</posX>
+			<posY>180</posY>
+			<width>320</width>
+			<label>#(iif(neq(#WorldWeather.LocationCountry,' '),'#WorldWeather.LocationCountry, ',''))#(iif(neq(#WorldWeather.LocationPostalCode,''),'#WorldWeather.LocationPostalCode',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+		<control>
+			<description>current Location code</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>35</posX>
+			<posY>210</posY>
+			<width>320</width>
+			<label>#(iif(neq(#WorldWeather.LocationCityCode,' '),'#WorldWeather.LocationCityCode',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+		<control>
+			<description>current Location Coordinates</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>35</posX>
+			<posY>240</posY>
+			<width>320</width>
+			<label>#(iif(neq(#WorldWeather.LocationCoordinates,' '),'#WorldWeather.LocationCoordinates',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+		<control>
+			<description>current Daylight zone</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>25</posX>
+			<posY>270</posY>
+			<width>320</width>
+			<label>#(iif(neq(#WorldWeather.LocationDaylightDescription,' '),'#WorldWeather.LocationDaylightDescription','DST: N/A'))</label>
+		</control>
+		<control>
+			<description>current DST Start</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>35</posX>
+			<posY>320</posY>
+			<width>300</width>
+			<label>#(iif(neq(#WorldWeather.LocationDaylightStart,' '),'#WorldWeather.LocationDaylightStart - ',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+		<control>
+			<description>current DST end</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>35</posX>
+			<posY>330</posY>
+			<width>320</width>
+			<label>#(iif(neq(#WorldWeather.LocationDaylightEnd,' '),'#WorldWeather.LocationDaylightEnd',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+		<control>
+			<description>current Time zone</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>25</posX>
+			<posY>360</posY>
+			<width>320</width>
+			<lineSpacing>.9</lineSpacing>
+			<label>#(iif(neq(#WorldWeather.LocationTimezoneDescription,' '),'#WorldWeather.LocationTimezoneDescription',''))</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+	</control> -->
+		<!-- <control>
+			<description>current humidity static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>330</posY>
+			<label>#WorldWeather.TranslationHumidity:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current humidity label</description>
+			<type>textbox</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>330</posY>
+			<label>#WorldWeather.TodayHumidity</label>
+		</control>
+		<control>
+			<description>current pressue static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>360</posY>
+			<label>#WorldWeather.TranslationPressure:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current pressure</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>360</posY>
+			<label>#(iif(neq(#WorldWeather.TodayPressure,' '),'#WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayBarometricPressure,' '),', #WorldWeather.TodayBarometricPressure',''))</label>
+		</control>
+		<control>
+			<description>current wind static label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>390</posY>
+			<label>#WorldWeather.TranslationWind:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current wind</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>390</posY>
+			<label>#WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection</label>
+		</control>
+		<control>
+			<description>current visibility label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>420</posY>
+			<label>#WorldWeather.TranslationVisibility:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current visibility</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>420</posY>
+			<label>#WorldWeather.TodayVisibility</label>
+		</control>
+		<control>
+			<description>current Cloud Cover label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>450</posY>
+			<label>#WorldWeather.TranslationCloudCoverage:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current Cloud Cover</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>450</posY>
+			<label>#WorldWeather.TodayCloudCoverage</label>
+		</control>
+		<control>
+			<description>current Fog Cover label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>480</posY>
+			<label>#WorldWeather.TranslationPrecipitation:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current Fog Cover</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>480</posY>
+			<label>#WorldWeather.TodayPrecipitation</label>
+		</control>
+		<control>
+			<description>current Dew Point label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>155</posX>
+			<posY>510</posY>
+			<label>#WorldWeather.TranslationDewPoint:</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+		<control>
+			<description>current Dew Point</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>165</posX>
+			<posY>510</posY>
+			<label>#WorldWeather.TodayDewPoint</label>
+		</control>
+	</control> -->
+		<!--  <control Style="View">
+			<description>Current:</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<label>143</label>
+			<posY>635</posY>
+			<visible>string.equals(#WorldWeather.View,Condition)</visible>
+		</control>  -->
+
+		<!-- *** Dummies for Menu *** -->
+        <control>
+            <description>Dummy for Show... Button</description>
+            <type>button</type>
+            <id>44442</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>500</posY>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <onup>2</onup>
+            <ondown>2</ondown>
+			<visible>!string.equals(#WorldWeather.View,Image)</visible>
+        </control>
+        <control>
+            <description>Dummy for Location button</description>
+            <type>button</type>
+            <id>44443</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>550</posY>
+            <onleft>3</onleft>
+            <onright>3</onright>
+            <onup>3</onup>
+            <ondown>3</ondown>
+			<visible>!string.equals(#WorldWeather.View,Image)</visible>
+        </control>
+        <control>
+            <description>Dummy for Browser Map button</description>
+            <type>button</type>
+            <id>44444</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>600</posY>
+            <onleft>4</onleft>
+            <onright>4</onright>
+            <onup>4</onup>
+            <ondown>4</ondown>
+			<visible>!string.equals(#WorldWeather.View,Image)</visible>
+        </control>
+        <control>
+            <description>Dummy for Refresh button</description>
+            <type>button</type>
+            <id>44449</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>650</posY>
+            <onleft>9</onleft>
+            <onright>9</onright>
+            <onup>9</onup>
+            <ondown>9</ondown>
+			<visible>!string.equals(#WorldWeather.View,Image)</visible>
+        </control>
+        <control>
+            <description>Dummy for Next button</description>
+            <type>button</type>
+            <id>44445</id>
+            <width>1</width>
+            <label></label>
+            <posX>-210</posX>
+            <posY>650</posY>
+            <onleft>797704</onleft>
+            <onright>797704</onright>
+            <onup>797704</onup>
+            <ondown>797704</ondown>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Hour)</visible>
+        </control>
+	</controls>
+</window>

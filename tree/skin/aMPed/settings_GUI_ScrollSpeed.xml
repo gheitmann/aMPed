@@ -32,15 +32,15 @@
                 <description>Horizontal Speed label</description>
                 <type>label</type>
                 <id>1</id>
-                <posY>170</posY>
+                <posY>255</posY>
                 <label>1442</label>
             </control>
             <control>
                 <description>Horizontal Speed select</description>
                 <type>spincontrol</type>
                 <id>2</id>
-                <posX>260</posX>
-                <posY>178</posY>
+                <posX>390</posX>
+                <posY>267</posY>
                 <align>right</align>
                 <onup>3</onup>
                 <ondown>4</ondown>
@@ -51,15 +51,15 @@
                 <description>Vertical Speed label</description>
                 <type>label</type>
                 <id>1</id>
-                <posY>220</posY>
+                <posY>330</posY>
                 <label>1443</label>
             </control>
             <control>
                 <description>Vertical Speed select</description>
                 <type>spincontrol</type>
                 <id>4</id>
-                <posX>260</posX>
-                <posY>228</posY>
+                <posX>390</posX>
+                <posY>342</posY>
                 <align>right</align>
                 <onup>2</onup>
                 <ondown>5</ondown>
@@ -70,15 +70,15 @@
 				<description>List loop delay label</description>
 				<type>label</type>
 				<id>1</id>
-				<posY>270</posY>
+				<posY>405</posY>
 				<label>300136</label>
 			</control>
 			<control>
 				<description>List loop delay</description>
 				<type>spincontrol</type>
 				<id>5</id>
-                <posX>260</posX>
-                <posY>278</posY>
+                <posX>390</posX>
+                <posY>417</posY>
 				<align>right</align>
 				<onup>4</onup>
 				<ondown>3</ondown>
@@ -89,15 +89,15 @@
                 <description>FPS label</description>
                 <type>label</type>
                 <id>1</id>
-                <posY>320</posY>
+                <posY>480</posY>
                 <label>973</label>
             </control>
             <control>
                 <description>FPS select</description>
                 <type>spincontrol</type>
                 <id>3</id>
-                <posX>260</posX>
-                <posY>328</posY>
+                <posX>390</posX>
+                <posY>492</posY>
                 <align>right</align>
                 <onup>5</onup>
                 <ondown>2</ondown>
@@ -108,8 +108,8 @@
                 <description>currentFPS count</description>
                 <type>label</type>
                 <id>1</id>
-                <posX>300</posX>
-                <posY>370</posY>
+                <posX>450</posX>
+                <posY>555</posY>
                 <align>right</align>
                 <label>#fps</label>
             </control>
@@ -117,14 +117,14 @@
                 <description>Example label</description>
                 <type>label</type>
                 <id>1</id>
-                <posY>370</posY>
+                <posY>555</posY>
                 <label>675</label>
             </control>
 			<control Style="Plot Icons">
                 <description>TagLine value</description>
                 <type>fadelabel</type>
                 <id>25</id>
-                <posY>420</posY>
+                <posY>630</posY>
                 <label>-</label>
                 <textcolor>#amped.text2f.color</textcolor>
 				<font>font14</font>

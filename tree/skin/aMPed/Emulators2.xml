@@ -171,7 +171,7 @@
 		<control Style="Watched">
 			<description>Movie/File Status Icons group</description>
 			<type>group</type>
-			<width>450</width>
+			<width>675</width>
 			<layout>StackLayout(10,Horizontal,true)</layout>
             <dimColor>ffffffff</dimColor>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -180,8 +180,8 @@
 				<type>image</type>
 				<description>Favorite Icon</description>
 				<id>0</id>
-				<width>30</width>
-				<height>25</height>
+				<width>45</width>
+				<height>37</height>
 				<texture>starbest.png</texture>
 				<colordiffuse>#amped.played.color</colordiffuse>
 				<keepaspectratio>yes</keepaspectratio>
@@ -192,8 +192,8 @@
 				<type>image</type>
 				<description>GoodMerge Icon</description>
 				<id>0</id>
-				<width>30</width>
-				<height>25</height>
+				<width>45</width>
+				<height>37</height>
 				<texture>Emulators2_goodmerge.png</texture>
 				<colordiffuse>ffffffff</colordiffuse>
 				<keepaspectratio>yes</keepaspectratio>
@@ -206,8 +206,8 @@
             <description>Game Description</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posX>240</posX>
-			<width>410</width>
+			<posX>360</posX>
+			<width>615</width>
 			<textalign>center</textalign>
             <label>#Emulators2.CurrentItem.description</label>
             <visible>!Control.isvisible(10101)+[Control.hasfocus(4444)|!Control.isvisible(50)]</visible>
@@ -256,7 +256,7 @@
 			<id>0</id>
 			<description>back cover</description>
 			<type>image</type>
-			<posX>30</posX>
+			<posX>45</posX>
 			<texture>#Emulators2.CurrentItem.backcoverpath</texture>
 			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)+!Control.hasfocus(51)</visible>
 		</control>
@@ -264,8 +264,8 @@
 			<description>title screenshot</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>200</posY>
+			<posX>45</posX>
+			<posY>300</posY>
 			<texture>#Emulators2.CurrentItem.titlescreenpath</texture>
 			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)</visible>
 		</control>
@@ -273,7 +273,7 @@
 			<description>in game screenshot</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>200</posY>
+			<posY>300</posY>
 		    <texture>#Emulators2.CurrentItem.ingamescreenpath</texture>
 			<visible>[Control.hasfocus(4444)|!control.isvisible(50)]+control.isvisible(1233)+string.equals(#Emulators2.CurrentItem.isgame,yes)+!control.hasfocus(51)</visible>
 		</control>
@@ -333,10 +333,10 @@
 		  <description>Import Animation</description>
 		  <type>animation</type>
 		  <id>0</id>
-		  <posX>335</posX>
+		  <posX>502</posX>
 		  <posY>1</posY>
-		  <width>48</width>
-		  <height>48</height>
+		  <width>72</width>
+		  <height>72</height>
 		  <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
 		  <Duration>0:0:01.5</Duration>
 		  <keepaspectratio>yes</keepaspectratio>
@@ -344,4 +344,4 @@
 		</control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

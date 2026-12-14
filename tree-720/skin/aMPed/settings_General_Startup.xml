@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>1019</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:#(L(128)) #(L(5))</define>
+    <define property="true">#header.hover:hover_MP.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+	<import>common.time.xml</import>
+	<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>300081</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+		<texture>hover_settings.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control> 
+	<control Style="SettingsL">
+      <description>buttons</description>
+      <type>group</type>
+	  <posY>150</posY>
+      <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <layout>StackLayout(0, Vertical, True)</layout>
+      <dimColor>bbffffff</dimColor>
+      <visible allowhiddenfocus="true">control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+	  <control Style="Album">
+        <description>MP fullscreen</description>
+        <type>checkbutton</type>
+        <id>10</id>
+        <label>300105</label>
+        <onup>17</onup>
+        <onright>10</onright>
+      </control>
+	  <control Style="Album">
+        <description>Splashscreen</description>
+        <type>checkbutton</type>
+        <id>11</id>
+        <label>300106</label>
+        <onright>11</onright>
+      </control>
+	  <control Style="Album">
+        <description>On top</description>
+        <type>checkbutton</type>
+        <id>12</id>
+        <label>300107</label>
+        <onright>12</onright>
+      </control>
+	  <control Style="Album">
+        <description>Hide taskbar</description>
+        <type>checkbutton</type>
+        <id>13</id>
+        <label>300108</label>
+      </control>
+	  <control Style="Album">
+        <description>Aautostart on WinUp</description>
+        <type>checkbutton</type>
+        <id>14</id>
+        <label>300109</label>
+      </control>
+	  <control Style="Album">
+        <description>Minimize to tray Startup</description>
+        <type>checkbutton</type>
+        <id>15</id>
+        <label>300110</label>
+      </control>
+	  <control Style="Album">
+        <description>Minimize to tray GUI exit</description>
+        <type>checkbutton</type>
+        <id>16</id>
+        <label>300111</label>
+      </control>
+	  <control Style="Album">
+        <description>Minimize to tray when focus lost</description>
+        <type>checkbutton</type>
+        <id>17</id>
+        <label>300229</label>
+        <ondown>10</ondown>
+      </control>
+    </control>
+	<import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

@@ -76,7 +76,7 @@
       <description>Rating Icon</description>
       <type>image</type>
       <id>1</id>
-      <height>25</height>
+      <height>37</height>
 	  <keepaspectratio>yes</keepaspectratio>
       <texture>#Trakt.Movie.Ratings.Icon.png</texture>
       <visible>!string.equals(#Trakt.Movie.Ratings.Votes,0)+string.equals(#Trakt.List.ItemType,Movie)</visible>
@@ -85,7 +85,7 @@
       <description>Rating Icon</description>
       <type>image</type>
       <id>1</id>
-      <height>25</height>
+      <height>37</height>
 	  <keepaspectratio>yes</keepaspectratio>
       <texture>#Trakt.Show.Ratings.Icon.png</texture>
       <visible>!string.equals(#Trakt.Show.Ratings.Votes,0)+string.equals(#Trakt.List.ItemType,Show)</visible>
@@ -94,7 +94,7 @@
       <description>Rating Icon</description>
       <type>image</type>
       <id>1</id>
-      <height>25</height>
+      <height>37</height>
 	  <keepaspectratio>yes</keepaspectratio>
       <texture>#Trakt.Episode.Ratings.Icon.png</texture>
       <visible>!string.equals(#Trakt.Episode.Ratings.Votes,0)+string.equals(#Trakt.List.ItemType,Episode)</visible>

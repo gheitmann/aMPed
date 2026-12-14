@@ -12,8 +12,8 @@
             <id>25</id>
             <posX>0</posX>
             <posY>0</posY>
-            <width>720</width>
-            <height>160</height>
+            <width>1080</width>
+            <height>240</height>
             <texture>osd_bg.png</texture>
 			<colordiffuse>#amped.dialog.color</colordiffuse>
         </control>
@@ -21,8 +21,8 @@
             <description>Longitude</description>
             <type>label</type>
             <id>3</id>
-            <posX>60</posX>
-            <posY>30</posY>
+            <posX>90</posX>
+            <posY>45</posY>
             <label>Longitude</label>
             <font>font16</font>
         </control>
@@ -30,8 +30,8 @@
             <description>Latitude</description>
             <type>label</type>
             <id>4</id>
-            <posX>60</posX>
-            <posY>60</posY>
+            <posX>90</posX>
+            <posY>90</posY>
             <label>Latitude</label>
             <font>font16</font>
         </control>
@@ -39,8 +39,8 @@
             <description>MapType</description>
             <type>label</type>
             <id>2</id>
-            <posX>644</posX>
-            <posY>30</posY>
+            <posX>966</posX>
+            <posY>45</posY>
             <label>Map type</label>
             <font>font16</font>
             <align>right</align>
@@ -49,8 +49,8 @@
             <description>Zoom Mode</description>
             <type>label</type>
             <id>5</id>
-            <posX>644</posX>
-            <posY>90</posY>
+            <posX>966</posX>
+            <posY>135</posY>
             <label>Zoom Mode</label>
             <font>font16</font>
             <align>right</align>
@@ -59,11 +59,11 @@
             <description>Progressbar Placeholder (gives skinners the chance to define the position of the progressbar)</description>
             <type>image</type>
             <id>99</id>
-            <posX>25</posX>
-            <posY>515</posY>
-            <width>25</width>
-            <height>25</height>
+            <posX>37</posX>
+            <posY>772</posY>
+            <width>37</width>
+            <height>37</height>
             <texture>WMprogressDummy.png</texture>
         </control>
     </controls>
-</window>
+</window>

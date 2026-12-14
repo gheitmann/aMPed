@@ -25,8 +25,8 @@ This file should contain the facade view
 				<textXOff>-5</textXOff>
 				<IconXOff>5</IconXOff>
 				<IconYOff>13</IconYOff>
-				<itemWidth>35</itemWidth>
-				<itemHeight>13</itemHeight>
+				<itemWidth>52</itemWidth>
+				<itemHeight>19</itemHeight>
 				<visible>!Control.IsVisible(1001)</visible>
 			</control>
 			<control Style="Cover Thumbs">

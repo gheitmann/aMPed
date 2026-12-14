@@ -23,7 +23,7 @@
       <description>Heading</description>
       <type>label</type>
       <id>2</id>
-		<posY>1680</posY>
+		<posY>2520</posY>
       <align>center</align>
       <label>2</label>
     </control>
@@ -126,8 +126,8 @@
 	<control Style="View">
       <type>image</type>
       <id>1</id>
-      <posY>650</posY>
-      <height>10</height>
+      <posY>975</posY>
+      <height>15</height>
       <texture>osd_progress_background.png</texture>
       <visible>Control.IsVisible(8)</visible>
       <colordiffuse>#amped.button.color</colordiffuse>
@@ -136,8 +136,8 @@
       <type>progress</type>
       <description>track progress</description>
       <id>8</id>
-      <posY>650</posY>
-      <height>10</height>
+      <posY>975</posY>
+      <height>15</height>
 	  <innerheight>6</innerheight>
       <lefttexture>osd_progress_left.png</lefttexture>
       <midtexture>osd_progress_mid.png</midtexture>
@@ -147,8 +147,8 @@
 	<control Style="View">
       <type>image</type>
       <id>1</id>
-      <posY>680</posY>
-      <height>10</height>
+      <posY>1020</posY>
+      <height>15</height>
       <texture>osd_progress_background.png</texture>
       <visible>Control.IsVisible(12)</visible>
       <colordiffuse>#amped.button.color</colordiffuse>
@@ -157,8 +157,8 @@
       <type>progress</type>
       <description>total progress</description>
       <id>12</id>
-      <posY>680</posY>
-      <height>10</height>
+      <posY>1020</posY>
+      <height>15</height>
 	  <innerheight>6</innerheight>
       <lefttexture>osd_progress_left.png</lefttexture>
       <midtexture>osd_progress_mid.png</midtexture>
@@ -177,14 +177,14 @@
       <description>text label - STATUS</description>
       <type>fadelabel</type>
       <id>5</id>
-      <posY>640</posY>
+      <posY>960</posY>
       <label></label>
     </control>
 	<control Style="Plot List">
       <description>text label - TOTAL STATUS</description>
       <type>fadelabel</type>
       <id>13</id>
-      <posY>670</posY>
+      <posY>1005</posY>
       <label></label>
     </control>
 	<control Style="Cover">
@@ -221,9 +221,9 @@
       <description>spin control</description>
       <type>spincontrol</type>
       <id>25</id>
-      <posY>675</posY>
-      <width>22</width>
-      <height>22</height>
+      <posY>1012</posY>
+      <width>33</width>
+      <height>33</height>
       <onup>26</onup>
       <ondown>26</ondown>
       <onleft>3</onleft>
@@ -233,8 +233,8 @@
       <description>Text/Info</description>
       <type>textbox</type>
       <id>26</id>
-      <posY>180</posY>
-      <height>460</height>
+      <posY>270</posY>
+      <height>690</height>
       <spinPosX>370</spinPosX>
       <spinPosY>525</spinPosY>
       <align>left</align>

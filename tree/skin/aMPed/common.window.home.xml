@@ -4,13 +4,13 @@
 		<control Style="Backslide">
 			<description>Menu Background</description>
 			<type>image</type>
-			<width>475</width>
+			<width>712</width>
 		    <visible>![control.isvisible(10101)|control.isvisible(10103)]+[[window.isvisible(0)|window.isvisible(34)]|[window.isvisible(35)+!control.isvisible(10105)+!control.hasfocus(1111)]]</visible>
 		</control>
 		<control Style="Backslide">
 		  <description>Menu Background</description>
 		  <type>image</type>
-		  <width>475</width>
+		  <width>712</width>
 		  <visible>control.isvisible(10103)+[[window.isvisible(0)|window.isvisible(34)]|[window.isvisible(35)+!control.isvisible(10105)+!control.hasfocus(1111)]]</visible>
 		</control>
 		<control Style="Vbar Left">
@@ -34,7 +34,7 @@
 			<description>Overlay Top</description>
 			<id>0</id>
 			<type>image</type>
-			<height>350</height>
+			<height>525</height>
 			<texture>overlay_top.png</texture>
 			<colordiffuse>#amped.overlay.color</colordiffuse>
             <visible>control.isvisible(10105)+window.isvisible(35)+Control.HasFocus(1111)+[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]</visible>
@@ -43,7 +43,7 @@
 			<description>Overlay Top</description>
 			<id>0</id>
 			<type>image</type>
-			<height>250</height>
+			<height>375</height>
 			<texture>overlay_top.png</texture>
 			<colordiffuse>#amped.overlay.color</colordiffuse>
 			<visible>control.isvisible(10103)+[window.isvisible(35)+!control.isvisible(10105)]|[window.isvisible(34)|window.isvisible(0)]</visible>
@@ -53,8 +53,8 @@
 			<type>image</type>
 			<id>0</id>
 			<posX>0</posX>
-			<posY>623</posY>
-			<height>115</height>
+			<posY>934</posY>
+			<height>172</height>
 			<texture>bottom_bar.png</texture>
 			<colordiffuse>#amped.bar.color</colordiffuse>
 			<keepaspectratio>no</keepaspectratio>
@@ -64,8 +64,8 @@
 			<type>image</type>
 			<id>0</id>
 			<posX>0</posX>
-			<posY>623</posY>
-			<height>115</height>
+			<posY>934</posY>
+			<height>172</height>
 			<texture>bottom_bar_glass.png</texture>
 			<colordiffuse>#amped.glass.color</colordiffuse>
 			<keepaspectratio>no</keepaspectratio>
@@ -119,10 +119,10 @@
 			<description>Extension Update Available - revaMPed/Touch</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>40</posX>
-			<posY>88</posY> 
-			<width>30</width>
-            <height>30</height>
+			<posX>60</posX>
+			<posY>132</posY> 
+			<width>45</width>
+            <height>45</height>
 			<texture>extension_update.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<colordiffuse>ffffffff</colordiffuse>
@@ -134,10 +134,10 @@
 			<description>Extension Update Available - Vintage</description>
 			<type>button</type>
 			<id>60</id>
-			<posX>40</posX>
-			<posY>90</posY>
-			<width>30</width>
-			<height>30</height>
+			<posX>60</posX>
+			<posY>135</posY>
+			<width>45</width>
+			<height>45</height>
 			<textureFocus>extension_update.png</textureFocus>
 			<textureNoFocus>extension_update.png</textureNoFocus>
 			<textcolor>00ffffff</textcolor>
@@ -174,10 +174,10 @@
             <description>Infoservice Feed Image</description>
             <type>image</type>
             <id>1</id>
-            <posX>30</posX>
-            <posY>650</posY>
-            <width>54</width>
-            <height>54</height>
+            <posX>45</posX>
+            <posY>975</posY>
+            <width>81</width>
+            <height>81</height>
             <texture>#infoservice.feed.img</texture>
             <keepaspectratio>yes</keepaspectratio>
             <centered>yes</centered>
@@ -191,10 +191,10 @@
             <description>InfoService Frame Focus</description>
             <type>button</type>
             <id>1111</id>
-            <posX>20</posX>
-            <posY>648</posY>
-            <width>75</width>
-            <height>55</height>
+            <posX>30</posX>
+            <posY>972</posY>
+            <width>112</width>
+            <height>82</height>
             <onleft>#weatherid</onleft>
             <onright>#weatherid</onright>
             <onup>#weatherid</onup>
@@ -210,9 +210,9 @@
 			<type>image</type>
 			<id>1</id>
 			<posX>1</posX>
-			<posY>632</posY>
-			<width>70</width>
-			<height>42</height>
+			<posY>948</posY>
+			<width>105</width>
+			<height>63</height>
 			<texture>Animations\Buttnf.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <colordiffuse>#amped.border.color</colordiffuse>
@@ -226,9 +226,9 @@
             <description>RSS items</description>
             <type>fadelabel</type>
             <id>89564</id>
-            <posX>102</posX>
-            <posY>670</posY>
-            <height>54</height>
+            <posX>153</posX>
+            <posY>1005</posY>
+            <height>81</height>
             <font>font16</font>
             <textcolor>#amped.text1dim.color</textcolor>
             <label>#infoservice.feed.titles</label>
@@ -243,10 +243,10 @@
             <description>NewIcon</description>
             <type>image</type>
             <id>0</id>
-			<posX>100</posX> 
-			<posY>640</posY> 
-			<width>28</width> 
-			<height>28</height> 
+			<posX>150</posX> 
+			<posY>960</posY> 
+			<width>42</width> 
+			<height>42</height> 
             <texture>New_Icon.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <colordiffuse>#amped.border.color</colordiffuse>
@@ -260,10 +260,10 @@
 			<description>Twitter Button</description> 
 			<type>button</type> 
 			<id>1112</id> 
-			<posX>100</posX> 
-			<posY>640</posY> 
-			<width>28</width> 
-			<height>28</height> 
+			<posX>150</posX> 
+			<posY>960</posY> 
+			<width>42</width> 
+			<height>42</height> 
 			<onup>1111</onup> 
 			<ondown>1111</ondown> 
 			<hyperlink>16003</hyperlink> 
@@ -287,10 +287,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>0</id>
-            <posX>25</posX>
-            <posY>15</posY>
-            <width>64</width>
-            <height>64</height>
+            <posX>37</posX>
+            <posY>22</posY>
+            <width>96</width>
+            <height>96</height>
             <texture>#WorldWeather.TodayIconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <align>left</align>
@@ -302,9 +302,9 @@
             <description>Location</description>
             <type>fadelabel</type>
             <id>89562</id>
-            <posX>100</posX>
-            <posY>10</posY>
-            <width>550</width>
+            <posX>150</posX>
+            <posY>15</posY>
+            <width>825</width>
             <align>left</align>
             <font>font16</font>
             <label>#WorldWeather.Location</label>
@@ -317,10 +317,10 @@
             <description>Temperature | Conditions</description>
             <type>label</type>
             <id>89563</id>
-            <posX>100</posX>
-            <posY>45</posY>
-            <width>400</width>
-            <height>34</height>
+            <posX>150</posX>
+            <posY>67</posY>
+            <width>600</width>
+            <height>51</height>
             <align>left</align>
             <font>font14</font>
             <textcolor>#amped.textdim.color</textcolor>
@@ -335,10 +335,10 @@
             <description>Weather image</description>
             <type>image</type>
             <id>1</id>
-            <posX>25</posX>
-            <posY>15</posY>
-            <width>64</width>
-            <height>64</height>
+            <posX>37</posX>
+            <posY>22</posY>
+            <width>96</width>
+            <height>96</height>
             <texture>#yrWeather.selectedLocation.weatherIcon</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <align>left</align>
@@ -349,9 +349,9 @@
 		<control>
 			<description>yrweather location/temp</description>
 			<type>group</type>
-			<posX>100</posX>
-			<posY>10</posY>
-			<width>550</width>
+			<posX>150</posX>
+			<posY>15</posY>
+			<width>825</width>
 			<align>left</align>
 			<layout>StackLayout(0,Vertical,true)</layout>
 			<animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
@@ -370,9 +370,9 @@
 				<description>Temperature and Condition</description>
 				<type>fadelabel</type>
 				<id>0</id>
-				<posX>100</posX>
-				<posY>45</posY>
-				<width>400</width>
+				<posX>150</posX>
+				<posY>67</posY>
+				<width>600</width>
 				<align>left</align>
 				<font>font14</font>
 				<textcolor>#amped.textdim.color</textcolor>
@@ -393,10 +393,10 @@
             <description>FH Icon</description>
             <type>image</type>
             <id>89561</id>
-			<posX>40</posX>
-			<posY>88</posY> 
-            <width>30</width>
-            <height>30</height>
+			<posX>60</posX>
+			<posY>132</posY> 
+            <width>45</width>
+            <height>45</height>
             <texture>FanartHandler_Icon.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <animation effect="slide" start="-300,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
@@ -407,8 +407,8 @@
             <description>Fanart scraping</description>
             <type>label</type>
             <id>0</id>
-			<posX>100</posX>
-            <posY>85</posY>
+			<posX>150</posX>
+            <posY>127</posY>
             <label>#fanarthandler.scraper.percent.completed %</label>
             <align>left</align>
             <font>font14</font>
@@ -421,9 +421,9 @@
 			<description>Startup Guide (Basic Home)</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>600</posY>
-			<width>595</width>
+			<posX>45</posX>
+			<posY>900</posY>
+			<width>892</width>
 			<font>font14</font>
 			<textcolor>#amped.text3dim.color</textcolor>
 			<label>#(L(9))</label>

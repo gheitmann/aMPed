@@ -54,8 +54,8 @@
 		<control>
 			<description>Details Info group</description>
 			<type>group</type>
-			<posX>35</posX>
-			<posY>170</posY>
+			<posX>52</posX>
+			<posY>255</posY>
 			<layout>StackLayout(0,Vertical,true)</layout>
 			<visible>Control.hasfocus(35)|Control.hasfocus(5555)|Control.hasfocus(4445)|Control.hasfocus(4446)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -163,7 +163,7 @@
 			<type>textboxscrollup</type>
 			<description>Likes</description>
 			<id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#(iif(neq(#Youtube.fm.Info.Video.NumLike ,' '),'#Youtube.fm.Translation.Like.Label: #Youtube.fm.Info.Video.NumLike #Youtube.fm.Translation.Dislike.Label: #Youtube.fm.Info.Video.NumDisLike',''))</label>
 			<visible>[Control.hasfocus(35)|Control.hasfocus(4445)]+!string.equals(#Youtube.fm.Info.Video.NumLike,)</visible>
 			<animation effect="fade" time="300" reversible="true">visiblechange</animation>

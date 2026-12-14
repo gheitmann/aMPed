@@ -8,10 +8,10 @@
       <description>Cover Art</description>
       <type>image</type>
       <id>601</id>
-      <posX>47</posX>
-      <posY>309</posY>
-      <width>257</width>
-      <height>380</height>
+      <posX>70</posX>
+      <posY>463</posY>
+      <width>385</width>
+      <height>570</height>
       <align>center</align>
       <valign>middle</valign>
       <texture flipY="true" diffuse="Thumb_Mask.png">#Emulators2.CurrentItem.coverpath</texture>
@@ -25,10 +25,10 @@
       <description>Summary</description>
       <type>textboxscrollup</type>
       <id>0</id>
-      <posX>363</posX>
-      <posY>475</posY>
-      <width>559</width>
-      <height>118</height>
+      <posX>544</posX>
+      <posY>712</posY>
+      <width>838</width>
+      <height>177</height>
       <textcolor>#amped.textf.color</textcolor>
       <font>font9</font>
       <label>#Emulators2.CurrentItem.description</label>
@@ -45,10 +45,10 @@
       <description>Goodmerge List</description>
       <type>listcontrol</type>
       <id>51</id>
-      <width>268</width>
-      <posX>945</posX>
-      <posY>450</posY>
-      <height>203</height>
+      <width>402</width>
+      <posX>1417</posX>
+      <posY>675</posY>
+      <height>304</height>
       <onup>8</onup>
       <ondown>8</ondown>
       <onleft>8</onleft>
@@ -72,10 +72,10 @@
       <description>Title Screen</description>
       <type>image</type>
       <id>603</id>
-      <posX>363</posX>
-      <posY>447</posY>
-      <width>268</width>
-      <height>190</height>
+      <posX>544</posX>
+      <posY>670</posY>
+      <width>402</width>
+      <height>285</height>
       <texture>#Emulators2.CurrentItem.titlescreenpath</texture>
       <visible>control.hasfocus(7)</visible>
       <animation effect="fade" time="250" delay="0">WindowClose</animation>
@@ -85,10 +85,10 @@
       <description>Ingame Screen</description>
       <type>image</type>
       <id>604</id>
-      <posX>650</posX>
-      <posY>447</posY>
-      <width>268</width>
-      <height>190</height>
+      <posX>975</posX>
+      <posY>670</posY>
+      <width>402</width>
+      <height>285</height>
       <texture>#Emulators2.CurrentItem.ingamescreenpath</texture>
       <visible>control.hasfocus(7)</visible>
       <animation effect="fade" time="250" delay="0">WindowClose</animation>
@@ -99,10 +99,10 @@
       <description>Back Cover</description>
       <type>image</type>
       <id>602</id>
-      <posX>940</posX>
-      <posY>447</posY>
-      <width>268</width>
-      <height>190</height>
+      <posX>1410</posX>
+      <posY>670</posY>
+      <width>402</width>
+      <height>285</height>
       <align>center</align>
       <valign>middle</valign>
       <texture>#Emulators2.CurrentItem.backcoverpath</texture>
@@ -120,10 +120,10 @@
       <onleft>7</onleft>
       <onup>7</onup>
       <ondown>7</ondown>
-      <posX>1075</posX>
-      <posY>678</posY>
-      <width>150</width>
-      <height>32</height>
+      <posX>1612</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
       <textcolor>#amped.textf.color</textcolor>
       <textYOff>0</textYOff>
       <textXOff>0</textXOff>
@@ -143,10 +143,10 @@
       <onleft>8</onleft>
       <onup>6</onup>
       <ondown>6</ondown>
-      <posX>920</posX>
-      <posY>678</posY>
-      <width>150</width>
-      <height>32</height>
+      <posX>1380</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
       <textcolor>#amped.textf.color</textcolor>
       <textYOff>0</textYOff>
       <textXOff>0</textXOff>
@@ -166,10 +166,10 @@
       <onleft>6</onleft>
       <onup>51</onup>
       <ondown>51</ondown>
-      <posX>765</posX>
-      <posY>678</posY>
-      <width>150</width>
-      <height>32</height>
+      <posX>1147</posX>
+      <posY>1017</posY>
+      <width>225</width>
+      <height>48</height>
       <textcolor>#amped.textf.color</textcolor>
       <font>font9</font>
       <textYOff>0</textYOff>

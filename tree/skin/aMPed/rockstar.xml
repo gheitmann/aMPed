@@ -82,7 +82,7 @@
         <description>button group</description>
         <type>group</type>
         <layout>StackLayout(0,Vertical,true)</layout>
-		<posY>210</posY>
+		<posY>315</posY>
         <visible>[control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(20)|control.hasfocus(32)|control.hasfocus(30)|control.hasfocus(40)]+!Control.HasFocus(223)</visible>
         <control>
           <id>2</id>
@@ -163,8 +163,8 @@
         <id>300</id>
         <description>Playlist</description>
         <type>playlistcontrol</type>
-		<posY>210</posY>
-		<height>420</height>
+		<posY>315</posY>
+		<height>630</height>
         <textXOff2>0</textXOff2>
         <onleft>2</onleft>
         <onright>223</onright>
@@ -178,8 +178,8 @@
         <id>200</id>
         <description>Track listing</description>
         <type>listcontrol</type>
-		<posY>210</posY>
-		<height>420</height>
+		<posY>315</posY>
+		<height>630</height>
         <onleft>2</onleft>
         <onright>223</onright>
 		<visible allowhiddenfocus="true">Control.hasfocus(200)</visible>
@@ -213,7 +213,7 @@
 		<type>progress</type>
 		<description>track progress</description>
 		<id>118</id>
-		<height>10</height>
+		<height>15</height>
 		<innerheight>6</innerheight>
 		<label>#percentage</label>
 		<visible>player.hasmedia</visible>
@@ -223,7 +223,7 @@
 		<description>Progress background</description>
 		<type>image</type>
 		<id>117</id>
-		<height>10</height>
+		<height>15</height>
 		<texture>osd_progress_background.png</texture>
         <colordiffuse>#amped.button.color</colordiffuse>
 		<visible>player.hasmedia</visible>
@@ -232,8 +232,8 @@
 		<type>label</type>
 		<description>PlayTime / track duration</description>
 		<id>1</id>
-		<posY>665</posY>
-		<height>30</height>
+		<posY>997</posY>
+		<height>45</height>
 		<label>#currentplaytime#(iif(neq(#duration,''),'/#duration',''))</label>
 		<textcolor>#amped.textf.color</textcolor>
 		<shadowAngle>45</shadowAngle>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<!-- User Info -->
+	<control Style="Cover">
+		<description>Cover - List Layout</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+        <visible>[facadeview.list|control.hasfocus(4444)]</visible>
+    </control>
+	<control Style="Cover Icons">
+		<description>Cover - List Layout</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+	<control Style="Title">
+		<description>Current User</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.User.Username</label>
+        <visible>!string.equals(#Trakt.User.Username,)</visible>
+	</control>
+	<control Style="Tagline">
+		<id>1</id>
+		<description>Full name</description>
+		<type>textboxscrollup</type>
+		<label>#Trakt.User.FullName</label>
+		<textcolor>#amped.textdim.color</textcolor>
+        <visible>!string.equals(#Trakt.User.Username,)</visible>
+	</control>
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+		<visible>!string.equals(#Trakt.User.About,N/A)</visible>
+	</control>
+	<control Style="Info Down">
+		<type>image</type>
+		<description>Info Button button for Coverflow/Filmstrip</description>
+	</control>
+	<control Style="Plot List">
+		<id>1</id>
+		<description>About</description>
+		<type>textboxscrollup</type>
+		<label>#Trakt.User.About</label>
+		<visible>!string.equals(#Trakt.View.Level,WatchedHistory)+Control.hasfocus(4444)</visible>
+	</control>
+    <control Style="Plot Icons">
+        <description>Biography value</description>
+        <type>textboxscrollup</type>
+        <id>1</id>
+        <label>#Trakt.User.About</label>
+        <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia</visible>
+    </control>
+	<control Style="Plot Media">
+		<description>Plot (List)</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#Trakt.User.About</label>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia</visible>
+	</control>
+	<control Style="Ticker">
+		<description>Join Date | Location</description>
+		<id>0</id>
+		<label>| #(iif(neq(#Trakt.User.JoinDate,''),'#Trakt.Translation.Joined.Label: #Trakt.User.JoinDate | ',''))#(iif(neq(#Trakt.User.Location,''),'#Trakt.Translation.Location.Label: #Trakt.User.Location | ',''))#(iif(neq(#Trakt.User.Gender,''),'#Trakt.Translation.Gender.Label: #Trakt.User.Gender | ',''))#(iif(neq(#Trakt.User.Age,''),'#Trakt.Translation.Age.Label: #Trakt.User.Age | ',''))#(iif(eq(#Trakt.User.VIP,'true'),'Vip: #Trakt.Translation.Yes.Label | ','Vip: #Trakt.Translation.No.Label | '))#(iif(neq(#Trakt.User.Protected,''),'#Trakt.Translation.Protected.Label: #Trakt.User.Protected | ',''))</label>
+		<type>fadelabel</type>
+		<visible>!string.equals(#Trakt.View.Level,WatchedHistory)+!string.equals(#Trakt.User.JoinDate,)</visible>
+    </control>
+	</controls>
+</window>

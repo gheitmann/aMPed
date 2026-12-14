@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <!-- Default Backdrops -->
+        <control Style="Backdrop">
+            <description>Single Image Backdrop</description>
+            <type>image</type>
+            <id>1026</id>
+            <texture>#backdrop</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <visible>string.equals(#amped.BackDropLayout,Single)+!control.isvisible(91919293)+[[!control.isvisible(91919294)]|[control.isvisible(91919294)+control.isvisible(3338)]]</visible>
+            <animation effect="fade" start="0" end="100" time="500">WindowOpen</animation>
+            <animation effect="fade" start="0" end="100" time="500">WindowClose</animation>
+        </control>
+        <control Style="Backdrop">
+            <description>Multiimage Backdrop</description>
+            <id>1027</id>
+            <type>multiimage</type>
+            <imagepath>#multiimagepath</imagepath>
+            <timeperimage>10000</timeperimage>
+            <fadetime>800</fadetime>
+            <loop>yes</loop>
+            <randomize>True</randomize>
+            <visible>[string.equals(#amped.BackDropLayout,Multiple)+!control.isvisible(91919293)+!control.isvisible(91919294)]|[string.equals(#amped.BackDropLayout,Multiple)+!control.isvisible(91919293)+control.isvisible(91919294)+control.isvisible(3338)]</visible>
+            <animation effect="fade" start="0" end="100" time="500">WindowOpen</animation>
+            <animation effect="fade" start="0" end="100" time="500">WindowClose</animation>
+        </control>
+        <!-- Fanart  -->
+        <control Style="Backdrop">
+            <description>Fanart (Showtimes, ScoreCenter, Netflix, World Clock, Fritz, Weather, Trakt Seasons)</description>
+            <type>image</type>
+            <id>0</id>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>ffffffff</colordiffuse>
+            <texture>#fanart</texture>
+            <animation effect="fade" time="450">WindowOpen</animation>
+            <animation effect="fade" time="450">WindowClose</animation>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+        </control>
+        <control Style="Backdrop">
+            <description>Fanart2 (When Thumb Bkdp enabled - VideoThumbs, MyPics, Dialogs)</description>
+            <type>image</type>
+            <id>0</id>
+            <zoom>yes</zoom>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <colordiffuse>ffffffff</colordiffuse>
+            <texture>#fanart2</texture>
+            <visible>string.equals(#amped.UseThumbAsBackdrop,true)+!string.equals(#selectedthumb,DefaultFolderBig.png)+!control.isvisible(91919293)</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+        </control>
+        <!-- Fanart Handler -->
+        <control>
+            <description>DUMMY CONTROL FOR FANART 1 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919291</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR FANART 2 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919292</id>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR SELECTED FANART AVAILABILITY CONDITION</description>
+            <type>label</type>
+            <id>91919293</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+            <visible>no</visible>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919297</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919298</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+        <!-- Selected Fanart -->
+        <control Style="Backdrop">
+            <description>FANART IMAGE 1</description>
+            <id>1022</id>
+            <type>image</type>
+            <texture>#backdrop1</texture>
+            <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>
+            <animation effect="fade" start="10" end="100" time="1000" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+        </control>
+        <control Style="Backdrop">
+            <description>FANART IMAGE 2</description>
+            <id>1023</id>
+            <type>image</type>
+            <texture>#backdrop2</texture>
+            <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+            <animation effect="fade" start="0" end="100" time="500" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="400">Hidden</animation>
+        </control>
+        <!-- Random Fanart -->
+        <control Style="Backdrop">
+            <description>FANART IMAGE 1</description>
+            <id>1022</id>
+            <type>image</type>
+            <texture>#backdropany1</texture>
+            <visible>control.isvisible(91919297)</visible>
+            <animation effect="fade" start="10" end="100" time="1000" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+        </control>
+        <control Style="Backdrop">
+            <description>FANART IMAGE 2</description>
+            <id>1023</id>
+            <type>image</type>
+            <texture>#backdropany2</texture>
+            <visible>control.isvisible(91919298)</visible>
+            <animation effect="fade" start="10" end="100" time="1000" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+        </control>
+        <!-- Now Playing When Fanart Handler ON -->
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART AVAILABILITY CONDITION</description>
+            <type>label</type>
+            <id>91919294</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+            <visible>no</visible>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART 1 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <posX>0</posX>
+            <posY>0</posY>
+            <id>91919295</id>
+            <width>1</width>
+        </control>
+        <control>
+            <description>DUMMY CONTROL FOR PLAYING FANART 2 VISIBILITY CONDITION</description>
+            <type>label</type>
+            <id>91919296</id>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>1</width>
+        </control>
+        <control Style="Backdrop">
+            <description>FANART PLAYING IMAGE 1</description>
+            <id>897688</id>
+            <type>image</type>
+            <texture>#play1</texture>
+            <visible>control.isvisible(91919295)+control.isvisible(91919294)</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+            <animation effect="fade" start="10" end="100" time="1000" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+        </control>
+        <control Style="Backdrop">
+            <description>FANART PLAYING IMAGE 2</description>
+            <id>897689</id>
+            <type>image</type>
+            <texture>#play2</texture>
+            <visible>control.isvisible(91919296)+control.isvisible(91919294)</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+            <animation effect="fade" start="10" end="100" time="1000" delay="80">Visible</animation>
+            <animation effect="fade" start="100" end="0" time="900">Hidden</animation>
+        </control>
+        <!-- Now Playing When Fanart Handler Off -->
+        <control Style="Backdrop">
+            <description>album art image</description>
+            <id>1022</id>
+            <type>image</type>
+            <texture>C:\ProgramData\Team MediaPortal\MediaPortal\thumbs\Music\Artists\#Play.Current.ArtistL.jpg</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <zoomfromtop>yes</zoomfromtop>
+            <visible>[!Plugin.isenabled(Fanart Handler)|!control.isvisible(91919294)]+[Window.isvisible(510)|Window.isvisible(7890)|Window.isvisible(90478)|Window.isvisible(45678)]</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+        </control>
+        <control Style="Backdrop">
+            <description>album art image</description>
+            <id>1023</id>
+            <type>image</type>
+            <texture>C:\Documents and Settings\All Users\Application Data\Team MediaPortal\MediaPortal\thumbs\Music\Artists\#Play.Current.ArtistL.jpg</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <zoomfromtop>yes</zoomfromtop>
+            <visible>[!Plugin.isenabled(Fanart Handler)|!control.isvisible(91919294)]+[Window.isvisible(510)|Window.isvisible(7890)|Window.isvisible(90478)|Window.isvisible(45678)]</visible>
+            <colordiffuse>ffffffff</colordiffuse>
+        </control>
+    </controls>
+</window>

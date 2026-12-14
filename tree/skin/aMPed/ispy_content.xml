@@ -24,7 +24,7 @@
             <description>Genre</description>
             <type>textboxscrollup</type>
             <id>1</id>
-			<posY>635</posY>
+			<posY>952</posY>
             <label>#genre</label>
         </control>
 

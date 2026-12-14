@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>49849</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define>#header.label:Argus #(L(200052))</define>
+	<define property="true">#header.hover:hover_Argus.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+	<import>common.time.xml</import>
+	<control>
+	  <type>label</type>
+	  <description>Number of Files Label</description>
+	  <id>12</id>
+	  <posX>260</posX>
+	  <posY>410</posY>
+	  <label>#selecteditem/#itemcount #itemtype</label>
+	  <visible>false</visible>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<type>fadelabel</type>
+		<description>Current program title (dummy)</description>
+		<id>13</id>
+		<posX>1595</posX>
+		<posY>1500</posY>
+		<label>#TV.Active.Title</label>
+	  </control>
+	<control Style="Title">
+		<type>textboxscrollup</type>
+		<description>Current Program Title</description>
+		<id>1</id>
+		<label>#selecteditem</label>
+	</control>
+		<control Style="Tagline">
+		<description>Current program time</description>
+		<type>textboxscrollup</type>
+		<id>14</id>
+		<posY>110</posY>
+		<label>#TV.Active.Time</label>
+		<visible>Control.hasthumb(11111)</visible>
+	</control>
+	<!--<control>
+	  <type>fadelabel</type>
+	  <description>Selected item Label</description>
+	  <id>1</id>
+	  <posX>680</posX>
+	  <posY>75</posY>
+	  <width>350</width>
+	  <label>#selecteditem</label>
+	  <font>font14</font>
+	  <align>right</align>
+	  <disabledcolor>ff808080</disabledcolor>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+	  <type>group</type>
+	  <description>group element</description>
+	  <id>24</id>
+	  <posX>56</posX>
+	  <posY>93</posY>
+	  <width>198</width>
+	  <height>176</height>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	  <mpe>
+		<layout>Grid</layout>
+		<spring>no</spring>
+		<spacing>0</spacing>
+		<padding>
+		  <top>0</top>
+		  <right>0</right>
+		  <bottom>0</bottom>
+		  <left>0</left>
+		</padding>
+	  </mpe>
+	</control>-->
+	<control>
+	  <type>group</type>
+	  <description>group element</description>
+	  <id>0</id>
+	  <posX>256</posX>
+	  <posY>93</posY>
+	  <width>438</width>
+	  <height>467</height>
+	  <animation effect="fade" time="250">WindowOpen</animation>
+	  <animation effect="fade" time="250">WindowClose</animation>
+	  <mpe>
+		<layout>Grid</layout>
+		<spring>no</spring>
+		<spacing>0</spacing>
+		<padding>
+		  <top>0</top>
+		  <right>0</right>
+		  <bottom>0</bottom>
+		  <left>0</left>
+		</padding>
+	 </mpe>
+	 <control>
+		<description>active recordings listcontrol</description>
+		<type>listcontrol</type>
+		<id>10</id>
+		<width>480</width>
+		<height>310</height>
+		<textXOff>15</textXOff>
+		<onleft>10</onleft>
+		<onright>10</onright>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Plot List">
+		<description>Description</description>
+		<type>textboxscrollup</type>
+		<id>15</id>
+		<width>450</width>
+		<label>#TV.Active.Description</label>
+		<seperator>____________________________</seperator>
+		<textcolor>#amped.text2f.color</textcolor>
+	</control>
+	</control>
+		<control Style="Logo">
+		<description>Thumb</description>
+		<type>image</type>
+		<id>11111</id>
+		<posY>530</posY>
+		<texture>#TV.Active.thumb</texture>
+		<visible>!Player.hasmedia</visible>
+	</control>
+	<control Style="Align Right">
+		<description>genre</description>
+		<type>label</type>
+		<id>17</id>
+		<posY>670</posY>
+		<width>400</width>
+		<textcolor>#amped.text2f.color</textcolor>
+		<label>#TV.Active.Genre</label>
+		<visible>!Player.playing+Control.hasthumb(11111)</visible>
+	</control>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

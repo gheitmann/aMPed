@@ -5,11 +5,11 @@
 		<control>
 		  <description>Up button</description>
 		  <type>button</type>
-		  <posX>175</posX>
+		  <posX>262</posX>
 		  <id>213</id>
-		  <posY>520</posY>
-		  <width>30</width>
-		  <height>40</height>
+		  <posY>780</posY>
+		  <width>45</width>
+		  <height>60</height>
 		  <onleft>213</onleft>
 		  <onright>997</onright>
 		  <ondown>997</ondown>
@@ -27,10 +27,10 @@
 		  <description>Down button</description>
 		  <type>button</type>
 		  <id>1237</id>
-		  <posX>175</posX>
-		  <posY>520</posY>
-		  <width>30</width>
-		  <height>40</height>
+		  <posX>262</posX>
+		  <posY>780</posY>
+		  <width>45</width>
+		  <height>60</height>
 		  <onleft>1237</onleft>
 		  <onright>1237</onright>
 		  <ondown>213</ondown>
@@ -47,8 +47,8 @@
 		  <description>label InfoMenu</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>570</posX>
-		  <posY>480</posY>
+		  <posX>855</posX>
+		  <posY>720</posY>
 		  <label>Show Info</label>
 		  <align>left</align>
 		</control>
@@ -56,8 +56,8 @@
 		  <description>label Main Menu</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>570</posX>
-		  <posY>480</posY>
+		  <posX>855</posX>
+		  <posY>720</posY>
 		  <label>Main Menu</label>
 		  <align>left</align>
 		  <visible>Control.HasFocus(997)</visible>
@@ -66,8 +66,8 @@
 		  <description>label Subtitles</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>570</posX>
-		  <posY>480</posY>
+		  <posX>855</posX>
+		  <posY>720</posY>
 		  <label>Subtitle</label>
 		  <align>left</align>
 		  <visible>Control.HasFocus(218)</visible>
@@ -76,8 +76,8 @@
 		  <description>label Videopostion</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>570</posX>
-		  <posY>480</posY>
+		  <posX>855</posX>
+		  <posY>720</posY>
 		  <label>Videoposition</label>
 		  <align>left</align>
 		  <visible>Control.HasFocus(220)</visible>
@@ -86,8 +86,8 @@
 		  <description>label Mute</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posX>570</posX>
-		  <posY>480</posY>
+		  <posX>855</posX>
+		  <posY>720</posY>
 		  <label>Mute</label>
 		  <align>left</align>
 		  <visible>Control.HasFocus(998)</visible>
@@ -96,7 +96,7 @@
 	<control Style="Dialog Text">
 		<description>OSD Menu Group</description>
 		<type>group</type>
-		<posY>680</posY>
+		<posY>1020</posY>
 		<layout>StackLayout(15,Horizontal,true)</layout>
 		<dimColor>ddffffff</dimColor>
 		<visible>!Control.hasfocus(1237)</visible>
@@ -107,8 +107,8 @@
 		  <description>Skip Bwd</description>
 		  <type>button</type>
 		  <id>210</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>skipback_enabled.png</textureFocus>
 		  <textureNoFocus>skipback_disabled.png</textureNoFocus>
 		  <label>-</label>
@@ -125,8 +125,8 @@
 		  <description>Rewind</description>
 		  <type>button</type>
 		  <id>211</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>rew_enabled.png</textureFocus>
 		  <textureNoFocus>rew_disabled.png</textureNoFocus>
 		  <label>-</label>
@@ -143,8 +143,8 @@
 		  <description>Stop</description>
 		  <type>button</type>
 		  <id>212</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>stop_enabled.png</textureFocus>
 		  <textureNoFocus>stop_disabled.png</textureNoFocus>
 		  <label>-</label>
@@ -161,8 +161,8 @@
 		  <description>Play</description>
 		  <type>button</type>
 		  <id>1213</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>-</textureFocus>
 		  <textureNoFocus>-</textureNoFocus>
 		  <label>-</label>
@@ -179,8 +179,8 @@
 		  <description>Fast Forward</description>
 		  <type>button</type>
 		  <id>214</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>fastforward_enabled.png</textureFocus>
 		  <textureNoFocus>fastforward_disabled.png</textureNoFocus>
 		  <label>-</label>
@@ -197,8 +197,8 @@
 		  <description>Skip Fwd</description>
 		  <type>button</type>
 		  <id>215</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>skipforward_enabled.png</textureFocus>
 		  <textureNoFocus>skipforward_disabled.png</textureNoFocus>
 		  <label>-</label>
@@ -216,8 +216,8 @@
 		  <description>Menu button</description>
 		  <type>button</type>
 		  <id>997</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <onleft>215</onleft>
 		  <onright>998</onright>
 		  <onup>213</onup>
@@ -232,8 +232,8 @@
 		  <description>Mute button</description>
 		  <type>button</type>
 		  <id>998</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <onleft>997</onleft>
 		  <onright>220</onright>
 		  <ondown>1237</ondown>
@@ -249,8 +249,8 @@
 		  <description>Video Position Menu</description>
 		  <type>button</type>
 		  <id>220</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>osd_video_focus.png</textureFocus>
 		  <textureNoFocus>osd_video_nofocus.png</textureNoFocus>
 		  <label>-</label>
@@ -266,8 +266,8 @@
 		  <description>Subtitles Menu</description>
 		  <type>button</type>
 		  <id>218</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>osd_subtitles_focus.png</textureFocus>
 		  <textureNoFocus>osd_subtitles_nofocus.png</textureNoFocus>
 		  <label>-</label>
@@ -284,8 +284,8 @@
 		  <description>Audio Menu</description>
 		  <type>button</type>
 		  <id>221</id>
-		  <width>30</width>
-		  <height>30</height>
+		  <width>45</width>
+		  <height>45</height>
 		  <textureFocus>osd_audio_focus.png</textureFocus>
 		  <textureNoFocus>osd_audio_nofocus.png</textureNoFocus>
 		  <label>-</label>
@@ -305,8 +305,8 @@
 			<description>background</description>
 			<type>image</type>
 		    <id>304</id>
-			<posY>1300</posY>
-			<height>430</height>
+			<posY>1950</posY>
+			<height>645</height>
 			<texture>overlay_bottom.png</texture>
             <colordiffuse>#amped.overlay.color</colordiffuse>
 		    <visible>no</visible>
@@ -317,7 +317,7 @@
 		  <description>Video Position label</description>
 		  <type>label</type>
 		  <id>750</id>
-		  <posY>545</posY>
+		  <posY>817</posY>
 		  <label>Video Position</label>
 		  <align>right</align>
 		  <visible>no</visible>
@@ -326,7 +326,7 @@
 		  <description>Video Position Slider</description>
 		  <type>slider</type>
 		  <id>700</id>
-		  <posY>550</posY>
+		  <posY>825</posY>
 		  <spintype>int</spintype>
 		  <showrange>no</showrange>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
@@ -342,7 +342,7 @@
 		  <description>brightness label</description>
 		  <type>label</type>
 		  <id>752</id>
-		  <posY>575</posY>
+		  <posY>862</posY>
 		  <label>464</label>
 		  <align>right</align>
 		  <visible>no</visible>
@@ -351,7 +351,7 @@
 		  <description>brightness</description>
 		  <type>slider</type>
 		  <id>704</id>
-		  <posY>580</posY>
+		  <posY>870</posY>
 		  <spintype>int</spintype>
 		  <showrange>no</showrange>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
@@ -367,7 +367,7 @@
 		  <description>contrast label</description>
 		  <type>label</type>
 		  <id>753</id>
-		  <posY>605</posY>
+		  <posY>907</posY>
 		  <label>465</label>
 		  <align>right</align>
 		  <visible>no</visible>
@@ -376,7 +376,7 @@
 		  <description>contrast</description>
 		  <type>slider</type>
 		  <id>705</id>
-		  <posY>610</posY>
+		  <posY>915</posY>
 		  <spintype>int</spintype>
 		  <showrange>no</showrange>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
@@ -392,7 +392,7 @@
 		  <description>gamma label</description>
 		  <type>label</type>
 		  <id>754</id>
-		  <posY>635</posY>
+		  <posY>952</posY>
 		  <label>466</label>
 		  <align>right</align>
 		  <visible>no</visible>
@@ -400,7 +400,7 @@
 		<control Style="Dialog Narrow">
 		  <type>slider</type>
 		  <id>706</id>
-		  <posY>640</posY>
+		  <posY>960</posY>
 		  <spintype>int</spintype>
 		  <showrange>no</showrange>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
@@ -416,7 +416,7 @@
 		  <description>Non-Interleaved Checkbox</description>
 		  <type>checkmark</type>
 		  <id>701</id>
-		  <posY>560</posY>
+		  <posY>840</posY>
 		  <label>306</label>
 		  <align>right</align>
 		  <onup>706</onup>
@@ -429,7 +429,7 @@
 		  <description>No Cache Checkbox</description>
 		  <type>checkmark</type>
 		  <id>702</id>
-		  <posY>590</posY>
+		  <posY>885</posY>
 		  <label>431</label>
 		  <align>right</align>
 		  <onup>701</onup>
@@ -442,7 +442,7 @@
 		  <description>Adjust Framerate Checkbox</description>
 		  <type>checkmark</type>
 		  <id>703</id>
-		  <posY>620</posY>
+		  <posY>930</posY>
 		  <label>343</label>
 		  <align>right</align>
 		  <onup>702</onup>
@@ -457,8 +457,8 @@
 			<description>background</description>
 			<type>image</type>
 		    <id>302</id>
-			<posY>1300</posY>
-			<height>430</height>
+			<posY>1950</posY>
+			<height>645</height>
 			<texture>overlay_bottom.png</texture>
             <colordiffuse>#amped.overlay.color</colordiffuse>
 		    <visible>no</visible>
@@ -469,7 +469,7 @@
 		  <description>SubTitles On/Off Checkbox</description>
 		  <type>checkmark</type>
 		  <id>801</id>
-          <posY>545</posY>
+          <posY>817</posY>
 		  <label>287</label>
 		  <onup>218</onup>
 		  <ondown>800</ondown>
@@ -481,8 +481,8 @@
 		  <description>SubTitle Delay label</description>
 		  <type>label</type>
 		  <id>850</id>
-		  <posY>545</posY>
-		  <width>375</width>
+		  <posY>817</posY>
+		  <width>562</width>
 		  <label>303</label>
 		  <textcolor>#amped.textdim.color</textcolor>
 		  <align>center</align>
@@ -493,7 +493,7 @@
 		  <description>SubTitle Delay Slider</description>
 		  <type>slider</type>
 		  <id>800</id>
-		  <posY>560</posY>
+		  <posY>840</posY>
 		  <spintype>float</spintype>
 		  <showrange>yes</showrange>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
@@ -509,9 +509,9 @@
 		  <description>Sub Titles List Control</description>
 		  <type>listcontrol</type>
 		  <id>802</id>
-		  <posY>590</posY>
+		  <posY>885</posY>
 		  <textalign>left</textalign>
-		  <height>90</height>
+		  <height>135</height>
 		  <onleft>802</onleft>
 		  <onright>802</onright>
 		  <onup>800</onup>
@@ -524,10 +524,10 @@
 		  <description>Mute</description>
 		  <type>button</type>
 		  <id>216</id>
-		  <posX>142</posX>
-		  <posY>635</posY>
-		  <width>25</width>
-		  <height>25</height>
+		  <posX>213</posX>
+		  <posY>952</posY>
+		  <width>37</width>
+		  <height>37</height>
 		  <AltTextureFocus>volume.states.mute.png</AltTextureFocus>
 		  <AltTextureNoFocus>volume.states.png</AltTextureNoFocus>
 		  <label>-</label>
@@ -542,8 +542,8 @@
 		  <description>Volume Slider</description>
 		  <type>slider</type>
 		  <id>400</id>
-		  <posX>184</posX>
-		  <posY>369</posY>
+		  <posX>276</posX>
+		  <posY>553</posY>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
 		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
 		  <textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
@@ -559,8 +559,8 @@
 			<description>background</description>
 			<type>image</type>
 		    <id>305</id>
-			<posY>1300</posY>
-			<height>430</height>
+			<posY>1950</posY>
+			<height>645</height>
 			<texture>overlay_bottom.png</texture>
             <colordiffuse>#amped.overlay.color</colordiffuse>
 		    <visible>no</visible>
@@ -571,7 +571,7 @@
 		  <description>A/v Delay label</description>
 		  <type>label</type>
 		  <id>550</id>
-		  <posY>545</posY>
+		  <posY>817</posY>
 		  <label>297</label>
 		  <align>right</align>
 		  <visible>no</visible>
@@ -580,9 +580,9 @@
 		  <description>Forbidden</description>
 		  <id>1</id>
 		  <type>image</type>
-		  <posY>550</posY>
-		  <width>130</width>
-		  <height>30</height>
+		  <posY>825</posY>
+		  <width>195</width>
+		  <height>45</height>
 		  <texture>video.action.forbidden.png</texture>
 		  <keepaspectratio>yes</keepaspectratio>
 		  <align>center</align>
@@ -594,7 +594,7 @@
 		  <description>A/V Delay Slider</description>
 		  <type>slider</type>
 		  <id>500</id>
-		  <posY>555</posY>
+		  <posY>832</posY>
 		  <spintype>float</spintype>
 		  <textureSliderBar>osd_slider_bg.png</textureSliderBar>
 		  <textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
@@ -609,8 +609,8 @@
 		  <description>Audio Stream List Control</description>
 		  <type>listcontrol</type>
 		  <id>501</id>
-		  <posY>590</posY>
-		  <height>90</height>
+		  <posY>885</posY>
+		  <height>135</height>
 		  <onleft>501</onleft>
 		  <onright>501</onright>
 		  <onup>500</onup>
@@ -621,7 +621,7 @@
 		  <description>AV Delay disabled (no ffdshow)</description>
 		  <type>label</type>
 		  <id>1</id>
-		  <posY>635</posY>
+		  <posY>952</posY>
 		  <label>Delay Not Possible/need FFDShow</label>
 		  <align>center</align>
 		  <visible>Control.isvisible(500)+string.equals(#VideoOSD.AudioVideoDelayPossible,false)</visible>
@@ -634,10 +634,10 @@
 		  <description>Bookmarks Menu</description>
 		  <type>button</type>
 		  <id>219</id>
-		  <posX>144</posX>
-		  <posY>429</posY>
-		  <width>34</width>
-		  <height>34</height>
+		  <posX>216</posX>
+		  <posY>643</posY>
+		  <width>51</width>
+		  <height>51</height>
 		  <textureFocus>osd_settings_bookmark_focus.png</textureFocus>
 		  <textureNoFocus>osd_settings_bookmark_focus.png</textureNoFocus>
 		  <label>-</label>
@@ -652,10 +652,10 @@
 		  <description>Sub Menu Background (volume)</description>
 		  <type>image</type>
 		  <id>300</id>
-		  <posX>439</posX>
-		  <posY>329</posY>
-		  <width>259</width>
-		  <height>229</height>
+		  <posX>658</posX>
+		  <posY>493</posY>
+		  <width>388</width>
+		  <height>343</height>
 		  <texture>dialog_schedule_rec.png</texture>
 		  <visible>no</visible>
 		</control>
@@ -663,10 +663,10 @@
 		  <description>Sub Menu Background (subtitles)</description>
 		  <type>image</type>
 		  <id>302</id>
-		  <posX>439</posX>
-		  <posY>329</posY>
-		  <width>259</width>
-		  <height>229</height>
+		  <posX>658</posX>
+		  <posY>493</posY>
+		  <width>388</width>
+		  <height>343</height>
 		  <texture>dialog_schedule_rec.png</texture>
 		  <visible>no</visible>
 		</control>
@@ -674,10 +674,10 @@
 		  <description>Sub Menu Background (bookmarks)</description>
 		  <type>image</type>
 		  <id>303</id>
-		  <posX>439</posX>
-		  <posY>329</posY>
-		  <width>259</width>
-		  <height>229</height>
+		  <posX>658</posX>
+		  <posY>493</posY>
+		  <width>388</width>
+		  <height>343</height>
 		  <texture>dialog_schedule_rec.png</texture>
 		  <visible>no</visible>
 		</control>
@@ -692,9 +692,9 @@
 		  <description>Create Bookmark</description>
 		  <type>button</type>
 		  <id>600</id>
-		  <posX>184</posX>
-		  <posY>369</posY>
-		  <width>164</width>
+		  <posX>276</posX>
+		  <posY>553</posY>
+		  <width>245</width>
 		  <textureFocus>button_green_focus_165x32.png</textureFocus>
 		  <textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
 		  <label>294</label>
@@ -709,9 +709,9 @@
 		  <description>Clear Bookmarks</description>
 		  <type>button</type>
 		  <id>602</id>
-		  <posX>374</posX>
-		  <posY>369</posY>
-		  <width>164</width>
+		  <posX>561</posX>
+		  <posY>553</posY>
+		  <width>245</width>
 		  <textureFocus>button_green_focus_165x32.png</textureFocus>
 		  <textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
 		  <label>296</label>
@@ -726,10 +726,10 @@
 		  <description>Bookmarks List Control</description>
 		  <type>listcontrol</type>
 		  <id>601</id>
-		  <posX>184</posX>
-		  <posY>409</posY>
-		  <width>354</width>
-		  <height>120</height>
+		  <posX>276</posX>
+		  <posY>613</posY>
+		  <width>531</width>
+		  <height>180</height>
 		  <onleft>602</onleft>
 		  <onright>600</onright>
 		  <onup>600</onup>

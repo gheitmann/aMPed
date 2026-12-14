@@ -10,7 +10,7 @@
 		<type>image</type>
 		<id>0</id>
 		<posY>0</posY>
-		<height>720</height>
+		<height>1080</height>
 		<texture>black.png</texture>
 		<keepaspectratio>no</keepaspectratio>
 		<centered>yes</centered>
@@ -27,16 +27,16 @@
 		<control Style="Dialog Bg">
             <type>image</type>
             <id>0</id>
-            <posY>220</posY>
-            <height>270</height>
+            <posY>330</posY>
+            <height>405</height>
             <texture>dialog_background.png</texture>
         </control>
 		<control Style="Title Label">
             <description>dialog Heading</description>
             <type>label</type>
             <id>2</id>
-            <posY>250</posY>
-			<height>35</height>
+            <posY>375</posY>
+			<height>52</height>
             <label>934</label>
             <font>font16</font>
             <textcolor>#amped.textf.color</textcolor>
@@ -48,7 +48,7 @@
             <description>Rating label</description>
             <type>label</type>
             <id>3</id>
-            <posY>290</posY>
+            <posY>435</posY>
             <label>204</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<align>center</align>
@@ -57,7 +57,7 @@
 			<description>Title</description>
 			<type>label</type>
 			<id>4</id>
-			<posY>370</posY>
+			<posY>555</posY>
 			<label>204</label>
 			<align>center</align>
 		</control>
@@ -65,7 +65,7 @@
             <description>OK button</description>
             <type>button</type>
             <id>12</id>
-            <posY>465</posY>
+            <posY>697</posY>
             <textYOff>7</textYOff>
             <textureFocus>dialogue_ok_focus.png</textureFocus>
             <textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
@@ -80,8 +80,8 @@
 	  <control Style="Imagelist">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>420</posY>
-        <width>390</width>
+		<posY>630</posY>
+        <width>585</width>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(48,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -90,8 +90,8 @@
             <description>previous item</description>
             <type>button</type>
             <id>15</id>
-            <width>26</width>
-            <height>27</height>
+            <width>39</width>
+            <height>40</height>
             <textureFocus>arrow_round_left_focus.png</textureFocus>
             <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
             <label />
@@ -104,8 +104,8 @@
             <description>Play</description>
             <type>button</type>
             <id>14</id>
-            <width>26</width>
-            <height>27</height>
+            <width>39</width>
+            <height>40</height>
 			<textureFocus>play_enabled.png</textureFocus>
 			<textureNoFocus>play_disabled.png</textureNoFocus>
             <label>-</label>
@@ -119,8 +119,8 @@
             <description>next item</description>
             <type>button</type>
             <id>13</id>
-            <width>26</width>
-            <height>27</height>
+            <width>39</width>
+            <height>40</height>
             <textureFocus>arrow_round_right_focus.png</textureFocus>
             <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
             <label />
@@ -133,7 +133,7 @@
 	  <control Style="Imagelist">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>335</posY>
+		<posY>502</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(0,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -142,8 +142,8 @@
             <description>left button</description>
             <type>button</type>
             <id>11</id>
-            <width>26</width>
-            <height>27</height>
+            <width>39</width>
+            <height>40</height>
             <textureFocus>arrow_round_left_focus.png</textureFocus>
             <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
             <label />
@@ -155,40 +155,40 @@
         <control>
             <type>image</type>
             <id>100</id>
-            <width>18</width>
-            <height>18</height>
+            <width>27</width>
+            <height>27</height>
             <texture>stargood.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
             <id>101</id>
-            <width>18</width>
-            <height>18</height>
+            <width>27</width>
+            <height>27</height>
             <texture>stargood.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
             <id>102</id>
-            <width>18</width>
-            <height>18</height>
+            <width>27</width>
+            <height>27</height>
             <texture>stargood.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
             <id>103</id>
-            <width>18</width>
-            <height>18</height>
+            <width>27</width>
+            <height>27</height>
             <texture>stargood.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
         <control>
             <type>image</type>
             <id>104</id>
-            <width>18</width>
-            <height>18</height>
+            <width>27</width>
+            <height>27</height>
             <texture>stargood.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
         </control>
@@ -196,8 +196,8 @@
             <description>right button</description>
             <type>button</type>
             <id>10</id>
-            <width>26</width>
-            <height>27</height>
+            <width>39</width>
+            <height>40</height>
             <textureFocus>arrow_round_right_focus.png</textureFocus>
             <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
             <label />
@@ -208,4 +208,4 @@
         </control>
       </control>
     </controls>
-</window>
+</window>

@@ -1,0 +1,245 @@
+<window>
+  <id>8765</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Media Slayer</define>
+  <define>#header.image:-</define>
+  <define property="true">#header.hover:hover_mediaslayer.png</define>
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <define>#backdrop:animations\Plugins\backdrop_system.jpg</define>
+  <define>#multiimagepath:Plugins</define>
+  <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+    <!-- Title -->
+    <control Style="Title">
+      <description>Heading</description>
+      <type>label</type>
+      <id>2</id>
+		<posY>1680</posY>
+      <align>center</align>
+      <label>2</label>
+    </control>
+	<control Style="Menu Group">
+      <type>group</type>
+      <description>group element</description>
+	  <layout>StackLayout(0,Vertical,true)</layout>
+      <control>
+        <description>Rip Disc</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Rip Disc</label>
+        <onleft>3</onleft>
+        <onright>25</onright>
+        <onup>18</onup>
+        <ondown>4</ondown>
+      </control>
+      <control>
+        <description>About</description>
+        <type>button</type>
+        <id>4</id>
+        <label>About</label>
+        <onleft>4</onleft>
+        <onright>25</onright>
+        <onup>3</onup>
+        <ondown>10</ondown>
+      </control>
+      <control>
+        <description>art</description>
+        <type>checkbutton</type>
+        <id>10</id>
+        <label>Get Cover Art</label>
+        <onleft>10</onleft>
+        <onright>10</onright>
+        <onup>4</onup>
+        <ondown>19</ondown>
+        <visible>control.isvisible(10)</visible>
+      </control>
+      <control>
+        <description>eject</description>
+        <type>checkbutton</type>
+        <id>19</id>
+        <label>Eject Disc</label>
+        <onleft>19</onleft>
+        <onright>19</onright>
+        <onup>10</onup>
+        <ondown>9</ondown>
+        <visible>control.isvisible(19)</visible>
+      </control>
+      <control>
+        <description>target</description>
+        <type>button</type>
+        <id>9</id>
+        <label>Music</label>
+        <onleft>9</onleft>
+        <onright>9</onright>
+        <onup>19</onup>
+        <ondown>14</ondown>
+        <visible>control.isvisible(9)</visible>
+      </control>
+      <control>
+        <description>format</description>
+        <type>button</type>
+        <id>14</id>
+        <label>Format</label>
+        <onleft>14</onleft>
+        <onright>14</onright>
+        <onup>9</onup>
+        <ondown>24</ondown>
+        <visible>control.isvisible(14)</visible>
+      </control>
+      <control>
+        <description>target</description>
+        <type>button</type>
+        <id>24</id>
+        <label>Video</label>
+        <onleft>24</onleft>
+        <onright>24</onright>
+        <onup>14</onup>
+        <ondown>18</ondown>
+        <visible>control.isvisible(24)</visible>
+      </control>
+      <control>
+        <description>DVD mode</description>
+        <type>button</type>
+        <id>18</id>
+        <label>Full Disc</label>
+        <onleft>18</onleft>
+        <onright>18</onright>
+        <onup>24</onup>
+        <ondown>3</ondown>
+        <visible>control.isvisible(18)</visible>			
+      </control>
+    </control>
+    <control Style="Backdrop Overlay">
+        <description>Background for Text (set by Window define: #amped.backdrop.overlay:text)</description>
+        <id>0</id>
+        <type>image</type>
+    </control>
+	<control Style="View">
+      <type>image</type>
+      <id>1</id>
+      <posY>650</posY>
+      <height>10</height>
+      <texture>osd_progress_background.png</texture>
+      <visible>Control.IsVisible(8)</visible>
+      <colordiffuse>#amped.button.color</colordiffuse>
+    </control>
+	<control Style="View">
+      <type>progress</type>
+      <description>track progress</description>
+      <id>8</id>
+      <posY>650</posY>
+      <height>10</height>
+	  <innerheight>6</innerheight>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osd_progress_right.png</righttexture>
+      <colordiffuse>#amped.glass.color</colordiffuse>
+    </control>
+	<control Style="View">
+      <type>image</type>
+      <id>1</id>
+      <posY>680</posY>
+      <height>10</height>
+      <texture>osd_progress_background.png</texture>
+      <visible>Control.IsVisible(12)</visible>
+      <colordiffuse>#amped.button.color</colordiffuse>
+    </control>
+	<control Style="View">
+      <type>progress</type>
+      <description>total progress</description>
+      <id>12</id>
+      <posY>680</posY>
+      <height>10</height>
+	  <innerheight>6</innerheight>
+      <lefttexture>osd_progress_left.png</lefttexture>
+      <midtexture>osd_progress_mid.png</midtexture>
+      <righttexture>osd_progress_right.png</righttexture>
+      <colordiffuse>#amped.glass.color</colordiffuse>
+    </control>
+    <control Style="Title Label">
+      <description>Artist/Movie</description>
+      <type>fadelabel</type>
+      <id>7</id>
+      <label>
+      </label>
+      <align>center</align>
+    </control>
+	<control Style="Plot List">
+      <description>text label - STATUS</description>
+      <type>fadelabel</type>
+      <id>5</id>
+      <posY>640</posY>
+      <label></label>
+    </control>
+	<control Style="Plot List">
+      <description>text label - TOTAL STATUS</description>
+      <type>fadelabel</type>
+      <id>13</id>
+      <posY>670</posY>
+      <label></label>
+    </control>
+	<control Style="Cover">
+      <description>Movie image background</description>
+      <type>image</type>
+      <id>23</id>
+      <texture>-</texture>
+    </control>
+	<control Style="Cover">
+      <description>Movie image</description>
+      <type>image</type>
+      <id>22</id>
+      <texture>-</texture>
+      <visible>Control.hasthumb(22)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	<control Style="Thumb">
+      <description>Album Art background</description>
+      <type>image</type>
+      <id>21</id>
+      <texture>-</texture>
+    </control>
+	<control Style="Thumb">
+      <description>Album Art</description>
+      <type>image</type>
+      <id>20</id>
+      <texture>-</texture>
+      <visible>Control.hasthumb(20)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	<control Style="Watched">
+      <description>spin control</description>
+      <type>spincontrol</type>
+      <id>25</id>
+      <posY>675</posY>
+      <width>22</width>
+      <height>22</height>
+      <onup>26</onup>
+      <ondown>26</ondown>
+      <onleft>3</onleft>
+      <onright>25</onright>
+    </control>
+	<control Style="Plot Icons">
+      <description>Text/Info</description>
+      <type>textbox</type>
+      <id>26</id>
+      <posY>180</posY>
+      <height>460</height>
+      <spinPosX>370</spinPosX>
+      <spinPosY>525</spinPosY>
+      <align>left</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

@@ -28,7 +28,7 @@
 		<type>image</type>
 		<description>Logo Image</description>
 		<id>0</id>
-		<posY>485</posY>
+		<posY>727</posY>
 		<texture>hover_volumecontrol.png</texture>
 		<border></border>
 		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
@@ -40,7 +40,7 @@
 	<control Style="SettingsL">
       <description>buttons</description>
       <type>group</type>
-      <posY>150</posY>
+      <posY>225</posY>
       <animation effect="fade" time="300" reversible="true">visiblechange</animation>
       <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
       <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
@@ -51,7 +51,7 @@
 			<description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>50</height>
+            <height>75</height>
             <label>-</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -135,8 +135,8 @@
 		  <description>Custom values label</description>
 		  <type>textboxscrollup</type>
 		  <id>1</id>
-		  <posY>635</posY>
-          <height>80</height>
+		  <posY>952</posY>
+          <height>120</height>
 		  <label>#customScalevalues</label>
 		  <visible>control.hasfocus(8)</visible>
 		</control>

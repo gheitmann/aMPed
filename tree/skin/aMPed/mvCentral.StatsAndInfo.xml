@@ -33,7 +33,7 @@
         <description>Version</description>
         <type>label</type>
         <id>15</id>
-        <posY>670</posY>
+        <posY>1005</posY>
         <label>-</label>
         <font>font14</font>
 		<textcolor>#amped.textdim.color</textcolor>
@@ -45,7 +45,7 @@
         <description>Video Count</description>
         <type>label</type>
         <id>16</id>
-        <posY>595</posY>
+        <posY>892</posY>
         <label>-</label>
 		<font>font14</font>
         <textcolor>#amped.text2dim.color</textcolor>
@@ -57,9 +57,9 @@
         <type>fadelabel</type>
         <label>#mvCentral.Translation.MostPlayedVideo.Label</label>
         <id>0</id>
-        <posX>30</posX>
-        <posY>135</posY>
-        <width>280</width>
+        <posX>45</posX>
+        <posY>202</posY>
+        <width>420</width>
         <align>left</align>
         <textcolor>#amped.text2f.color</textcolor>
       </control>
@@ -68,19 +68,19 @@
         <type>fadelabel</type>
         <label>#mvCentral.MostPlayed</label>
         <id>0</id>
-        <posX>30</posX>
-        <posY>170</posY>
-        <width>300</width>
+        <posX>45</posX>
+        <posY>255</posY>
+        <width>450</width>
         <textcolor>#amped.text1f.color</textcolor>
 	</control>
 	<control Style="Thumb">
         <description>Favorite Vid Image</description>
         <type>image</type>
         <id>18</id>
-        <posX>40</posX>
-		<posY>220</posY>
-        <width>250</width>
-		<height>140</height>
+        <posX>60</posX>
+		<posY>330</posY>
+        <width>375</width>
+		<height>210</height>
         <texture>-</texture>
 		<centered>yes</centered>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -91,9 +91,9 @@
         <type>fadelabel</type>
         <label>#mvCentral.Translation.MostPlayedArtist.Label</label>
         <id>1</id>
-        <posX>30</posX>
-        <posY>395</posY>
-        <width>380</width>
+        <posX>45</posX>
+        <posY>592</posY>
+        <width>570</width>
         <textcolor>#amped.text2f.color</textcolor>
 	</control>
 	<control>
@@ -101,19 +101,19 @@
         <type>fadelabel</type>
         <label>#mvCentral.FavArtist</label>
         <id>1</id>
-        <posX>30</posX>
-        <posY>430</posY>
-        <width>300</width>
+        <posX>45</posX>
+        <posY>645</posY>
+        <width>450</width>
         <textcolor>#amped.text1f.color</textcolor>
 	</control>      
 	<control Style="Thumb">
         <description>Favorite Artist Image</description>
         <type>image</type>
         <id>20</id>
-        <posX>40</posX>
-		<posY>480</posY>
-        <width>250</width>
-		<height>140</height>
+        <posX>60</posX>
+		<posY>720</posY>
+        <width>375</width>
+		<height>210</height>
         <texture>-</texture>
 		<centered>yes</centered>
 		<animation effect="fade" time="200">WindowOpen</animation>
@@ -125,7 +125,7 @@
         <description>Top 10 Video - 1</description>
         <type>fadelabel</type>
         <id>30</id>
-        <posY>170</posY>
+        <posY>255</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -133,7 +133,7 @@
         <description>Top 10 Video - 2</description>
         <type>fadelabel</type>
         <id>31</id>
-        <posY>210</posY>
+        <posY>315</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -141,7 +141,7 @@
         <description>Top 10 Video - 3</description>
         <type>fadelabel</type>
         <id>32</id>
-        <posY>250</posY>
+        <posY>375</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -149,7 +149,7 @@
         <description>Top 10 Video - 4</description>
         <type>fadelabel</type>
         <id>33</id>
-        <posY>290</posY>
+        <posY>435</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -157,7 +157,7 @@
         <description>Top 10 Video - 5</description>
         <type>fadelabel</type>
         <id>34</id>
-        <posY>330</posY>
+        <posY>495</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -165,7 +165,7 @@
         <description>Top 10 Video - 6</description>
         <type>fadelabel</type>
         <id>35</id>
-        <posY>370</posY>
+        <posY>555</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -173,7 +173,7 @@
         <description>Top 10 Video - 7</description>
         <type>fadelabel</type>
         <id>36</id>
-        <posY>410</posY>
+        <posY>615</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -181,7 +181,7 @@
         <description>Top 10 Video - 8</description>
         <type>fadelabel</type>
         <id>37</id>
-        <posY>450</posY>
+        <posY>675</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -189,7 +189,7 @@
         <description>Top 10 Video - 9</description>
         <type>fadelabel</type>
         <id>38</id>
-        <posY>490</posY>
+        <posY>735</posY>
 		<font>font14</font>
         <label>-</label>
       </control>      
@@ -197,7 +197,7 @@
         <description>Top 10 Video - 10</description>
         <type>fadelabel</type>
         <id>39</id>
-        <posY>530</posY>
+        <posY>795</posY>
 		<font>font14</font>
         <label>-</label>
 	</control>      
@@ -219,9 +219,9 @@
 		  <type>label</type>
 		  <description>Artwork Background Refresh</description>
 		  <id>0</id>
-		  <posX>350</posX>
-		  <posY>640</posY>
-		  <width>230</width>
+		  <posX>525</posX>
+		  <posY>960</posY>
+		  <width>345</width>
 		  <align>right</align>
 		  <label>Artwork Refresh: </label>
 		</control>
@@ -229,19 +229,19 @@
 		  <type>label</type>
 		  <description>Progress %</description>
 		  <id>0</id>
-		  <posX>370</posX>
-		  <posY>640</posY>
-		  <width>420</width>
+		  <posX>555</posX>
+		  <posY>960</posY>
+		  <width>630</width>
 		  <label>#mvCentral.Artwork.Update.Progress</label>
 		</control>          
 		<control>
 		  <description>Rescan Completed</description>
 		  <type>progress</type>
 		  <id>12</id>
-		  <posX>370</posX>
-		  <posY>638</posY>
-		  <width>430</width>
-		  <height>5</height>
+		  <posX>555</posX>
+		  <posY>957</posY>
+		  <width>645</width>
+		  <height>7</height>
 		  <label>-</label>
 		  <texturebg>osd_progress_background.png</texturebg>
 		  <onlymidtexture>yes</onlymidtexture>
@@ -257,9 +257,9 @@
 		  <type>label</type>
 		  <description>Metadata Background Refresh</description>
 		  <id>0</id>
-		  <posX>350</posX>
-		  <posY>675</posY>
-		  <width>800</width>
+		  <posX>525</posX>
+		  <posY>1012</posY>
+		  <width>1200</width>
 		  <label>Metadata Refresh: </label>
 		  <align>right</align>
 		</control>
@@ -267,19 +267,19 @@
 		  <type>label</type>
 		  <description>Progress %</description>
 		  <id>0</id>
-		  <posX>370</posX>
-		  <posY>675</posY>
-		  <width>430</width>
+		  <posX>555</posX>
+		  <posY>1012</posY>
+		  <width>645</width>
 		  <label>#mvCentral.Metadata.Update.Progress</label>
 		</control>          
 		<control>
 		  <description>Rescan Completed</description>
 		  <type>progress</type>
 		  <id>13</id>
-		  <posX>370</posX>
-		  <posY>673</posY>
-		  <width>430</width>
-		  <height>5</height>
+		  <posX>555</posX>
+		  <posY>1009</posY>
+		  <width>645</width>
+		  <height>7</height>
 		  <label>-</label>
 		  <texturebg>osd_progress_background.png</texturebg>
 		  <onlymidtexture>yes</onlymidtexture>

@@ -147,16 +147,16 @@
             <description>image title:</description>
             <type>label</type>
             <id>30</id>
-            <posX>35</posX>
-            <posY>355</posY>
+            <posX>52</posX>
+            <posY>532</posY>
             <label>734</label>
         </control>
         <control>
             <description>spin control</description>
             <type>spincontrol</type>
             <id>10</id>
-            <posX>250</posX>
-            <posY>365</posY>
+            <posX>375</posX>
+            <posY>547</posY>
             <align>right</align>
             <onup>97270</onup>
             <ondown>11</ondown>
@@ -167,16 +167,16 @@
             <description>disc:</description>
             <type>label</type>
             <id>100</id>
-            <posX>35</posX>
-            <posY>1385</posY>
+            <posX>52</posX>
+            <posY>2077</posY>
             <label>427</label>
         </control>
         <control>
             <description>disc select</description>
             <type>spincontrol</type>
             <id>11</id>
-            <posX>250</posX>
-            <posY>1395</posY>
+            <posX>375</posX>
+            <posY>2092</posY>
             <align>right</align>
             <onup>10</onup>
             <ondown>11899</ondown>
@@ -236,8 +236,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'0'),' | #watchedcountx',''))</label>
             <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
@@ -249,8 +249,8 @@
 			<description>Watched Percent and Count</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>135</posY>
-			<width>460</width>
+			<posY>202</posY>
+			<width>690</width>
             <textcolor>#amped.played.color</textcolor>
 			<align>right</align>
 			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
@@ -343,8 +343,8 @@
                 <description>Certification (MPAA) Logo</description>
                 <type>image</type>
                 <id>0</id>
-                <width>57</width>
-                <height>37</height>
+                <width>85</width>
+                <height>55</height>
                 <texture>logos\ratings\#mpaarating.png</texture>
                 <keepaspectratio>yes</keepaspectratio>
             </control>
@@ -352,8 +352,8 @@
 			  <description>Video codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -361,8 +361,8 @@
 			  <description>Video resolution</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#VideoResolution.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -370,8 +370,8 @@
 			  <description>Aspect ratio</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AspectRatio.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -379,8 +379,8 @@
 			  <description>Audio codec</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioCodec.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -388,8 +388,8 @@
 			  <description>Audio channels</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\mediainfo\#AudioChannels.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -397,8 +397,8 @@
 			  <description>Subtitles</description>
 			  <type>image</type>
 			  <id>0</id>
-			  <width>69</width>
-			  <height>37</height>
+			  <width>103</width>
+			  <height>55</height>
 			  <texture>logos\subtitles.png</texture>
 			  <keepaspectratio>yes</keepaspectratio>
 			  <visible>string.equals(#HasSubtitles,True)</visible>

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls> 
+	<control Style="Background">
+            <description>Header Label</description>
+            <type>label</type>
+            <id>0</id>
+            <posY>10</posY>
+            <label>#OnlineVideos.selectedSite</label>
+            <align>center</align>
+            <font>font14</font>
+            <textcolor>#amped.textdiff.color</textcolor>
+		    <visible>string.equals(#OnlineVideos.state, details)</visible>
+            <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" time="500" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" time="500" delay="100">WindowClose</animation>
+        </control>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>overlay_bottom.png</texture>
+			<visible>string.equals(#OnlineVideos.state, details)+control.hastext(59)</visible>
+        </control>
+       <control>
+			<description>Add to Trakt Movie/Show Watch List</description>
+			<type>button</type>
+			<id>97258</id>
+			<label>-</label>
+			<posX>105</posX>
+			<posY>130</posY>
+			<width>30</width>
+			<height>30</height>
+			<textureFocus>logos\trakt.png</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+            <colordiffuse>ffffffff</colordiffuse>
+			<onup>51</onup>
+			<ondown>51</ondown>
+			<onright>51</onright>
+			<onleft>51</onleft>
+			<visible>string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,IMDB)|string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)]+plugin.isenabled(Trakt)</visible>
+		</control>
+		<control>
+			<description>Button text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>20</posX>
+			<posY>160</posY>
+			<label>#Trakt.Translation.AddToWatchList.Label</label>
+			<visible>Control.hasfocus(97258)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+		</control>
+  
+        <!-- Title  -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#OnlineVideos.Details.Title</label>
+		    <visible>string.equals(#OnlineVideos.state, details)</visible>
+            <animation effect="fade" time="250">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <control>
+            <type>listcontrol</type>
+            <description>listcontrol</description>
+            <id>51</id>
+            <posY>220</posY>
+            <height>260</height>
+			<scrollOffset>2</scrollOffset>
+            <onright>97258</onright>
+            <onleft>97258</onleft>
+		    <visible>string.equals(#OnlineVideos.state, details)</visible>
+        </control>
+        <control Style="Title2">
+            <type>textboxscrollup</type>
+            <description>year value</description>
+            <id>1</id>
+            <label>#OnlineVideos.Details.Year</label>
+		    <visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+        </control>
+        <control Style="Title3">
+            <type>textboxscrollup</type>
+            <description>year value</description>
+            <id>1</id>
+            <label>#OnlineVideos.Details.Tagline</label>
+		    <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, IMDb)+!Control.hasfocus(97258)</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+        </control>
+       <control Style="Cover">
+            <type>image</type>
+            <description>Trailer Poster</description>
+            <id>24</id>
+            <texture>#OnlineVideos.Details.Poster</texture>
+		    <visible>string.equals(#OnlineVideos.state, details)</visible>
+        </control>
+		<control>
+			<description>Highlight item</description>
+			<type>image</type>
+			<id>23</id>
+			<posX>20</posX>
+			<posY>420</posY>
+			<width>228</width>
+			<height>290</height>
+			<texture flipY="true" diffuse="Thumb_Mask.png">DVDCase.png</texture>
+			<visible>String.Equals(#OnlineVideos.state,details)<!--+String.Equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)-->
+			</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+		</control>
+		<control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+			<visible>control.hastext(53)+string.equals(#OnlineVideos.state, details)</visible>
+        </control>
+		<control Style="Actors">
+            <description>Cast value</description>
+            <type>textboxscrollup</type>
+            <id>53</id>
+            <label>#OnlineVideos.Details.Actors</label>
+			<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+         </control>
+		<control Style="Plot Media">
+            <type>textboxscrollup</type>
+            <description>Plot value</description>
+            <id>59</id>
+            <label>#OnlineVideos.Details.Plot</label>
+		    <visible>string.equals(#OnlineVideos.state, details)+!Player.hasmedia</visible>
+        </control>
+        <control Style="Ticker">
+            <description>Details IMDB/ITunes</description>
+            <type>fadelabel</type>
+            <id>1</id>
+			<label>| #(iif(neq(#OnlineVideos.Details.ReleaseDate,''),'#OnlineVideos.Translation.DateOfRelease.Label: #OnlineVideos.Details.ReleaseDate | ',''))#(iif(neq(#OnlineVideos.Details.Certificate,''),'#OnlineVideos.Details.Certificate | ',''))#(iif(neq(#OnlineVideos.Details.Genres,''),'#OnlineVideos.Details.Genres  | ',''))#(iif(neq(#OnlineVideos.Details.Directors,' '),'#OnlineVideos.Translation.Directors.Label: #OnlineVideos.Details.Directors | ',''))</label>
+		    <visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]</visible>
+        </control>
+        <control Style="Ticker4">
+            <description>Details IMDB only</description>
+            <type>fadelabel</type>
+            <id>1</id>
+            <label>| #(iif(neq(#OnlineVideos.Details.Rating,''),'#OnlineVideos.Details.Type: #OnlineVideos.Details.Rating/#OnlineVideos.Details.Votes | ',''))#(iif(neq(#OnlineVideos.Details.Writers,''),'#OnlineVideos.Translation.Writers.Label: #OnlineVideos.Details.Writers | ',''))</label>
+		    <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, IMDb)</visible>
+        </control>
+        <control Style="Tagline">
+            <description>Details ITunes only</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <posY>635</posY>
+            <label>#OnlineVideos.Details.Studio</label>
+		    <textcolor>#amped.text2f.color</textcolor>
+		    <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+        </control>
+	</controls>
+</window>

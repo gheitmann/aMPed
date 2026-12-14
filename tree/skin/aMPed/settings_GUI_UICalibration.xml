@@ -12,28 +12,28 @@
             <description>BG</description>
             <type>image</type>
             <id>1</id>
-            <height>720</height>
+            <height>1080</height>
         </control>
 		<control Style="Background">
             <description>calibration image</description>
             <type>image</type>
             <id>1</id>
-            <height>720</height>
+            <height>1080</height>
             <texture>settingsUICalibration.png</texture>
         </control>
 		<control Style="Title">
             <description>rectangle image</description>
             <type>image</type>
             <id>1</id>
-            <posY>340</posY>
-            <height>60</height>
+            <posY>510</posY>
+            <height>90</height>
             <texture>calibration_bar.png</texture>
         </control>
 		<control Style="Title Label">
             <description>coordinates label</description>
             <type>label</type>
             <id>2</id>
-            <posY>340</posY>
+            <posY>510</posY>
             <label>5</label>
             <font>font14</font>
         </control>

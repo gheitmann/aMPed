@@ -30,7 +30,7 @@
         <description>Station Count</description>
         <type>textboxscrollup</type>
         <id>301</id>
-        <posY>670</posY>
+        <posY>1005</posY>
         <label>#streams.count #(L(666))</label>
     </control>
 
@@ -45,7 +45,7 @@
         <control Style="Menu Group">
             <description>group element</description>
             <type>group</type>
-            <posY>130</posY>
+            <posY>195</posY>
             <dimColor>bbffffff</dimColor>
             <onright>201</onright>
             <layout>StackLayout(0, Vertical, true)</layout>

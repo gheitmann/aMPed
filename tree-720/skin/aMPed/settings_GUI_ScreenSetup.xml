@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>9</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:674</define>
+    <define>#header.hover:hover_settings.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title Label">
+            <description>Title</description>
+            <type>label</type>
+            <id>1</id>
+            <label>131</label>
+        </control>
+        <control Style="Thumb">
+            <type>image</type>
+            <description>Logo Image</description>
+            <id>0</id>
+            <posY>485</posY>
+			<texture>screensaver.png</texture>
+            <border></border>
+            <animation effect="zoom" time="0" start="100,100" end="80,80" condition="true">conditional</animation>
+            <animation effect="slide" time="0" end="35,-10" condition="control.isvisible(10101)">conditional</animation>
+            <animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
+            <animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+            <animation effect="slide" time="250" end="0,-200" condition="Player.hasmedia">conditional</animation>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control> 
+        <control Style="SettingsL">
+            <description>buttons</description>
+            <type>group</type>
+            <posY>150</posY>
+            <layout>StackLayout(0,Vertical,true)</layout>
+            <dimColor>bbffffff</dimColor>
+            <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+            <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <control>
+                <description>Spacer</description>
+                <type>label</type>
+                <id>1</id>
+                <height>50</height>
+                <label>-</label>
+                <textcolor>#amped.text2f.color</textcolor>
+                <font>font18</font>
+            </control>
+            <control>
+                <description>UI Calibration button</description>
+                <type>button</type>
+                <id>2</id>
+                <label>213</label>
+                <hyperlink>10</hyperlink>
+                <onright>2</onright>
+                <onup>4</onup>
+            </control>
+            <control>
+                <description>Screen Calibration button</description>
+                <type>button</type>
+                <id>3</id>
+                <label>214</label>
+                <hyperlink>11</hyperlink>
+                <onright>3</onright>
+            </control>
+            <control>
+                <description>Scroll speed button</description>
+                <type>button</type>
+                <id>4</id>
+                <label>673</label>
+                <hyperlink>31</hyperlink>
+                <onright>4</onright>
+                <ondown>2</ondown>
+            </control>
+        </control>
+    <import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

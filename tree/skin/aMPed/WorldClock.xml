@@ -18,8 +18,8 @@
 			<description>Backdrop for fanart layout</description>
             <id>0</id>
             <type>image</type>
-			<posY>127</posY>
-			<height>504</height>
+			<posY>190</posY>
+			<height>756</height>
             <texture>animations\news\backdrop_world.jpg</texture>
 			<centered>yes</centered>
 			<keepaspectratio>no</keepaspectratio>
@@ -56,9 +56,9 @@
 			<description>Main Clock</description>
 			<type>image</type>
 			<id>50</id>
-			<posY>170</posY>
-			<width>180</width>
-			<height>180</height>
+			<posY>255</posY>
+			<width>270</width>
+			<height>270</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="-15,0" condition="true">conditional</animation>
@@ -68,9 +68,9 @@
 			<description>Main Clock indicator</description>
 			<type>image</type>
 			<id>60</id>
-			<posY>325</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>487</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -80,9 +80,9 @@
 			<description>Main Clock button</description>
 			<type>button</type>
 			<id>70</id>
-			<posY>325</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>487</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>71</onleft>
 			<onright>75</onright>
 			<onup>73</onup>
@@ -97,7 +97,7 @@
 			<description>Main Clock Sunrise Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>200</posY>
+			<posY>300</posY>
 			<align>right</align>
 			<label>Sunrise: #WorldClock.MainClockSunriseTime</label>
 			<textcolor>ddB0C4DE</textcolor>
@@ -112,7 +112,7 @@
 			<description>Main Clock Sunset Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>230</posY>
+			<posY>345</posY>
 			<align>right</align>
 			<label>Sunset: #WorldClock.MainClockSunsetTime</label>
 			<textcolor>ddB0C4DE</textcolor>
@@ -127,7 +127,7 @@
 			<description>Main Clock Sun Cumulation Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>260</posY>
+			<posY>390</posY>
 			<align>right</align>
 			<label>Sun peak: #WorldClock.MainClockSunCulminationTime</label>
 			<textcolor>ddB0C4DE</textcolor>
@@ -142,7 +142,7 @@
 			<description>Main Clock Sunset Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>200</posY>
+			<posY>300</posY>
 			<label>#WorldClock.MainClockMoonriseTime :Moonrise</label>
 			<textcolor>ddB0C4DE</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -156,7 +156,7 @@
 			<description>Main Clock Sunset Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>230</posY>
+			<posY>345</posY>
 			<label>#WorldClock.MainClockMoonsetTime :Moonset</label>
 			<textcolor>ddB0C4DE</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -170,7 +170,7 @@
 			<description>Main Clock Moon Cumulation Time</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>260</posY>
+			<posY>390</posY>
 			<label>#WorldClock.MainClockMoonCulminationTime :Moon peak</label>
 			<textcolor>ddB0C4DE</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -184,7 +184,7 @@
 			<description>Main Clock Moon Phase</description>
 			<type>label</type>
 			<id>93</id>
-			<posY>360</posY>
+			<posY>540</posY>
 			<align>center</align>
 			<label>Moon: #WorldClock.MainClockMoonPhase</label>
 			<visible>!string.equals(#WorldClock.MainClockMoonPhase,)</visible>
@@ -195,8 +195,8 @@
 			<description>Additional Clock 1 Description</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>460</posY>
-			<width>180</width>
+			<posY>690</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -208,9 +208,9 @@
 			<description>Additional Clock 1</description>
 			<type>image</type>
 			<id>51</id>
-			<posY>500</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>750</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
 		</control>
@@ -218,9 +218,9 @@
 			<description>Additional Clock 1 indicator</description>
 			<type>image</type>
 			<id>61</id>
-			<posY>590</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>885</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
@@ -229,9 +229,9 @@
 			<description>Additional Clock 1 button</description>
 			<type>button</type>
 			<id>71</id>
-			<posY>590</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>885</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>75</onleft>
 			<onright>72</onright>
 			<onup>70</onup>
@@ -244,8 +244,8 @@
 			<description>Additional Clock 1 DateTime</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>600</posY>
-			<width>180</width>
+			<posY>900</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -260,8 +260,8 @@
 			<description>Additional Clock 2 Description</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>425</posY>
-			<width>180</width>
+			<posY>637</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -273,9 +273,9 @@
 			<description>Additional Clock 2</description>
 			<type>image</type>
 			<id>52</id>
-			<posY>465</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>697</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
 		</control>
@@ -283,9 +283,9 @@
 			<description>Additional Clock 2 indicator</description>
 			<type>image</type>
 			<id>62</id>
-			<posY>555</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>832</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
@@ -294,9 +294,9 @@
 			<description>Additional Clock 2 button</description>
 			<type>button</type>
 			<id>72</id>
-			<posY>555</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>832</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>71</onleft>
 			<onright>73</onright>
 			<onup>70</onup>
@@ -309,8 +309,8 @@
 			<description>Additional Clock 2 DateTime</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>600</posY>
-			<width>180</width>
+			<posY>900</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -325,8 +325,8 @@
 			<description>Additional Clock 3 Description</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>460</posY>
-			<width>180</width>
+			<posY>690</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -338,9 +338,9 @@
 			<description>Additional Clock 3</description>
 			<type>image</type>
 			<id>53</id>
-			<posY>500</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>750</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
 		</control>
@@ -348,9 +348,9 @@
 			<description>Additional Clock 3 indicator</description>
 			<type>image</type>
 			<id>63</id>
-			<posY>590</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>885</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
@@ -359,9 +359,9 @@
 			<description>Additional Clock 3 button</description>
 			<type>button</type>
 			<id>73</id>
-			<posY>590</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>885</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>72</onleft>
 			<onright>74</onright>
 			<onup>70</onup>
@@ -374,8 +374,8 @@
 			<description>Additional Clock 3 DateTime</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>600</posY>
-			<width>180</width>
+			<posY>900</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -390,8 +390,8 @@
 			<description>Additional Clock 4 Description</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>425</posY>
-			<width>180</width>
+			<posY>637</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -403,9 +403,9 @@
 			<description>Additional Clock 4</description>
 			<type>image</type>
 			<id>54</id>
-			<posY>465</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>697</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
 		</control>
@@ -413,9 +413,9 @@
 			<description>Additional Clock 4 indicator</description>
 			<type>image</type>
 			<id>64</id>
-			<posY>555</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>832</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
@@ -424,9 +424,9 @@
 			<description>Additional Clock 4 button</description>
 			<type>button</type>
 			<id>74</id>
-			<posY>555</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>832</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>73</onleft>
 			<onright>75</onright>
 			<onup>70</onup>
@@ -439,8 +439,8 @@
 			<description>Additional Clock 4 DateTime</description>
 			<id>0</id>
 			<type>textbox</type>
-			<posY>600</posY>
-			<width>180</width>
+			<posY>900</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -455,8 +455,8 @@
 			<description>Additional Clock 5 Description</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>460</posY>
-			<width>180</width>
+			<posY>690</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -468,9 +468,9 @@
 			<description>Additional Clock 5</description>
 			<type>image</type>
 			<id>55</id>
-			<posY>500</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>750</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="15,0" condition="true">conditional</animation>
 		</control>
@@ -478,9 +478,9 @@
 			<description>Additional Clock 5 indicator</description>
 			<type>image</type>
 			<id>65</id>
-			<posY>590</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>885</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="120,0" condition="true">conditional</animation>
@@ -489,9 +489,9 @@
 			<description>Additional Clock 5 button</description>
 			<type>button</type>
 			<id>75</id>
-			<posY>590</posY>
-			<width>26</width>
-			<height>26</height>
+			<posY>885</posY>
+			<width>39</width>
+			<height>38</height>
 			<onleft>74</onleft>
 			<onright>71</onright>
 			<onup>70</onup>
@@ -504,8 +504,8 @@
 			<description>Additional Clock 5 DateTime</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posY>600</posY>
-			<width>180</width>
+			<posY>900</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -520,18 +520,18 @@
 			<description>Additional Clock 6</description>
 			<type>image</type>
 			<id>56</id>
-			<posY>1530</posY>
-			<width>120</width>
-			<height>120</height>
+			<posY>2295</posY>
+			<width>180</width>
+			<height>180</height>
 			<texture>-</texture>
 		</control>
 		<control Style="BH Button 4">
 			<description>Additional Clock 6 indicator</description>
 			<type>image</type>
 			<id>66</id>
-			<posY>1530</posY>
-			<width>28</width>
-			<height>28</height>
+			<posY>2295</posY>
+			<width>42</width>
+			<height>42</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>-</texture>
 			<animation effect="slide" time="0" end="90,0" condition="true">conditional</animation>
@@ -540,9 +540,9 @@
 			<description>Additional Clock 6 button</description>
 			<type>button</type>
 			<id>76</id>
-			<posY>1530</posY>
-			<width>25</width>
-			<height>26</height>
+			<posY>2295</posY>
+			<width>37</width>
+			<height>38</height>
 			<onleft>75</onleft>
 			<onright>70</onright>
 			<onup>70</onup>
@@ -556,7 +556,7 @@
 			<description>Additional Clock 6 DateTime</description>
 			<type>label</type>
 			<id>86</id>
-			<posY>1670</posY>
+			<posY>2505</posY>
 			<textalign>center</textalign>
 			<lineSpacing>.9</lineSpacing>
 			<label>#WorldClock.AdditionalClock6DateTime</label>
@@ -566,7 +566,7 @@
 			<description>Additional Clock 6 Description</description>
 			<type>label</type>
 			<id>96</id>
-			<posY>1635</posY>
+			<posY>2452</posY>
 			<label>#WorldClock.AdditionalClock6Description</label>
             <textcolor>#amped.text2f.color</textcolor>
 		</control>
@@ -574,8 +574,8 @@
 			<description>Additional Clock 1 Description</description>
 			<type>label</type>
 			<id>91</id>
-			<posY>1460</posY>
-			<width>180</width>
+			<posY>2190</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -586,8 +586,8 @@
 			<description>Additional Clock 1 DateTime</description>
 			<type>label</type>
 			<id>81</id>
-			<posY>1600</posY>
-			<width>180</width>
+			<posY>2400</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -600,8 +600,8 @@
 			<description>Additional Clock 2 Description</description>
 			<type>label</type>
 			<id>92</id>
-			<posY>1425</posY>
-			<width>180</width>
+			<posY>2137</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -612,8 +612,8 @@
 			<description>Additional Clock 2 DateTime</description>
 			<type>label</type>
 			<id>82</id>
-			<posY>1600</posY>
-			<width>180</width>
+			<posY>2400</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -626,8 +626,8 @@
 			<description>Additional Clock 3 Description</description>
 			<type>label</type>
 			<id>93</id>
-			<posY>1460</posY>
-			<width>180</width>
+			<posY>2190</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -638,8 +638,8 @@
 			<description>Additional Clock 3 DateTime</description>
 			<type>label</type>
 			<id>83</id>
-			<posY>1600</posY>
-			<width>180</width>
+			<posY>2400</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -652,8 +652,8 @@
 			<description>Additional Clock 4 Description</description>
 			<type>label</type>
 			<id>94</id>
-			<posY>1425</posY>
-			<width>180</width>
+			<posY>2137</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -664,8 +664,8 @@
 			<description>Additional Clock 4 DateTime</description>
 			<id>84</id>
 			<type>label</type>
-			<posY>1600</posY>
-			<width>180</width>
+			<posY>2400</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -678,8 +678,8 @@
 			<description>Additional Clock 5 Description</description>
 			<type>label</type>
 			<id>95</id>
-			<posY>1460</posY>
-			<width>180</width>
+			<posY>2190</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>
@@ -690,8 +690,8 @@
 			<description>Additional Clock 5 DateTime</description>
 			<type>label</type>
 			<id>85</id>
-			<posY>1600</posY>
-			<width>180</width>
+			<posY>2400</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>0.75</lineSpacing>

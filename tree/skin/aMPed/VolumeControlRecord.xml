@@ -12,10 +12,10 @@
 			<description>VolumeControl Peak Left Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>425</posX>
-			<posY>204</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>637</posX>
+			<posY>306</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDevicePeakChannel0Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
@@ -24,10 +24,10 @@
 			<description>VolumeControl Peak Left Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>424</posX>
-			<posY>200</posY>
-			<width>53</width>
-			<height>158</height>
+			<posX>636</posX>
+			<posY>300</posY>
+			<width>79</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
@@ -36,9 +36,9 @@
 			<description>VolumeControl Peak Channel 0 Text</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>120</posY>
-			<width>160</width>
+			<posX>555</posX>
+			<posY>180</posY>
+			<width>240</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>.9</lineSpacing>
@@ -50,9 +50,9 @@
 			<description>VolumeControl Peak Channel 0 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>400</posX>
-			<posY>350</posY>
-			<width>100</width>
+			<posX>600</posX>
+			<posY>525</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDevicePeakChannel0Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
@@ -64,10 +64,10 @@
 			<description>VolumeControl Peak Channel 1 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>425</posX>
-			<posY>444</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>637</posX>
+			<posY>666</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDevicePeakChannel1Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
@@ -76,10 +76,10 @@
 			<description>VolumeControl Peak Channel 1 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>424</posX>
-			<posY>440</posY>
-			<width>53</width>
-			<height>158</height>
+			<posX>636</posX>
+			<posY>660</posY>
+			<width>79</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
@@ -88,9 +88,9 @@
 			<description>VolumeControl Peak Channel 1 Text</description>
 			<type>textbox</type>
 			<id>0</id>
-			<posX>370</posX>
-			<posY>360</posY>
-			<width>160</width>
+			<posX>555</posX>
+			<posY>540</posY>
+			<width>240</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<lineSpacing>.9</lineSpacing>
@@ -102,9 +102,9 @@
 			<description>VolumeControl Peak Right Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>400</posX>
-			<posY>590</posY>
-			<width>100</width>
+			<posX>600</posX>
+			<posY>885</posY>
+			<width>150</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#VolumeControl.RecordDevicePeakChannel1Level</label>
@@ -117,10 +117,10 @@
 			<description>VolumeControl Level Channel 0 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>550</posX>
-			<posY>204</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>825</posX>
+			<posY>306</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel0Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel0Enabled,true)</visible>
@@ -129,10 +129,10 @@
 			<description>VolumeControl Level Channel 0 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>548</posX>
-			<posY>200</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>822</posX>
+			<posY>300</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel0Enabled,true)</visible>
@@ -141,9 +141,9 @@
 			<description>VolumeControl Level Channel 0 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>495</posX>
-			<posY>150</posY>
-			<width>160</width>
+			<posX>742</posX>
+			<posY>225</posY>
+			<width>240</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#VolumeControl.RecordDeviceChannel0Label</label>
@@ -154,9 +154,9 @@
 			<description>VolumeControl Mute Channel 0 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>525</posX>
-			<posY>170</posY>
-			<width>100</width>
+			<posX>787</posX>
+			<posY>255</posY>
+			<width>150</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<textcolor>#amped.text2nf.color</textcolor>
@@ -168,9 +168,9 @@
 			<description>VolumeControl Level Channel0 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>530</posX>
-			<posY>350</posY>
-			<width>100</width>
+			<posX>795</posX>
+			<posY>525</posY>
+			<width>150</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#VolumeControl.RecordDeviceChannel0Level</label>
@@ -183,10 +183,10 @@
 			<description>VolumeControl Level Channel 1 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>550</posX>
-			<posY>444</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>825</posX>
+			<posY>666</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel1Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel1Enabled,true)</visible>
@@ -195,10 +195,10 @@
 			<description>VolumeControl Level Channel 1 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>548</posX>
-			<posY>440</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>822</posX>
+			<posY>660</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel1Enabled,true)</visible>
@@ -207,9 +207,9 @@
 			<description>VolumeControl Level Channel 1 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>495</posX>
-			<posY>390</posY>
-			<width>160</width>
+			<posX>742</posX>
+			<posY>585</posY>
+			<width>240</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#VolumeControl.RecordDeviceChannel1Label</label>
@@ -220,9 +220,9 @@
 			<description>VolumeControl Mute Channel 1 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>525</posX>
-			<posY>410</posY>
-			<width>100</width>
+			<posX>787</posX>
+			<posY>615</posY>
+			<width>150</width>
 			<align>center</align>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#VolumeControl.RecordDeviceChannel1State</label>
@@ -233,9 +233,9 @@
 			<description>VolumeControl Level Channel 1 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>530</posX>
-			<posY>590</posY>
-			<width>100</width>
+			<posX>795</posX>
+			<posY>885</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel1Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel1Enabled,true)</visible>
@@ -247,10 +247,10 @@
 			<description>VolumeControl Level Channel 2 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>682</posX>
-			<posY>204</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>1023</posX>
+			<posY>306</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel2Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)</visible>
@@ -259,10 +259,10 @@
 			<description>VolumeControl Level Channel 2 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>680</posX>
-			<posY>200</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>1020</posX>
+			<posY>300</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)</visible>
@@ -271,9 +271,9 @@
 			<description>VolumeControl Level Channel 2 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>627</posX>
-			<posY>150</posY>
-			<width>160</width>
+			<posX>940</posX>
+			<posY>225</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel2Label</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)</visible>
@@ -283,9 +283,9 @@
 			<description>VolumeControl Level Channel 2 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>657</posX>
-			<posY>170</posY>
-			<width>100</width>
+			<posX>985</posX>
+			<posY>255</posY>
+			<width>150</width>
 			<align>center</align>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#VolumeControl.RecordDeviceChannel2State</label>
@@ -296,9 +296,9 @@
 			<description>VolumeControl Level Channel 2 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>662</posX>
-			<posY>350</posY>
-			<width>100</width>
+			<posX>993</posX>
+			<posY>525</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel2Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)</visible>
@@ -310,10 +310,10 @@
 			<description>VolumeControl Level Channel 3 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>682</posX>
-			<posY>444</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>1023</posX>
+			<posY>666</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel3Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)</visible>
@@ -322,10 +322,10 @@
 			<description>VolumeControl Level Channel 3 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>680</posX>
-			<posY>440</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>1020</posX>
+			<posY>660</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)</visible>
@@ -334,9 +334,9 @@
 			<description>VolumeControl Level Channel 3 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>627</posX>
-			<posY>390</posY>
-			<width>160</width>
+			<posX>940</posX>
+			<posY>585</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel3Label</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)</visible>
@@ -346,9 +346,9 @@
 			<description>VolumeControl Mute Channel 3 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>657</posX>
-			<posY>410</posY>
-			<width>100</width>
+			<posX>985</posX>
+			<posY>615</posY>
+			<width>150</width>
 			<align>center</align>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#VolumeControl.RecordDeviceChannel3State</label>
@@ -359,9 +359,9 @@
 			<description>VolumeControl Level Channel 3 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>662</posX>
-			<posY>590</posY>
-			<width>100</width>
+			<posX>993</posX>
+			<posY>885</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel3Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)</visible>
@@ -373,10 +373,10 @@
 			<description>VolumeControl Level Channel 4 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>807</posX>
-			<posY>204</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>1210</posX>
+			<posY>306</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel4Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)</visible>
@@ -385,10 +385,10 @@
 			<description>VolumeControl Level Channel 4 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>805</posX>
-			<posY>200</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>1207</posX>
+			<posY>300</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)</visible>
@@ -397,9 +397,9 @@
 			<description>VolumeControl Level Channel4 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>752</posX>
-			<posY>150</posY>
-			<width>160</width>
+			<posX>1128</posX>
+			<posY>225</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel4Label</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)</visible>
@@ -409,9 +409,9 @@
 			<description>VolumeControl Mute Channel 4 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>782</posX>
-			<posY>170</posY>
-			<width>100</width>
+			<posX>1173</posX>
+			<posY>255</posY>
+			<width>150</width>
 			<align>center</align>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#VolumeControl.RecordDeviceChannel4State</label>
@@ -422,9 +422,9 @@
 			<description>VolumeControl Level Channel 4 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>787</posX>
-			<posY>350</posY>
-			<width>100</width>
+			<posX>1180</posX>
+			<posY>525</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel4Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)</visible>
@@ -436,10 +436,10 @@
 			<description>VolumeControl Level Channel 5 Image</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>807</posX>
-			<posY>444</posY>
-			<width>50</width>
-			<height>150</height>
+			<posX>1210</posX>
+			<posY>666</posY>
+			<width>75</width>
+			<height>225</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>#VolumeControl.RecordDeviceChannel5Image</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)</visible>
@@ -448,10 +448,10 @@
 			<description>VolumeControl Level Channel 5 Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>805</posX>
-			<posY>440</posY>
-			<width>54</width>
-			<height>158</height>
+			<posX>1207</posX>
+			<posY>660</posY>
+			<width>81</width>
+			<height>237</height>
 			<keepaspectratio>no</keepaspectratio>
 			<texture>background_glass_menu_area.png</texture>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)</visible>
@@ -460,9 +460,9 @@
 			<description>VolumeControl Level Channel 5 Text</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>752</posX>
-			<posY>390</posY>
-			<width>160</width>
+			<posX>1128</posX>
+			<posY>585</posY>
+			<width>240</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel5Label</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)</visible>
@@ -472,9 +472,9 @@
 			<description>VolumeControl Mute Channel 5 State</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>782</posX>
-			<posY>410</posY>
-			<width>100</width>
+			<posX>1173</posX>
+			<posY>615</posY>
+			<width>150</width>
 			<align>center</align>
 			<textcolor>#amped.text2nf.color</textcolor>
 			<label>#VolumeControl.RecordDeviceChannel5State</label>
@@ -485,9 +485,9 @@
 			<description>VolumeControl Level Channel 5 Value</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>787</posX>
-			<posY>590</posY>
-			<width>100</width>
+			<posX>1180</posX>
+			<posY>885</posY>
+			<width>150</width>
 			<align>center</align>
 			<label>#VolumeControl.RecordDeviceChannel5Level</label>
 			<visible>string.equals(#VolumeControl.DeviceType,Record)+string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)</visible>

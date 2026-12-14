@@ -27,9 +27,9 @@
                 <control Style="Album">
 					<type>listcontrol</type>
 					<id>98300</id>
-					<width>850</width>
+					<width>1275</width>
 					<textXOff2>820</textXOff2>
-					<height>280</height>
+					<height>420</height>
 					<dimColor>90FFFFFF</dimColor>
 					<onleft>2</onleft>
 					<onright>98301</onright>
@@ -61,7 +61,7 @@
 		<control Style="Title3">
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>410</posY>
+			<posY>615</posY>
 			<label>#Trakt.Translation.TrendingShows.Label | #Trakt.Translation.TrendingMovies.Label</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<animation effect="slide" time="0" start="148,0" end="148,0" condition="Control.isvisible(10101)">conditional</animation>
@@ -72,7 +72,7 @@
 			<description>Trending Shows Label</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>420</posY>
+			<posY>630</posY>
 			<textalign>left</textalign>
 			<label>#Trakt.Translation.TrendingShows.Label</label>
 		</control>
@@ -80,7 +80,7 @@
 			<description>Trending Movies Label</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>420</posY>
+			<posY>630</posY>
 			<textalign>right</textalign>
 			<label>#Trakt.Translation.TrendingMovies.Label</label>
 		</control> -->
@@ -97,10 +97,10 @@
             <description>Statistics Background</description>
             <type>image</type>
             <id>0</id>
-			<posX>10</posX>
-			<posY>440</posY>
-            <width>320</width>
-            <height>290</height>
+			<posX>15</posX>
+			<posY>660</posY>
+            <width>480</width>
+            <height>435</height>
             <texture>background_textbox.png</texture>
 			<colordiffuse>#amped.border.color</colordiffuse>
         </control>
@@ -108,10 +108,10 @@
 			<description>Friends Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>35</posX>
-			<posY>465</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>52</posX>
+			<posY>697</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>MyFilms\Persons.png</texture>
 			<visible>!string.equals(#Trakt.Statistics.Friends,)</visible>
@@ -120,33 +120,33 @@
 			<description>Friends Count</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>70</posX>
-			<posY>460</posY>
+			<posX>105</posX>
+			<posY>690</posY>
 			<label>#Trakt.Statistics.Friends</label>
 		</control>  -->
 		<control>
 			<description>Shows Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>455</posY>
+			<posX>165</posX>
+			<posY>682</posY>
 			<label>Shows</label>
 		</control>
 		<control>
 			<description>Movies Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>455</posY>
+			<posX>315</posX>
+			<posY>682</posY>
 			<label>Movies</label>
 		</control>
 		<control>
 			<description>Library Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>32</posX>
-			<posY>490</posY>
-			<height>40</height>
+			<posX>48</posX>
+			<posY>735</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktCollectionIcon.png</texture>
 		</control>    
@@ -154,8 +154,8 @@
 			<description>Shows in Library</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>495</posY>
+			<posX>165</posX>
+			<posY>742</posY>
 			<label>#Trakt.Statistics.Shows.Library</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -163,8 +163,8 @@
 			<description>Movies in Library</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>495</posY>
+			<posX>315</posX>
+			<posY>742</posY>
 			<label>#Trakt.Statistics.Movies.Library</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -172,9 +172,9 @@
 			<description>Collection Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>32</posX>
-			<posY>535</posY>
-			<height>35</height>
+			<posX>48</posX>
+			<posY>802</posY>
+			<height>52</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityCollected.png</texture>
 		</control>    
@@ -182,8 +182,8 @@
 			<description>Shows in Collection</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>530</posY>
+			<posX>165</posX>
+			<posY>795</posY>
 			<label>#Trakt.Statistics.Shows.Collection</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -191,8 +191,8 @@
 			<description>Movies in Collection</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>530</posY>
+			<posX>315</posX>
+			<posY>795</posY>
 			<label>#Trakt.Statistics.Movies.Collection</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -200,9 +200,9 @@
 			<description>Shout Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>34</posX>
-			<posY>565</posY>
-			<height>35</height>
+			<posX>51</posX>
+			<posY>847</posY>
+			<height>52</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityShout.png</texture>
 		</control>    
@@ -210,8 +210,8 @@
 			<description>Shows Shouts</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>565</posY>
+			<posX>165</posX>
+			<posY>847</posY>
 			<label>#Trakt.Statistics.Shows.Shouts</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -219,8 +219,8 @@
 			<description>Movie Shouts</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>565</posY>
+			<posX>315</posX>
+			<posY>847</posY>
 			<label>#Trakt.Statistics.Movies.Shouts</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -228,9 +228,9 @@
 			<description>Hated Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>595</posY>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>892</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityHate.png</texture>
 		</control>    
@@ -238,8 +238,8 @@
 			<description>Shows Hated</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>600</posY>
+			<posX>165</posX>
+			<posY>900</posY>
 			<label>#Trakt.Statistics.Shows.Hated</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -247,8 +247,8 @@
 			<description>Movies Hated</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>600</posY>
+			<posX>315</posX>
+			<posY>900</posY>
 			<label>#Trakt.Statistics.Movies.Hated</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -256,9 +256,9 @@
 			<description>Loved Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>630</posY>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>945</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityLove.png</texture>
 		</control>    
@@ -266,8 +266,8 @@
 			<description>Shows Loved</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>635</posY>
+			<posX>165</posX>
+			<posY>952</posY>
 			<label>#Trakt.Statistics.Shows.Loved</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -275,8 +275,8 @@
 			<description>Movies Loved</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>635</posY>
+			<posX>315</posX>
+			<posY>952</posY>
 			<label>#Trakt.Statistics.Movies.Loved</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -284,9 +284,9 @@
 			<description>Watched Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>658</posY>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>987</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatched.png</texture>
 		</control>
@@ -294,8 +294,8 @@
 			<description>Shows Watched</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>110</posX>
-			<posY>665</posY>
+			<posX>165</posX>
+			<posY>997</posY>
 			<label>#Trakt.Statistics.Shows.Watched</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -303,8 +303,8 @@
 			<description>Movies Watched</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>210</posX>
-			<posY>665</posY>
+			<posX>315</posX>
+			<posY>997</posY>
 			<label>#Trakt.Statistics.Movies.Watched</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -364,10 +364,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>35</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>52</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Show.0.Ratings.Icon.png</texture>
 		</control>    
@@ -375,17 +375,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>70</posX>
-			<posY>635</posY>
+			<posX>105</posX>
+			<posY>952</posY>
 			<label>#Trakt.Show.0.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>27</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>40</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -393,8 +393,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>70</posX>
-			<posY>665</posY>
+			<posX>105</posX>
+			<posY>997</posY>
 			<label>#Trakt.Show.0.Watchers</label>
 		</control>
 		<!-- Show 2 -->
@@ -402,10 +402,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>170</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>255</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Show.1.Ratings.Icon.png</texture>
 		</control>    
@@ -413,17 +413,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>205</posX>
-			<posY>635</posY>
+			<posX>307</posX>
+			<posY>952</posY>
 			<label>#Trakt.Show.1.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>162</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>243</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -431,8 +431,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>205</posX>
-			<posY>665</posY>
+			<posX>307</posX>
+			<posY>997</posY>
 			<label>#Trakt.Show.1.Watchers</label>
 		</control>
 		<!-- Show 3 -->
@@ -440,10 +440,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>305</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>457</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Show.2.Ratings.Icon.png</texture>
 		</control>    
@@ -451,17 +451,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>635</posY>
+			<posX>510</posX>
+			<posY>952</posY>
 			<label>#Trakt.Show.2.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>297</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>445</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -469,8 +469,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>340</posX>
-			<posY>665</posY>
+			<posX>510</posX>
+			<posY>997</posY>
 			<label>#Trakt.Show.2.Watchers</label>
 		</control>
 	</control>
@@ -487,10 +487,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>485</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>727</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Movie.0.Ratings.Icon.png</texture>
 		</control>    
@@ -498,17 +498,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>520</posX>
-			<posY>635</posY>
+			<posX>780</posX>
+			<posY>952</posY>
 			<label>#Trakt.Movie.0.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>477</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>715</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -516,8 +516,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>520</posX>
-			<posY>665</posY>
+			<posX>780</posX>
+			<posY>997</posY>
 			<label>#Trakt.Movie.0.Watchers</label>
 		</control>
 		<!-- Movie 2 -->
@@ -525,10 +525,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>620</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>930</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Movie.1.Ratings.Icon.png</texture>
 		</control>    
@@ -536,17 +536,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>655</posX>
-			<posY>635</posY>
+			<posX>982</posX>
+			<posY>952</posY>
 			<label>#Trakt.Movie.1.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>612</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>918</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -554,8 +554,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>655</posX>
-			<posY>665</posY>
+			<posX>982</posX>
+			<posY>997</posY>
 			<label>#Trakt.Movie.1.Watchers</label>
 		</control>
 		<!-- Movie 3 -->
@@ -563,10 +563,10 @@
 			<description>Rating Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>755</posX>
-			<posY>640</posY>
-			<width>25</width>
-			<height>25</height>
+			<posX>1132</posX>
+			<posY>960</posY>
+			<width>37</width>
+			<height>37</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#Trakt.Movie.2.Ratings.Icon.png</texture>
 		</control>    
@@ -574,17 +574,17 @@
 			<description>Rating Percentage</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>790</posX>
-			<posY>635</posY>
+			<posX>1185</posX>
+			<posY>952</posY>
 			<label>#Trakt.Show.2.Ratings.Percentage%</label>
 		</control>
 		<control>
 			<description>Watch Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>747</posX>
-			<posY>660</posY>
-			<height>40</height>
+			<posX>1120</posX>
+			<posY>990</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatching.png</texture>
 		</control>
@@ -592,8 +592,8 @@
 			<description>Watching</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>790</posX>
-			<posY>665</posY>
+			<posX>1185</posX>
+			<posY>997</posY>
 			<label>#Trakt.Movie.2.Watchers</label>
 		</control>
 	</control>

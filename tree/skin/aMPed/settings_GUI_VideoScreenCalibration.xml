@@ -13,14 +13,14 @@
             <id>20</id>
             <posX>0</posX>
             <posY>0</posY>
-            <height>720</height>
+            <height>1080</height>
         </control>
         <control>
             <description>OSD Y Offset logo</description>
             <type>image</type>
             <id>12</id>
-            <posX>200</posX>
-            <posY>500</posY>
+            <posX>300</posX>
+            <posY>750</posY>
             <texture>calibrate_subtitles.png</texture>
             <colorkey>FFFF00FF</colorkey>
         </control>
@@ -28,15 +28,15 @@
             <description>rectangle image</description>
             <type>image</type>
             <id>1</id>
-            <posY>440</posY>
-            <height>100</height>
+            <posY>660</posY>
+            <height>150</height>
             <texture>calibration_bar.png</texture>
         </control>
 		<control Style="Background">
             <description>coordinates label</description>
             <type>label</type>
             <id>2</id>
-            <posY>455</posY>
+            <posY>682</posY>
             <label>-</label>
             <font>font14</font>
 			<align>center</align>
@@ -45,7 +45,7 @@
             <description>help information</description>
             <type>label</type>
             <id>3</id>
-            <posY>475</posY>
+            <posY>712</posY>
             <label>-</label>
             <font>font14</font>
         </control>

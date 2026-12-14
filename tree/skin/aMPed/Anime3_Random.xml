@@ -30,9 +30,9 @@
       <type>label</type>
       <description>Random Series</description>
       <id>1551</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -41,9 +41,9 @@
       <type>label</type>
       <description>Random Episode</description>
       <id>1552</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -52,9 +52,9 @@
       <type>label</type>
       <description>No Data</description>
       <id>1553</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>true</visible>
@@ -232,10 +232,10 @@
 		<description>Big Episode Thumb</description>
 		<type>image</type>
 		<id>67</id>
-		<posX>35</posX>
-		<posY>455</posY>
-		<width>300</width>
-		<height>180</height>
+		<posX>52</posX>
+		<posY>682</posY>
+		<width>450</width>
+		<height>270</height>
 		<keepaspectratio>yes</keepaspectratio>
 		<centered>yes</centered>
 		<texture>#Anime3.Random.Episode.Image</texture>
@@ -252,7 +252,7 @@
 	  <type>image</type>
 	  <description>Logos</description>
 	  <id>66</id>
-	  <height>32</height>
+	  <height>48</height>
 	  <texture>#Anime3.Random.Episode.Logos</texture>
 	  <keepaspectratio>yes</keepaspectratio>
 	  <spaceBetweenItems>2</spaceBetweenItems>
@@ -279,7 +279,7 @@
 		<description>Try Again</description>
 		<type>button</type>
 		<id>801</id>
-		<posY>180</posY>
+		<posY>270</posY>
 		<label>Try Again</label>
 		<onleft>901</onleft>
 		<onright>901</onright>
@@ -292,10 +292,10 @@
 	</control>
 	<control>
 		<type>image</type>
-		<posX>290</posX>
-		<posY>185</posY>
-		<width>24</width>
-		<height>24</height>
+		<posX>435</posX>
+		<posY>277</posY>
+		<width>36</width>
+		<height>36</height>
 		<texture>MyAnime/anime3_dice.png</texture>
 		<visible>!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
 		<animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
@@ -308,7 +308,7 @@
 	  <control Style="Menu Group">
 		<description>group element</description>
 		<type>group</type>
-		<posY>220</posY>
+		<posY>330</posY>
 		<layout>StackLayout(0,Vertical,true)</layout>
 		<dimColor>ffffffff</dimColor>
 		<visible allowhiddenfocus="true">Control.IsVisible(1552)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
@@ -388,7 +388,7 @@
 	  <control Style="Menu Group">
 		<description>group element</description>
 		<type>group</type>
-		<posY>220</posY>
+		<posY>330</posY>
 		<layout>StackLayout(0,Vertical,true)</layout>
 		<dimColor>ffffffff</dimColor>
 		<visible allowhiddenfocus="true">Control.IsVisible(1551)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>

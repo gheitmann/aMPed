@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>42000</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#ScoreCenter.Live:-</define>
+	<define>#header.label:#ScoreCenter.Title #ScoreCenter.Live</define>
+    <define property="true">#header.hover:hover_score center.png</define>
+    <define>#multiimagepath:../../../../thumbs\ScoreCenter\Backdrops</define>
+    <define>#backdrop:animations\News\backdrop_scorecenter.jpg</define>
+    <define>#backdrop1:#fanarthandler.scorecenter.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.scorecenter.backdrop2.selected</define>
+    <define>#fanart:#ScoreCenter.bd.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <!-- default backdrop if no matching current sport backdrop -->
+        <!-- backdrop matching current sport Off xcreen
+        <control>
+            <description>Sport backdrop</description>
+            <type>image</type>
+            <id>30</id>
+            <posY>100</posY>
+            <width>720</width>
+            <height>405</height>
+            <texture>#ScoreCenter.bd.jpg</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <centered>yes</centered>
+            <colordiffuse>ffffffff</colordiffuse>
+            <visible>!Control.hasthumb(1022)+!Control.hasthumb(1023)</visible>
+			<animation effect="fade" time="200">WindowOpen</animation>
+        </control> -->
+        <import>common.window.backdrop.overlays.xml</import>
+        <!-- Top Bar Info - Title, Current View  -->
+        <control Style="Title">
+            <description>Current Category</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#ScoreCenter.Results</label>
+            <visible>string.equals(#ScoreCenter.Results)</visible>
+        </control>
+        <control Style="Title">
+            <description>Current Category</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+            <visible>!string.equals(#ScoreCenter.Results)</visible>
+        </control>
+
+        <control Style="Title3">
+            <type>fadelabel</type>
+            <description>source</description>
+            <posY>635</posY>
+            <label>#ScoreCenter.Source</label>
+            <align>center</align>
+			<textcolor>#amped.text2dim.color</textcolor>
+        </control>
+        <control Style="Title3">
+            <type>fadelabel</type>
+            <description>Help Info</description>
+            <posY>670</posY>
+            <label>Press Esc or Back to return to the List</label>
+            <align>center</align>
+            <font>font14</font>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <visible>!Control.isvisible(10)</visible>
+            <animation effect="fade" time="400">visiblechange</animation>
+        </control>
+        <!-- Icons - Category, League, Score -->
+	<control Style="Imagelist">
+		<type>group</type>
+		<description>group element</description>
+		<layout>StackLayout(10,Horizontal,true)</layout>
+		<dimColor>ffffffff</dimColor>
+		<posY>110</posY>
+        <control>
+            <description>Current Category Image</description>
+            <type>image</type>
+            <width>40</width>
+            <height>40</height>
+            <texture>#ScoreCenter.Ico1</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+        </control>
+        <control>
+            <description>Current League Image</description>
+            <type>image</type>
+            <width>40</width>
+            <height>40</height>
+            <texture>#ScoreCenter.Ico2</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+        </control>
+        <control>
+            <description>Current Score Image</description>
+            <type>image</type>
+            <id>1234</id>
+            <width>40</width>
+            <height>40</height>
+            <texture>#ScoreCenter.Ico3</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+        </control>
+        <control>
+            <description>Current Score Image</description>
+            <type>image</type>
+            <id>1234</id>
+            <width>40</width>
+            <height>40</height>
+            <texture>#ScoreCenter.Ico4</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+        </control>
+      </control>
+
+		<control Style="View">
+            <id>60</id>
+            <description>Live Status</description>
+            <type>label</type>
+            <posY>1635</posY>
+            <label>#ScoreCenter.Live</label>
+        </control>
+
+		<control Style="Plot List">
+            <description>Results</description>
+            <type>textboxscrollup</type>
+            <id>20</id>
+            <posY>190</posY>
+            <width>630</width>
+            <height>380</height>
+        </control>
+        <control>
+            <description>Scores</description>
+            <type>listcontrol</type>
+            <id>10</id>
+            <posY>190</posY>
+			<textXOff>25</textXOff>
+			<PinIconXOff>0</PinIconXOff>
+            <onright>40</onright>
+            <onleft>40</onleft>
+			<animation effect="fade" end="100" time="0">Focus</animation>
+			<animation effect="fade" end="100" time="0">UnFocus</animation>
+        </control>
+        <control>
+            <description>Next Button</description>
+            <type>button</type>
+            <id>40</id>
+            <posX>30</posX>
+            <posY>130</posY>
+            <width>100</width>
+            <label>Next</label>
+            <onup>10</onup>
+            <ondown>70</ondown>
+        </control>
+        <control>
+            <id>70</id>
+            <description>Prev Score Button</description>
+            <type>button</type>
+            <onleft>10</onleft>
+            <onright>80</onright>
+            <onup>40</onup>
+            <ondown>10</ondown>
+            <visible>no</visible>
+            <posX>35</posX>
+            <posY>160</posY>
+            <width>23</width>
+            <height>30</height>
+            <textureFocus>arrow_round_left_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+            <textalign>LEFT</textalign>
+        </control>
+        <control>
+            <id>80</id>
+            <description>Next Score Button</description>
+            <type>button</type>
+            <onleft>70</onleft>
+            <onright>10</onright>
+            <onup>40</onup>
+            <ondown>10</ondown>
+            <visible>no</visible>
+            <posX>65</posX>
+            <posY>160</posY>
+            <width>23</width>
+            <height>30</height>
+            <textureFocus>arrow_round_right_focus.png</textureFocus>
+            <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+        </control>
+        <control>
+            <description>round</description>
+            <type>fadelabel</type>
+            <posX>102</posX>
+            <posY>162</posY>
+            <width>500</width>
+            <align>LEFT</align>
+            <label>#ScoreCenter.Round</label>
+        </control>
+    <!-- Uncomment this control to make the list 
+    disapear when a score is displayed -->
+        <!-- Dummy Control for displaying List full width -->
+        <control>
+            <description>Dummy Label</description>
+            <type>label</type>
+            <id>50</id>
+            <posX>-220</posX>
+            <posY>510</posY>
+            <width>120</width>
+            <label>dummy</label>
+        </control>
+    </controls>
+</window>

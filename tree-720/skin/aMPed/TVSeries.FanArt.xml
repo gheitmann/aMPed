@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>9812</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <disabletopbar>yes</disabletopbar>
+    <define>#header.label:TVSeries Fanart</define>
+    <define property="true">#header.hover:hover_my tv series.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+
+        <!-- :::::::::::::: BACKGROUNDS :::::::::::::: -->
+        <control Style="Backdrop">
+            <description>preview</description>
+            <id>4560</id>
+            <type>image</type>
+            <texture>#TVSeries.FanArt.SelectedPreview</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+            <keepaspectratio>no</keepaspectratio>
+            <visible>!Control.isvisible(10103)</visible>
+        </control>
+		<control Style="Backdrop Wide">
+            <description>preview</description>
+            <id>4560</id>
+            <type>image</type>
+            <texture>#TVSeries.FanArt.SelectedPreview</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+            <keepaspectratio>no</keepaspectratio>
+            <visible>Control.isvisible(10103)</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+		<control Style="Cover Icons">
+			<type>image</type>
+			<description>Cover on icons view</description>
+			<id>1</id>
+			<texture>#TVSeries.SeriesPoster</texture>
+			<visible>Control.isvisible(10102)+Control.isvisible(10101)+facadeview.filmstrip+Window.isvisible(9812)+Control.hasfocus(50)</visible>
+		</control>
+
+        <!-- :::::::::::::: INFO LABELS :::::::::::::: -->
+		<control Style="Title Label">
+            <description>Series TITLE</description>
+            <type>label</type>
+            <id>0</id>
+            <label>#TVSeries.Title</label>
+        </control>
+		<control Style="View">
+            <description>Filter</description>
+            <type>label</type>
+            <id>0</id>
+            <label>#TVSeries.FanArt.FilterResolution (#selectedindex/#TVSeries.FanArt.Count)</label>
+        </control>
+        <control Style="Align Right">
+            <description>Download Status</description>
+            <type>label</type>
+            <id>0</id>
+            <posY>675</posY>
+            <label>#TVSeries.FanArt.DownloadingStatus</label>
+        </control>
+        <control>
+            <description>Loading Status</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>20</posX>
+            <posY>675</posY>
+            <label>#TVSeries.FanArt.LoadingStatus</label>
+        </control>
+        <control Style="Title Label">
+            <description>FanArt Resolution</description>
+            <type>label</type>
+            <id>0</id>
+			<posY>635</posY>
+            <label>#TVSeries.Translation.LabelResolution.Label: #TVSeries.FanArt.SelectedFanartResolution</label>
+            <font>font16</font>
+            <textcolor>#amped.textdim.color</textcolor>
+        </control>
+        <control Style="Title Label">
+            <description>Thumbnail Text</description>
+            <type>label</type>
+            <id>0</id>
+            <posY>670</posY>
+            <font>font16</font>
+            <textcolor>#amped.text2dim.color</textcolor>
+            <label>#selecteditem</label>
+        </control>
+		<control>
+			<description>Disabled</description>
+			<type>label</type>
+			<label>#TVSeries.Translation.LabelDisabled.Label: #TVSeries.FanArt.SelectedFanartIsDisabled</label>
+			<id>0</id>
+			<posX>28</posX>
+			<posY>650</posY>
+			<width>300</width>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Align Right">
+			<description>Default</description>
+			<type>label</type>
+			<label>#TVSeries.Translation.LabelChosen.Label: #TVSeries.FanArt.SelectedFanartIsChosen</label>
+			<id>0</id>
+			<posY>650</posY>
+			<width>300</width>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+
+        <!--  ************** HIDDEN MENU *****************  -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+                    <description>Change Layout</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label>#TVSeries.Translation.ButtonChangeLayout.Label</label>
+                    <onup>13</onup>
+                    <ondown>12</ondown>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+                </control>
+                <control>
+                    <description>Resolution Filter</description>
+                    <type>button</type>
+                    <id>12</id>
+                    <label>#TVSeries.Translation.FanArtFilter.Label</label>
+                    <onup>2</onup>
+                    <ondown>13</ondown>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+                </control>
+                <control>
+                    <description>Random Fanart</description>
+                    <type>checkbutton</type>
+                    <id>13</id>
+                    <label>#TVSeries.Translation.ButtonRandomFanart.Label</label>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+                    <onup>12</onup>
+                    <ondown>2</ondown>
+                </control>
+            </control>
+        </control>
+        <!-- :::::::::::::: FACADE :::::::::::::: -->
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <id>28</id>
+            <visible>Control.HasFocus(50)</visible>
+            <layout>StackLayout</layout>
+            <posX>50</posX>
+            <posY>90</posY>
+			<control>
+                <description>composite control consisting of a list control and a thumbnail panel</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+                <control Style="Wide Thumbs">
+                    <description>Thumbnail Panel</description>
+                    <type>thumbnailpanel</type>
+                    <posX>50</posX>
+                    <posY>180</posY>
+					<width>310</width>
+					<height>450</height>
+					<itemWidth>144</itemWidth>
+					<itemHeight>81</itemHeight>
+					<textureWidth>144</textureWidth>
+					<textureHeight>81</textureHeight>
+					<thumbWidth>138</thumbWidth>
+					<thumbHeight>75</thumbHeight>
+					<itemWidthBig>260</itemWidthBig>
+					<itemHeightBig>145</itemHeightBig>
+					<textureWidthBig>260</textureWidthBig>
+					<textureHeightBig>145</textureHeightBig>
+					<thumbWidthBig>254</thumbWidthBig>
+					<thumbHeightBig>139</thumbHeightBig>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                 </control>
+                <control Style="Wide Filmstrip">
+                    <description>Filmstrip view</description>
+                    <type>filmstrip</type>
+                    <dimColor>90ffffff</dimColor>
+                    <id>50</id>
+                    <posY>530</posY>
+					<itemHeight>96</itemHeight>
+					<textureHeight>90</textureHeight>
+					<thumbHeight>84</thumbHeight>
+                    <onup>2</onup>
+                    <onleft>2</onleft>
+                    <onright>2</onright>
+                    <thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+                    <InfoImage flipY="true" diffuse="Thumb_Mask.png"></InfoImage>
+                    <thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+                    <thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+                    <textYOff>505</textYOff>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

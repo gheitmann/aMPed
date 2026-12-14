@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8"-->
+<window>
+  <id>96743</id>
+  <defaultcontrol>310</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:#MovingPictures.Translation.Importer.Label</define>
+    <define property="true">#header.hover:hover_moving pictures.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+	<control>
+		<type>group</type>
+		<animation effect="fade" time="250" condition="!Control.isvisible(10101)+[Control.hasfocus(310)|Control.hasfocus(311)|Control.hasfocus(312)]">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+		<control Style="Album">
+			<description>all files list</description>
+			<type>listcontrol</type>
+			<id>310</id>
+			<width>840</width>
+			<textXOff2>830</textXOff2>
+			<textXOff>10</textXOff>
+			<PinIconWidth>30</PinIconWidth>
+			<PinIconHeight>30</PinIconHeight>
+			<PinIconYOff>2</PinIconYOff>
+			<onright>311</onright>
+			<onleft>19</onleft>
+			<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+		</control>
+		<control Style="Album">
+			<description>pending List</description>
+			<type>listcontrol</type>
+			<id>311</id>
+			<width>840</width>
+			<textXOff2>830</textXOff2>
+			<textXOff>10</textXOff>
+			<PinIconWidth>30</PinIconWidth>
+			<PinIconHeight>30</PinIconHeight>
+			<PinIconYOff>2</PinIconYOff>
+			<onright>312</onright>
+			<onleft>310</onleft>
+			<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+		</control>
+		<control Style="Album">
+			<description>complete List</description>
+			<type>listcontrol</type>
+			<id>312</id>
+			<width>840</width>
+			<textXOff2>830</textXOff2>
+			<textXOff>10</textXOff>
+			<PinIconWidth>30</PinIconWidth>
+			<PinIconHeight>30</PinIconHeight>
+			<PinIconYOff>2</PinIconYOff>
+			<onleft>311</onleft>
+			<onright>312</onright>
+			<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+		</control>
+	</control>
+	<control Style="Tagline">
+		<description>status label</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<label>#MovingPictures.Importer.Status</label>
+	</control>
+	<control Style="Title">
+		<description>all files label</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<label>#MovingPictures.Translation.AllFiles.Label</label>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+	</control>
+	<control Style="Title">
+		<description>pending files label</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<label>#MovingPictures.Translation.FilesNeedingAttention.Label</label>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+    </control>
+	<control Style="Title">
+		<description>completed files label</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<label>#MovingPictures.Translation.CompletedFiles.Label</label>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+	</control>
+	<control Style="Menu">
+    <type>actiongroup</type>
+    <description>action menu</description>
+    <defaultcontrol>19</defaultcontrol>
+    <onexit>50</onexit>
+	<control Style="Menu Group">
+      <description>button group</description>
+      <type>group</type>
+      <layout>StackLayout(0, Vertical, true)</layout>
+        <visible>[!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)]|control.isvisible(10101)</visible>
+      <control>
+        <description>scan for more movies</description>
+        <type>button</type>
+        <id>19</id>
+        <label>#MovingPictures.Translation.ScanForNewMovies.Label</label>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <ondown>20</ondown>
+        <onup>66661</onup>
+      </control>
+      <control>
+        <description>restore ignored movies</description>
+        <type>button</type>
+        <id>20</id>
+        <label>#MovingPictures.Translation.RestoreIgnoredFiles.Label</label>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <ondown>66610</ondown>
+        <onup>19</onup>
+      </control>
+	  <control Style="Link">
+        <description>Video Settings</description>
+        <type>button</type>
+        <id>66610</id>
+        <label>6022</label>
+        <hyperlink>703</hyperlink>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <onup>20</onup>
+        <ondown>66612</ondown>
+      </control>
+	  <control Style="Link">
+        <description>Skin Settings</description>
+        <type>button</type>
+        <id>66612</id>
+        <label>Skin #(L(5))</label>
+        <hyperlink>705</hyperlink>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <onup>66610</onup>
+        <ondown>66613</ondown>
+      </control>
+	  <control Style="Link">
+        <description>Trailers</description>
+        <id>66613</id>
+        <type>button</type>
+        <label>#(L(5900))</label>
+        <hyperlink>4755</hyperlink>
+        <hyperlinkParameter>site:#Titan.TrailerSite|search:#MovingPictures.SelectedMovie.title|return:Locked</hyperlinkParameter>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <onup>66612</onup>
+        <ondown>66611</ondown>
+      </control>
+	  <control Style="Link">
+        <description>SubCentral</description>
+        <id>66611</id>
+        <type>button</type>
+        <label>287</label>
+        <hyperlink>84623</hyperlink>
+        <visible>plugin.isenabled(SubCentral)</visible>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <onup>66613</onup>
+        <ondown>66661</ondown>
+      </control>
+	  <control Style="Link">
+        <description>Trakt</description>
+        <type>button</type>
+        <id>66661</id>
+        <label>Trakt</label>
+		<hyperlink>87258</hyperlink>
+        <onup>66611</onup>
+        <ondown>19</ondown>
+        <onleft>310</onleft>
+        <onright>310</onright>
+        <visible>plugin.isenabled(Trakt)</visible>
+      </control>
+    </control>
+  </control>
+</controls>
+</window>

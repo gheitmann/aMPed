@@ -10,8 +10,8 @@
         <description>Recently Added Ticker (TVSeries, Movies)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle ::: Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
         <visible>!Player.hasmedia+plugin.isenabled(MP-TV Series)+plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)+string.equals(#infoservice.recently.added.movie1.title)</visible>
@@ -22,8 +22,8 @@
         <description>Recently Added Ticker (TVSeries, Movies)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle ::: Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
         <visible>Player.hasmedia+plugin.isenabled(MP-TV Series)+plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title,true)+string.equals(#infoservice.recently.added.movie1.title,true)</visible>
@@ -34,8 +34,8 @@
         <description>Recently Added Ticker (TV Series only)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle</label>
         <visible>!Player.hasmedia+plugin.isenabled(MP-TV Series)+!plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)</visible>
@@ -46,8 +46,8 @@
         <description>Recently Added Ticker (TV Series only)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added TV Series: #infoservice.recently.added.series1.title #infoservice.recently.added.series1.seasonx#infoservice.recently.added.series1.episodenumber: #infoservice.recently.added.series1.episodetitle | #infoservice.recently.added.series2.title #infoservice.recently.added.series2.seasonx#infoservice.recently.added.series2.episodenumber: #infoservice.recently.added.series2.episodetitle | #infoservice.recently.added.series3.title #infoservice.recently.added.series3.seasonx#infoservice.recently.added.series3.episodenumber: #infoservice.recently.added.series3.episodetitle</label>
         <visible>Player.hasmedia+plugin.isenabled(MP-TV Series)+!plugin.isenabled(Moving Pictures)+string.equals(#infoservice.recently.added.series1.title)</visible>
@@ -58,8 +58,8 @@
         <description>Recently Added Ticker (Movies only)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
         <visible>!Player.hasmedia+plugin.isenabled(Moving Pictures)+!plugin.isenabled(MP-TV Series)+string.equals(#infoservice.recently.added.movie1.title)</visible>
@@ -70,8 +70,8 @@
         <description>Recently Added Ticker (Movies only)</description>
         <type>fadelabel</type>
         <id>0</id>
-        <posX>100</posX>
-        <posY>505</posY>
+        <posX>150</posX>
+        <posY>757</posY>
 		<textcolor>50ffffff</textcolor>
         <label>Recently Added Movies: #infoservice.recently.added.movie1.title | #infoservice.recently.added.movie2.title | #infoservice.recently.added.movie3.title</label>
         <visible>Player.hasmedia+plugin.isenabled(Moving Pictures)+!plugin.isenabled(MP-TV Series)+string.equals(#infoservice.recently.added.movie1.title)</visible>

@@ -28,8 +28,8 @@
             <description>My explorer File Size label</description>
             <type>label</type>
             <id>1</id>
-            <posX>280</posX>
-            <posY>505</posY>
+            <posX>420</posX>
+            <posY>757</posY>
             <label>#explorer_size</label>
             <font>font14</font>
             <align>left</align>
@@ -37,8 +37,8 @@
             <control>
                 <type>group</type>
                 <description>group element</description>
-                <posX>20</posX>
-                <posY>150</posY>
+                <posX>30</posX>
+                <posY>225</posY>
                 <layout>StackLayout</layout>
                 <control>
                     <description>select source</description>
@@ -135,9 +135,9 @@
                 <description>file listcontrol</description>
                 <type>listcontrol</type>
                 <id>20</id>
-                <posX>280</posX>
-                <posY>150</posY>
-                <width>400</width>
+                <posX>420</posX>
+                <posY>225</posY>
+                <width>600</width>
                 <textXOff>5</textXOff>
                 <IconXOff>8</IconXOff>
                 <IconYOff>8</IconYOff>
@@ -147,4 +147,4 @@
             </control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

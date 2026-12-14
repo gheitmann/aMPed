@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>607</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:877</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tv.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(603))</define>
+    <define>#topitem:#itemcount #(L(603))</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Current Program Title</description>
+            <id>13</id>
+            <label>#TV.Scheduled.Title</label>
+        </control>
+		<control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Current program time</description>
+            <id>13</id>
+            <label>#(L(603)): #TV.Scheduled.Time</label>
+            <visible>string.equals(#TV.Scheduled.Time)</visible>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<onup>10</onup>
+			<ondown>10</ondown>
+			<onleft>10</onleft>
+			<onright>10</onright>
+			<visible>Control.HasFocus(10)</visible>
+		</control>
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <control>
+                <description>scheduler recordings listcontrol</description>
+                <type>updownlistcontrol</type>
+                <id>10</id>
+                <onleft>10</onleft>
+                <onright>10</onright>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+            </control>
+        </control>
+		<control Style="Logo">
+            <description>Thumb</description>
+            <type>image</type>
+            <id>11111</id>
+            <posY>530</posY>
+            <texture>#selectedthumb</texture>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <control Style="Plot List">
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>15</id>
+			<label>#TV.Scheduled.Description</label>
+			<seperator>____________________________</seperator>
+		</control>
+		<control Style="Align Right">
+            <description>Current program channel</description>
+            <type>fadelabel</type>
+            <id>17</id>
+            <posY>640</posY>
+            <width>330</width>
+            <label>#TV.Scheduled.Channel</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <visible>!Player.hasmedia</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Align Right">
+            <description>genre</description>
+            <type>label</type>
+            <id>17</id>
+            <posY>670</posY>
+            <width>330</width>
+            <label>#TV.Scheduled.Genre</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the facade view
+-->
+<window>
+	<controls>
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<id>28</id>
+		<layout>StackLayout</layout>
+		<control>
+			<type>facadeview</type>
+			<id>50</id>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+			<control>
+				<type>listcontrol</type>
+				<description>current playlist control</description>
+				<id>50</id>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<textXOff>-5</textXOff>
+				<IconXOff>5</IconXOff>
+				<IconYOff>13</IconYOff>
+				<itemWidth>35</itemWidth>
+				<itemHeight>13</itemHeight>
+				<visible>!Control.IsVisible(1001)</visible>
+			</control>
+			<control Style="Cover Thumbs">
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<ondown>2</ondown>
+				<visible>!Control.IsVisible(1001)</visible>
+			</control>
+			<control>
+				<description>Filmstrip</description>
+				<type>filmstrip</type>
+				<ondown>2</ondown>
+				<onup>2</onup>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<visible>!Control.IsVisible(1001)</visible>
+			</control>
+			<control>
+				<description>Cover Flow</description>
+				<type>coverflow</type>
+				<id>50</id>
+				<onup>2</onup>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<visible>!Control.IsVisible(1001)</visible>
+				<subitems>
+					<subitem>
+					</subitem>
+				</subitems>
+			</control>
+		  </control>
+        </control>
+    </controls>
+</window>

@@ -192,7 +192,7 @@
             <type>textboxscrollup</type>
             <description>Detail ticker</description>
             <id>1</id>
-            <posY>640</posY>
+            <posY>960</posY>
             <label>#(iif(neq(#stream.genre,''),'#stream.genre | ',''))#(iif(neq(#stream.bitrate,''),'#stream.bitrate | ',''))#(iif(neq(#stream.playcount,''),'Played: #stream.playcount | ',''))</label>
             <animation effect="slide" time="0" end="0,30" condition="!control.isvisible(10101)">conditional</animation>
             <animation effect="fade" time="200">WindowOpen</animation>
@@ -210,7 +210,7 @@
 		<control Style="Watched">
 			<description>Icons group</description>
 			<type>group</type>
-			<width>450</width>
+			<width>675</width>
 			<layout>StackLayout(10,Horizontal,true)</layout>
             <dimColor>ffffffff</dimColor>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -219,7 +219,7 @@
 				<type>image</type>
 				<description>Fav Icon</description>
 				<id>0</id>
-				<width>35</width>
+				<width>52</width>
 				<texture>#stream.love</texture>
 				<keepaspectratio>yes</keepaspectratio>
 				<centered>yes</centered>
@@ -228,7 +228,7 @@
 				<type>image</type>
 				<description>WWW</description>
 				<id>0</id>
-				<width>35</width>
+				<width>52</width>
 				<texture>#stream.www</texture>
 				<colordiffuse>ffffffff</colordiffuse>
 				<keepaspectratio>yes</keepaspectratio>

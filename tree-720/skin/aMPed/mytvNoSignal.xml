@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>749</id>
+    <defaultcontrol>1</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control>
+            <type>group</type>
+            <description>group element</description>
+			<dimColor>ffffffff</dimColor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+				<type>image</type>
+				<id>0</id>
+				<posY>410</posY>
+				<height>200</height>
+				<texture>osd_bg.png</texture>
+			</control>
+			<control Style="Dialog Left">
+				<type>progress</type>
+				<description>Progress Bar</description>
+				<id>1</id>
+				<posY>450</posY>
+				<height>10</height>
+				<innerheight>6</innerheight>
+				<texturebg>osd_progress_back.png</texturebg>
+				<label />
+			</control>
+			<control Style="Dialog Narrow">
+				<type>label</type>
+				<description>Quality</description>
+				<id>101</id>
+				<posY>480</posY>
+				<label>988</label>
+			</control>
+			<control Style="Dialog Narrow">
+				<type>label</type>
+				<description>notify</description>
+				<id>102</id>
+				<posY>510</posY>
+				<label>-</label>
+			</control>
+			<control Style="Dialog Left">
+				<description>Channel Logo</description>
+				<type>image</type>
+				<id>1</id>
+				<posY>480</posY>
+				<width>70</width>
+				<height>70</height>
+				<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+				<texture>#TV.View.thumb</texture>
+                <keepaspectratio>yes</keepaspectratio>
+			</control>
+		</control>
+    </controls>
+</window>

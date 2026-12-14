@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <!-- #Trakt.Settings.Account.Dialog.Visible is true when account controls are visible -->
+  <controls> 
+  <control Style="Menu">
+	<type>actiongroup</type>
+	<description>action menu</description>
+	<defaultcontrol>4</defaultcontrol>
+	<control Style="Menu Group">
+		<type>group</type>
+		<description>group element</description>
+		<animation effect="fade" time="200" delay="300">windowopen</animation>
+		<layout>StackLayout(0, Vertical)</layout>
+		<visible>!string.equals(#Trakt.Settings.Account.Dialog.Visible,true)+![Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(12)|Control.HasFocus(13)|Control.HasFocus(1000)]</visible>
+		<control>
+			<description>Trakt Calendar</description>
+			<type>button</type>
+			<id>9991</id>
+			<label>#Trakt.Translation.Calendar.Label</label>
+			<hyperlink>87259</hyperlink>
+			<onup>9996</onup>
+			<onright>#defaultcontrol</onright>
+			<onup>9996</onup>
+			<ondown>9992</ondown>
+		</control>      
+		<control>
+			<description>Friends</description>
+			<type>button</type>
+			<id>9992</id>
+			<label>#Trakt.Translation.Friends.Label</label>
+			<hyperlink>87260</hyperlink>
+			<onright>#defaultcontrol</onright>
+			<onup>9991</onup>
+			<ondown>9993</ondown>
+      </control>
+      <control>
+			<description>Recommendations</description>
+			<type>button</type>
+			<id>9993</id>
+			<label>#Trakt.Translation.Recommendations.Label</label>
+			<hyperlink>87261</hyperlink>
+			<onright>#defaultcontrol</onright>
+			<onup>9992</onup>
+			<ondown>9994</ondown>
+      </control>
+      <control>
+			<description>Trending</description>
+			<type>button</type>
+			<id>9994</id>
+			<label>#Trakt.Translation.Trending.Label</label>
+			<hyperlink>87264</hyperlink>
+			<onright>#defaultcontrol</onright>
+			<onup>9993</onup>
+			<ondown>9995</ondown>
+      </control>
+      <control>
+			<description>Watch List</description>
+			<type>button</type>
+			<id>9995</id>
+			<label>#Trakt.Translation.WatchList.Label</label>
+			<hyperlink>87267</hyperlink>
+			<onright>#defaultcontrol</onright>
+			<onup>9994</onup>
+			<ondown>9996</ondown>
+      </control>
+      <control>
+			<description>Settings</description>
+			<type>button</type>
+			<id>9996</id>
+			<label>#Trakt.Translation.Settings.Label</label>
+			<hyperlink>87271</hyperlink>
+			<onright>#defaultcontrol</onright>
+			<onup>9995</onup>
+			<ondown>9991</ondown>
+      </control>
+    </control>
+   </control>
+  </controls>
+</window>

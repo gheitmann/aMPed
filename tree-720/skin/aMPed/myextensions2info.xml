@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>804</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#MPE.View.Name</define>
+    <define>#header.image:-</define>
+    <define property="true">#header.hover:hover_Extensions.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details - Fanart Layout</description>
+            <id>0</id>
+            <type>image</type>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <!-- Title -->
+        <control Style="Title">
+            <description>Selected Name</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Name</label>
+        </control>
+        <control Style="Title2">
+			<description>Selected Version - Date</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#MPE.Selected.Version#(iif(neq(#MPE.Selected.ReleaseDate,''),' - #MPE.Selected.ReleaseDate',''))</label>
+			<visible>!string.equals(#MPE.Selected.Version,)</visible>
+        </control>
+        <!-- <control Style="Title3">
+            <description>Selected Version - List</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.ReleaseDate</label>
+            <visible>!string.equals(#MPE.Selected.ReleaseDate,Never)</visible>
+        </control> -->
+		<control Style="Watched">
+            <type>image</type>
+			<width>30</width>
+			<valign>top</valign>
+            <description>Update Image</description>
+            <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+            <texture>extension_update.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+        </control>
+		<control Style="Logos">
+			<description>MP Repo Icons group</description>
+			<type>group</type>
+			<posY>640</posY>
+			<layout>StackLayout(2,Horizontal,true)</layout>
+			<dimColor>ffffffff</dimColor>
+			<visible>string.contains(#MPE.View.Name,Website)</visible>
+			<control>
+				<type>image</type>
+				<width>100</width>
+				<height>25</height>
+				<visible>string.equals(#MPE.Selected.JustAded,true)</visible>
+				<texture>status_new.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+				<type>image</type>
+				<width>85</width>
+				<height>25</height>
+				<visible>string.equals(#MPE.Selected.Popular,true)</visible>			
+				<texture>status_popular.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+				<type>image</type>
+				<width>145</width>
+				<height>25</height>
+				<visible>string.equals(#MPE.Selected.DeveloperPick,true)</visible>
+				<texture>status_editorpick.png</texture>
+				<keepaspectratio>yes</keepaspectratio>
+			</control>
+		</control>
+		
+        <!-- Buttons -->
+	<control Style="Menu Group">
+		<description>group element</description>
+		<type>group</type>
+		<posY>200</posY>
+		<layout>StackLayout(5,Vertical,true)</layout>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        <control>
+            <id>2</id>
+            <description>Install</description>
+            <type>button</type>
+			<onup>8</onup>
+			<ondown>3</ondown> 
+			<onright>2</onright>
+            <visible>!string.equals(#MPE.Selected.isinstalled,true)</visible>
+            <label>#MPEI.Translation.Install.Label</label>
+        </control>
+        <control>
+            <id>3</id>
+            <description>UnInstall</description>
+            <type>button</type>
+			<onup>2</onup>
+			<ondown>4</ondown>
+			<onright>3</onright>
+            <visible>string.equals(#MPE.Selected.isinstalled,true)</visible>
+            <label>#MPEI.Translation.Uninstall.Label</label>
+        </control>
+        <control>
+            <id>4</id>
+            <description>Update</description>
+            <type>button</type>
+			<onup>3</onup>
+			<ondown>5</ondown>
+			<onright>4</onright>
+            <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+            <label>#MPEI.Translation.Update.Label</label>
+        </control>
+        <control>
+            <id>5</id>
+            <description>Disable</description>
+            <type>button</type>
+			<onup>4</onup>
+			<ondown>6</ondown>
+			<onright>5</onright>
+            <visible>string.equals(#MPE.Selected.IsEnabled,true)</visible>
+            <label>#MPEI.Translation.Disable.Label</label>
+        </control>
+        <control>
+            <id>6</id>
+            <description>Enable</description>
+            <type>button</type>
+			<onup>5</onup>
+			<ondown>7</ondown> 
+			<onright>6</onright>
+            <visible>string.equals(#MPE.Selected.IsDisabled,true)</visible>
+            <label>#MPEI.Translation.Enable.Label</label>
+        </control>
+        <control>
+            <id>7</id>
+            <description>Settings</description>
+            <type>button</type>
+			<onup>6</onup>
+			<ondown>8</ondown> 
+			<onright>7</onright>
+            <visible>string.equals(#MPE.Selected.HaveSettings,true)</visible>
+            <label>#MPEI.Translation.Settings.Label</label>
+        </control>
+        <control>
+            <id>8</id>
+            <description>ChangeLog</description>
+            <type>button</type>
+			<onup>7</onup>
+			<ondown>9</ondown> 
+			<onright>8</onright>
+            <label>#MPEI.Translation.ChangeLog.Label</label>
+			<visible>string.equals(#MPE.Selected.Hits,)</visible>
+		</control>
+		<control>
+			<id>9</id>
+			<description>Screenshots</description>
+			<type>button</type>
+			<label>#MPEI.Translation.Screenshots.Label</label>
+			<onright>9</onright>
+			<ondown>2</ondown>
+			<onup>8</onup>
+			<visible>string.equals(#MPE.Selected.HaveScreenShots,true)</visible>
+		</control>
+	</control>
+        <!-- Icon/Thumb -->
+		<control Style="Thumb">
+            <type>image</type>
+            <description>Thumb</description>
+            <id>1</id>
+            <texture>#MPE.Selected.Icon</texture>
+            <visible>!string.equals(#MPE.Selected.Icon,)</visible>
+        </control>
+		<!-- Author -->
+        <control Style="Actors BG">
+            <description>Authors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>!string.equals(#MPE.Selected.Author,)+control.isvisible(10101)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Authors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#MPE.Selected.Author</label>
+            <visible>!string.equals(#MPE.Selected.Author,)+control.isvisible(10101)</visible>
+        </control>
+		<control Style="Title3">
+			<description>Author for 4x3</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+			<label>#MPEI.Translation.Author.Label: #MPE.Selected.Author</label>
+            <visible>!string.equals(#MPE.Selected.Author,)+!control.isvisible(10101)</visible>
+        </control>
+		<control Style="Plot List">
+			<description>Extension description</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<label>#MPE.Selected.Description</label>
+		</control>
+        <!-- <control Style="Tagline">
+			<description>ID</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+            <posY>505</posY>
+			<label>#MPEI.Translation.Id.Label: #MPE.Selected.Id</label>
+			<visible>!string.equals(#MPE.Selected.Id,)</visible>
+		</control> -->
+		<control Style="Ticker4">
+			<type>fadelabel</type>
+			<description>Updated Extensions Detail ticker - Not Web </description>
+			<id>1</id>
+			<label>#mpei.updates</label>
+			<visible>string.equals(#MPE.Selected.Hits,)</visible>
+        </control>
+		<control Style="Ticker">
+         <type>fadelabel</type>
+			<description>New Extensions Detail ticker - Not Web View</description>
+			<id>1</id>
+			<label>#mpei.newextensions</label>
+			<visible>string.equals(#MPE.Selected.Hits,)</visible>
+        </control>
+		<control Style="Ticker">
+         <type>fadelabel</type>
+			<description>Detail ticker - Web View</description>
+			<id>1</id>
+			<label>| #(iif(neq(#MPE.Selected.DateAdded,''),'#MPEI.Translation.DateAdded.Label: #MPE.Selected.DateAdded | ',''))#(iif(neq(#MPE.Selected.Status,''),'#MPEI.Translation.Status.Label: #MPE.Selected.Status | ',''))#(iif(neq(#MPE.Selected.Rating,''),'#MPEI.Translation.Rating.Label: #MPE.Selected.Rating (#MPE.Selected.Votes #MPEI.Translation.Votes.Label) | ',''))#(iif(neq(#MPE.Selected.Hits,''),'#MPEI.Translation.Hits.Label: #MPE.Selected.Hits | ',''))#(iif(eq(#MPE.Selected.Downloads,' '),'#MPEI.Translation.Downloads.Label: #MPE.Selected.Downloads | ',''))#(iif(neq(#MPE.Selected.CompatibleVersions,''),'#MPEI.Translation.Compatibility.Label: MP v#MPE.Selected.CompatibleVersions | ',''))</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>!string.equals(#MPE.Selected.Hits,)</visible>
+        </control>
+	<import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

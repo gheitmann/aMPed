@@ -22,9 +22,9 @@
 	  <type>label</type>
 	  <description>Does the anime have any characters</description>
 	  <id>1301</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>5</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>7</width>
 	  <label>
 	  </label>
 	  <visible>false</visible>
@@ -137,7 +137,7 @@
 			<type>filmstrip</type>
 			<scrollOffset>2</scrollOffset>
 			<id>50</id>
-			<posY>240</posY>
+			<posY>360</posY>
 			<onup>2</onup>
 			<ondown>2</ondown>
 			<onleft>2</onleft>
@@ -172,7 +172,7 @@
 		  <type>image</type>
 		  <description>Poster Series</description>
 		  <id>0</id>
-		  <posX>30</posX>
+		  <posX>45</posX>
           <texture>#Anime3.GroupSeriesPoster</texture>
 		  <visible>Control.IsVisible(1301)+Control.isvisible(10101)+Control.hasfocus(50)</visible>
 			<animation effect="fade" time="200">WindowOpen</animation>
@@ -199,7 +199,7 @@
 			<description>Actor Name</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<label>#Anime3.Actor.Name</label>
 			<visible>Control.IsVisible(1301)</visible>
 		</control>

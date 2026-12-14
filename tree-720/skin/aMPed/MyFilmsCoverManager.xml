@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7992</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>false</allowoverlay>
+    <define>#header.label:#myfilms.config.pluginname #myfilms.config.currentconfig Cover Manager</define>
+    <define property="true">#header.hover:hover_MyFilms.png</define>
+    <define>#itemtext:#selectedindex/#itemcount #myfilms.view</define>
+    <define>#topitem:#itemcount #myfilms.view</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backdrop">
+            <description>Cover Preview</description>
+            <type>image</type>
+            <id>4560</id>
+			<keepaspectratio>yes</keepaspectratio>
+			<zoomfromtop>yes</zoomfromtop>
+			<texture>#myfilms.cover.selectedpreview</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+            <visible>!Control.isvisible(10103)</visible>
+        </control>
+		<control Style="Backdrop Wide">
+            <description>Cover Preview</description>
+            <type>image</type>
+            <id>4560</id>
+			<keepaspectratio>yes</keepaspectratio>
+			<zoomfromtop>yes</zoomfromtop>
+			<texture>#myfilms.cover.selectedpreview</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+            <visible>Control.isvisible(10103)</visible>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+
+        <!-- :::::::::::::: INFO LABELS :::::::::::::: -->
+        <control Style="Title">
+			<type>textboxscrollup</type>
+			<description>Movie name</description>
+			<id>1</id>
+			<label>#myfilms.cover.currentmoviename</label>
+		</control>
+		<control Style="Count">
+			<type>fadelabel</type>
+			<description>Filter</description>
+			<id>1</id>
+			<label>#myfilms.cover.filterresolution (#selectedindex/#myfilms.cover.count)</label>
+		</control>
+        <!-- <control Style="Align Right">
+			<description>Download Status</description>
+			<type>label</type>
+			<id>0</id>
+            <posY>675</posY>
+			<label>#myfilms.cover.downloadingstatus</label>
+		</control>
+        <control>
+            <description>Loading Status</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>20</posX>
+            <posY>675</posY>
+            <label>#myfilms.cover.loadingstatus</label>
+        </control> -->
+        <control Style="View">
+			<description>Current Cover Label</description>
+			<type>label</type>
+			<id>0</id>
+			<label>Current Default</label>
+			<visible>facadeview.filmstrip</visible>
+		</control>
+        <control Style="View">
+			<description>Preview Label</description>
+			<type>label</type>
+			<id>0</id>
+			<label>Preview</label>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control Style="Align Right">
+			<description>Current Cover Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posY>675</posY>
+			<label>Current</label>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control Style="Thumb">
+			<description>current active main cover</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>35</posX>
+			<posY>180</posY>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#myfilms.picture</texture>
+			<align>left</align>
+			<visible>Control.hasfocus(50)+facadeview.filmstrip</visible>
+			<animation effect="fade" time="250" reversible="true">VisibleChange</animation>
+			<animation effect="slide" time="0" end="0,0" condition="Player.hasmedia">conditional</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Radio Logo">
+			<description>current active main cover</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>#myfilms.picture</texture>
+			<visible>!facadeview.filmstrip</visible>
+		</control>
+		<control Style="Fanart">
+			<description>current active main cover</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>#myfilms.cover.selectedpreview</texture>
+			<visible>Control.hasfocus(50)+!facadeview.filmstrip</visible>
+		</control>
+        <control Style="Tagline">
+			<type>textboxscrollup</type>
+            <id>0</id>
+            <posY>670</posY>
+			<label>#myfilms.cover.selectedcovername</label>
+		</control>
+        <control Style="Title3">
+			<description>Quality</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posY>635</posY>
+			<label>#myfilms.cover.selectedcoverresolutionclass [#myfilms.cover.selectedcoverresolution] #myfilms.cover.selectedcoversize</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<visible>string.equals(#myfilms.cover.selectedcoverresolution)</visible>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<id>28</id>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+				<control Style="Cover Thumbs">
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<height>480</height>
+					<onleft>2</onleft>
+                    <onright>2</onright>
+					<keepaspectratio>yes</keepaspectratio>
+	         	 </control>
+				<control Style="Fanart Filmstrip">
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<id>50</id>
+					<dimColor>90ffffff</dimColor>
+					<ondown>2</ondown>
+					<onup>2</onup>
+					<onleft>2</onleft>
+                    <onright>2</onright>
+                    <thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+                    <thumbAnimation effect="zoom" start="110,110" end="100,100" time="200">unfocus</thumbAnimation>
+				</control>
+			</control>
+		</control>
+
+		<!--  ************** HIDDEN MENU *****************  -->    
+        <control Style="Menu">
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>2</defaultcontrol>
+			<onexit>50</onexit>
+			<control Style="Menu Group">
+				<type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Change Layout</label>
+                    <onup>13</onup>
+                    <ondown>12</ondown>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+				</control>
+				<control>
+					<description>Resolution Filter</description>
+					<type>button</type>
+					<id>12</id>
+					<label>Filter</label>
+                    <onup>2</onup>
+                    <ondown>13</ondown>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+				</control>
+				<control>
+					<description>Download Cover</description>
+					<type>button</type>
+					<id>13</id>
+					<label>Download</label>
+                    <onup>12</onup>
+                    <ondown>2</ondown>
+                    <onright>50</onright>
+                    <onleft>50</onleft>
+				</control>		
+			</control>
+		</control>
+		<control Style="Wait">
+			<description>Import Animation</description>
+			<type>animation</type>
+			<id>2080</id>
+			<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+			<Duration>0:0:01.5</Duration>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>no</visible>
+		</control>
+	</controls>
+</window>

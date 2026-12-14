@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>603</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:604</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tv.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(604))</define>
+    <define>#topitem:#itemcount #(L(604))</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>facadeview.list+control.hasfocus(50)</visible>
+        </control>
+        <import>common.facade.recordings.xml</import>
+		<control Style="Count">
+            <description>Number of Files Label (Do Not Remove)</description>
+            <type>label</type>
+            <id>12</id>
+            <posY>640</posY>
+            <width>220</width>
+			<label>-</label>
+            <visible>string.equals(#selectedindex)</visible>
+        </control>
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Current Program Title</description>
+            <id>1</id>
+            <label>#TV.RecordedTV.Title</label>
+        </control>
+		<control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Current program time</description>
+            <id>1</id>
+            <label>Recorded: #TV.RecordedTV.Time</label>
+			<textcolor>#amped.text2nf.color</textcolor>
+			<visible>string.equals(#TV.RecordedTV.Time)</visible>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.album|facadeview.coverflow|facadeview.filmstrip]+string.equals(#TV.RecordedTV.Description)</visible>
+		</control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Coverflow/Filmstrip</description>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <id>24</id>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.HasFocus(4444)</visible>
+                <control>
+                    <type>menubutton</type>
+                    <description>Layout</description>
+                    <id>2</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10012</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                    <label>620</label>
+                </control>
+                <control>
+                    <type>menubutton</type>
+                    <description>All,Genre,Channel button</description>
+                    <id>5</id>
+                    <label></label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>6</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <type>button</type>
+                    <description>cleanup button</description>
+                    <id>6</id>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>6031</ondown>
+                    <label>624</label>
+                </control>
+				<control Style="Link">
+					<description>Scheduled</description>
+					<type>button</type>
+					<id>6031</id>
+					<label>603</label>
+					<hyperlink>601</hyperlink>
+                    <onleft>50</onleft>
+					<onup>6</onup>
+					<ondown>6032</ondown>
+					<onright>50</onright>
+				</control>
+				<control Style="Link">
+					<description>Search</description>
+					<type>button</type>
+					<id>6032</id>
+					<label>137</label>
+					<hyperlink>604</hyperlink>
+                    <onleft>50</onleft>
+					<onup>6031</onup>
+					<ondown>10012</ondown>
+					<onright>50</onright>
+				</control>
+				<control Style="Link">
+					<description>TV-Series</description>
+					<type>button</type>
+					<id>10012</id>
+					<hyperlink>9811</hyperlink>
+					<label>1300</label>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<onup>6032</onup>
+					<ondown>2</ondown>
+					<visible>plugin.isenabled(MP-TV Series)</visible>
+				</control>
+            </control>
+        </control>
+        <control Style="Plot List">
+            <description>Description</description>
+            <type>textboxscrollup</type>
+            <id>15</id>
+            <label>#TV.RecordedTV.Description</label>
+            <seperator>____________________________</seperator>
+			<visible>[Control.HasFocus(4444)+[facadeview.album|facadeview.coverflow|facadeview.filmstrip]]|[[facadeview.list|facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+        </control>
+	    <!-- <control Style="Logo">
+			<id>0</id>
+			<type>image</type>
+			<posY>340</posY>
+			<texture>gray.png</texture>
+            <colordiffuse>#amped.button.color</colordiffuse>
+			<visible>facadeview.list+[string.contains(#selectedthumb,default)|string.equals(#selecteditem,..)]</visible>
+        </control> -->
+	    <control Style="Logo">
+			<id>0</id>
+			<type>image</type>
+			<texture>DefaultFolderBig.png</texture>
+            <colordiffuse>ffffffff</colordiffuse>
+			<visible>[facadeview.list|[!control.isvisible(10101)+facadeview.album]]+[string.contains(#selectedthumb,default)|string.equals(#selecteditem,..)]</visible>
+            <animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+        </control>
+	    <control Style="Thumb">
+            <description>Video Thumb - List Layout</description>
+            <id>0</id>
+            <type>image</type>
+            <keepaspectratio>yes</keepaspectratio>
+            <texture>#selectedthumb</texture>
+			<visible>[facadeview.list|[!control.isvisible(10101)+facadeview.album]]+string.contains(#selectedthumb,jpg)</visible>
+			<animation effect="fade" time="450" reversible="true" condition="string.contains(#selectedthumb,jpg)">conditional</animation>
+            <animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	    <control Style="Thumb">
+            <description>Video Thumb - List Layout</description>
+            <id>0</id>
+            <type>image</type>
+			<posX>50</posX>
+            <posY>400</posY>
+            <keepaspectratio>yes</keepaspectratio>
+            <texture>#selectedthumb</texture>
+			<visible>Control.hasfocus(4444)+!facadeview.album+control.isvisible(10101)+string.contains(#selectedthumb,jpg)</visible>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Thumb Album">
+			<description>Video Thumb - Big List layout</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>220</posY>
+            <texture>#selectedthumb</texture>
+			<visible>facadeview.album+control.isvisible(10101)+[control.hasfocus(4444)|control.hasfocus(50)]</visible>
+        </control>
+		<control Style="Cover Icons">
+			<description>Video Thumb - Icons layout</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+        </control>
+        <control Style="Icons Cover">
+            <description>Channel Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posY>640</posY>
+            <height>65</height>
+            <border></border>
+            <texture>#TV.RecordedTV.thumb</texture>
+            <visible>!facadeview.icons</visible>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+		<control Style="BH Button 4">
+            <description>Current program channel</description>
+            <type>label</type>
+            <id>17</id>
+            <posY>660</posY>
+            <width>330</width>
+            <align>right</align>
+            <label>#TV.RecordedTV.Channel</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="BH Button 5">
+            <description>genre</description>
+            <type>label</type>
+            <id>17</id>
+            <posY>660</posY>
+            <width>330</width>
+            <label>#TV.RecordedTV.Genre</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <animation effect="slide" time="0" end="-10,0" condition="true">conditional</animation>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

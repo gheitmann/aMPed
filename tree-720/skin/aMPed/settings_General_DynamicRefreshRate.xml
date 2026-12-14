@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>1008</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+    <define>#header.label:#(L(128)) #(L(5))</define>
+    <define property="true">#header.hover:hover_MP.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nofanart</define>
+  <controls>
+	<import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+	<import>common.time.xml</import>
+	<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+    <include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+	<control Style="Title Label">
+		<description>Title</description>
+		<type>label</type>
+		<id>1</id>
+		<label>300011</label>
+	</control>
+	<control Style="Thumb">
+		<type>image</type>
+		<description>Logo Image</description>
+		<id>0</id>
+		<posY>485</posY>
+		<texture>hover_my tv.png</texture>
+		<border></border>
+		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
+		<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
+		<animation effect="slide" time="450" end="0,-200" condition="Player.hasmedia">conditional</animation>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+    <!--Options rate-->
+	<control Style="SettingsL">
+      <description>buttons</description>
+      <type>group</type>
+      <posY>150</posY>
+      <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+      <layout>StackLayout(0, Vertical, True)</layout>
+      <dimColor>bbffffff</dimColor>
+      <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+        <control>
+			<description>Spacer</description>
+            <type>label</type>
+            <id>1</id>
+            <height>50</height>
+            <label>-</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <font>font18</font>
+        </control>
+		<!--<control Style="Album">
+		  <description>Control label</description>
+		  <type>label</type>
+		  <id>1</id>
+		  <label>496</label>
+		</control>-->
+		<control Style="Album">
+		  <description>Enable dynamic refresh rate</description>
+		  <type>checkbutton</type>
+		  <id>2</id>
+		  <label>300084</label>
+		  <onup>9</onup>
+		</control>
+		<control Style="Album">
+		  <description>Notify</description>
+		  <type>checkbutton</type>
+		  <id>3</id>
+		  <label>300085</label>
+		</control>
+		<control Style="Album">
+		  <description>Use device reset</description>
+		  <type>checkbutton</type>
+		  <id>4</id>
+		  <label>300086</label>
+		</control>
+		<control Style="Album">
+		  <description>Force refreshrate</description>
+		  <type>checkbutton</type>
+		  <id>5</id>
+		  <label>300087</label>
+		</control>
+		<control Style="Album">
+			<description>Enable default refresh rate</description>
+			<type>checkbutton</type>
+			<id>10</id>
+			<label>300089</label>
+			<animation effect="fade" time="150">WindowOpen</animation>
+			<animation effect="fade" time="150">WindowClose</animation>
+		</control>
+		<control>
+		  <description>Select default refresh rate</description>
+		  <type>button</type>
+		  <id>11</id>
+		  <label>#defaultrate</label>
+		  <width>150</width>
+		  <textalign>center</textalign>
+		  <ondown>7</ondown>
+		</control>
+		<!-- <control Style="Ticker">
+		  <description>Def rate value label</description>
+		  <type>fadelabel</type>
+		  <id>1</id>
+		  <posX>370</posX>
+		  <posY>670</posY>
+		  <label>#defaultrate</label>
+		  <visible>control.isvisible(11)</visible>
+		</control>  -->
+      </control>
+    <!--Add/Edit/Remove/Default
+	<control Style="Actors List BG">
+		<description>Actors Background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>50</posX>
+		<posY>380</posY>
+        <width>190</width>
+		<height>200</height>
+	</control>-->
+	<control Style="SettingsL">
+      <description>Add/Remove/Edit</description>
+      <type>group</type>
+      <posY>420</posY>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <dimColor>bbffffff</dimColor>
+      <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
+      <animation effect="fade" time="300" reversible="true">visiblechange</animation>
+      <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+      <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+		<control>
+		  <description>Add</description>
+		  <type>button</type>
+		  <id>7</id>
+		  <width>150</width>
+		  <label>300063</label>
+		  <onup>10</onup>
+		</control>
+		<control>
+		  <description>Remove</description>
+		  <type>button</type>
+		  <id>8</id>
+		  <width>150</width>
+		  <label>300064</label>
+		</control>
+		<control>
+		  <description>Edit</description>
+		  <type>button</type>
+		  <id>12</id>
+		  <width>150</width>
+		  <label>2076</label>
+		</control>
+		<control>
+		  <description>Default</description>
+		  <type>button</type>
+		  <id>9</id>
+		  <width>150</width>
+		  <label>886</label>
+		  <ondown>2</ondown>
+		</control>
+    </control>
+	<control Style="BH Button 4">
+	  <description>Refresh rate list</description>
+	  <type>listcontrol</type>
+	  <id>6</id>
+      <posY>420</posY>
+	  <width>250</width>
+	  <height>290</height>
+      <spaceBetweenItems>0</spaceBetweenItems>
+	  <onright>6</onright>
+	</control>
+	<!--Values-->
+		<control Style="Plot List">
+		<description>Current Settings</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posY>635</posY>
+		<label>6028</label>
+		<textcolor>#amped.text2nf.color</textcolor>
+	</control>
+		<control Style="Ticker">
+		<description>Rate Name label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+        <posY>670</posY>
+		 <label>#(iif(neq(#fps,''),'#(L(300010)): #fps | ',''))#(iif(neq(#rate,''),'#(L(300011)): #rate | ',''))#(iif(neq(#action,''),'#(L(300012)): #action',''))</label>
+	 </control>
+	<import>settings.menu.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

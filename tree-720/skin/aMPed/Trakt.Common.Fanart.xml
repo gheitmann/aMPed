@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		<!-- Attempt to center widescreen Image in 4:3 -->
+		<control Style="Backdrop">
+		<description>Fanart Background #1</description>
+		<type>image</type>
+		<id>60</id>
+		<keepaspectratio>no</keepaspectratio>
+		<texture>#Fanart.1</texture>
+		<dimColor>50ffffff</dimColor>
+		<animation effect="fade" start="0" end="100" time="1000">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+    </control>
+		<control Style="Backdrop">
+		<description>Fanart Background #2</description>
+		<type>image</type>
+		<id>61</id>
+		<keepaspectratio>no</keepaspectratio>
+		<texture>#Fanart.2</texture>
+		<dimColor>50ffffff</dimColor>
+		<animation effect="fade" start="0" end="100" time="1000">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+    </control>
+  </controls>
+</window>

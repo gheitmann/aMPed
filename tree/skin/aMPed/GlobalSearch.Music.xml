@@ -25,10 +25,10 @@
 			<description>Update Global Search</description>
 			<type>image</type>
 			<id>0</id>
-			<posX>25</posX>
-			<posY>85</posY> 
-			<width>30</width>
-            <height>30</height>
+			<posX>37</posX>
+			<posY>127</posY> 
+			<width>45</width>
+            <height>45</height>
             <texture>extension_update.png</texture>
 			<visible>string.equals(#mpei.fac44102_7190_4006_b7aa_60d0e7c17638.haveupdate,true)</visible>
 		</control> -->
@@ -178,9 +178,9 @@
             <description>Startup Guide</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>510</posY>
-            <width>340</width>
+            <posX>30</posX>
+            <posY>765</posY>
+            <width>510</width>
             <font>font16</font>
             <textcolor>#amped.textdiff.color</textcolor>
             <label>Press Left Arrow for Menu</label>
@@ -192,4 +192,4 @@
         <import>common.facade.radio.xml</import>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

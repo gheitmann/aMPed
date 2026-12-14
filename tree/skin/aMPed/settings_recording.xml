@@ -39,7 +39,7 @@
 			<control Style="Plot List">
                 <type>checkmark</type>
                 <id>4</id>
-                <posY>170</posY>
+                <posY>255</posY>
                 <label>6016</label>
                 <align>left</align>
                 <onup>30</onup>
@@ -48,7 +48,7 @@
 			<control Style="Plot List">
                 <type>checkmark</type>
                 <id>5</id>
-                <posY>220</posY>
+                <posY>330</posY>
                 <label>6017</label>
                 <align>left</align>
                 <onup>4</onup>
@@ -57,8 +57,8 @@
 			<control>
                 <type>label</type>
                 <id>26</id>
-                <posX>40</posX>
-                <posY>270</posY>
+                <posX>60</posX>
+                <posY>405</posY>
                 <label>1444</label>
                 <onup>5</onup>
                 <ondown>27</ondown>
@@ -66,8 +66,8 @@
             <control>
                 <type>spincontrol</type>
                 <id>27</id>
-                <posX>260</posX>
-                <posY>275</posY>
+                <posX>390</posX>
+                <posY>412</posY>
                 <digits>2</digits>
                 <spintype>int</spintype>
                 <showrange>no</showrange>
@@ -78,21 +78,21 @@
 			<control Style="Plot Icons">
                 <type>label</type>
                 <id>28</id>
-                <posY>270</posY>
+                <posY>405</posY>
                 <label>6018</label>
             </control>
 			<control>
                 <type>label</type>
                 <id>29</id>
-                <posX>40</posX>
-                <posY>320</posY>
+                <posX>60</posX>
+                <posY>480</posY>
                 <label>1445</label>
             </control>
             <control>
                 <type>spincontrol</type>
                 <id>30</id>
-                <posX>260</posX>
-                <posY>325</posY>
+                <posX>390</posX>
+                <posY>487</posY>
                 <digits>2</digits>
                 <spintype>int</spintype>
                 <showrange>no</showrange>
@@ -103,7 +103,7 @@
 			<control Style="Plot Icons">
                 <type>label</type>
                 <id>31</id>
-                <posY>320</posY>
+                <posY>480</posY>
                 <label>6019</label>
             </control>
         </control>

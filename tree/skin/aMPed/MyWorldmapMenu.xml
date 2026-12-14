@@ -12,8 +12,8 @@
             <type>image</type>
             <id>0</id>
             <posX>1</posX>
-            <posY>130</posY>
-            <height>270</height>
+            <posY>195</posY>
+            <height>405</height>
             <texture>context_background.png</texture>
             <animation effect="fade" time="500">visible</animation>
             <animation effect="fade" time="500">hidden</animation>
@@ -22,14 +22,14 @@
 		<type>group</type>
 		<description>group element</description>
 		<layout>StackLayout</layout>
-		<posX>30</posX>
-		<posY>140</posY>
+		<posX>45</posX>
+		<posY>210</posY>
 		<dimColor>ffffffff</dimColor>
         <control>
             <description>Search...</description>
             <type>label</type>
             <id>1</id>
-			<height>45</height>
+			<height>67</height>
             <label>Search...</label>
         </control>
         <control>
@@ -84,4 +84,4 @@
         </control>
 	</control>
     </controls>
-</window>
+</window>

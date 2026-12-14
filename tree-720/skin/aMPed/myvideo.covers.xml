@@ -1,0 +1,346 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- Covers -->
+<window>
+    <controls>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>[facadeview.list|facadeview.coverflow|facadeview.filmstrip]+string.equals(#hideinfo,False)</visible>
+		</control>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)+!Control.hasfocus(4444)</visible>
+                <control>
+					<description>Change Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>4755</onup>
+                    <ondown>3</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Sort</description>
+                    <type>sortbutton</type>
+                    <id>3</id>
+                    <label>103</label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>5</ondown>
+                </control>
+                <control>
+                    <description>Switch View</description>
+                    <type>menubutton</type>
+                    <id>5</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>3</onup>
+                    <ondown>6</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+                </control>
+                <control>
+                    <description>Play DVD</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label>341</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>5</onup>
+                    <ondown>7</ondown>
+                </control>
+				<control>
+					<description>Scan new videos</description>
+					<type>button</type>
+					<id>7</id>
+					<label>102</label>
+					<onright>50</onright>
+					<onup>6</onup>
+					<ondown>20</ondown>
+				</control>
+                <control>
+                    <description>Current Playlist</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>4555</label>
+                    <action>33</action>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>9</ondown>
+                    <onup>7</onup>
+                </control>
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>983</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>10</ondown>
+                    <onup>20</onup>
+                </control>
+				<control Style="Link">
+                    <description>Video Settings</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>5</label>
+                    <hyperlink>703</hyperlink>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>11</ondown>
+                    <onup>9</onup>
+                    <ondown>11</ondown>
+                </control>
+				<control Style="Link">
+                    <description>TV Shows</description>
+                    <type>button</type>
+                    <id>11</id>
+                    <hyperlink>9811</hyperlink>
+                    <label>1300</label>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>4755</ondown>
+                    <onup>10</onup>
+                    <visible>plugin.isenabled(MP-TV Series)</visible>
+                </control>
+				<control Style="Link">
+					<description>Trailer (OnlineVideos)</description>
+					<type>button</type>
+					<id>4755</id>
+					<label>5906</label>
+					<hyperlink>4755</hyperlink>
+					<hyperlinkParameter>site:IMDb Movie Trailers|search:#(iif(neq(#imdbnumber,''),#imdbnumber,#selecteditem))|return:Locked</hyperlinkParameter>
+					<onup>11</onup>
+					<ondown>2</ondown>
+                    <onleft>50</onleft>
+					<onright>50</onright>
+					<visible>plugin.isenabled(OnlineVideos)+string.equals(#selectedindex)</visible>
+				</control>
+            </control>
+        </control>
+
+        <!-- Thumb/Cover Image  -->
+		<control Style="Cover">
+            <description>Cover - List View</description>
+            <type>image</type>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+		<control Style="Cover Icons">
+            <description>Cover - Icons View</description>
+            <type>image</type>
+            <id>500</id>
+            <texture>#selectedthumb</texture>
+        </control>
+        <!-- Title/Rating Stars -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Imagelist">
+            <type>imagelist</type>
+            <id>1</id>
+            <subitems>
+				<subitem>starbad.png</subitem>
+				<subitem>stargood.png</subitem>
+            </subitems>
+            <orientation>horizontal</orientation>
+            <imagesToDraw>10</imagesToDraw>
+            <percentage>#rating</percentage>
+			<visible>string.equals(#hideinfo,False)</visible>
+        </control>
+		
+		<!-- Watched Icons -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>UnWatched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlayunwatched.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+            <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Watched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlaywatched.png</texture>
+			<colordiffuse>#amped.played.color</colordiffuse>
+            <visible>string.equals(#iswatched,yes)+string.equals(#hideinfo,False)</visible>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,no)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control Style="Align Right">
+			<description>Watched Percent and Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posY>135</posY>
+			<width>460</width>
+            <textcolor>#amped.played.color</textcolor>
+			<align>right</align>
+			<label>#(iif(neq(#watchedpercent,'0'),'#watchedpercent%',''))#(iif(neq(#watchedcount,'-1'),' | #watchedcountx',''))</label>
+            <visible>string.equals(#iswatched,yes)+string.equals(#hideinfo,False)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		
+		<!-- Actors Lists-->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#cast)+Control.hasfocus(4444)+string.equals(#hideinfo,False)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#cast</label>
+            <visible>Control.hasfocus(4444)+string.equals(#hideinfo,False)</visible>
+        </control>
+		<!-- Actors Icons-->
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#cast)+[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]+string.equals(#hideinfo,False)</visible>
+        </control>
+        <control Style="Actors">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#cast</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)]]+string.equals(#hideinfo,False)</visible>
+        </control>
+        <!--  Plot -->
+        <control Style="Plot List">
+            <description>Plot (List)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>Control.hasfocus(4444)+string.equals(#hideinfo,False)</visible>
+        </control>
+        <control Style="Plot Icons">
+            <description>Plot (Icons/Filmstrip no Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+!Player.hasmedia+string.equals(#hideinfo,False)</visible>
+        </control>
+        <control Style="Plot Media">
+            <description>Plot (Media Playing)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#plot</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Player.hasmedia+string.equals(#hideinfo,False)</visible>
+        </control>
+
+        <!--  Logos -->
+		<control Style="Logos">
+			<description>Logos group</description>
+			<type>group</type>
+			<layout>StackLayout(0, Horizontal, true)</layout>
+            <control>
+                <description>Certification (MPAA) Logo</description>
+                <type>image</type>
+                <id>0</id>
+                <width>57</width>
+                <height>37</height>
+                <texture>logos\ratings\#mpaarating.png</texture>
+                <keepaspectratio>yes</keepaspectratio>
+            </control>
+			<control>
+			  <description>Video codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Video resolution</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#VideoResolution.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Aspect ratio</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AspectRatio.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio codec</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioCodec.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Audio channels</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\mediainfo\#AudioChannels.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			</control>
+			<control>
+			  <description>Subtitles</description>
+			  <type>image</type>
+			  <id>0</id>
+			  <width>69</width>
+			  <height>37</height>
+			  <texture>logos\subtitles.png</texture>
+			  <keepaspectratio>yes</keepaspectratio>
+			  <visible>string.equals(#HasSubtitles,True)</visible>
+			</control>
+		 </control>
+        <!-- Detail ticker -->
+        <control Style="Ticker">
+            <type>fadelabel</type>
+            <description>Detail ticker</description>
+            <id>1</id>
+			<label>| #(iif(neq(#runtime,''),'#runtime | ',''))#(iif(neq(#year,''),'#year | ',''))#(iif(neq(#mpaarating ,'unknown'),'#mpaarating | ',''))#(iif(neq(#strrating ,'0'),'#strrating | ',''))#(iif(neq(#votes,''),string.format('{0} {1} | ', L(205), #votes),''))#(iif(neq(#genre,''),'#genre | ',''))#(iif(neq(#country,'unknown'),'#country | ',''))#(iif(neq(#director,''),string.format('{0} {1} | ', L(199), #director),''))#(iif(neq(#credits,'unknown'),string.format('{0} {1} | ', L(200), #credits),''))#(iif(neq(#studios,'unknown'),string.format('{0} {1} | ', L(1274), #studios),''))#(iif(neq(#language,'unknown'),string.format('{0} {1} | ', L(1275), #language),''))</label>
+            <visible>string.equals(#hideinfo,False)</visible>
+        </control>
+    </controls>
+</window>

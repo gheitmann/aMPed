@@ -10,7 +10,7 @@ This file should contain the details view
       <description>Header Label</description>
       <type>label</type>
       <id>0</id>
-      <posY>10</posY>
+      <posY>15</posY>
       <label>#MovingPictures.Translation.MovieDetails.Label</label>
       <align>center</align>
       <font>font14</font>
@@ -45,10 +45,10 @@ This file should contain the details view
       <description>Watched Icon Background</description>
       <type>image</type>
       <id>0</id>
-      <posX>186</posX>
-      <posY>319</posY>
-      <width>32</width>
-      <height>39</height>
+      <posX>279</posX>
+      <posY>478</posY>
+      <width>48</width>
+      <height>58</height>
       <texture>overlaywubg.png</texture>
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
     </control>
@@ -56,10 +56,10 @@ This file should contain the details view
       <description>Watched Icon</description>
       <type>image</type>
       <id>0</id>
-      <posX>193</posX>
-      <posY>323</posY>
-      <width>23</width>
-      <height>23</height>
+      <posX>289</posX>
+      <posY>484</posY>
+      <width>34</width>
+      <height>34</height>
       <texture>overlaywatched.png</texture>
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+Control.IsVisible(9)</visible>
     </control>
@@ -67,10 +67,10 @@ This file should contain the details view
       <description>Un-Watched Icon</description>
       <type>image</type>
       <id>0</id>
-      <posX>193</posX>
-      <posY>323</posY>
-      <width>23</width>
-      <height>23</height>
+      <posX>289</posX>
+      <posY>484</posY>
+      <width>34</width>
+      <height>34</height>
       <texture>overlayunwatched.png</texture>
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.IsVisible(9)</visible>
     </control> -->

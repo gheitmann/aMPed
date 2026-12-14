@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <!-- Background for Menus -->
+        <control Style="Backslide">
+            <description>Background for Menu</description>
+			<type>image</type>
+            <id>0</id>
+            <visible>!string.contains(#amped.backdrop.overlay,nomenu)+[[!Control.isvisible(10101)|control.isvisible(10103)]+!Control.HasFocus(50)+!Control.HasFocus(4444)+![window.isvisible(47286)+[Control.HasFocus(223)|Control.HasFocus(200)|Control.HasFocus(300)]]+!Control.HasFocus(10099)+!Control.HasFocus(10100)|[window.isvisible(4755)+string.equals(#OnlineVideos.state, details)+![control.isvisible(10101)+control.isvisible(10102)]]|[window.isvisible(10099)+Control.IsVisible(1001)]|[Control.HasFocus(50)+window.isvisible(7971)+![Control.isvisible(10101)+control.isvisible(10102)]]]</visible>
+		</control>
+        <control Style="Backslide">
+            <description>Menu Background</description>
+            <id>0</id>
+			<type>image</type>
+			<visible>!string.contains(#amped.backdrop.overlay,nomenu)+[[!Control.isvisible(10101)|control.isvisible(10103)]+!Control.HasFocus(10)+!Control.HasFocus(11)+[window.isvisible(748)|window.isvisible(607)|window.isvisible(42000)]]]]</visible>
+		</control>
+        <!-- Background for Text -->
+        <control Style="Backdrop Overlay">
+            <description>Background for Text (set by Window define: #amped.backdrop.overlay:text)</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>string.contains(#amped.backdrop.overlay,text)</visible>
+        </control>
+		<control Style="Vbar Left">
+            <description>Left Vertical Line</description>
+            <type>image</type>
+            <visible>[control.isvisible(10101)|control.isvisible(10106)]+!Control.isvisible(10103)+!control.isvisible(10105)</visible>
+        </control>
+		<control Style="Vbar Right">
+            <description>Right Vertical Line</description>
+            <type>image</type>
+            <visible>[control.isvisible(10101)|control.isvisible(10106)]+!Control.isvisible(10103)+!control.isvisible(10105)</visible>
+        </control>
+        <!-- Background for All -->
+        <control Style="Backdrop Overlay Top">
+            <description>Top Overlay</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>overlay_top.png</texture>
+            <visible>!Control.isvisible(10103)+!control.isvisible(10105)</visible>
+        </control>
+        <!-- FACADE OVERLAYS -->
+        <control Style="Backslide">
+            <description>Background for List Control</description>
+            <id>0</id>
+            <type>image</type>
+            <width>#listbgwidth</width>
+            <visible>[!Control.isvisible(10101)|control.isvisible(10103)]+!string.contains(#amped.backdrop.overlay,nolist)+[facadeview.list+Control.Hasfocus(50)]</visible>
+        </control>
+        <control Style="Backdrop Overlay">
+            <description>Background for Big List/Playlists</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>[[facadeview.album|facadeview.playlist]+control.hasfocus(50)]|[facadeview.list+[window.isvisible(30)|window.isvisible(25650)]]+Control.hasfocus(50)]|[window.isvisible(47286)+[Control.HasFocus(200)|Control.HasFocus(300)]]</visible>
+        </control>
+        <control Style="Backdrop Overlay">
+            <description>Background Overlay for Icons Facade View</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>[Control.hasfocus(50)+!Control.isvisible(1001)+!Window.isvisible(29052)]+[facadeview.smallicons|facadeview.largeicons]+!window.isvisible(6103)+!window.isvisible(9812)</visible>
+        </control>
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Icons except Wall Icons</description>
+            <id>0</id>
+            <type>image</type>
+            <texture>overlay_bottom.png</texture>
+            <visible>[[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)+!window.isvisible(2)+!window.isvisible(30)+!Window.isvisible(6003)+!Window.isvisible(6103)]</visible>
+        </control>
+        <control Style="Backdrop Overlay Bottom">
+            <description>Bottom Overlay Filmstrip/Coverflow</description>
+            <id>0</id>
+            <type>image</type>
+            <visible>[[facadeview.filmstrip|facadeview.coverflow]+Control.hasfocus(50)]</visible>
+        </control>
+        <!-- Background for Details -->
+        <control Style="Backdrop Overlay Bottom">
+			<description>Bottom Overlay for Details</description>
+            <id>0</id>
+            <type>image</type>
+			<visible>[Control.hasfocus(4444)|Control.hasfocus(4445)|Control.hasfocus(4446)|Control.hasfocus(4447)|Control.hasfocus(4448)]|[[facadeview.smallicons|facadeview.largeicons|facadeview.playlist]+!control.hasfocus(50)]+!Window.isvisible(7987)</visible>
+        </control>
+        <control Style="Background">
+            <description>Background Overlay for Filmstrip/Coverflow Fanart Layout</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>127</posY>
+            <height>504</height>
+            <texture>background.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+            <visible>Control.isvisible(10101)+control.isvisible(10102)+[Control.hasfocus(50)+[facadeview.filmstrip|facadeview.coverflow]+!Window.isvisible(9812)+!Window.isvisible(6003)+!Window.isvisible(6007)+!Window.isvisible(6103)+!Window.isvisible(7977)]</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+        </control>
+		<!-- No Fanart Layout (overlays fanart) -->
+        <control Style="Background">
+            <description>Background Overlay for No Fanart Layout</description>
+            <id>0</id>
+            <type>image</type>
+            <posY>127</posY>
+            <height>504</height>
+            <texture>background.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.bg.color</colordiffuse>
+            <visible>control.isvisible(10104)+[Control.hasfocus(50)+!window.isvisible(9812)+!window.isvisible(7992)|[[Control.hasfocus(10)|Control.hasfocus(11)]+[Window.isvisible(604)|Window.isvisible(748)|window.isvisible(601)]]|string.contains(#amped.backdrop.overlay,nofanart)|[window.isvisible(47286)+[Control.HasFocus(200)|Control.HasFocus(300)]]|[window.isvisible(4755)+string.equals(#OnlineVideos.state, details)]|[window.isvisible(96742)+control.hasfocus(51)]]</visible>
+            <animation effect="fade" start="0" end="100" time="250" reversible="true">Visiblechange</animation>
+        </control>
+		<!-- Wide Fanart Layout (overlay full screen backdrops) -->
+        <control Style="Backdrop Overlay Top">
+			<description>Top Overlay</description>
+            <id>0</id>
+            <type>image</type>
+            <height>370</height>
+            <texture>overlay_top.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+            <visible>control.isvisible(10103)+!Window.IsVisible(0)+!Window.IsVisible(34)+![Window.IsVisible(35)+Control.isvisible(10102)]</visible>
+        </control>
+		<control Style="Background">
+			<description>Bottom Bar</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>623</posY>
+			<height>115</height>
+			<texture>bottom_bar.png</texture>
+			<colordiffuse>#amped.bar.color</colordiffuse>
+			<keepaspectratio>no</keepaspectratio>
+            <visible>Control.isvisible(10103)</visible>
+		</control>
+		<control Style="Background">
+			<description>Bottom Bar</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>620</posY>
+			<height>115</height>
+			<texture>bottom_bar_glass.png</texture>
+            <colordiffuse>#amped.glass.color</colordiffuse>
+			<keepaspectratio>no</keepaspectratio>
+            <visible>Control.isvisible(10103)</visible>
+		</control>
+        <control>
+            <description>Header Hover</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>-10</posX>
+            <posY>35</posY>
+            <width>110</width>
+            <height>110</height>
+            <texture>#header.hover</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <colordiffuse>ffffffff</colordiffuse>
+		    <visible>Control.isvisible(10103)+![window.isvisible(7986)+Control.isvisible(36)+[control.hasthumb(44441)|control.hasthumb(44442)]]+![window.isvisible(7987)+[control.hasthumb(44441)|control.hasthumb(44442)]]</visible>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+        </control>
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>20</posX>
+            <posY>10</posY>
+			<width>40</width>
+            <height>40</height>
+			<align>right</align>
+            <texture>#WorldWeather.TodayIconImage</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+            <visible>Control.isvisible(10103)+[Plugin.IsEnabled(World Weather Lite)|Plugin.IsEnabled(World Weather)]+!Plugin.IsEnabled(yrWeather)+string.equals(#WorldWeather.Location)+!Window.IsVisible(0)+!Window.IsVisible(34)+!Window.IsVisible(35)+!Window.IsVisible(8888)+!Window.IsVisible(88883)+!Window.IsVisible(88884)+!Window.IsVisible(88885)+!Window.IsVisible(88886)+!Window.IsVisible(88887)+!Window.IsVisible(888811)</visible>
+        </control>
+        <control>
+            <description>Weather image</description>
+            <type>image</type>
+            <id>0</id>
+			<posX>20</posX>
+            <posY>10</posY>
+			<width>40</width>
+            <height>40</height>
+			<align>right</align>
+            <texture>#yrWeather.selectedLocation.weatherIcon</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="slide" start="-200,0" end="0,0" tween="quadratic" time="200" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="-200,0" tween="quadratic" time="200" delay="100">WindowClose</animation>
+            <visible>Plugin.IsEnabled(yrWeather)+string.equals(#yrWeather.selectedLocation.location)+!Window.IsVisible(0)+!Window.IsVisible(34)+!Window.IsVisible(35)+!Window.IsVisible(8888)+!Window.IsVisible(88883)+!Window.IsVisible(88884)+!Window.IsVisible(88885)+!Window.IsVisible(88886)+!Window.IsVisible(88887)+!Window.IsVisible(888811)</visible>
+        </control>
+        <!-- Itemcount/Itemtype(for windows with specific Itemtype defined)) -->
+        <control Style="Count">
+            <description>Itemcount Itemtype</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+			<label>#itemtext</label>
+            <visible>Control.isvisible(10103)+string.equals(#selectedindex)+string.equals(#itemcount)+!string.equals(#OnlineVideos.state, details)+!window.isvisible(84623)</visible>
+        </control>
+        <control Style="Count">
+            <description>Itemcount no Selected Index (top item)</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+			<label>#topitem</label>
+            <visible>Control.isvisible(10103)+!string.equals(#selectedindex)+string.equals(#itemcount)+!string.equals(#OnlineVideos.state, details)+!window.isvisible(84623)</visible>
+        </control>
+		<control Style="Info Down">
+			<type>image</type>
+			<description>Info Down Image for Coverflow</description>
+		</control>
+    </controls>
+</window>

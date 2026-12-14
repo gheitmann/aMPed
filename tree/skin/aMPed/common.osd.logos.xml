@@ -8,9 +8,9 @@
 			<type>image</type>
 			<id>1</id>
 			<posX>0</posX>
-			<posY>505</posY>
-			<width>70</width>
-			<height>110</height>
+			<posY>757</posY>
+			<width>105</width>
+			<height>165</height>
 			<texture>#header.hover</texture>
             <keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>
@@ -22,9 +22,9 @@
 			<description>TV Series Logos</description>
             <type>image</type>
             <id>1</id>
-			<posX>20</posX>
-			<posY>50</posY>
-            <height>40</height>
+			<posX>30</posX>
+			<posY>75</posY>
+            <height>60</height>
             <align>center</align>
             <valign>top</valign>
             <texture>#TVSeries.Logos</texture>
@@ -40,9 +40,9 @@
             <type>image</type>
             <description>thumb Logos ID 2012</description>
             <id>1</id>
-			<posX>20</posX>
-			<posY>50</posY>
-            <height>40</height>
+			<posX>30</posX>
+			<posY>75</posY>
+            <height>60</height>
             <texture>#myfilms.logos_id2012</texture>
             <align>center</align>
             <valign>top</valign>
@@ -57,7 +57,7 @@
 		<control Style="Dialog Text">
 			<description>Media Info group</description>
 			<type>group</type>
-			<posY>50</posY>
+			<posY>75</posY>
 			<layout>StackLayout(2,Horizontal,false)</layout>
             <dimColor>ddffffff</dimColor>
             <visible>!string.equals(#header.hover,hover_my tv series.png)+!string.equals(#header.hover,hover_MyFilms.png)</visible>
@@ -65,8 +65,8 @@
 				<description>Genre</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<visible>!string.equals(#Play.Current.Genre,)</visible>
 				<texture>logos\genres\#Play.Current.Genre.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
@@ -75,8 +75,8 @@
 				<description>Video codec</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<texture>logos\mediainfo\#Play.Current.VideoCodec.Texture.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -84,8 +84,8 @@
 				<description>Resolution</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<texture>logos\mediainfo\#Play.Current.VideoResolution.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -93,8 +93,8 @@
 				<description>Aspect Ratio</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<texture>logos\mediainfo\#Play.Current.AspectRatio.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -102,8 +102,8 @@
 				<description>Audio codec</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<texture>logos\mediainfo\#Play.Current.AudioCodec.Texture.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -111,8 +111,8 @@
 				<description>Audio Channels</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<texture>logos\mediainfo\#Play.Current.AudioChannels.png</texture>
 				<keepaspectratio>yes</keepaspectratio>
 			</control>
@@ -120,8 +120,8 @@
 				<description>Subtitles</description>
 				<type>image</type>
 				<id>0</id>
-				<width>58</width>
-				<height>40</height>
+				<width>87</width>
+				<height>60</height>
 				<visible>string.equals(#Play.Current.HasSubtitles, True)</visible>
 				<texture>logos\subtitles.png</texture>
 				<keepaspectratio>yes</keepaspectratio>

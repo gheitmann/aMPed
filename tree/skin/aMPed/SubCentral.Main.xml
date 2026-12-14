@@ -10,8 +10,8 @@
         <control Style="Plot Icons">
 			<type>textbox</type>
 			<id>912</id>
-			<posY>150</posY>
-			<height>500</height>
+			<posY>225</posY>
+			<height>750</height>
 			<label>#SubCentral.About</label>
 			<!--<textcolor>90ffffff</textcolor>-->
 			<onup>912</onup>

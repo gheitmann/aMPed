@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>6113</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define property="true">#header.hover:hover_my anime.png</define>
+	<define>#header.label:Anime3 Continue Watching</define>
+	<define>#multiimagepath:Video</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+	<controls>
+		<import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+		<import>common.time.xml</import>
+        <!-- <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">Anime3_Fanart.Backdrops.xml</include>
+        <import>common.window.backdrop.overlays.xml</import> -->
+
+	<!-- ***** DUMMY CONTROLS FOR VISIBILITY ****** -->
+    <control>
+      <type>label</type>
+      <description>Does any data exist</description>
+      <id>1451</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+		
+     <!-- ***** STATUS ***** -->	
+
+	<control Style="Ticker">
+	  <description>Status</description>
+	  <type>label</type>
+	  <id>0</id>
+	  <label>#Anime3.Watching.Status</label>
+	  <visible>!Control.IsVisible(1451)</visible>
+	</control>
+	
+	<!--  ***** HIDDEN MENU *****  -->
+	<control Style="Menu">
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>801</defaultcontrol>
+		<onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>button group</description>
+			<type>group</type>
+				<posY>190</posY>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+		  <control>
+				<description>Refresh</description>
+				<type>button</type>
+				<id>801</id>
+				<label>Refresh</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>926</onup>
+				<ondown>921</ondown>
+			</control>
+			<control>
+				<description>Utilities</description>
+				<type>button</type>
+				<id>921</id>
+				<label>Utilities</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>801</onup>
+				<ondown>922</ondown>
+			</control>
+			<control>
+				<description>Calendar</description>
+				<type>button</type>
+				<id>922</id>
+				<label>Calendar</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>921</onup>
+				<ondown>923</ondown>
+			</control>
+			<control>
+				<description>Downloads</description>
+				<type>button</type>
+				<id>923</id>
+				<label>Downloads</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>922</onup>
+				<ondown>925</ondown>
+			</control>
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>925</id>
+				<label>Recommendations</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>923</onup>
+				<ondown>926</ondown>
+			</control>
+			<control>
+				<description>Something Random</description>
+				<type>button</type>
+				<id>926</id>
+				<label>Something Random</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>925</onup>
+				<ondown>801</ondown>
+			</control>
+		</control>
+	  </control>
+	
+	<!-- ::: Facade ::: -->
+    <control>
+      <description>composite control</description>
+      <type>facadeview</type>
+      <id>50</id>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	  <control>
+		<description>Filmstrip view (only visible when posters and graphical is selected)</description>
+		<type>filmstrip</type>
+		<id>50</id>
+		<onup>801</onup>
+		<ondown>801</ondown>
+		<onleft>801</onleft>
+		<onright>801</onright>
+		<animation effect="fade" time="250">Focus</animation>
+		<animation effect="fade" time="250">UnFocus</animation>
+	  </control>
+    </control>
+    
+    <!--  ***** SELECTED SERIES *****  -->
+	<control Style="Title">
+      <description>Series Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Watching.Series.Title</label>
+      <visible>Control.IsVisible(1451)</visible>
+    </control>
+	<control Style="View">
+      <description>Episodes</description>
+	  <type>fadelabel</type>
+      <id>0</id>
+	  <label>#Anime3.Watching.Series.EpisodesAvailable Eps.</label>
+      <visible>Control.IsVisible(1451)+string.equals(#Anime3.Watching.Series.EpisodesAvailable)</visible>
+    </control>
+	<!-- Watched Icons -->
+	<control Style="Watched">
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlayunwatched.png</texture>
+		<colordiffuse>ffffffff</colordiffuse>
+		<visible>Control.IsVisible(1451)+string.equals(#Anime3.Watching.Series.LastWatched,-)</visible>
+	</control>
+	<control Style="Watched">
+		<type>image</type>
+		<description>Watched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlaywatched.png</texture>
+		<colordiffuse>#amped.played.color</colordiffuse>
+		<visible>Control.IsVisible(1451)+!string.equals(#Anime3.Watching.Series.LastWatched,-)</visible>
+	</control>
+	<control Style="Align Right">
+		<description>Last Watched</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posY>135</posY>
+		<label>#Anime3.Watching.Series.LastWatched</label>
+		<textcolor>#amped.played.color</textcolor>
+		<visible>Control.IsVisible(1451)+!string.equals(#Anime3.Watching.Series.LastWatched,-)</visible>
+    </control>
+	<control Style="Thumb">
+	  <description>Series Poster</description>
+	  <type>image</type>
+	  <id>60</id>
+	  <texture>#Anime3.Watching.Series.Poster</texture>
+	  <visible>Control.IsVisible(1451)+!control.hasfocus(50)</visible>
+	</control>
+	
+	<!--  ************** SELECTED EPISODE *****************  -->
+	<control Style="Title2">
+      <description>Episode Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Watching.Episode.Title</label>
+      <visible>Control.IsVisible(1451)</visible>
+    </control>
+	<control Style="Thumb">
+	  <description>Big Episode Thumb</description>
+	  <type>image</type>
+	  <id>67</id>
+	  <texture>#Anime3.Watching.Episode.Image</texture>
+	  <visible>Control.IsVisible(1451)+control.hasfocus(50)</visible>
+	</control>
+	<control Style="Plot List">
+	  <description>Episode Plot</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <label>#Anime3.Watching.Episode.Overview</label>
+	  <visible>Control.IsVisible(1451)</visible>
+	</control>
+	<control Style="Logos">
+	  <type>image</type>
+	  <description>Logos</description>
+	  <id>66</id>
+	  <height>32</height>
+	  <texture>#Anime3.Watching.Episode.Logos</texture>
+	  <keepaspectratio>yes</keepaspectratio>
+	  <spaceBetweenItems>2</spaceBetweenItems>
+	  <visible>Control.IsVisible(1451)</visible>
+	</control>
+	<control Style="Ticker">
+		<description>Episode Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<label>| #(iif(neq(#Anime3.Watching.Episode.RunTime,''),'#Anime3.Watching.Episode.RunTime mn | ',''))#(iif(neq(#Anime3.Watching.Episode.AirDate,''),'Aired: #Anime3.Watching.Episode.AirDate | ',''))#(iif(neq(#Anime3.Watching.Episode.FileInfo,''),#Anime3.Watching.Episode.FileInfo,''))</label>
+	  <visible>Control.IsVisible(1451)</visible>
+	</control>
+  </controls>
+</window>

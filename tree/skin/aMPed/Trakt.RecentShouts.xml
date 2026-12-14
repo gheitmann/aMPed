@@ -55,7 +55,7 @@
       <description>Love Icon</description>
       <type>image</type>
       <id>1</id>
-      <height>25</height>
+      <height>37</height>
 	  <keepaspectratio>yes</keepaspectratio>
       <texture>#Trakt.Shout.UserRating.png</texture>
       <visible>!string.equals(#Trakt.Shout.UserRating,false)</visible>
@@ -74,7 +74,7 @@
 		  <description>listcontrol</description>
 		  <type>listcontrol</type>
 		  <id>50</id>
-          <height>300</height>
+          <height>450</height>
 		  <spaceBetweenItems>2</spaceBetweenItems>
 		  <onleft>2</onleft>
 		  <onright>2</onright>
@@ -126,9 +126,9 @@
       <id>0</id>
       <label>#(iif(eq(#Trakt.User.FullName,''),'#Trakt.User.Username','#Trakt.User.FullName')) | #Trakt.User.Location</label>
       <type>label</type>
-      <posX>250</posX>
-      <posY>495</posY>
-      <width>893</width>
+      <posX>375</posX>
+      <posY>742</posY>
+      <width>1339</width>
       <textcolor>ff6FAFE1</textcolor>
       <font>font13</font>
       <visible>!string.equals(#Trakt.User.JoinDate,)</visible>

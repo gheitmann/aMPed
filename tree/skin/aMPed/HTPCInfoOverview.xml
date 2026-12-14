@@ -8,10 +8,10 @@
 			<description>Machine</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>150</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>225</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_computer.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -21,8 +21,8 @@
 			<description>Machine</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>130</posY>
+			<posX>450</posX>
+			<posY>195</posY>
 			<label>Machine:</label>
             <align>right</align>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -32,8 +32,8 @@
 			<description>Machine Name</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>110</posY>
+			<posX>450</posX>
+			<posY>165</posY>
 			<label>:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -44,7 +44,7 @@
 			<description>Machine Name Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>130</posY>
+			<posY>195</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.MachineName</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -53,8 +53,8 @@
 			<description>Model</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>160</posY>
+			<posX>450</posX>
+			<posY>240</posY>
 			<label>Model:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -65,7 +65,7 @@
 			<description>Model Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>160</posY>
+			<posY>240</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Model (#HTPCInfo.MotherboardManufacturer), #HTPCInfo.SystemType</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -74,8 +74,8 @@
 			<description>BIOS</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>190</posY>
+			<posX>450</posX>
+			<posY>285</posY>
 			<label>BIOS:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -86,7 +86,7 @@
 			<description>BIOS Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>190</posY>
+			<posY>285</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.BIOSManufacturer, #HTPCInfo.BIOSDescription</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -95,8 +95,8 @@
 			<description>Processor</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>220</posY>
+			<posX>450</posX>
+			<posY>330</posY>
 			<label>Processor:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -107,7 +107,7 @@
 			<description>Processor Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.ProcessorCount Processor(s) (#HTPCInfo.ProcessorManufacturer), #HTPCInfo.ProcessorDescription</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -116,8 +116,8 @@
 			<description>User Name</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>250</posY>
+			<posX>450</posX>
+			<posY>375</posY>
 			<label>User Name:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -128,7 +128,7 @@
 			<description>User Name Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>250</posY>
+			<posY>375</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.UserName (#HTPCInfo.UserDomainName)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -139,10 +139,10 @@
 			<description>OS</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>290</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>435</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/#HTPCInfo.OSVersionImage</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -152,8 +152,8 @@
 			<description>OS</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>290</posY>
+			<posX>450</posX>
+			<posY>435</posY>
 			<label>OS:</label>
             <align>right</align>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -163,8 +163,8 @@
 			<description>OS Version</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>240</posY>
+			<posX>450</posX>
+			<posY>360</posY>
 			<label>Ver:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -175,7 +175,7 @@
 			<description>OS Version Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>290</posY>
+			<posY>435</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.OSDescription (#HTPCInfo.OSVersionName)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -186,10 +186,10 @@
 			<description>System</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>335</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>502</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_system.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -199,8 +199,8 @@
 			<description>System</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>330</posY>
+			<posX>450</posX>
+			<posY>495</posY>
 			<label>System:</label>
             <align>right</align>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -210,8 +210,8 @@
 			<description>Uptime</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>270</posY>
+			<posX>450</posX>
+			<posY>405</posY>
 			<label>Up:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -222,7 +222,7 @@
 			<description>Uptime Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>330</posY>
+			<posY>495</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Uptime #HTPCInfo.UpdateTime</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -231,8 +231,8 @@
 			<description>CPU Usage</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>370</posY>
+			<posX>450</posX>
+			<posY>555</posY>
 			<label>CPU Usage:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -243,7 +243,7 @@
 			<description>CPU Usage Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>370</posY>
+			<posY>555</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.ProcessorUsage</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -252,8 +252,8 @@
 			<description>Memory Usage</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>400</posY>
+			<posX>450</posX>
+			<posY>600</posY>
 			<label>Memory Usage:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -264,7 +264,7 @@
 			<description>Memory Usage Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>400</posY>
+			<posY>600</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.MemoryAvailable / #HTPCInfo.MemoryPhysical (#HTPCInfo.PagefileUsed Pagefile Usage)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -273,8 +273,8 @@
 			<description>Disk Usage</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>430</posY>
+			<posX>450</posX>
+			<posY>645</posY>
 			<label>Disk Usage:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -285,7 +285,7 @@
 			<description>Disk Usage Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>430</posY>
+			<posY>645</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Drive1Name #HTPCInfo.Drive1FreeSpace / #HTPCInfo.Drive1Size (#HTPCInfo.Drive1PercentFreeSpace free, #HTPCInfo.Drive1PercentUsedSpace used)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -294,7 +294,7 @@
 			<description>Disk Usage Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>460</posY>
+			<posY>690</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.Drive2Name #HTPCInfo.Drive2FreeSpace / #HTPCInfo.Drive2Size (#HTPCInfo.Drive2PercentFreeSpace free, #HTPCInfo.Drive2PercentUsedSpace used)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -303,7 +303,7 @@
 			<description>Disk Usage Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>490</posY>
+			<posY>735</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.DiskRead read/#HTPCInfo.DiskReadPeak% | #HTPCInfo.DiskWrite write/#HTPCInfo.DiskWritePeak%</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -314,10 +314,10 @@
 			<description>Network</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>535</posY>
-			<width>40</width>
-			<height>40</height>
+			<posX>45</posX>
+			<posY>802</posY>
+			<width>60</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>HTPCInfo/htpcinfo_networkcard.png</texture>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -327,8 +327,8 @@
 			<description>Network</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>530</posY>
+			<posX>450</posX>
+			<posY>795</posY>
 			<label>Network:</label>
             <align>right</align>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)+Control.hasfocus(5051)</visible>
@@ -338,8 +338,8 @@
 			<description>Network</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>425</posY>
+			<posX>450</posX>
+			<posY>637</posY>
 			<label>:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -350,7 +350,7 @@
 			<description>Network Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>530</posY>
+			<posY>795</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.NetworkWorkgroup, Server Mode #HTPCInfo.NetworkServerModeIsEnabled</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -359,8 +359,8 @@
 			<description>Internal/External IP</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>560</posY>
+			<posX>450</posX>
+			<posY>840</posY>
 			<label>IP:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -371,7 +371,7 @@
 			<description>Internal/External Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>560</posY>
+			<posY>840</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.NetworkIPv4Address1 / #HTPCInfo.NetworkExternalIPAddress (IPv6 support #HTPCInfo.NetworkIPv6Enabled)</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
@@ -380,8 +380,8 @@
 			<description>Network Traffic</description>
 			<type>label</type>
 			<id>1</id>
-			<posX>300</posX>
-			<posY>590</posY>
+			<posX>450</posX>
+			<posY>885</posY>
 			<label>Traffic:</label>
 			<textcolor>ff808080</textcolor>
             <align>right</align>
@@ -392,7 +392,7 @@
 			<description>Network Traffic Value</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>590</posY>
+			<posY>885</posY>
 			<font>font14</font>
 			<label>#HTPCInfo.NetworkSent sent / #HTPCInfo.NetworkReceived received</label>
 			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>

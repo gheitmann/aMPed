@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2012</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <!-- ********** Station Header **********-->
+        <control>
+			<description>Dummy GFX-Heading "menu" text label</description>
+            <type>label</type>
+            <id>5</id>
+            <posX>134</posX>
+            <posY>1580</posY>
+            <width>240</width>
+            <label>924</label>
+            <font>font16</font>
+            <textalign>centered</textalign>
+            <textcolor>#amped.textf.color</textcolor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+				<description>background image</description>
+				<type>image</type>
+				<id>0</id>
+				<posY>190</posY>
+				<height>385</height>
+				<texture>context_background.png</texture>
+			</control>
+			<control Style="Title Label">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>4</id>
+				<label>181</label>
+				<posY>215</posY>
+				<height>35</height>
+				<font>font16</font>
+			</control>
+			<control Style="Dialog List">
+				<description>options listcontrol</description>
+				<type>listcontrol</type>
+				<id>3</id>
+				<IconXOff>-30</IconXOff>
+                <IconYOff>5</IconYOff>
+				<onleft>666</onleft>
+				<onright>35</onright>
+			</control>
+	  </control>
+		<control Style="Center">
+			<description>Exit button</description>
+			<type>button</type>
+			<id>2</id>
+			<posY>545</posY>
+			<textureFocus>dialogue_shutdown_focus.png</textureFocus>
+			<textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<onleft>666</onleft>
+			<onright>35</onright>
+			<onup>3</onup>
+			<ondown>3</ondown>
+			<colordiffuse>#amped.text1f.color</colordiffuse>
+			<animation effect="zoom" start="100,100" end="115,115" time="100">focus</animation>
+			<animation effect="zoom" start="115,115" end="100,100" time="300">unfocus</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BH Button 4">
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ddffffff</dimColor>
+			<posY>545</posY>
+			<layout>StackLayout(128,Horizontal,true)</layout>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<id>666</id>
+				<description>TVwishList</description>
+				<type>button</type>
+				<width>32</width>
+				<height>32</height>
+				<textureFocus>TvWishList.Icon.png</textureFocus>
+				<textureNoFocus>TvWishList.Icon.png</textureNoFocus>
+				<keepaspectratio>yes</keepaspectratio>
+				<align>center</align>
+				<label>-</label>
+				<onleft>35</onleft>
+				<onright>2</onright>
+				<onup>3</onup>
+				<ondown>3</ondown>
+				<hyperlink>70943675</hyperlink>
+				<hyperlinkParameter>#(switch(
+				eq(#currentmoduleid,'600'), 'NEWTVWISH//TITLE=#TV.Guide.Title//SERIESNUMBER=#TV.Guide.Episode',
+				eq(#currentmoduleid,'602'), 'NEWTVWISH//TITLE=#TV.View.title',
+				eq(#currentmoduleid,'9811'), 'NEWTVWISH//TITLE=#TVSeries.Series.Pretty_Name',
+				eq(#currentmoduleid,'6'), 'NEWTVWISH//TITLE=#selecteditem',
+				eq(1,1), 'NEWTVWISH//TITLE=#selecteditem'
+				))</hyperlinkParameter>
+				<colordiffuse>#amped.border.color</colordiffuse>
+				<animation effect="zoom" start="100,100" end="115,115" time="100">focus</animation>
+				<animation effect="zoom" start="115,115" end="100,100" time="300">unfocus</animation>
+				<visible>plugin.isenabled(TvWishListMP)+[window.isvisible(600)|window.isvisible(601)|window.isvisible(602)|window.isvisible(603)|window.isvisible(9811)|[window.isvisible(6)+string.equals(#selecteditem2)]]</visible>
+			</control>
+			<control>
+				<description>Settings button</description>
+				<type>button</type>
+				<id>35</id>
+				<width>32</width>
+				<height>32</height>
+				<textureFocus>dialogue_settings_focus.png</textureFocus>
+				<textureNoFocus>dialogue_settings_nofocus.png</textureNoFocus>
+				<label>-</label>
+				<hyperlink>700</hyperlink>
+				<onleft>2</onleft>
+				<onright>666</onright>
+				<onup>3</onup>
+				<ondown>3</ondown>
+				<visible>window.isvisible(600)|window.isvisible(762)</visible>
+				<keepaspectratio>yes</keepaspectratio>
+				<align>center</align>
+				<colordiffuse>#amped.border.color</colordiffuse>
+				<animation effect="zoom" start="100,100" end="115,115" time="100">focus</animation>
+				<animation effect="zoom" start="115,115" end="100,100" time="300">unfocus</animation>
+			</control>
+		</control>
+    </controls>
+</window>

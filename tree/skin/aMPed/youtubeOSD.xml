@@ -8,8 +8,8 @@
 		<description>Dummy Control for Widescreen</description>
 		<type>label</type>
 		<id>10101</id>
-		<posX>180</posX>
-        <posY>1690</posY>
+		<posX>270</posX>
+        <posY>2535</posY>
         <label>#amped.screensize</label>
         <visible>string.equals(#amped.screensize,16x9)</visible>
 	</control>
@@ -17,8 +17,8 @@
             <description>background</description>
             <type>image</type>
             <posX>0</posX>
-			<posY>300</posY>
-			<height>430</height>
+			<posY>450</posY>
+			<height>645</height>
             <texture>overlay_bottom.png</texture>
 			<colordiffuse>#amped.overlay.color</colordiffuse>
             <animation effect="fade" time="250">visiblechange</animation>
@@ -28,8 +28,8 @@
 			<description>background</description>
 			<type>image</type>
 			<posX>0</posX>
-			<posY>300</posY>
-			<height>430</height>
+			<posY>450</posY>
+			<height>645</height>
 			<texture>overlay_bottom.png</texture>
 			<colordiffuse>#amped.overlay.color</colordiffuse>
 			<visible>Control.isvisible(302)|Control.isvisible(304)|Control.isvisible(305)</visible>
@@ -40,9 +40,9 @@
             <description>Artist Image</description>
             <type>image</type>
             <id>102</id>
-			<posY>510</posY>
-			<width>200</width>
-			<height>200</height>
+			<posY>765</posY>
+			<width>300</width>
+			<height>300</height>
             <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Artist.Image</texture>
 			<border></border>
             <centered>yes</centered>
@@ -60,14 +60,14 @@
 			<description>Artist / Video Title</description>
             <id>36</id>
             <type>textboxscrollup</type>
-            <posY>560</posY>
+            <posY>840</posY>
             <label>#Play.Current.Title</label>
 			<animation effect="slide" time="250" end="0,-60" condition="![Control.HasFocus(213)|Control.HasFocus(210)|Control.HasFocus(211)|Control.HasFocus(212)|Control.HasFocus(214)|Control.HasFocus(215)|Control.HasFocus(997)|Control.HasFocus(998)|Control.HasFocus(220)|Control.HasFocus(218)|Control.HasFocus(221)]">conditional</animation>
         </control>
         <control Style="Imagelist">
             <type>imagelist</type>
             <id>1</id>
-            <posY>605</posY>
+            <posY>907</posY>
             <subitems>
 				<subitem>starbad.png</subitem>
 				<subitem>stargood.png</subitem>
@@ -83,7 +83,7 @@
 			<description>Detail ticker</description>
             <type>textboxscrollup</type>
 			<id>1</id>
-            <posY>590</posY>
+            <posY>885</posY>
 			<label>#(iif(neq(#Youtube.fm.NowPlaying.Video.PublishDate,' '),'#Youtube.fm.NowPlaying.Video.PublishDate | ',''))#(iif(neq(#Youtube.fm.NowPlaying.Video.Autor,' '),'#Youtube.fm.NowPlaying.Video.Autor | ',''))</label>
 			<textalign>center</textalign>
 			<visible>!Control.isvisible(700)+!Control.isvisible(800)+!Control.isvisible(500)</visible>
@@ -93,7 +93,7 @@
 			<id>118</id>
 			<description>Next Video Title / Artist Title Value</description>
             <type>textboxscrollup</type>
-			<posY>625</posY>
+			<posY>937</posY>
 			<label>#Youtube.fm.Next.Artist.Name - #Youtube.fm.Next.Video.Title</label>
             <textcolor>#amped.text2nf.color</textcolor>
 			<visible>[control.hasfocus(213)|control.hasfocus(1237)]+!string.equals(#Youtube.fm.Next.Video.Title,)</visible>
@@ -104,9 +104,9 @@
             <description>Runtime</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>70</posX>
-            <posY>520</posY>
-			<width>160</width>
+            <posX>105</posX>
+            <posY>780</posY>
+			<width>240</width>
 			<label>#Youtube.fm.NowPlaying.Video.Duration #(L(2998))</label>
 			<align>left</align>
 			<textcolor>#amped.textdim.color</textcolor>
@@ -121,9 +121,9 @@
 			<id>172</id>
 			<description>Playing Next Label</description>
 			<type>fadelabel</type>
-			<posX>90</posX>
-            <posY>675</posY>
-			<width>75</width>
+			<posX>135</posX>
+            <posY>1012</posY>
+			<width>112</width>
 			<label>209</label>
             <align>right</align>
 			<textcolor>#amped.text2f.color</textcolor>            
@@ -132,10 +132,10 @@
             <description>Video Image</description>
             <type>image</type>
             <id>0</id>
-            <posX>30</posX>
-            <posY>520</posY>
-			<width>160</width>
-			<height>190</height>
+            <posX>45</posX>
+            <posY>780</posY>
+			<width>240</width>
+			<height>285</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Video.Image</texture>
@@ -148,10 +148,10 @@
             <description>Video Fanart</description>
             <type>image</type>
             <id>0</id>
-            <posX>30</posX>
-            <posY>520</posY>
-			<width>160</width>
-			<height>190</height>
+            <posX>45</posX>
+            <posY>780</posY>
+			<width>240</width>
+			<height>285</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture mask="Picturethumbmask.png">#Youtube.fm.NowPlaying.Video.FanArt</texture>
@@ -177,9 +177,9 @@
 			<type>image</type>
 			<id>1</id>
 			<posX>0</posX>
-			<posY>505</posY>
-			<width>70</width>
-			<height>110</height>
+			<posY>757</posY>
+			<width>105</width>
+			<height>165</height>
 			<texture>#header.hover</texture>
             <keepaspectratio>yes</keepaspectratio>
 			<valign>top</valign>
@@ -189,7 +189,7 @@
 	<control Style="Dialog Text">
 		<description>Logos group</description>
 		<type>group</type>
-		<posY>55</posY>
+		<posY>82</posY>
 		<layout>StackLayout(2,Horizontal,true)</layout>
 		<dimColor>ddffffff</dimColor>
 		<animation effect="fade" time="250">visiblechange</animation>
@@ -198,8 +198,8 @@
 			<description>HD Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<width>58</width>
-			<height>40</height>
+			<width>87</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>                   
 			<texture>Logos\hd.png</texture>
 			<visible>string.equals(#Youtube.fm.NowPlaying.Video.IsHD,True)</visible>      	        
@@ -208,8 +208,8 @@
 			<description>SD Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<width>58</width>
-			<height>40</height>
+			<width>87</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>                  
 			<texture>Logos\sd.png</texture>	  
 			<visible>!string.equals(#Youtube.fm.NowPlaying.Video.IsHD,True)</visible>      	        
@@ -218,7 +218,7 @@
 			<description>IsDownloaded Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<width>28</width>
+			<width>42</width>
 			<keepaspectratio>yes</keepaspectratio>                            
 			<texture>isupdate.png</texture>
 			<valign>middle</valign>
@@ -228,7 +228,7 @@
 			<description>Downloading Notification Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<width>28</width>
+			<width>42</width>
 			<keepaspectratio>yes</keepaspectratio>                            
 			<texture>isupdate.png</texture>
 			<valign>middle</valign>

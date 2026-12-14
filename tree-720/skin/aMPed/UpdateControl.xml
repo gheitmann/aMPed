@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7984</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <define>#header.label:Update Control</define>
+    <define property="true">#header.hover:hover_updatecontrol.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
+    <define>#itemtext:#UpdateControl.AvailableUpdateSelectionCount/#UpdateControl.AvailableUpdateCount selected</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text nomenu nolist nofanart</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+
+		<!-- *** Item Selection Text *** -->
+		<control Style="Title2">
+			<type>textboxscrollup</type>
+			<description>Title</description>
+			<id>1</id>
+			<posY>45</posY>
+			<textcolor>#amped.textf.color</textcolor>
+			<label>#UpdateControl.UpdateTitle</label>
+		</control>
+		<!-- *** Item Selection Image *** -->
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>110</posY> 
+			<height>30</height>
+			<align>center</align>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#UpdateControl.UpdateSeverityImage</texture>
+			<visible>!string.equals(#UpdateControl.UpdateTitle, )</visible>
+		</control>
+		<!-- *** Action *** -->
+        <control Style="Align Right">
+			<description>Action</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posY>130</posY>
+			<width>500</width>
+			<label>#UpdateControl.Action</label>
+		</control>
+
+		<!-- *** Menu *** -->
+		<control Style="Menu Group">
+			<description>Buttons</description>
+			<type>group</type>
+			<posY>150</posY>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<visible>[!control.hasfocus(50)+!control.hasfocus(4444)]|control.isvisible(10101)</visible>
+			<control>
+				<description>Show Updates</description>
+				<type>button</type>
+				<id>2</id>
+				<label>Show installed updates</label>
+				<onup>7</onup>
+				<ondown>3</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Search Update</description>
+				<type>button</type>
+				<id>3</id>
+				<label>Search for avilable updates</label>
+				<onup>2</onup>
+				<ondown>8</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Filter Update</description>
+				<type>checkbutton</type>
+				<id>8</id>
+				<label>Filter update(s)</label>
+				<onup>3</onup>
+				<ondown>4</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Install Update</description>
+				<type>button</type>
+				<id>4</id>
+				<label>Install update(s)</label>
+				<onup>8</onup>
+				<ondown>5</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Restore Points</description>
+				<type>checkbutton</type>
+				<id>5</id>
+				<label>Restore Points</label>
+				<onup>4</onup>
+				<ondown>6</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Reboot</description>
+				<type>button</type>
+				<id>6</id>
+				<label>Reboot</label>
+				<onup>5</onup>
+				<ondown>7</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+			<control>
+				<description>Clean</description>
+				<type>button</type>
+				<id>7</id>
+				<label>Clean distribution folder</label>
+				<onup>6</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+			</control>
+		</control>
+
+		<!-- *** Update list *** -->
+        <control Style="Plot List">
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<posY>150</posY>
+			<height>380</height>
+			<textXOff>4</textXOff>
+			<IconYOff>4</IconYOff>
+			<spaceBetweenItems>1</spaceBetweenItems>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<visible allowhiddenfocus="true">Control.HasFocus(50)|control.isvisible(10101)</visible>
+			<animation effect="fade" time="250" reversible="true">visiblechange</animation>
+		</control>
+
+		<!-- *** Progress *** -->
+		<control Style="Align Right">
+			<type>label</type>
+			<id>0</id>
+			<posY>635</posY>
+			<label>Progress: #UpdateControl.DownloadOverallProgress%, #UpdateControl.InstallOverallProgress% done.</label>
+			<visible>!string.equals(#UpdateControl.DownloadOverallProgress,0)</visible>
+		</control>
+
+		<!-- *** Item Selection Size *** -->
+		<control Style="Ticker">
+			<type>fadelabel</type>
+			<description>Count</description>
+			<id>0</id>
+			<posY>635</posY>
+			<label>#UpdateControl.AvailableUpdateSelectionSize selected</label>
+			<visible>!string.equals(#UpdateControl.AvailableUpdateCount,0)</visible>
+		</control>
+
+        <control Style="Plot List">
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<textcolor>#amped.text2f.color</textcolor>
+			<label>#UpdateControl.UpdateDescription</label>
+		</control>
+        <control Style="Tagline">
+			<type>textboxscrollup</type>
+			<description>Update Info</description>
+			<id>0</id>
+			<posY>670</posY>
+			<label>#UpdateControl.UpdateDate, #UpdateControl.UpdateSize, #UpdateControl.UpdateSeverity, #UpdateControl.UpdateType (#UpdateControl.UpdateInstallType)</label>
+			<visible>!string.equals(#UpdateControl.UpdateTitle, )</visible>
+		</control>
+	</controls>
+</window>

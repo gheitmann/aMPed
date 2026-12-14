@@ -122,7 +122,7 @@
             <description>Video Thumb - List Layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>260</posY>
+            <posY>390</posY>
             <keepaspectratio>yes</keepaspectratio>
             <texture>#selectedthumb</texture>
             <visible>facadeview.list</visible>
@@ -135,7 +135,7 @@
 			<description>Video Thumb - Big List layout</description>
             <id>1</id>
             <type>image</type>
-            <posY>220</posY>
+            <posY>330</posY>
             <texture>#selectedthumb</texture>
 			<visible>facadeview.album+[Control.HasFocus(50)|control.hasfocus(4444)]</visible>
 			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
@@ -152,7 +152,7 @@
             <description>Channel Logo</description>
             <type>image</type>
             <id>1</id>
-			<posY>530</posY>
+			<posY>795</posY>
             <texture>#Radio.RecordedTV.thumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -160,8 +160,8 @@
             <description>Current program channel</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posY>640</posY>
-            <width>330</width>
+            <posY>960</posY>
+            <width>495</width>
             <label>#Radio.RecordedTV.Channel</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -172,8 +172,8 @@
             <description>genre</description>
             <type>label</type>
             <id>0</id>
-            <posY>670</posY>
-            <width>330</width>
+            <posY>1005</posY>
+            <width>495</width>
             <label>#Radio.RecordedTV.Genre</label>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
@@ -183,8 +183,8 @@
             <description>record pin</description>
             <type>image</type>
             <id>31</id>
-            <posX>440</posX>
-            <posY>670</posY>
+            <posX>660</posX>
+            <posY>1005</posY>
             <texture>tvguide_record_button.png</texture>
             <visible>no</visible>
         </control>
@@ -192,9 +192,9 @@
 			<description>Disk used</description>
 			<type>label</type>
 			<id>0</id>
-			<posX>280</posX>
-			<posY>635</posY>
-			<width>680</width>
+			<posX>420</posX>
+			<posY>952</posY>
+			<width>1020</width>
 			<label>HDD #Radio.RecordedTV.Diskinfo.PercentageUsed %</label>
 			<textcolor>#amped.text2f.color</textcolor>
 			<visible>#Radio.RecordedTV.Diskinfo.PercentageUsed</visible>
@@ -203,10 +203,10 @@
 			<description>Disk used</description>
 			<type>progress</type>
 			<id>0</id>
-			<posX>30</posX>
-			<posY>640</posY>
-			<width>230</width>
-			<height>25</height>
+			<posX>45</posX>
+			<posY>960</posY>
+			<width>345</width>
+			<height>37</height>
 			<label>#TV.RecordedTV.Diskinfo.PercentageUsed</label>
 			<texturebg>osd_progress_background.png</texturebg>
 			<onlymidtexture>yes</onlymidtexture>
@@ -219,4 +219,4 @@
 		</control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

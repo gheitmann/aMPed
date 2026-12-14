@@ -88,10 +88,10 @@
             <description>Statistics Background</description>
             <type>image</type>
             <id>0</id>
-			<posX>430</posX>
-			<posY>390</posY>
-            <width>470</width>
-            <height>250</height>
+			<posX>645</posX>
+			<posY>585</posY>
+            <width>705</width>
+            <height>375</height>
             <texture>background_textbox.png</texture>
 			<colordiffuse>#amped.border.color</colordiffuse>
         </control>
@@ -99,8 +99,8 @@
 			<description>Movies Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>530</posX>
-			<posY>410</posY>
+			<posX>795</posX>
+			<posY>615</posY>
 			<label>Movies</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -108,8 +108,8 @@
 			<description>Shows Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>640</posX>
-			<posY>410</posY>
+			<posX>960</posX>
+			<posY>615</posY>
 			<label>Shows</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -117,8 +117,8 @@
 			<description>Episodes Label</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>750</posX>
-			<posY>410</posY>
+			<posX>1125</posX>
+			<posY>615</posY>
 			<label>Episodes</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -126,9 +126,9 @@
 			<description>Library Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>532</posX>
-			<posY>390</posY>
-			<height>40</height>
+			<posX>798</posX>
+			<posY>585</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktCollectionIcon.png</texture>
 		</control>    
@@ -136,33 +136,33 @@
 			<description>Movies in Library</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>610</posX>
-			<posY>395</posY>
+			<posX>915</posX>
+			<posY>592</posY>
 			<label>#Trakt.Statistics.Movies.Library</label>
 		</control>
 		<control>
 			<description>Shows in Library</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>395</posY>
+			<posX>1065</posX>
+			<posY>592</posY>
 			<label>#Trakt.Statistics.Shows.Library</label>
 		</control>
 		<control>
 			<description>Episodes in Library</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>710</posX>
-			<posY>395</posY>
+			<posX>1065</posX>
+			<posY>592</posY>
 			<label>#Trakt.Statistics.Episodes.Library</label>
 		</control> -->
 		<control>
 			<description>Collection Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>463</posX>
-			<posY>445</posY>
-			<height>35</height>
+			<posX>694</posX>
+			<posY>667</posY>
+			<height>52</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktCollectionIcon.png</texture>
 		</control>    
@@ -170,33 +170,33 @@
 			<description>Movies in Collection</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>445</posY>
+			<posX>810</posX>
+			<posY>667</posY>
 			<label>#Trakt.Statistics.Movies.Collection</label>
 		</control>
 		<control>
 			<description>Shows in Collection</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>650</posX>
-			<posY>445</posY>
+			<posX>975</posX>
+			<posY>667</posY>
 			<label>#Trakt.Statistics.Shows.Collection</label>
 		</control>
 		<control>
 			<description>Episodes in Collection</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>760</posX>
-			<posY>445</posY>
+			<posX>1140</posX>
+			<posY>667</posY>
 			<label>#Trakt.Statistics.Episodes.Collection</label>
 		</control>
 		<control>
 			<description>Watched Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>460</posX>
-			<posY>475</posY>
-			<height>40</height>
+			<posX>690</posX>
+			<posY>712</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityWatched.png</texture>
 		</control>
@@ -204,33 +204,33 @@
 			<description>Movies Watched</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>480</posY>
+			<posX>810</posX>
+			<posY>720</posY>
 			<label>#Trakt.Statistics.Movies.Watched</label>
 		</control>
 		<control>
 			<description>Shows Watched</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>650</posX>
-			<posY>480</posY>
+			<posX>975</posX>
+			<posY>720</posY>
 			<label>#Trakt.Statistics.Shows.Watched</label>
 		</control>
 		<control>
 			<description>Episodes Watched</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>760</posX>
-			<posY>480</posY>
+			<posX>1140</posX>
+			<posY>720</posY>
 			<label>#Trakt.Statistics.Episodes.Watched</label>
 		</control>
 		<control>
 			<description>Loved Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>460</posX>
-			<posY>510</posY>
-			<height>40</height>
+			<posX>690</posX>
+			<posY>765</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityLove.png</texture>
 		</control>    
@@ -238,33 +238,33 @@
 			<description>Movies Loved</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>515</posY>
+			<posX>810</posX>
+			<posY>772</posY>
 			<label>#Trakt.Statistics.Movies.Loved</label>
 		</control>
 		<control>
 			<description>Shows Loved</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>650</posX>
-			<posY>515</posY>
+			<posX>975</posX>
+			<posY>772</posY>
 			<label>#Trakt.Statistics.Shows.Loved</label>
 		</control>
 		<control>
 			<description>Episodes Loved</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>760</posX>
-			<posY>515</posY>
+			<posX>1140</posX>
+			<posY>772</posY>
 			<label>#Trakt.Statistics.Episodes.Loved</label>
 		</control>
 		<control>
 			<description>Hated Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>460</posX>
-			<posY>545</posY>
-			<height>40</height>
+			<posX>690</posX>
+			<posY>817</posY>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityHate.png</texture>
 		</control>    
@@ -272,33 +272,33 @@
 			<description>Movies Hated</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>550</posY>
+			<posX>810</posX>
+			<posY>825</posY>
 			<label>#Trakt.Statistics.Movies.Hated</label>
 		</control>
 		<control>
 			<description>Shows Hated</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>650</posX>
-			<posY>550</posY>
+			<posX>975</posX>
+			<posY>825</posY>
 			<label>#Trakt.Statistics.Shows.Hated</label>
 		</control>
 		<control>
 			<description>Episodes Hated</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>760</posX>
-			<posY>550</posY>
+			<posX>1140</posX>
+			<posY>825</posY>
 			<label>#Trakt.Statistics.Episodes.Hated</label>
 		</control>
 		<control>
 			<description>Shout Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>463</posX>
-			<posY>585</posY>
-			<height>35</height>
+			<posX>694</posX>
+			<posY>877</posY>
+			<height>52</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Trakt\traktActivityShout.png</texture>
 		</control>    
@@ -306,32 +306,32 @@
 			<description>Movie Shouts</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>540</posX>
-			<posY>585</posY>
+			<posX>810</posX>
+			<posY>877</posY>
 			<label>#Trakt.Statistics.Movies.Shouts</label>
 		</control>
 		<control>
 			<description>Shows Shouts</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>650</posX>
-			<posY>585</posY>
+			<posX>975</posX>
+			<posY>877</posY>
 			<label>#Trakt.Statistics.Shows.Shouts</label>
 		</control>
 		<control>
 			<description>Episode Shouts</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>760</posX>
-			<posY>585</posY>
+			<posX>1140</posX>
+			<posY>877</posY>
 			<label>#Trakt.Statistics.Episodes.Shouts</label>
 		</control>
         <control>
           <description>Friends txt</description>
           <type>fadelabel</type>
           <id>1</id>
-          <posX>690</posX>
-          <posY>635</posY>
+          <posX>1035</posX>
+          <posY>952</posY>
           <label>#Trakt.Translation.Friends.Label</label>
           <align>right</align>
           <textcolor>#amped.text2nf.color</textcolor>
@@ -341,8 +341,8 @@
           <description>Friends</description>
           <type>fadelabel</type>
           <id>1</id>
-          <posX>710</posX>
-          <posY>635</posY>
+          <posX>1065</posX>
+          <posY>952</posY>
           <label>#Trakt.Statistics.Friends</label>
           <visible>!string.equals(#Trakt.Statistics.Friends,)</visible>
         </control>
@@ -350,9 +350,9 @@
 			<description>Friends Icon</description>
 			<type>image</type>
 			<id>1</id>
-			<posX>534</posX>
-			<posY>590</posY>
-			<height>35</height>
+			<posX>801</posX>
+			<posY>885</posY>
+			<height>52</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>MyFilms\Persons.png</texture>
 			<visible>!string.equals(#Trakt.Statistics.Friends,)</visible>
@@ -361,8 +361,8 @@
 			<description>Friends Count</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posX>610</posX>
-			<posY>590</posY>
+			<posX>915</posX>
+			<posY>885</posY>
 			<label>#Trakt.Statistics.Friends</label>
 		</control> -->
 	</control>
@@ -379,8 +379,8 @@
           <description>Episodes txt</description>
           <type>label</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>425</posY>
+          <posX>570</posX>
+          <posY>637</posY>
           <font>font12</font>
           <label>#Trakt.Translation.Episodes.Label</label>
           <textcolor>#amped.text2nf.color</textcolor>
@@ -390,9 +390,9 @@
           <description>Separator Line</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>450</posY>
-          <width>700</width>
+          <posX>570</posX>
+          <posY>675</posY>
+          <width>1050</width>
           <height>1</height>
           <texture>hbar1white.png</texture>
           <colordiffuse>60ffffff</colordiffuse>
@@ -402,9 +402,9 @@
           <description>Episodes Watched Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>455</posY>
-          <height>40</height>
+          <posX>570</posX>
+          <posY>682</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityWatched.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Episodes.WatchedUnique,)</visible>
@@ -413,8 +413,8 @@
           <description>Episodes Watched Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>430</posX>
-          <posY>460</posY>
+          <posX>645</posX>
+          <posY>690</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Episodes.WatchedUnique)))</label>
           <textcolor>ivory</textcolor>
           <visible>!string.equals(#Trakt.Statistics.Episodes.WatchedUnique,)</visible>
@@ -423,9 +423,9 @@
           <description>Episodes Collected Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>550</posX>
-          <posY>460</posY>
-          <height>35</height>
+          <posX>825</posX>
+          <posY>690</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktCollectionIcon.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Collection,)</visible>
@@ -434,8 +434,8 @@
           <description>Episodes Collected Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>600</posX>
-          <posY>460</posY>
+          <posX>900</posX>
+          <posY>690</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Episodes.Collection)))</label>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Collection,)</visible>
         </control>
@@ -443,9 +443,9 @@
           <description>Episodes Loved Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>720</posX>
-          <posY>455</posY>
-          <height>40</height>
+          <posX>1080</posX>
+          <posY>682</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityLove.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Loved,)</visible>
@@ -454,8 +454,8 @@
           <description>Episodes Loved Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>770</posX>
-          <posY>460</posY>
+          <posX>1155</posX>
+          <posY>690</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Episodes.Loved)))</label>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Loved,)</visible>
         </control>
@@ -463,9 +463,9 @@
           <description>Episodes Shouts Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>890</posX>
-          <posY>460</posY>
-          <height>35</height>
+          <posX>1335</posX>
+          <posY>690</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityShout.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Shouts,)</visible>
@@ -474,8 +474,8 @@
           <description>Episodes Shouts Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>940</posX>
-          <posY>460</posY>
+          <posX>1410</posX>
+          <posY>690</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Episodes.Shouts)))</label>
           <visible>!string.equals(#Trakt.Statistics.Episodes.Shouts,)</visible>
         </control>
@@ -484,8 +484,8 @@
           <description>Shows txt</description>
           <type>label</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>490</posY>
+          <posX>570</posX>
+          <posY>735</posY>
           <label>#Trakt.Translation.Series.Label</label>
           <font>font12</font>
           <textcolor>#amped.text2nf.color</textcolor>
@@ -495,9 +495,9 @@
           <description>Separator Line</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>515</posY>
-          <width>700</width>
+          <posX>570</posX>
+          <posY>772</posY>
+          <width>1050</width>
           <height>1</height>
           <texture>hbar1white.png</texture>
           <colordiffuse>60ffffff</colordiffuse>
@@ -507,9 +507,9 @@
           <description>Shows Watched Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>520</posY>
-          <height>40</height>
+          <posX>570</posX>
+          <posY>780</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityWatched.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Shows.Watched,)</visible>
@@ -518,8 +518,8 @@
           <description>Shows Watched Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>430</posX>
-          <posY>525</posY>
+          <posX>645</posX>
+          <posY>787</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Shows.Watched)))</label>
           <visible>!string.equals(#Trakt.Statistics.Shows.Watched,)</visible>
         </control>
@@ -527,9 +527,9 @@
           <description>Shows Collected Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>550</posX>
-          <posY>525</posY>
-          <height>35</height>
+          <posX>825</posX>
+          <posY>787</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktCollectionIcon.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Shows.Collection,)</visible>
@@ -538,8 +538,8 @@
           <description>Shows Collected Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>600</posX>
-          <posY>525</posY>
+          <posX>900</posX>
+          <posY>787</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Shows.Collection)))</label>
           <visible>!string.equals(#Trakt.Statistics.Shows.Collection,)</visible>
         </control>
@@ -547,9 +547,9 @@
           <description>Shows Loved Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>720</posX>
-          <posY>520</posY>
-          <height>40</height>
+          <posX>1080</posX>
+          <posY>780</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityLove.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Shows.Loved,)</visible>
@@ -558,8 +558,8 @@
           <description>Shows Loved Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>770</posX>
-          <posY>525</posY>
+          <posX>1155</posX>
+          <posY>787</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Shows.Loved)))</label>
           <textcolor>ivory</textcolor>
           <visible>!string.equals(#Trakt.Statistics.Shows.Loved,)</visible>
@@ -568,9 +568,9 @@
           <description>Shows Shouts Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>890</posX>
-          <posY>525</posY>
-          <height>35</height>
+          <posX>1335</posX>
+          <posY>787</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityShout.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Shows.Shouts,)</visible>
@@ -579,8 +579,8 @@
           <description>Shows Shouts Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>940</posX>
-          <posY>525</posY>
+          <posX>1410</posX>
+          <posY>787</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Shows.Shouts)))</label>
           <visible>!string.equals(#Trakt.Statistics.Shows.Shouts,)</visible>
         </control>
@@ -589,8 +589,8 @@
           <description>Movies txt</description>
           <type>label</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>555</posY>
+          <posX>570</posX>
+          <posY>832</posY>
           <label>#Trakt.Translation.Movies.Label</label>
           <font>font12</font>
           <textcolor>#amped.text2nf.color</textcolor>
@@ -600,9 +600,9 @@
           <description>Separator Line</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>583</posY>
-          <width>700</width>
+          <posX>570</posX>
+          <posY>874</posY>
+          <width>1050</width>
           <height>1</height>
           <texture>hbar1white.png</texture>
           <colordiffuse>60ffffff</colordiffuse>
@@ -612,9 +612,9 @@
           <description>Movies Watched Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>380</posX>
-          <posY>585</posY>
-          <height>40</height>
+          <posX>570</posX>
+          <posY>877</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityWatched.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Movies.Watched,)</visible>
@@ -623,8 +623,8 @@
           <description>Movies Watched Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>430</posX>
-          <posY>590</posY>
+          <posX>645</posX>
+          <posY>885</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Movies.Watched)))</label>
           <visible>!string.equals(#Trakt.Statistics.Movies.Watched,)</visible>
         </control>
@@ -632,9 +632,9 @@
           <description>Movies Collected Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>550</posX>
-          <posY>590</posY>
-          <height>35</height>
+          <posX>825</posX>
+          <posY>885</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktCollectionIcon.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Movies.Collection,)</visible>
@@ -643,8 +643,8 @@
           <description>Movies Collected Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>600</posX>
-          <posY>590</posY>
+          <posX>900</posX>
+          <posY>885</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Movies.Collection)))</label>
           <textcolor>ivory</textcolor>
           <visible>!string.equals(#Trakt.Statistics.Movies.Collection,)</visible>
@@ -653,9 +653,9 @@
           <description>Movies Loved Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>720</posX>
-          <posY>585</posY>
-          <height>40</height>
+          <posX>1080</posX>
+          <posY>877</posY>
+          <height>60</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityLove.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Movies.Loved,)</visible>
@@ -664,8 +664,8 @@
           <description>Movies Loved Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>770</posX>
-          <posY>590</posY>
+          <posX>1155</posX>
+          <posY>885</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Movies.Loved)))</label>
           <visible>!string.equals(#Trakt.Statistics.Movies.Loved,)</visible>
         </control>
@@ -673,9 +673,9 @@
           <description>Movies Shouts Icon</description>
           <type>image</type>
           <id>1</id>
-          <posX>890</posX>
-          <posY>590</posY>
-          <height>35</height>
+          <posX>1335</posX>
+          <posY>885</posY>
+          <height>52</height>
           <keepaspectratio>yes</keepaspectratio>
           <texture>Trakt\traktActivityShout.png</texture>
           <visible>!string.equals(#Trakt.Statistics.Movies.Shouts,)</visible>
@@ -684,8 +684,8 @@
           <description>Movies Shouts Value</description>
           <type>label</type>
           <id>1</id>
-          <posX>940</posX>
-          <posY>590</posY>
+          <posX>1410</posX>
+          <posY>885</posY>
           <label>#(string.format('{0:#,0}', cint(#Trakt.Statistics.Movies.Shouts)))</label>
           <visible>!string.equals(#Trakt.Statistics.Movies.Shouts,)</visible>
         </control>

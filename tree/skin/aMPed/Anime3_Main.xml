@@ -25,7 +25,7 @@
 	<control Style="Watched">
       <description>Button group</description>
       <type>group</type>
-	  <width>450</width>
+	  <width>675</width>
 	  <layout>StackLayout(10,Horizontal,true)</layout>
       <dimColor>ffffffff</dimColor>
 	  <animation effect="fade" time="200">WindowOpen</animation>
@@ -34,8 +34,8 @@
             <description>Fave Icon (List View)</description>
             <id>601</id>
             <type>image</type>
-            <width>30</width>
-            <height>30</height>
+            <width>45</width>
+            <height>45</height>
             <texture>Anime2_heart1_48.png</texture>
 			<valign>top</valign>
             <visible>Control.IsVisible(1245)+!control.isvisible(1250)</visible>
@@ -44,8 +44,8 @@
             <description>Exclamation Icon (Missing Episodes)</description>
             <id>602</id>
             <type>image</type>
-            <width>30</width>
-            <height>30</height>
+            <width>45</width>
+            <height>45</height>
             <texture>Anime2_ex_48.png</texture>
             <visible>Control.IsVisible(1246)+!control.isvisible(1250)</visible>
 			<valign>top</valign>
@@ -66,9 +66,9 @@
             <description>Group Count in Group View</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posX>50</posX>
-            <posY>635</posY>
-            <width>340</width>
+            <posX>75</posX>
+            <posY>952</posY>
+            <width>510</width>
 			<label>Group count: #Anime3.GroupFilter.GroupCount</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font14</font>
@@ -81,10 +81,10 @@
             <description>Unwatched Icon (Series)</description>
             <type>image</type>
             <id>1</id>
-            <posX>20</posX>
-            <posY>643</posY>
-            <height>20</height>
-            <width>20</width>
+            <posX>30</posX>
+            <posY>964</posY>
+            <height>30</height>
+            <width>30</width>
             <texture>tvseries_UnWatched.png</texture>
             <textalign>right</textalign>
             <colordiffuse>#amped.text2f.color</colordiffuse>
@@ -96,9 +96,9 @@
             <description>Series Episode Count (Series)</description>
             <type>fadelabel</type>
             <id>0</id>
-            <posX>50</posX>
-            <posY>635</posY>
-            <width>340</width>
+            <posX>75</posX>
+            <posY>952</posY>
+            <width>510</width>
             <label>#Anime3.SeriesGroup.EpisodeCountUnwatched/#Anime3.SeriesGroup.EpisodeCountNormal</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font14</font>
@@ -153,8 +153,8 @@
           <description>group element</description>
           <id>28</id>
           <layout>StackLayout</layout>
-          <posX>30</posX>
-          <posY>110</posY>
+          <posX>45</posX>
+          <posY>165</posY>
       <control>
           <id>50</id>
           <description>composite control consisting of a list control and a thumbnail panel</description>
@@ -397,8 +397,8 @@
 			<control Style="Dialog Bg">
                 <type>image</type>
                 <id>0</id>
-                <posY>410</posY>
-				<height>200</height>
+                <posY>615</posY>
+				<height>300</height>
                 <texture>osd_bg.png</texture>
 				<visible>Control.IsVisible(3463)</visible>
             </control>
@@ -406,7 +406,7 @@
 				<description>Find Label</description>
 				<type>label</type>
 				<id>0</id>
-				<posY>440</posY>
+				<posY>660</posY>
 				<label>Find: #Anime3.FindText</label>
 				<font>font16</font>
 				<visible>Control.IsVisible(3463)</visible>
@@ -415,7 +415,7 @@
 				<description>Find description *-key (T9)</description>
 				<type>fadelabel</type>
 				<id>0</id>
-				<posY>470</posY>
+				<posY>705</posY>
 				<label>*=#Anime3.FindAsteriskMode #=#Anime3.FindSharpMode</label>
 				<textcolor>#amped.text2f.color</textcolor>
 				<visible>Control.IsVisible(3463)+Control.IsVisible(3464)</visible>
@@ -424,7 +424,7 @@
 				<description>Find description C+W-key (text)</description>
 				<type>fadelabel</type>
 				<id>0</id>
-				<posY>500</posY>
+				<posY>750</posY>
 				<textcolor>#amped.text2f.color</textcolor>
 				<label>C+W=Start Word (#Anime3.FindStartWord) TAB=Next Match</label>
 				<visible>Control.IsVisible(3463)+Control.IsVisible(3465)</visible>
@@ -433,7 +433,7 @@
 				<description>Find description C+M-key</description>
 				<type>label</type>
 				<id>0</id>
-				<posY>530</posY>
+				<posY>795</posY>
 				<textcolor>#amped.text2f.color</textcolor>
 				<label>C+M=Mode (#Anime3.FindMode)</label>
 				<visible>Control.IsVisible(3463)</visible>
@@ -445,10 +445,10 @@
             <description>Big Episode Thumb</description>
             <type>image</type>
             <id>67</id>
-            <posX>35</posX>
-            <posY>255</posY>
-            <width>300</width>
-            <height>180</height>
+            <posX>52</posX>
+            <posY>382</posY>
+            <width>450</width>
+            <height>270</height>
             <keepaspectratio>yes</keepaspectratio>
 			<centered>yes</centered>
             <texture>#Anime3.Episode.Image</texture>

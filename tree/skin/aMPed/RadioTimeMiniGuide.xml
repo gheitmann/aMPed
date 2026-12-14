@@ -14,7 +14,7 @@
             <type>image</type>
             <id>0</id>
             <texture>black.png</texture>
-            <height>720</height>
+            <height>1080</height>
 			<centered>yes</centered>
             <colordiffuse>60ffffff</colordiffuse>
         </control>
@@ -22,15 +22,15 @@
             <description>dialog background</description>
             <type>image</type>
             <id>0</id>
-            <posY>140</posY>
-            <height>420</height>
+            <posY>210</posY>
+            <height>630</height>
             <texture>context_background.png</texture>
         </control>
 		<control Style="Plot Icons">
             <description>Heading text label</description>
             <type>fadelabel</type>
             <id>4</id>
-            <posY>165</posY>
+            <posY>247</posY>
             <label>#(L(10105)) #time</label>
 			<font>font16</font>
 			<shadowAngle>45</shadowAngle>
@@ -44,9 +44,9 @@
             <description>groups spin control</description>
             <type>spincontrol</type>
             <id>36</id>
-            <posY>175</posY>
-			<width>22</width>
-			<height>22</height>
+            <posY>262</posY>
+			<width>33</width>
+			<height>33</height>
             <showrange>no</showrange>
             <orientation>horizontal</orientation>
             <textureUp>arrow_round_right_nofocus.png</textureUp>
@@ -65,7 +65,7 @@
             <description>exit button</description>
             <type>button</type>
             <id>34</id>
-            <posY>535</posY>
+            <posY>802</posY>
             <textureFocus>dialogue_shutdown_focus.png</textureFocus>
             <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -81,10 +81,10 @@
             <description>list to show channels without channel state logos</description>
             <type>listcontrol</type>
             <id>35</id>
-            <posY>225</posY>
-            <width>520</width>
-            <height>320</height>
-            <textureHeight>55</textureHeight>
+            <posY>337</posY>
+            <width>780</width>
+            <height>480</height>
+            <textureHeight>82</textureHeight>
             <textvisible2>yes</textvisible2>
             <textvisible3>yes</textvisible3>
             <textXOff>5</textXOff>
@@ -99,8 +99,8 @@
             <PinIconYOff>1</PinIconYOff>
             <PinIconWidth>47</PinIconWidth>
             <PinIconHeight>52</PinIconHeight>
-            <itemWidth>30</itemWidth>
-            <itemHeight>30</itemHeight>
+            <itemWidth>45</itemWidth>
+            <itemHeight>45</itemHeight>
             <spaceBetweenItems>2</spaceBetweenItems>
             <scrollOffset>2</scrollOffset>
             <onleft>36</onleft>
@@ -110,9 +110,9 @@
             <description>list to show channels with channel state logos</description>
             <type>listcontrol</type>
             <id>37</id>
-            <posY>225</posY>
-            <width>520</width>
-            <height>320</height>
+            <posY>337</posY>
+            <width>780</width>
+            <height>480</height>
             <textvisible2>yes</textvisible2>
             <textvisible3>yes</textvisible3>
             <textXOff>5</textXOff>
@@ -127,11 +127,11 @@
             <PinIconYOff>1</PinIconYOff>
             <PinIconWidth>47</PinIconWidth>
             <PinIconHeight>52</PinIconHeight>
-            <itemWidth>35</itemWidth>
-            <itemHeight>35</itemHeight>
+            <itemWidth>52</itemWidth>
+            <itemHeight>52</itemHeight>
             <spaceBetweenItems>2</spaceBetweenItems>
             <scrollOffset>2</scrollOffset>
-            <textureHeight>55</textureHeight>
+            <textureHeight>82</textureHeight>
             <keepaspectratio>no</keepaspectratio>
             <onleft>36</onleft>
             <onright>34</onright>

@@ -22,7 +22,7 @@
 			<description>timezone description label</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>670</posY>
+			<posY>1005</posY>
 			<align>center</align>
 			<label>#WorldWeather.LocationTimezoneDescription</label>
 			<visible>string.equals(#WorldWeather.View,GeoClock)+!string.equals(#WorldWeather.ImageGeoClock, )</visible>

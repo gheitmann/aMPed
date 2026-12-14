@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>112015</id>
+  <defaultcontrol>30</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define property="true">#header.hover:hover_mvCentral.png</define>
+    <define>#header.label:#mvCentral.Settings.HomeScreenName - SmartDJ</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Blue Abstract.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:nolist</define>
+	<controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<control Style="Backdrop Overlay">
+			<description>Image Overlay</description>
+			<id>0</id>
+			<type>image</type>
+			<texture>backdrop_overlay.png</texture>
+			<colordiffuse>#amped.overlay.color</colordiffuse>
+			<visible>control.hasfocus(50)</visible>
+		</control>
+        <import>common.window.backdrop.overlays.xml</import>
+
+	<!-- <control Style="Title">
+		<description>Artist Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#selecteditem</label>
+	</control>
+	<control Style="Title2">
+		<description>Video Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.ArtistName</label>
+	</control> -->
+	<control Style="Title">
+		<description>Song Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<posY>40</posY>
+		<font>font18</font>
+		<label>#selecteditem</label>
+	</control>
+	<control Style="Title">
+		<description>Artist Name</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<posY>80</posY>
+		<font>font16</font>
+		<textcolor>#amped.text2f.color</textcolor>
+		<label>#mvCentral.ArtistName</label>
+	</control>
+	<control Style="Imagelist">
+		<type>imagelist</type>
+		<id>1</id>
+		<subitems>
+			<subitem>starbad.png</subitem>
+			<subitem>stargood.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<imagesToDraw>10</imagesToDraw>
+		<percentage>#mvCentral.Track.Rating</percentage>
+		<visible>!string.equals(#mvCentral.Track.Rating,0)</visible>
+	</control>
+	<control Style="Tagline">
+		<description>Duration</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.Duration</label>
+		<visible>!facadeview.playlist</visible>
+   </control>
+
+	<!-- Watched Icons -->
+	<control Style="Watched">
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlaywatched.png</texture>
+		<colordiffuse>#amped.played.color</colordiffuse>
+		<visible>string.equals(#iswatched,yes)</visible>
+	</control>
+	<control Style="Watched">
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>0</id>
+		<texture>MyFilms\overlayunwatched.png</texture>
+		<colordiffuse>ffffffff</colordiffuse>
+		<visible>!string.equals(#iswatched,yes)</visible>
+	</control>
+
+    <!-- # Artists/Videos in Playlist -->
+	<control Style="Title Label">
+		<type>label</type>
+		<description>Number Artists\Videos Label</description>
+		<id>37</id>
+		<posY>670</posY>
+		<label></label>
+		<font>font14</font>
+		<textcolor>99dddddd</textcolor>
+    </control>
+
+	<control Style="Info">
+		<type>button</type>
+		<description>Info Button</description>
+		<visible>Control.hasfocus(50)</visible>
+	</control>
+    <!-- Menu Buttons -->
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>20</defaultcontrol>
+            <onexit>50</onexit>
+			<visible>[Control.HasFocus(20)|Control.HasFocus(21)|Control.HasFocus(22)|Control.HasFocus(23)|Control.HasFocus(24)]</visible>
+			<animation effect="fade" time="250">Visiblechange</animation>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+				<layout>StackLayout(2,Vertical,true)</layout>
+				<visible>[Control.HasFocus(20)|Control.HasFocus(21)|Control.HasFocus(22)|Control.HasFocus(23)|Control.HasFocus(24)]</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+				<animation effect="fade" time="200">WindowOpen</animation>
+				<animation effect="fade" time="200">WindowClose</animation>
+				<control>
+					<description>Mode</description>
+					<type>button</type>
+					<id>20</id>
+					<label>-</label>
+					<onleft>50</onleft>
+					<onright>30</onright>
+					<ondown>21</ondown>
+					<onup>24</onup>
+				</control>
+				<control>
+					<description>Play Generated Playlist</description>
+					<type>button</type>
+					<id>21</id>
+					<onleft>50</onleft>
+					<onright>30</onright>
+					<ondown>22</ondown>
+					<onup>20</onup>
+					<label>208</label>
+				</control>
+				<control>
+					<description>Save Generated Playlist</description>
+					<type>button</type>
+					<id>22</id>
+					<onleft>50</onleft>
+					<onright>30</onright>
+					<ondown>23</ondown>
+					<onup>21</onup>
+					<label>190</label>
+				</control>                
+				<control>
+					<description>Shuffle Playlist</description>
+					<type>checkbutton</type>
+					<id>23</id>
+					<onleft>50</onleft>
+					<onright>30</onright>
+					<ondown>24</ondown>
+					<onup>22</onup>
+					<label>191</label>
+				</control>                
+				<control>
+					<description>Playlist</description>
+					<type>button</type>
+					<id>24</id>
+					<onleft>50</onleft>
+					<onright>30</onright>
+					<ondown>20</ondown>
+					<onup>23</onup>
+					<label>136</label>
+				</control>                
+			</control>       
+		</control>
+    
+		<!-- View Level -->
+		<control Style="View">
+			<description>Artists View Lists</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<label>#mvCentral.SmartDJ.Mode</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+			<visible>[Control.HasFocus(30)|Control.HasFocus(31)|Control.HasFocus(32)|Control.HasFocus(33)|Control.HasFocus(34)|Control.HasFocus(35)|Control.HasFocus(50)]</visible>
+		</control>
+		<!-- Selection Buttons -->
+		<control Style="Menu Group">
+			<type>group</type>
+			<description>group element</description>
+			<layout>StackLayout(2,Vertical,true)</layout>
+            <dimColor>99ffffff</dimColor>
+			<visible>[Control.HasFocus(30)|Control.HasFocus(31)|Control.HasFocus(32)|Control.HasFocus(33)|Control.HasFocus(34)|Control.HasFocus(35)|Control.HasFocus(50)]</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		<control>
+			<description>Genre/Custom1 Button</description>
+			<type>button</type>
+			<id>30</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>35</onup>
+			<ondown>31</ondown>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Tag/Custom2 Button</description>
+			<type>button</type>
+			<id>31</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>30</onup>
+			<ondown>32</ondown>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Style/Custom3 Button</description>
+			<type>button</type>
+			<id>32</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>31</onup>
+			<ondown>33</ondown>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Tone/Custom4 Button</description>
+			<type>button</type>
+			<id>33</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>32</onup>
+			<ondown>34</ondown>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Composer/Custom5 Button</description>
+			<type>button</type>
+			<id>34</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>33</onup>
+			<ondown>35</ondown>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Keyword/Custom6 Button</description>
+			<type>button</type>
+			<id>35</id>
+			<onleft>20</onleft>
+			<onright>50</onright>
+			<onup>34</onup>
+			<ondown>30</ondown>
+			<label>-</label>
+		</control>
+	</control>
+
+    <!-- List Control -->
+    <control>
+		<description>group element</description>
+		<type>group</type>
+		<control>
+			<id>50</id>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+			<animation effect="fade" time="250">Focus</animation>
+			<animation effect="fade" time="250">UnFocus</animation>
+			<visible>!Control.hasfocus(4444)</visible>
+			<control Style="Plot Media">
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<posY>180</posY>
+				<height>480</height>
+				<onleft>30</onleft>
+				<onright>4444</onright>
+			</control>       
+		</control>
+    </control>
+	<control Style="Thumb">
+		<description>Selected Thumb</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#selectedthumb</texture>
+	</control>
+
+	<!-- :: Composer Info :: -->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>Control.hasfocus(4444)+!string.equals(#mvCentral.Composers,)</visible>
+        </control>
+        <control Style="Actors List">
+            <description>Actors</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#mvCentral.Composers</label>
+            <visible>Control.hasfocus(4444)</visible>
+        </control>
+	<control Style="Plot List">
+		<description>Track Info</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<label>#mvCentral.TrackInfo</label>
+		<visible>Control.hasfocus(4444)</visible>
+   </control>
+	<import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>748</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Argus #(L(100748))</define>
+    <define>#selecteditem:#selecteditem</define>
+    <define>#itemcount:#itemcount</define>
+    <define property="true">#header.hover:hover_Argus.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tv.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(350))</define>
+    <define>#topitem:#itemcount #(L(350))</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+	    <!-- Required Control, Displays offscreen -->
+        <control>
+			<description>Current program title (dummy)</description>
+            <type>fadelabel</type>
+            <id>13</id>
+            <posX>1595</posX>
+            <posY>1500</posY>
+            <width>460</width>
+            <height>48</height>
+            <label />
+            <font>font14</font>
+            <textcolor>#amped.textf.color</textcolor>
+        </control>
+        <control>
+			<description>upcoming episodes label (dummy)</description>
+            <type>label</type>
+            <id>11</id>
+            <posX>30</posX>
+            <posY>1400</posY>
+            <label>1041</label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <visible>Control.HasFocus(10)</visible>
+        </control>
+        <control Style="Title">
+            <description>Current program title</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+		<control Style="Tagline">
+            <description>Current program time (Displayed)</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem2</label>
+			<visible>string.equals(#selecteditem2)+Control.hasfocus(4444)</visible>
+        </control>
+		<control Style="Title2">
+            <description>upcoming episodes label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#(L(1203))</label>
+			<visible>Control.hasfocus(10)</visible>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<onup>10</onup>
+			<ondown>10</ondown>
+			<onleft>10</onleft>
+			<onright>10</onright>
+			<visible>Control.HasFocus(10)</visible>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>10</onexit>
+			<control Style="Menu Group">
+                <type>group</type>
+                <description>group element</description>
+                <id>24</id>
+				<posY>190</posY>
+                <layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.HasFocus(10)+!Control.hasfocus(4444)</visible>
+                <control>
+                    <description>Record</description>
+                    <type>button</type>
+                    <id>2</id>
+                    <label />
+                    <onup>9</onup>
+                    <ondown>3</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+                <control>
+                    <description>Priority</description>
+                    <type>button</type>
+                    <id>3</id>
+                    <label>991</label>
+                    <onup>2</onup>
+                    <ondown>4</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+                <control>
+                    <description>Keep</description>
+                    <type>button</type>
+                    <id>4</id>
+                    <label>1042</label>
+                    <onup>3</onup>
+                    <ondown>5</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+                <control>
+                    <description>Only new episodes</description>
+                    <type>checkbutton</type>
+                    <id>5</id>
+                    <label>Only new episodes</label>
+                    <textcolor>White</textcolor>
+                    <colordiffuse>White</colordiffuse>
+                    <!--<disabledcolor>#60ffffff</disabledcolor>-->
+                    <onup>4</onup>
+                    <ondown>8</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+                <control>
+                    <description>PreRecord</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label>1444</label>
+                    <onup>5</onup>
+                    <ondown>9</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+                <control>
+                    <description>PostRecord</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>1445</label>
+                    <onup>8</onup>
+                    <ondown>2</ondown>
+                    <onright>10</onright>
+                    <onleft>10</onleft>
+                </control>
+            </control>
+		</control>
+		<control>
+            <description>group element</description>
+            <type>group</type>
+            <animation effect="fade" time="200">WindowOpen</animation>
+            <animation effect="fade" time="200">WindowClose</animation>
+            <control>
+                <description>listcontrol</description>
+                <type>listcontrol</type>
+                <id>10</id>
+				<textXOff>10</textXOff>
+				<posY>180</posY>
+                <textvisible1>no</textvisible1>
+                <textvisible2>no</textvisible2>
+                <textvisible3>yes</textvisible3>
+				<textcontent3>#selecteditem2</textcontent3>
+				<textXOff3>40</textXOff3>
+                <textXOff2>400</textXOff2>
+                <textcolor2>ffdddddd</textcolor2>
+                <onleft>2</onleft>
+                <onright>4444</onright>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+            </control>
+		</control>
+        <control Style="Plot List">
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>15</id>
+			<label>#TV.Guide.Description</label>
+			<seperator>____________________________</seperator>
+			<visible>Control.HasFocus(4444)</visible>
+		</control>
+       <!-- <control>
+            <description>Current program time (Dummy)</description>
+            <type>label</type>
+            <id>14</id>
+            <posX>1500</posX>
+            <posY>1200</posY>
+            <label/>
+            <align>left</align>
+            <textcolor>#amped.text2f.color</textcolor>
+        </control> -->
+		<control Style="Align Right">
+            <description>Current program channel</description>
+            <type>fadelabel</type>
+            <id>16</id>
+            <posY>640</posY>
+            <width>330</width>
+            <label></label>
+            <textcolor>#amped.text2f.color</textcolor>
+            <visible>!Player.hasmedia</visible>
+        </control>
+		<control Style="Logo">
+            <description>Channel Logo</description>
+            <type>image</type>
+            <id>1</id>
+			<posY>530</posY>
+            <texture>#selectedthumb</texture>
+            <visible>!Player.hasmedia</visible>
+        </control>
+		<control Style="Align Right">
+            <description>genre</description>
+            <type>label</type>
+            <id>17</id>
+            <posY>670</posY>
+            <width>400</width>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

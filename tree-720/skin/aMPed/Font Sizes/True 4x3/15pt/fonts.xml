@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<fonts>
+    <!-- This file contains all the fonts used by the skin. Each font can be configured seperately and uses the 
+       following format format: 
+        <font>
+                <name>name of font used in the skin .xml files</name>
+                <filename>name of the font</filename>
+                <height>height of the font</height>
+                <bold>[yes|no]</bold>
+                <italic>[yes|no]</italic>
+                <start>start character (numeric) default : 0</start>
+                <end>end character (numeric) default : 255</end>
+        </font>
+  !-->
+	<alias>
+	  <name>font10</name>
+	  <fontname>font12</fontname>
+	</alias>
+	<alias>
+	  <name>font11</name>
+	  <fontname>font12</fontname>
+	</alias>
+    <font>
+        <name>font12</name>
+        <filename>Verdana</filename>
+        <height>12</height>
+        <start>0</start>
+        <end>1536</end>
+    </font>
+	<alias>
+	  <name>font13</name>
+	  <fontname>font14</fontname>
+	</alias>
+    <font>
+        <name>font14</name>
+        <filename>Verdana</filename>
+        <height>15</height>
+        <start>0</start>
+        <end>1536</end>
+    </font>
+	<alias>
+	  <name>font15</name>
+	  <fontname>font16</fontname>
+	</alias>
+    <font>
+        <name>font16</name>
+        <filename>Verdana</filename>
+        <height>17</height>
+        <start>0</start>
+        <end>1536</end>
+    </font>
+	<alias>
+	  <name>font17</name>
+	  <fontname>font18</fontname>
+	</alias>
+    <font>
+        <name>font18</name>
+        <filename>Verdana</filename>
+        <height>19</height>
+        <start>0</start>
+        <end>1536</end>
+    </font>
+    <font>
+        <name>font22</name>
+        <filename>Verdana</filename>
+        <height>23</height>
+        <start>0</start>
+        <end>1536</end>
+    </font>
+	<alias>
+	  <name>font9</name>
+	  <fontname>font12</fontname>
+	</alias>
+	<alias>
+	  <name>dingbats</name>
+	  <fontname>font12</fontname>
+	</alias>
+</fonts>

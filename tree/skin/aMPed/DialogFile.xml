@@ -17,30 +17,30 @@
             <control Style="Dialog Left">
 				<type>image</type>
 				<id>100</id>
-				<posY>370</posY>
-				<height>20</height>
+				<posY>555</posY>
+				<height>30</height>
 				<texture>osd_progress_background.png</texture>
 			</control>
             <control Style="Dialog Left">
 				<description>progress control</description>
 				<type>progress</type>
 				<id>20</id>
-				<posY>371</posY>
-				<height>20</height>
+				<posY>556</posY>
+				<height>30</height>
 				<innerheight>12</innerheight>
 			</control>
 		</control>
 		<control Style="Dialog Text">
 			<type>group</type>
 			<description>Button group</description>
-			<posY>420</posY>
+			<posY>630</posY>
 			<layout>StackLayout(40,Horizontal,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<control>
 				<description>Yes button</description>
 				<type>button</type>
 				<id>11</id>
-				<width>115</width>
+				<width>172</width>
 				<textalign>center</textalign>
 				<label>107</label>
 				<onleft>14</onleft>
@@ -54,7 +54,7 @@
 				<description>No button</description>
 				<type>button</type>
 				<id>10</id>
-				<width>115</width>
+				<width>172</width>
 				<textalign>center</textalign>
 				<label>106</label>
 				<onleft>11</onleft>
@@ -68,7 +68,7 @@
 				<description>Cancel button</description>
 				<type>button</type>
 				<id>14</id>
-				<width>115</width>
+				<width>172</width>
 				<textalign>center</textalign>
 				<label>510</label>
 				<onleft>10</onleft>
@@ -82,14 +82,14 @@
 		<control Style="Dialog Narrow">
 			<type>group</type>
 			<description>Button group</description>
-			<posY>460</posY>
+			<posY>690</posY>
 			<layout>StackLayout(10,Horizontal,true)</layout>
 			<dimColor>ffffffff</dimColor>
 			<control>
 				<description>Always</description>
 				<type>button</type>
 				<id>12</id>
-				<width>115</width>
+				<width>172</width>
 				<textalign>center</textalign>
 				<label>511</label>
 				<onleft>13</onleft>
@@ -103,7 +103,7 @@
 				<description>Never</description>
 				<type>button</type>
 				<id>13</id>
-				<width>115</width>
+				<width>172</width>
 				<textalign>center</textalign>
 				<label>512</label>
 				<onleft>12</onleft>
@@ -115,4 +115,4 @@
 			</control>
 		</control>
     </controls>
-</window>
+</window>

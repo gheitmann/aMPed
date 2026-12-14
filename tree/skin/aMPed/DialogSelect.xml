@@ -16,7 +16,7 @@
 			<type>image</type>
 			<id>0</id>
 			<posY>0</posY>
-			<height>720</height>
+			<height>1080</height>
 			<texture>black.png</texture>
 			<keepaspectratio>no</keepaspectratio>
 			<centered>yes</centered>
@@ -34,16 +34,16 @@
 				<description>background image</description>
 				<type>image</type>
 				<id>0</id>
-				<posY>190</posY>
-				<height>390</height>
+				<posY>285</posY>
+				<height>585</height>
 				<texture>context_background.png</texture>
 			</control>
 			<control Style="Title Label">
 				<description>Heading text label</description>
 				<type>label</type>
 				<id>4</id>
-				<posY>215</posY>
-				<height>35</height>
+				<posY>322</posY>
+				<height>52</height>
 				<label>#selecteditem</label>
 				<font>font16</font>
 			</control>
@@ -51,7 +51,7 @@
 				<description>albums listcontrol</description>
 				<type>listcontrol</type>
 				<id>3</id>
-				<posY>260</posY>
+				<posY>390</posY>
 				<onleft>5</onleft>
 				<onright>5</onright>
 				<animation effect="fade" time="250">WindowOpen</animation>
@@ -63,8 +63,8 @@
 				<id>5</id>
 				  <textalign>center</textalign>
 				  <textYOff>0</textYOff>
-				  <width>180</width>
-				  <posY>525</posY>
+				  <width>270</width>
+				  <posY>787</posY>
 				  <label>368</label>
 				  <onleft>3</onleft>
 				  <onright>3</onright>
@@ -74,4 +74,4 @@
 			</control>
 	  </control>
     </controls>
-</window>
+</window>

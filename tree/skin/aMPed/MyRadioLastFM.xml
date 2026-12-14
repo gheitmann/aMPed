@@ -49,7 +49,7 @@
 			<control Style="Menu Group">
                 <type>group</type>
                 <description>group element</description>
-                <posY>190</posY>
+                <posY>285</posY>
 				<layout>StackLayout(0,Vertical,true)</layout>
 				<visible>!Control.hasfocus(123)+!Control.hasfocus(4444)</visible>
                 <control>
@@ -57,8 +57,8 @@
                     <type>button</type>
                     <id>10</id>
                     <label>34001</label>
-                    <posX>20</posX>
-                    <posY>120</posY>
+                    <posX>30</posX>
+                    <posY>180</posY>
                     <onleft>123</onleft>
                     <onright>123</onright>
                     <onup>107</onup>
@@ -154,7 +154,7 @@
             <type>fadelabel</type>
             <description>Current Stream Label</description>
             <id>0</id>
-            <posY>590</posY>
+            <posY>885</posY>
             <font>font14</font>
             <label>#Play.Current.Lastfm.CurrentStream</label>
             <textcolor>#amped.textdiff.color</textcolor>
@@ -167,7 +167,7 @@
             <type>textboxscrollup</type>
             <description>Current Stream Label</description>
             <id>0</id>
-            <posY>590</posY>
+            <posY>885</posY>
             <font>font14</font>
             <label>#Play.Current.Lastfm.CurrentStream</label>
             <textcolor>#amped.textdiff.color</textcolor>
@@ -182,7 +182,7 @@
             <description>Progress background</description>
             <type>image</type>
             <id>117</id>
-            <height>41</height>
+            <height>61</height>
             <texture>osd_progress_background.png</texture>
             <colordiffuse>ff00FFFF</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -191,7 +191,7 @@
             <type>progress</type>
             <description>track progress</description>
             <id>118</id>
-            <height>10</height>
+            <height>15</height>
             <innerheight>6</innerheight>
 			<label>#percentage</label>
 			<visible>player.hasmedia</visible>
@@ -201,8 +201,8 @@
             <type>label</type>
             <description>PlayTime / track duration</description>
             <id>1</id>
-			<posY>665</posY>
-            <height>30</height>
+			<posY>997</posY>
+            <height>45</height>
             <label>#currentplaytime/#duration</label>
             <textcolor>#amped.textf.color</textcolor>
 			<shadowAngle>45</shadowAngle>
@@ -214,8 +214,8 @@
            <type>label</type>
            <description>similar hint</description>
            <id>443</id>
-           <posX>20</posX>
-           <posY>635</posY>
+           <posX>30</posX>
+           <posY>952</posY>
            <label>34039</label>
            <textcolor>#amped.text2dim.color</textcolor>
            <visible>control.hastext(444)+player.hasmedia</visible>
@@ -224,8 +224,8 @@
             <type>fadelabel</type>
             <description>Similar artists box</description>
             <id>444</id>
-            <posY>635</posY>
-            <height>30</height>
+            <posY>952</posY>
+            <height>45</height>
             <font>font14</font>
             <textcolor>ccffffff</textcolor>
             <label>#Play.Current.Lastfm.SimilarArtists</label>
@@ -235,8 +235,8 @@
            <type>label</type>
            <description>tag hint</description>
            <id>332</id>
-           <posX>20</posX>
-           <posY>670</posY>
+           <posX>30</posX>
+           <posY>1005</posY>
            <label>34041</label>
            <textcolor>#amped.text2dim.color</textcolor>
            <visible>control.hastext(333)+player.hasmedia</visible>
@@ -245,8 +245,8 @@
             <type>fadelabel</type>
             <description>Track tags box</description>
             <id>333</id>
-            <posY>670</posY>
-            <height>30</height>
+            <posY>1005</posY>
+            <height>45</height>
             <font>font14</font>
             <textcolor>ccffffff</textcolor>
             <label>#Play.Current.Lastfm.TrackTags</label>
@@ -257,8 +257,8 @@
 			<type>image</type>
 			<overlay>yes</overlay>
 			<id>0</id>
-			<posX>50</posX>
-			<posY>450</posY>
+			<posX>75</posX>
+			<posY>675</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<valign>bottom</valign>
 			<align>center</align>
@@ -269,8 +269,8 @@
             <type>listcontrol</type>
             <description>current playlist control</description>
             <id>123</id>
-            <posY>200</posY>
-            <height>410</height>
+            <posY>300</posY>
+            <height>615</height>
             <onleft>10</onleft>
             <onright>4444</onright>
 			<animation effect="fade" time="250">Focus</animation>
@@ -301,4 +301,4 @@
 			<animation effect="fade" time="200">WindowClose</animation>
 			</control>
     </controls>
-</window>
+</window>

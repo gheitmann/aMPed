@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>84623</id>
+	<defaultcontrol>912</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:#SubCentral.Header.Label</define>
+    <define property="true">#header.hover:hover_subcentral.png</define>
+    <define>#fanart2:#SubCentral.Search.Media.FanArt</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#itemtext:#selectedindex/#itemcount #itemtype</define>
+    <define>#topitem:#itemcount #itemtype</define>
+    <define property="true">#amped.backdrop.overlay:text nolist nomenu</define>
+	<controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+
+		<!-- Dummy Controls meant for visibility and status purposes. -->
+		<control>
+			<description>Visible when in the main view mode.</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visible when in the file view mode.</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visible when in the manual search mode.</description>
+			<type>label</type>
+			<id>103</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+
+		<!-- Imports for various views of the GUI -->
+		<import>SubCentral.Main.xml</import>
+		<import>SubCentral.Search.xml</import>
+		<import>SubCentral.ModifySearch.xml</import>
+		<!-- TODO MS-->
+		<!--<import>TVSeries.Overlay.xml</import>-->
+
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+				<visible>!control.hasfocus(50)+!control.hasfocus(912)</visible>				
+				<control Style="Menu Group">
+					<description>button group</description>
+					<type>group</type>
+					<layout>StackLayout(0,Vertical,true)</layout>
+					<visible>!control.hasfocus(50)+!control.hasfocus(912)+!control.isvisible(103)</visible>				
+					<control>
+						<description>Cancel Button</description>
+						<type>button</type>
+						<id>202</id>
+						<label>Cancel</label>
+						<onup>205</onup>
+						<ondown>203</ondown>
+						<onleft>912</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Languages Button</description>
+						<type>button</type>
+						<id>203</id>
+						<label>Languages</label>
+						<onup>202</onup>
+						<ondown>204</ondown>
+						<onleft>912</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Modify Search Button</description>
+						<type>button</type>
+						<id>204</id>
+						<label>Modify search</label>
+						<onup>203</onup>
+						<ondown>206</ondown>
+						<onleft>912</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Delete Subtitles Button</description>
+						<type>button</type>
+						<id>206</id>
+						<label>Delete subtitles</label>
+						<onup>204</onup>
+						<ondown>205</ondown>
+						<onleft>912</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Sort</description>
+						<type>sortbutton</type>
+						<id>205</id>
+						<label>Sort</label>
+						<onup>206</onup>
+						<ondown>202</ondown>
+						<onleft>912</onleft>
+						<onright>912</onright>
+					</control>
+				</control>			
+			</control>
+		</control>
+        <import>common.mediaoverlay.xml</import>
+	</controls>
+</window>

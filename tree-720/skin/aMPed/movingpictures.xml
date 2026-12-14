@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the facade view and all gui
+elements that should remain on screen during all or
+multiple view modes.
+-->
+<window>
+    <id>96742</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:-</define>
+    <define>#header.title:Categories</define>
+    <define property="true">#header.hover:hover_moving pictures.png</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <!--
+    This set of defines are read by the plug-in and used to determine aspects of it's behavior. These
+    are parameters to give the skinner a tiny bit more control over the presentation.
+    -->
+    <define>#largeicons.available:true</define>
+    <define>#largeicons.backdrop.used:true</define>
+    <define>#smallicons.available:true</define>
+    <define>#smallicons.backdrop.used:true</define>
+    <define>#list.available:true</define>
+    <define>#list.backdrop.used:true</define>
+    <define>#filmstrip.available:true</define>
+    <define>#filmstrip.backdrop.used:true</define>
+	<define>#coverflow.available:true</define>
+    <define>#coverflow.backdrop.used:true</define>
+    <define>#details.backdrop.used:true</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">movingpictures.fanart.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">movingpictures.fanart.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+        <!-- VIEWS -->
+        <import>movingpictures.list.xml</import>
+        <import>movingpictures.others.xml</import>
+        <import>movingpictures.details.xml</import>
+        <import>movingpictures.facade.xml</import>
+        <import>movingpictures.hiddenmenu.xml</import>
+        <import>movingpictures.mediainfo.xml</import>
+        <import>common.mediaoverlay.xml</import>
+        <!--            :: DUMMY CONTROLS ::             -->
+        <control>
+            <description>Visibile when filtering by watched flag. Only unwatched movies are listed.</description>
+            <type>label</type>
+            <id>8</id>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>0</width>
+        </control>
+        <control>
+            <description>Visibile when the currently selected movie has been watched</description>
+            <type>label</type>
+            <id>9</id>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>0</width>
+        </control>
+        <control>
+            <description>Visibile when filtering by remote control searching.</description>
+            <type>label</type>
+            <id>10</id>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>0</width>
+        </control>
+        <control>
+            <description>Visibile when movies are filtered.</description>
+            <type>image</type>
+            <id>17</id>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <description>Visibile when movie playback has started</description>
+            <type>image</type>
+            <id>18</id>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>1</width>
+        </control>
+        <!--********************* Top Info - Titles/Tagline/Rating Stars**************************-->
+        <control Style="Title">
+            <description>Movie Title</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#MovingPictures.SelectedMovie.title</label>
+            <visible>!Control.IsVisible(51)</visible>
+        </control>
+        <control Style="Title3">
+            <id>0</id>
+            <description>Tagline</description>
+            <type>textboxscrollup</type>
+			<posY>140</posY>
+            <label>#MovingPictures.SelectedMovie.tagline</label>
+            <visible>!Control.IsVisible(51)+![[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(50)]</visible>
+        </control>
+        <control Style="Rating">
+            <description>Rating Stars</description>
+            <type>image</type>
+            <id>101</id>
+            <texture>movingpictures\star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+            <colordiffuse>FFffffff</colordiffuse>
+            <visible>!Control.IsVisible(51)</visible>
+        </control>
+		<!-- Watched Icons -->
+		<control Style="Watched">
+			<type>image</type>
+			<description>UnWatched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlayunwatched.png</texture>
+			<colordiffuse>ffffffff</colordiffuse>
+            <visible>!Control.IsVisible(51)+!Control.isvisible(9)</visible>
+		</control>
+		<control Style="Watched">
+			<type>image</type>
+			<description>Watched Icon</description>
+			<id>0</id>
+			<texture>MyFilms\overlaywatched.png</texture>
+			<colordiffuse>#amped.played.color</colordiffuse>
+            <visible>!Control.IsVisible(51)+Control.isvisible(9)</visible>
+		</control>
+        <!--*** Ticker ***-->
+        <control Style="Ticker">
+            <description>Ticker</description>
+            <type>fadelabel</type>
+            <id>0</id>
+			<label>| #(iif(neq(#MovingPictures.SelectedMovie.runtime.localized.short,''),'#MovingPictures.SelectedMovie.runtime.localized.short min | ',''))#(iif(neq(#MovingPictures.SelectedMovie.year,''),'#MovingPictures.SelectedMovie.year | ',''))#(iif(neq(#MovingPictures.SelectedMovie.certification ,''),'#MovingPictures.SelectedMovie.certification | ',''))#(iif(neq(#MovingPictures.UserMovieSettings.user_rating ,''),'#MovingPictures.Translation.Rated.Label: #MovingPictures.UserMovieSettings.user_rating/5 | ',''))#(iif(neq(#MovingPictures.SelectedMovie.genres,''),'#MovingPictures.SelectedMovie.genres | ',''))#(iif(neq(#MovingPictures.SelectedMovie.language,''),'#MovingPictures.SelectedMovie.language | ',''))#(iif(neq(#MovingPictures.SelectedMovie.directors ,''),'#MovingPictures.Translation.Directors.Label: #MovingPictures.SelectedMovie.directors | ',''))#(iif(neq(#MovingPictures.SelectedMovie.writers,''),'#MovingPictures.Translation.Writers.Label: #MovingPictures.SelectedMovie.writers | ',''))</label>
+            <visible>!Control.IsVisible(51)</visible>
+        </control>
+        <control>
+            <description>Parental Controls Lock Indicator</description>
+            <type>image</type>
+            <id>16</id>
+            <posX>25</posX>
+            <posY>130</posY>
+            <width>30</width>
+            <height>30</height>
+            <texture>lock.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control Style="Background">
+            <description>Current Category</description>
+            <type>label</type>
+            <id>16</id>
+            <posY>10</posY>
+            <font>font14</font>
+            <label>#MovingPictures.CurrentNode.name</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <align>center</align>
+            <visible>[Control.IsVisible(50)|Control.IsVisible(51)]+!Control.IsVisible(17)</visible>
+            <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" time="500" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" time="500" delay="100">WindowClose</animation>
+        </control>
+        <control Style="Background">
+            <description>Current Category / Filter</description>
+            <type>label</type>
+            <id>16</id>
+            <posY>10</posY>
+            <font>font14</font>
+            <label>#MovingPictures.CurrentNode.name / #MovingPictures.Filter.Combined</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <align>center</align>
+            <visible>[Control.IsVisible(50)|Control.IsVisible(51)]+Control.IsVisible(17)</visible>
+            <animation effect="slide" start="0,-200" end="0,0" tween="quadratic" time="500" delay="100">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="0,-200" tween="quadratic" time="500" delay="100">WindowClose</animation>
+        </control>
+        <control Style="Thumb">
+            <description>Default Category Image</description>
+            <id>0</id>
+            <type>image</type>
+			<border texture="">0</border>
+            <texture>MovingPictures\Categories\Movies.png</texture>
+            <visible>Control.IsVisible(51)+!Control.IsVisible(50)+!Control.HasThumb(100)+!Player.hasmedia</visible>
+        </control>
+        <control Style="Thumb">
+            <description>Category Image</description>
+            <id>100</id>
+            <type>image</type>
+			<border texture="">0</border>
+            <texture>MovingPictures\Categories\#MovingPictures.SelectedNode.FileFriendlyName.png</texture>
+            <visible>Control.IsVisible(51)+!Player.hasmedia</visible>
+        </control>
+		<control Style="Title Label">
+            <description>Window Header (Category)</description>
+            <type>label</type>
+            <id>0</id>
+            <label>#selecteditem</label>
+            <visible>Control.IsVisible(51)</visible>
+        </control>
+        <!-- Dim background when movie starts -->
+        <!-- This is to provide feedback to the user something is happening when there are long pauses before playback  -->
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+            <visible>Control.IsVisible(18)+!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+        </control>
+        <control Style="Wait">
+            <description>Working Animation</description>
+            <type>animation</type>
+            <id>13</id>
+        </control>
+    </controls>
+</window>

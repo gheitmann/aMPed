@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2016</id>
+    <defaultcontrol>4</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+        <control Style="Background">
+            <type>image</type>
+            <id>0</id>
+            <posY>0</posY>
+            <height>720</height>
+            <texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+            <colordiffuse>60ffffff</colordiffuse>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control>
+            <type>group</type>
+            <description>group element</description>
+			<dimColor>ffffffff</dimColor>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+                <type>image</type>
+                <id>0</id>
+                <posY>410</posY>
+				<height>200</height>
+                <texture>osd_bg.png</texture>
+            </control>
+			<control Style="Dialog Text">
+                <description>Heading text label</description>
+                <type>label</type>
+                <id>3</id>
+				<posY>440</posY>
+				<height>35</height>
+                <label>181</label>
+                <font>font16</font>
+				<align>center</align>
+            </control>
+            <control Style="Dialog Left">
+                <description>logo</description>
+                <type>image</type>
+                <id>5</id>
+                <posY>480</posY>
+                <width>70</width>
+                <height>70</height>
+                <texture>#thumb</texture>
+				<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
+                <colordiffuse>FFFFFFFF</colordiffuse>
+                <keepaspectratio>yes</keepaspectratio>
+            </control>
+			<control Style="Dialog Narrow">
+                <description>textarea</description>
+                <type>textbox</type>
+                <id>6</id>
+                <posY>480</posY>
+                <height>90</height>
+                <font>font10</font>
+                <spinPosX>500</spinPosX>
+                <spinPosY>530</spinPosY>
+                <onleft>4</onleft>
+                <onright>4</onright>
+                <onup>4</onup>
+                <ondown>4</ondown>
+                <label>-</label>
+            </control>
+            <control Style="Center">
+                <description>OK button</description>
+                <type>button</type>
+                <id>4</id>
+				<posY>570</posY>
+				<width>30</width>
+				<height>30</height>
+                <textureFocus>dialogue_ok_focus.png</textureFocus>
+                <textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
+                <colordiffuse>#amped.text1f.color</colordiffuse>
+                <label>-</label>
+                <onleft>4</onleft>
+                <onright>4</onright>
+                <onup>4</onup>
+                <ondown>4</ondown>
+            </control>
+        </control>
+    </controls>
+</window>

@@ -37,9 +37,9 @@
             <type>label</type>
             <description>Certification</description>
             <id>0</id>
-            <posX>572</posX>
-            <posY>520</posY>
-            <width>116</width>
+            <posX>858</posX>
+            <posY>780</posY>
+            <width>174</width>
             <label>#MovingPictures.SelectedMovie.certification</label>
             <textcolor>#amped.textdiff.color</textcolor>
             <align>center</align>

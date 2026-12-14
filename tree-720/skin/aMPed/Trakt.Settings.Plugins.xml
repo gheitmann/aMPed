@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87273</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<define>#currentmodule:#Trakt.Translation.Plugins.Label</define>
+	<define >#selecteditem:#highlightedbutton</define>
+	<define>#header.label:Trakt #Trakt.Translation.Settings.Label</define>
+	<define property="true">#header.hover:hover_trakt.png</define>
+	<define>#multiimagepath:Plugins</define>
+	<define>#backdrop:animations\Plugins\backdrop_plugins.jpg</define>
+	<define>#itemtext:#selectedindex/#Trakt.Items</define>
+	<define>#topitem:#Trakt.Items</define>
+	<define>#defaultcontrol:2</define>
+	<define>#defaultcontrol.onleft:9996</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <import>common.window.backdrop.overlays.xml</import>
+		<import>Trakt.Common.xml</import>
+	<control Style="Title Label">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<label>#Trakt.Translation.Plugins.Label #Trakt.Translation.Settings.Label</label>
+	</control>
+	<control Style="Menu Group">
+      <type>group</type>
+      <description>group element</description>
+	  <layout>StackLayout(0,Vertical,true)</layout>
+	  <dimColor>00ffffff</dimColor>
+      <control>
+        <description>MP-TVSeries</description>
+        <type>checkbutton</type>
+        <id>2</id>
+        <label>MP-TVSeries</label>
+        <onleft>2</onleft>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>13</onup>
+		<ondown>3</ondown>
+      </control>
+      <control>
+        <description>MovingPictures</description>
+        <type>checkbutton</type>
+        <id>3</id>
+        <label>Moving Pictures</label>
+        <onleft>3</onleft>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>2</onup>
+		<ondown>4</ondown>
+      </control>
+      <control>
+        <description>My Videos</description>
+        <type>checkbutton</type>
+        <id>4</id>
+        <label>My Videos</label>
+        <onleft>4</onleft>
+        <onleft>#defaultcontrol.onleft</onleft>        
+        <onup>3</onup>
+		<ondown>5</ondown>
+		</control>
+      <control>
+        <description>My Films</description>
+        <type>checkbutton</type>
+        <id>5</id>
+        <label>My Films</label>
+        <onleft>5</onleft>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>4</onup>
+        <ondown>6</ondown>        
+      </control>
+      <control>
+        <description>Online Videos</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <label>Online Videos</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>5</onup>
+        <ondown>7</ondown>        
+      </control>
+      <control>
+        <description>Anime</description>
+        <type>checkbutton</type>
+        <id>7</id>
+        <label>Anime</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>6</onup>
+        <ondown>8</ondown>        
+      </control>
+      <control>
+        <description>Recorded TV</description>
+        <type>checkbutton</type>
+        <id>8</id>
+        <label>TV Recordings</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>7</onup>
+        <ondown>9</ondown>        
+      </control>
+      <control>
+        <description>4TR Recorded TV</description>
+        <type>checkbutton</type>
+        <id>9</id>
+        <label>4TR Recordings</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>8</onup>
+        <ondown>12</ondown>        
+      </control>
+      <control>
+        <description>Argus Recorded TV</description>
+        <type>checkbutton</type>
+        <id>12</id>
+        <label>Argus Recordings</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>9</onup>
+        <ondown>10</ondown>        
+      </control>
+      <control>
+        <description>My Live TV</description>
+        <type>checkbutton</type>
+        <id>10</id>
+        <label>My Live TV</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>12</onup>
+        <ondown>11</ondown>        
+      </control>
+      <control>
+        <description>4TR Live TV</description>
+        <type>checkbutton</type>
+        <id>11</id>
+        <label>4TR Live TV</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>10</onup>
+        <ondown>13</ondown>        
+      </control>
+      <control>
+        <description>Argus Live TV</description>
+        <type>checkbutton</type>
+        <id>13</id>
+        <label>Argus Live TV</label>
+        <onleft>#defaultcontrol.onleft</onleft>
+        <onup>11</onup>
+        <ondown>2</ondown>        
+      </control>
+    </control>
+        <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

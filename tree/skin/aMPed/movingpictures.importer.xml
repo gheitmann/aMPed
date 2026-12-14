@@ -28,7 +28,7 @@
 			<description>all files list</description>
 			<type>listcontrol</type>
 			<id>310</id>
-			<width>840</width>
+			<width>1260</width>
 			<textXOff2>830</textXOff2>
 			<textXOff>10</textXOff>
 			<PinIconWidth>30</PinIconWidth>
@@ -42,7 +42,7 @@
 			<description>pending List</description>
 			<type>listcontrol</type>
 			<id>311</id>
-			<width>840</width>
+			<width>1260</width>
 			<textXOff2>830</textXOff2>
 			<textXOff>10</textXOff>
 			<PinIconWidth>30</PinIconWidth>
@@ -56,7 +56,7 @@
 			<description>complete List</description>
 			<type>listcontrol</type>
 			<id>312</id>
-			<width>840</width>
+			<width>1260</width>
 			<textXOff2>830</textXOff2>
 			<textXOff>10</textXOff>
 			<PinIconWidth>30</PinIconWidth>

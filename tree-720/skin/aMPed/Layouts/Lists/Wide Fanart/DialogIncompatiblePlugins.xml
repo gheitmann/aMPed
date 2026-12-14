@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2021</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define>#header.label:Version Compatiblity</define>
+    <define property="true">#header.hover:hover_info.png</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+  <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+	<control Style="Title Label">
+      <id>0</id>
+      <type>label</type>
+      <label>1910</label>
+    </control>
+	<control Style="Thumb">
+      <id>0</id>
+      <type>image</type>
+      <texture>warning-icon.png</texture>
+    </control>
+	<control Style="TV Guide Desc">
+      <id>0</id>
+      <description>dialog line 1</description>
+      <type>textboxscrollup</type>
+      <posX>60</posX>
+      <posY>110</posY>
+	  <height>160</height>
+      <label>#(L(1911))</label>
+      <font>font14</font>
+	  <spinPosY>1530</spinPosY>
+	  <spinCanFocus>no</spinCanFocus> 
+    </control>
+    <control>
+      <id>2</id>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <onleft>3</onleft>
+      <onup>3</onup>
+      <onright>3</onright>
+      <ondown>3</ondown>
+      <posX>60</posX>
+      <posY>260</posY>
+      <height>240</height>
+      <scrollOffset>2</scrollOffset>
+    </control>
+	<control>
+      <id>3</id>
+      <description>Continue button</description>
+      <type>button</type>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <ondown>2</ondown>
+      <onup>2</onup>
+      <posX>60</posX>
+      <posY>635</posY>
+      <label>#(string.formatcount(iif(eq(#countdownseconds,''),0,#countdownseconds), 1912))</label>
+    </control>
+  </controls>
+</window>

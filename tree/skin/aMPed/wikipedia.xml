@@ -38,7 +38,7 @@
             <type>group</type>
             <description>group element</description>
             <layout>StackLayout(0,Vertical,true)</layout>
-            <posY>140</posY>
+            <posY>210</posY>
 			<animation effect="fade" time="200">WindowOpen</animation>
 			<animation effect="fade" time="200">WindowClose</animation>
             <control>
@@ -110,9 +110,9 @@
             <description>Here is the article text displayed</description>
             <type>textbox</type>
             <id>20</id>
-            <posY>135</posY>
+            <posY>202</posY>
             <visible>no</visible>
-            <height>550</height>
+            <height>825</height>
             <spinColor>ffdddddd</spinColor>
             <spinAlign>right</spinAlign>
             <text />
@@ -122,4 +122,4 @@
             <ondown>10</ondown>
          </control>
     </controls>
-</window>
+</window>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+		<!-- Attempt to center widescreen Image in 4:3 -->
+		<control Style="Backdrop">
+		<description>Fan Art</description>
+		<type>image</type>
+		<id>95</id>
+		<texture>#Youtube.fm.Info.Video.FanArt</texture>
+		<animation effect="fade" start="0" end="100" time="250">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+	</control>
+		<control Style="Backdrop">
+		<description>Fan Art</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>#Youtube.fm.NowPlaying.Video.FanArt</texture>
+		<animation effect="fade" start="0" end="100" time="250">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+	</control>
+  </controls>
+</window>

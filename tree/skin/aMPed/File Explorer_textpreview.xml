@@ -19,9 +19,9 @@
        <control Style="Ticker2">
 			<type>textbox</type>
 			<id>2</id>
-			<posY>130</posY>
+			<posY>195</posY>
 		<textcolor>#amped.textnf.color</textcolor>
-			<height>530</height>
+			<height>795</height>
 			<spinPosX>370</spinPosX>
 			<spinPosY>640</spinPosY>
 		</control>

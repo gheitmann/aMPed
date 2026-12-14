@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>10</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:213</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+            <description>BG</description>
+            <type>image</type>
+            <id>1</id>
+            <height>720</height>
+        </control>
+		<control Style="Background">
+            <description>calibration image</description>
+            <type>image</type>
+            <id>1</id>
+            <height>720</height>
+            <texture>settingsUICalibration.png</texture>
+        </control>
+		<control Style="Title">
+            <description>rectangle image</description>
+            <type>image</type>
+            <id>1</id>
+            <posY>340</posY>
+            <height>60</height>
+            <texture>calibration_bar.png</texture>
+        </control>
+		<control Style="Title Label">
+            <description>coordinates label</description>
+            <type>label</type>
+            <id>2</id>
+            <posY>340</posY>
+            <label>5</label>
+            <font>font14</font>
+        </control>
+    </controls>
+</window>

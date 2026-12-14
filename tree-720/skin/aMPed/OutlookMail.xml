@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>7294</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:Outlook Mail</define>
+    <define property="true">#header.hover:hover_my mail.png</define>
+    <define>#multiimagepath:Plugins</define>
+    <define>#backdrop:animations\Plugins\backdrop_system.jpg</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+		<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+
+        <!-- Title -->
+		<control Style="Title Label">
+			<description>Folder/File Name</description>
+            <type>label</type>
+            <id>1</id>
+			<label>Outlook Mail</label>
+        </control>
+
+        <!-- **********  MAIN GUI CONTROLS ************ -->
+        <control>
+            <description>group element</description>
+            <type>group</type>
+             <visible>!Control.HasFocus(50)</visible>
+            <control>
+                <description>Lists the Content of the Outlookfolders</description>
+                <type>facadeview</type>
+                <id>50</id>
+				<animation effect="fade" time="250">Focus</animation>
+				<animation effect="fade" time="250">UnFocus</animation>
+				<control Style="Album">
+                    <description>listcontrol</description>
+                    <type>listcontrol</type>
+					<width>820</width>
+                    <onleft>25</onleft>
+                    <onright>4444</onright>
+                    <onup>50</onup>
+                    <ondown>50</ondown>
+                </control>
+            </control>
+        </control>
+		<control Style="Info">
+			<type>button</type>
+			<description>Info Button</description>
+			<visible>Control.HasFocus(50)+control.hastext(3)</visible>
+		</control>
+        <control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>25</defaultcontrol>
+            <id>51</id>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>button group</description>
+                <type>group</type>
+                <posY>150</posY>
+				<layout>StackLayout(0,Vertical,true)</layout>
+                <visible>!Control.hasfocus(4444)+!Control.HasFocus(50)+Control.isvisible(5)</visible>
+                <control>
+                    <description>Show standard Inbox button</description>
+                    <type>button</type>
+                    <id>25</id>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>4</ondown>
+                    <onup>9</onup>
+                </control>
+                <control>
+                    <description>Show Rss button</description>
+                    <type>button</type>
+                    <id>4</id>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>6</ondown>
+                    <onup>25</onup>
+                </control>
+                <control>
+                    <description>Favourite Button1</description>
+                    <type>button</type>
+                    <id>6</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>4</onup>
+                    <ondown>7</ondown>
+                </control>
+                <control>
+                    <description>Favourite Button2</description>
+                    <type>button</type>
+                    <id>7</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>6</onup>
+                    <ondown>8</ondown>
+                </control>
+                <control>
+                    <description>Favourite Button3</description>
+                    <type>button</type>
+                    <id>8</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>7</onup>
+                    <ondown>9</ondown>
+                </control>
+                <control>
+                    <description>Favourite Button4</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>8</onup>
+                    <ondown>25</ondown>
+                </control>
+            </control>
+        </control>
+        <!-- **********  Preview Data ****************-->
+			<control Style="Plot List">
+                <description>Email Details</description>
+                <type>fadelabel</type>
+                <id>1</id>
+                <posY>130</posY>
+			    <width>840</width>
+                <label>#selecteditem</label>
+				<textcolor>#amped.text2f.color</textcolor>
+                <visible>Control.HasFocus(4444)</visible>
+            </control>
+			<control Style="Plot List">
+                <description>Email Content</description>
+                <type>textboxscrollup</type>
+                <id>3</id>
+                <posY>170</posY>
+			    <width>840</width>
+                <height>510</height>
+                <label>Email Content:</label>
+                <visible>Control.HasFocus(4444)</visible>
+            </control>
+			<control Style="Plot List">
+                <description>Shows Folderinformation (Email and Foldercount)</description>
+                <type>label</type>
+                <id>5</id>
+                <posY>635</posY>
+                <label></label>
+                <textcolor>#amped.text2dim.color</textcolor>
+                <visible>!Control.HasFocus(4444)</visible>
+            </control>
+            <!-- <control>
+                <description>Help Info</description>
+                <type>fadelabel</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>110</posY>
+                <width>650</width>
+                <label>Press Left Arrow to Read Email</label>
+                <font>font14</font>
+                <textcolor>#amped.text3nf.color</textcolor>
+                <visible>Control.HasFocus(50)</visible>
+                <animation effect="fade" time="150" delay="450">Visible</animation>
+                <animation effect="fade" time="150">Hidden</animation>
+            </control> -->
+
+        <!--//**********  SHARED GUI CONTROLS ****************-->
+		<control Style="Cover Icons">
+			<type>image</type>
+			<description>Thumb</description>
+			<id>1</id>
+			<posY>320</posY>
+            <height>110</height>
+			<texture>outlook_read_mail.png</texture>
+			<visible>Control.isvisible(10101)+[Control.hasfocus(14)|Control.hasfocus(50)|Control.hasfocus(4444)]</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<description>Thumb</description>
+			<id>1</id>
+			<posX>30</posX>
+			<posY>130</posY>
+			<texture>outlook_read_mail.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>!control.isvisible(10101)+Control.hasfocus(14)</visible>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="slide" time="5" end="170,0" condition="Control.isvisible(10101)">conditional</animation>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<description>Static Date</description>
+				<type>label</type>
+				<label>Date:</label>
+				<id>10</id>
+				<posX>60</posX>
+				<posY>130</posY>
+				<align>left</align>
+				<textcolor>#amped.text2nf.color</textcolor>
+				<visible>False</visible>
+			</control>
+			<control>
+				<description>Date</description>
+				<type>label</type>
+				<id>11</id>
+				<posX>200</posX>
+				<posY>130</posY>
+				<align>left</align>
+				<label>Datum</label>
+				<textcolor>#amped.textf.color</textcolor>
+				<visible>False</visible>
+			</control>
+			<control>
+				<description>Static Sender</description>
+				<type>label</type>
+				<id>15</id>
+				<posX>60</posX>
+				<posY>160</posY>
+				<align>left</align>
+				<textcolor>#amped.text2nf.color</textcolor>
+				<label>Sender:</label>
+				<visible>false</visible>
+			</control>
+			<control>
+			  <description>Sender</description>
+			  <type>label</type>
+			  <id>16</id>
+			  <posX>200</posX>
+			  <posY>160</posY>
+			  <label>Absender</label>
+			  <textcolor>#amped.textf.color</textcolor>
+			  <visible>False</visible>
+			</control>
+			<control>
+			  <description>Static Subject</description>
+			  <type>label</type>
+			  <id>12</id>
+			  <posX>60</posX>
+			  <posY>250</posY>
+			  <label>Subject:</label>
+			  <textcolor>#amped.text2nf.color</textcolor>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <description>Fadelabel for Email Subject</description>
+			  <type>fadelabel</type>
+			  <id>13</id>
+			  <posX>200</posX>
+			  <posY>250</posY>
+			  <width>680</width>
+			  <label>Betreff</label>
+			  <textcolor>#amped.textf.color</textcolor>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <type>image</type>
+			  <posX>35</posX>
+			  <posY>295</posY>
+			  <width>850</width>
+			  <height>1</height>
+			  <texture>line.png</texture>
+			  <colorDiffuse>fffffffff</colorDiffuse>
+			  <visible>Control.IsVisible(10)</visible>
+			</control>
+
+		<!--//**********  MAIL GUI CONTROLS ******************-->
+			<control>
+			  <description>Static Recipients</description>
+			  <type>label</type>
+			  <id>20</id>
+			  <posX>60</posX>
+			  <posY>190</posY>
+			  <width>425</width>
+			  <align>left</align>
+			  <textcolor>#amped.text2nf.color</textcolor>
+			  <label>Reipients:</label>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <description>Fadelabel for Recipients Adresses</description>
+			  <type>fadelabel</type>
+			  <id>26</id>
+			  <posX>200</posX>
+			  <posY>190</posY>
+			  <width>680</width>
+			  <align>left</align>
+			  <label>Empfänger</label>
+			  <textcolor>#amped.textf.color</textcolor>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <description>Static CC</description>
+			  <type>label</type>
+			  <id>18</id>
+			  <posX>60</posX>
+			  <posY>220</posY>
+			  <width>425</width>
+			  <align>left</align>
+			  <textcolor>#amped.text2nf.color</textcolor>
+			  <label>Cc:</label>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <description>Fadelable for CCs</description>
+			  <type>fadelabel</type>
+			  <id>19</id>
+			  <posX>200</posX>
+			  <posY>220</posY>
+			  <width>680</width>
+			  <label>Kopieempfänger</label>
+			  <textcolor>#amped.textf.color</textcolor>
+			  <visible>false</visible>
+			</control>
+    <!--//**********  RSS GUI CONTROLS ****************-->
+			<control>
+			  <description>Static Folder</description>
+			  <type>label</type>
+			  <id>21</id>
+			  <posX>60</posX>
+			  <posY>195</posY>
+			  <textcolor>#amped.text2nf.color</textcolor>
+			  <label>Folder:</label>
+			  <visible>false</visible>
+			</control>
+			<control>
+			  <description>Folder</description>
+			  <type>label</type>
+			  <id>22</id>
+			  <posX>200</posX>
+			  <posY>195</posY>
+			  <width>680</width>
+			  <label>Ordner</label>
+			  <textcolor>#amped.textf.color</textcolor>
+			  <visible>false</visible>
+			</control>
+		</control>
+			<control Style="Plot List">
+			  <description>Textarea to show Email Body</description>
+			  <type>textbox</type>
+			  <id>14</id>
+			  <posY>300</posY>
+			  <width>840</width>
+			  <height>380</height>
+			  <spinPosX>690</spinPosX>
+			</control>
+    </controls>
+</window>

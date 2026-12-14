@@ -24,7 +24,7 @@
 			<type>textboxscrollup</type>
             <description>Channel Name Label</description>
 			<id>0</id>
-			<posY>55</posY>
+			<posY>82</posY>
 			<font>font18</font>
 			<textcolor>#amped.textf.color</textcolor>
             <label>#selecteditem</label>
@@ -94,8 +94,8 @@
 				<description>History</description>
 				<type>button</type>
 				<id>7</id>
-				<posX>60</posX>
-				<posY>410</posY>
+				<posX>90</posX>
+				<posY>615</posY>
 				<label>History</label>
 				<onleft>50</onleft>
 				<onright>50</onright>
@@ -124,8 +124,8 @@
 		  <description>Queued</description>
 		  <type>label</type>
 		  <id>12</id>
-		  <posX>350</posX>
-		  <posY>600</posY>
+		  <posX>525</posX>
+		  <posY>900</posY>
 		  <label>Queued:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -134,8 +134,8 @@
 		  <description>Queued</description>
 		  <type>label</type>
 		  <id>13</id>
-		  <posX>355</posX>
-		  <posY>600</posY>
+		  <posX>532</posX>
+		  <posY>900</posY>
 		  <label>#MBStatus</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -145,8 +145,8 @@
 		  <description>Paused</description>
 		  <type>label</type>
 		  <id>8</id>
-		  <posX>130</posX>
-		  <posY>635</posY>
+		  <posX>195</posX>
+		  <posY>952</posY>
 		  <label>Paused:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -155,8 +155,8 @@
 		  <description>Paused</description>
 		  <type>label</type>
 		  <id>9</id>
-		  <posX>135</posX>
-		  <posY>635</posY>
+		  <posX>202</posX>
+		  <posY>952</posY>
 		  <label>#Paused</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -166,8 +166,8 @@
 		  <description>Speed</description>
 		  <type>label</type>
 		  <id>10</id>
-		  <posX>350</posX>
-		  <posY>635</posY>
+		  <posX>525</posX>
+		  <posY>952</posY>
 		  <label>Speed:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -176,8 +176,8 @@
 		  <description>Speed</description>
 		  <type>label</type>
 		  <id>11</id>
-		  <posX>355</posX>
-		  <posY>635</posY>
+		  <posX>532</posX>
+		  <posY>952</posY>
 		  <label>#KBps</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -187,8 +187,8 @@
 		  <description>Job Count</description>
 		  <type>label</type>
 		  <id>14</id>
-		  <posX>130</posX>
-		  <posY>670</posY>
+		  <posX>195</posX>
+		  <posY>1005</posY>
 		  <label>Count:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -197,8 +197,8 @@
 		  <description>Job Count</description>
 		  <type>label</type>
 		  <id>15</id>
-		  <posX>135</posX>
-		  <posY>670</posY>
+		  <posX>202</posX>
+		  <posY>1005</posY>
 		  <label>#JobCount</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -208,8 +208,8 @@
 		  <description>Disk Space 1</description>
 		  <type>label</type>
 		  <id>16</id>
-		  <posX>720</posX>
-		  <posY>635</posY>
+		  <posX>1080</posX>
+		  <posY>952</posY>
 		  <label>D/L Dir:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -218,8 +218,8 @@
 		  <description>Disk Space 1</description>
 		  <type>label</type>
 		  <id>17</id>
-		  <posX>725</posX>
-		  <posY>635</posY>
+		  <posX>1087</posX>
+		  <posY>952</posY>
 		  <label>#DiskSpace1</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -228,8 +228,8 @@
 		  <description>Disk Space 2</description>
 		  <type>label</type>
 		  <id>18</id>
-		  <posX>720</posX>
-		  <posY>670</posY>
+		  <posX>1080</posX>
+		  <posY>1005</posY>
 		  <label>Temp Dir:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -238,8 +238,8 @@
 		  <description>Disk Space 2</description>
 		  <type>label</type>
 		  <id>19</id>
-		  <posX>725</posX>
-		  <posY>670</posY>
+		  <posX>1087</posX>
+		  <posY>1005</posY>
 		  <label>#DiskSpace2</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -249,8 +249,8 @@
 		  <description>Time Left</description>
 		  <type>label</type>
 		  <id>20</id>
-		  <posX>350</posX>
-		  <posY>670</posY>
+		  <posX>525</posX>
+		  <posY>1005</posY>
 		  <label>ETA:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -259,8 +259,8 @@
 		  <description>Time Left</description>
 		  <type>label</type>
 		  <id>21</id>
-		  <posX>355</posX>
-		  <posY>670</posY>
+		  <posX>532</posX>
+		  <posY>1005</posY>
 		  <label>#TimeLeft</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -277,8 +277,8 @@
 		  <description>Queued</description>
 		  <type>label</type>
 		  <id>12</id>
-		  <posX>550</posX>
-		  <posY>475</posY>
+		  <posX>825</posX>
+		  <posY>712</posY>
 		  <label>Queued:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -287,8 +287,8 @@
 		  <description>Queued</description>
 		  <type>label</type>
 		  <id>13</id>
-		  <posX>555</posX>
-		  <posY>475</posY>
+		  <posX>832</posX>
+		  <posY>712</posY>
 		  <label>#MBStatus</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -298,8 +298,8 @@
 		  <description>Paused</description>
 		  <type>label</type>
 		  <id>8</id>
-		  <posX>380</posX>
-		  <posY>505</posY>
+		  <posX>570</posX>
+		  <posY>757</posY>
 		  <label>Paused:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -308,8 +308,8 @@
 		  <description>Paused</description>
 		  <type>label</type>
 		  <id>9</id>
-		  <posX>385</posX>
-		  <posY>505</posY>
+		  <posX>577</posX>
+		  <posY>757</posY>
 		  <label>#Paused</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -319,8 +319,8 @@
 		  <description>Speed</description>
 		  <type>label</type>
 		  <id>10</id>
-		  <posX>550</posX>
-		  <posY>505</posY>
+		  <posX>825</posX>
+		  <posY>757</posY>
 		  <label>Speed:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -329,8 +329,8 @@
 		  <description>Speed</description>
 		  <type>label</type>
 		  <id>11</id>
-		  <posX>555</posX>
-		  <posY>505</posY>
+		  <posX>832</posX>
+		  <posY>757</posY>
 		  <label>#KBps</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -340,8 +340,8 @@
 		  <description>Job Count</description>
 		  <type>label</type>
 		  <id>14</id>
-		  <posX>380</posX>
-		  <posY>535</posY>
+		  <posX>570</posX>
+		  <posY>802</posY>
 		  <label>Count:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -350,8 +350,8 @@
 		  <description>Job Count</description>
 		  <type>label</type>
 		  <id>15</id>
-		  <posX>385</posX>
-		  <posY>535</posY>
+		  <posX>577</posX>
+		  <posY>802</posY>
 		  <label>#JobCount</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -361,8 +361,8 @@
 		  <description>Disk Space 1</description>
 		  <type>label</type>
 		  <id>16</id>
-		  <posX>820</posX>
-		  <posY>505</posY>
+		  <posX>1230</posX>
+		  <posY>757</posY>
 		  <label>D/L Dir:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -371,8 +371,8 @@
 		  <description>Disk Space 1</description>
 		  <type>label</type>
 		  <id>17</id>
-		  <posX>825</posX>
-		  <posY>505</posY>
+		  <posX>1237</posX>
+		  <posY>757</posY>
 		  <label>#DiskSpace1</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -381,8 +381,8 @@
 		  <description>Disk Space 2</description>
 		  <type>label</type>
 		  <id>18</id>
-		  <posX>820</posX>
-		  <posY>535</posY>
+		  <posX>1230</posX>
+		  <posY>802</posY>
 		  <label>Temp Dir:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -391,8 +391,8 @@
 		  <description>Disk Space 2</description>
 		  <type>label</type>
 		  <id>19</id>
-		  <posX>825</posX>
-		  <posY>535</posY>
+		  <posX>1237</posX>
+		  <posY>802</posY>
 		  <label>#DiskSpace2</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -402,8 +402,8 @@
 		  <description>Time Left</description>
 		  <type>label</type>
 		  <id>20</id>
-		  <posX>550</posX>
-		  <posY>535</posY>
+		  <posX>825</posX>
+		  <posY>802</posY>
 		  <label>ETA:</label>
 		  <align>Right</align>
 		  <textcolor>#amped.text2f.color</textcolor>
@@ -412,8 +412,8 @@
 		  <description>Time Left</description>
 		  <type>label</type>
 		  <id>21</id>
-		  <posX>555</posX>
-		  <posY>535</posY>
+		  <posX>832</posX>
+		  <posY>802</posY>
 		  <label>#TimeLeft</label>
 		  <align>Left</align>
 		  <textcolor>aaffffff</textcolor>
@@ -423,7 +423,7 @@
 		<description>listcontrol</description>
 		<type>listcontrol</type>
 		<id>50</id>
-		<height>360</height>
+		<height>540</height>
 		<spaceBetweenItems>1</spaceBetweenItems>
 		<textvisible2>yes</textvisible2>
 		<onleft>2</onleft>
@@ -437,8 +437,8 @@
       <type>label</type>
       <label>30009</label>
       <id>0</id>
-      <posX>20</posX>
-      <posY>505</posY>
+      <posX>30</posX>
+      <posY>757</posY>
       <textcolor>ff909090</textcolor>
       <visible>yes</visible>
       <animation effect="fade" time="250">WindowOpen</animation>

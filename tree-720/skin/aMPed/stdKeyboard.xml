@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- ********* 16x9 ********* -->
+<window>
+	<id>1002</id>
+	<defaultcontrol>1</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<control Style="Background">
+		<type>image</type>
+		<id>0</id>
+		<posY>0</posY>
+		<height>720</height>
+		<texture>black.png</texture>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>228</posY>
+		<width>618</width>
+		<height>257</height>
+		<texture>background.png</texture>
+		<colordiffuse>#amped.bg.color</colordiffuse>
+	</control>
+	<control Style="Keybd">
+		<description>standard keyboard</description>
+		<type>standardKeyboard</type>
+		<id>1</id>
+		<keyboardPosX>327</keyboardPosX>
+		<keyboardPosY>275</keyboardPosY>
+		<keyWidth>48</keyWidth>
+		<keyHeight>40</keyHeight>
+		<keyHSpacing>0</keyHSpacing>
+		<keyVSpacing>2</keyVSpacing>
+		<modeKeySpacing>4</modeKeySpacing>
+		<modeKeyWidth>130</modeKeyWidth>
+		<searchModeKeyWidth>130</searchModeKeyWidth>
+		<label />
+		<labelAlign>center</labelAlign>
+		<labelOffX>0</labelOffX>
+		<labelOffY>0</labelOffY>
+		<labelFont>font14</labelFont>
+		<labelColor>#amped.shadow.color</labelColor>
+		<labelShadowAngle>135</labelShadowAngle>
+		<labelShadowDistance>2</labelShadowDistance>
+		<labelShadowColor>#amped.shadow.color</labelShadowColor>
+		<labelBoxPosX>140</labelBoxPosX>
+		<labelBoxPosY>10</labelBoxPosY>
+		<labelBoxWidth>970</labelBoxWidth>
+		<labelBoxHeight>30</labelBoxHeight>
+		<labelBoxTexture>topbar.png</labelBoxTexture>
+		<showLabelAsInitialText>no</showLabelAsInitialText>
+		<inputTextBoxPosX>338</inputTextBoxPosX>
+		<inputTextBoxPosY>235</inputTextBoxPosY>
+		<inputTextBoxWidth>600</inputTextBoxWidth>
+		<inputTextBoxHeight>34</inputTextBoxHeight>
+		<inputTextAlign>center</inputTextAlign>
+		<inputTextOffX>10</inputTextOffX>
+		<inputTextFont>font14</inputTextFont>
+		<inputTextBoxTexture>bar_rounded.png</inputTextBoxTexture>
+		<inputTextColor>#amped.text1f.color</inputTextColor>
+		<inputTextShadowAngle>0</inputTextShadowAngle>
+		<inputTextShadowDistance>0</inputTextShadowDistance>
+		<inputTextShadowColor>FF000000</inputTextShadowColor>
+		<charKeyFont>font12</charKeyFont>
+		<namedKeyFont>font8</namedKeyFont>
+		<keyTextShadowAngle>0</keyTextShadowAngle>
+		<keyTextShadowDistance>0</keyTextShadowDistance>
+		<keyTextShadowColor>FF000000</keyTextShadowColor>
+		<keyTextureFocus>key.png</keyTextureFocus>
+		<keyTextureNoFocus>keyNF.png</keyTextureNoFocus>
+		<keyHighlightColor>#amped.button.color</keyHighlightColor>
+		<keyPressedColor>#amped.border.color</keyPressedColor>
+		<keyDisabledColor>#amped.dialog.color</keyDisabledColor>
+		<keyFontColor>FF000000</keyFontColor>
+		<keySelFontColor>#amped.textf.color</keySelFontColor>
+		<keyDisabledFontColor>#amped.text3f.color</keyDisabledFontColor>
+	</control>
+	<control>
+		<type>image</type>
+		<id>2</id>
+		<posX>310</posX>
+		<posY>222</posY>
+		<width>660</width>
+		<height>272</height>
+		<texture>background_textbox_glass.png</texture>
+		<colordiffuse>#amped.border.color</colordiffuse>
+	</control>
+  </controls>
+</window>

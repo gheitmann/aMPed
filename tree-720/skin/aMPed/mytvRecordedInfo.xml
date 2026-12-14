@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>759</id>
+    <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:604</define>
+    <define property="true">#header.hover:hover_my tv.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#multiimagepath:TV</define>
+    <define>#backdrop:animations\TV\backdrop_tv.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <id>0</id>
+            <posX>30</posX>
+            <posY>170</posY>
+            <layout>StackLayout</layout>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <control>
+                <type>button</type>
+                <description>Keep</description>
+                <id>2</id>
+                <onright>2</onright>
+                <onup>2</onup>
+                <ondown>2</ondown>
+                <label>1042</label>
+            </control>
+        </control>
+		<control Style="Logo">
+            <description>Thumb</description>
+            <type>image</type>
+            <id>11111</id>
+			<posY>530</posY>
+            <texture>#TV.RecordedTV.thumb</texture>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <control Style="Title">
+            <type>textboxscrollup</type>
+            <description>Current Program Title (Displayed)</description>
+            <id>13</id>
+            <label>#TV.RecordedTV.Title</label>
+        </control>
+        <control Style="Tagline">
+            <type>textboxscrollup</type>
+            <description>Current program time</description>
+            <id>14</id>
+			<label>#TV.RecordedTV.Time</label>
+        </control>
+        <control Style="Plot List">
+            <type>textboxscrollup</type>
+            <description>Description1</description>
+            <id>15</id>
+			<label>#TV.RecordedTV.Description</label>
+        </control>
+		<control Style="Align Right">
+            <type>label</type>
+            <description>genre</description>
+            <id>17</id>
+            <posY>640</posY>
+		    <label>#TV.RecordedTV.Genre</label>
+            <width>330</width>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		<control Style="Align Right">
+            <description>Current program channel</description>
+            <type>fadelabel</type>
+            <id>16</id>
+            <posY>670</posY>
+            <width>330</width>
+            <label>#TV.Record.channel</label>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <visible>!Player.hasmedia</visible>
+        </control>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

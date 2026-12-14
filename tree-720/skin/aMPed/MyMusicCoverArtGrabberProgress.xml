@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>509</id>
+    <defaultcontrol>30</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define>#backdrop1:#fanarthandler.music.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.music.backdrop2.selected</define>
+    <define>#multiimagepath:Music</define>
+    <define>#backdrop:animations\Music\Blue Abstract.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define property="true">#amped.backdrop.overlay:text</define>
+    <controls>
+    <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+	<import>common.window.xml</import>
+    <import>common.time.xml</import>
+	<include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+	<import>common.window.backdrop.overlays.xml</import>
+
+		<control Style="Title Label">
+            <type>label</type>
+            <description>Folder value</description>
+            <id>12</id>
+            <label>-</label>
+        </control>
+		<control Style="Menu Group">
+			<description>group element</description>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<control>
+				<type>button</type>
+				<description>Start button</description>
+				<id>30</id>
+				<label>335</label>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Close button</description>
+				<id>31</id>
+				<label>4517</label>
+			</control>
+		</control>
+		<control Style="Plot Icons">
+			<type>checkmark</type>
+			<description>Skip existing checkmark</description>
+			<id>40</id>
+			<posY>180</posY>
+			<onleft>31</onleft>
+			<onright>31</onright>
+			<onup>42</onup>
+			<ondown>41</ondown>
+			<label>4500</label>
+		</control>
+		<control Style="Plot Icons">
+			<type>checkmark</type>
+			<description>Save to album folder checkmark</description>
+			<id>41</id>
+			<posY>210</posY>
+			<onleft>31</onleft>
+			<onright>31</onright>
+			<onup>40</onup>
+			<ondown>42</ondown>
+			<label>4501</label>
+		</control>
+		<control Style="Plot Icons">
+			<type>checkmark</type>
+			<description>Save to thumbs folder</description>
+			<id>42</id>
+			<posY>240</posY>
+			<onleft>31</onleft>
+			<onright>31</onright>
+			<onup>41</onup>
+			<ondown>40</ondown>
+			<label>4502</label>
+		</control>
+		<control Style="Thumb">
+		  <type>image</type>
+		  <description>Title image</description>
+		  <id>2</id>
+		  <texture>missing_coverart_music.png</texture>
+		</control>
+		<control Style="Logo">
+            <type>image</type>
+            <description>Amazon Logo image</description>
+            <id>3</id>
+            <posX>90</posX>
+            <posY>470</posY>
+            <texture>amazonlogo.png</texture>
+        </control>
+	<control Style="Dialog Bg">
+		<type>image</type>
+		<id>0</id>
+		<posY>300</posY>
+		<height>330</height>
+		<texture>dialog_background.png</texture>
+		<visible>control.isvisible(10)|control.isvisible(11)</visible>
+	</control>
+	<control>
+		<type>group</type>
+		<description>group element</description>
+		<dimColor>ffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control Style="Plot List">
+            <type>fadelabel</type>
+            <description>search info label</description>
+            <id>14</id>
+            <posY>635</posY>
+            <label>-</label>
+        </control>
+		<control Style="Dialog Text">
+            <type>fadelabel</type>
+            <description>Current cover progress label</description>
+            <id>11</id>
+            <posY>350</posY>
+            <label>-</label>
+        </control>
+		<control Style="Dialog Left">
+            <type>progress</type>
+            <description>Current cover progress control</description>
+            <id>21</id>
+            <posY>390</posY>
+            <height>20</height>
+            <innerheight>12</innerheight>
+        </control>
+		<control Style="Dialog Left">
+            <description>Current progress background</description>
+            <type>image</type>
+            <id>101</id>
+            <posY>390</posY>
+            <texture>osd_progress_background.png</texture>
+            <height>20</height>
+			<colordiffuse>#amped.button.color</colordiffuse>
+        </control>
+		<control Style="Dialog Text">
+            <type>fadelabel</type>
+            <description>Overall progress label</description>
+            <id>10</id>
+            <posY>420</posY>
+            <label>-</label>
+        </control>
+		<control Style="Dialog Left">
+            <type>progress</type>
+            <description>Overall progress control</description>
+            <id>20</id>
+            <posY>460</posY>
+            <height>20</height>
+            <innerheight>12</innerheight>
+        </control>
+		<control Style="Dialog Left">
+            <description>Overall progress background</description>
+            <type>image</type>
+            <id>100</id>
+            <posY>460</posY>
+            <height>20</height>
+            <texture>osd_progress_background.png</texture>
+			<colordiffuse>#amped.button.color</colordiffuse>
+        </control>
+      </control>
+		<control Style="Plot List">
+            <type>fadelabel</type>
+            <description>Current album value</description>
+            <id>13</id>
+            <posY>670</posY>
+            <width>435</width>
+            <label>-</label>
+            <textcolor>BFffffff</textcolor>
+        </control>
+    </controls>
+</window>

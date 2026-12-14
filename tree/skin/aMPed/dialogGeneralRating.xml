@@ -10,7 +10,7 @@
 	  <control Style="Imagelist">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>380</posY>
+		<posY>570</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(3,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -20,8 +20,8 @@
 			<description>1 Star</description>
 			<type>checkbutton</type>
 			<id>100</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureFocus>stargood.png</textureFocus>
 			<textureNoFocus>stargood.png</textureNoFocus>
 			<textureCheckmark>starbad.png</textureCheckmark>
@@ -31,8 +31,8 @@
 			<description>2 Star</description>
 			<type>checkbutton</type>
 			<id>101</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureFocus>stargood.png</textureFocus>
 			<textureNoFocus>stargood.png</textureNoFocus>
 			<textureCheckmark>starbad.png</textureCheckmark>
@@ -42,8 +42,8 @@
 			<description>3 Star</description>
 			<type>checkbutton</type>
 			<id>102</id>
-			<width>24</width>
-			<height>25</height>
+			<width>36</width>
+			<height>37</height>
 			<textureFocus>stargood.png</textureFocus>
 			<textureNoFocus>stargood.png</textureNoFocus>
 			<textureCheckmark>starbad.png</textureCheckmark>
@@ -53,10 +53,10 @@
 			<description>4 Star</description>
 			<type>checkbutton</type>
 			<id>103</id>
-			<posX>365</posX>
-			<posY>300</posY>
-			<width>24</width>
-			<height>25</height>
+			<posX>547</posX>
+			<posY>450</posY>
+			<width>36</width>
+			<height>37</height>
 			<textureFocus>stargood.png</textureFocus>
 			<textureNoFocus>stargood.png</textureNoFocus>
 			<textureCheckmark>starbad.png</textureCheckmark>
@@ -66,10 +66,10 @@
 			<description>5 Star</description>
 			<type>checkbutton</type>
 			<id>104</id>
-			<posX>390</posX>
-			<posY>300</posY>
-			<width>24</width>
-			<height>25</height>
+			<posX>585</posX>
+			<posY>450</posY>
+			<width>36</width>
+			<height>37</height>
 			<textureFocus>stargood.png</textureFocus>
 			<textureNoFocus>stargood.png</textureNoFocus>
 			<textureCheckmark>starbad.png</textureCheckmark>
@@ -82,7 +82,7 @@
 			<description>Selected Rating</description>
 			<type>label</type>
 			<id>7</id>
-			<posY>420</posY>
+			<posY>630</posY>
 			<align>center</align>		
 		</control>
         <import>common.mediaoverlay.xml</import>

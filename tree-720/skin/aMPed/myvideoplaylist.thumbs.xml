@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- THUMBS -->
+<window>
+    <id>28</id>
+    <controls>
+		<control Style="Menu">
+            <type>actiongroup</type>
+            <description>action menu</description>
+            <defaultcontrol>2</defaultcontrol>
+            <onexit>50</onexit>
+			<control Style="Menu Group">
+                <description>group element</description>
+                <type>group</type>
+				<layout>StackLayout(0, Vertical, true)</layout>
+                <visible>!Control.HasFocus(50)</visible>
+                <control>
+					<description>Change Layout</description>
+                    <type>menubutton</type>
+                    <id>2</id>
+                    <label></label>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <onup>10</onup>
+                    <ondown>20</ondown>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+                </control>
+                <control>
+                    <description>Shuffle button</description>
+                    <type>button</type>
+                    <id>20</id>
+                    <label>191</label>
+                    <onright>50</onright>
+                    <onup>2</onup>
+                    <ondown>30</ondown>
+                </control>
+                <control>
+                    <description>Repeat on/off button</description>
+                    <type>checkbutton</type>
+                    <id>30</id>
+                    <label>486</label>
+                    <onright>50</onright>
+                    <onup>20</onup>
+                    <ondown>21</ondown>
+                </control>
+                <control>
+                    <description>Save button</description>
+                    <type>button</type>
+                    <id>21</id>
+                    <label>190</label>
+                    <onright>50</onright>
+                    <onup>30</onup>
+                    <ondown>22</ondown>
+                </control>
+                <control>
+                    <description>Clear button</description>
+                    <type>button</type>
+                    <id>22</id>
+                    <label>192</label>
+                    <onright>50</onright>
+                    <onup>21</onup>
+                    <ondown>23</ondown>
+                </control>
+                <control>
+                    <description>Play button</description>
+                    <type>button</type>
+                    <id>23</id>
+                    <label>208</label>
+                    <onright>50</onright>
+                    <onup>22</onup>
+                    <ondown>24</ondown>
+                </control>
+                <control>
+                    <description>Next button</description>
+                    <type>button</type>
+                    <id>24</id>
+                    <label>209</label>
+                    <onright>50</onright>
+                    <onup>23</onup>
+                    <ondown>25</ondown>
+                </control>
+                <control>
+                    <description>Previous button</description>
+                    <type>button</type>
+                    <id>25</id>
+                    <label>210</label>
+                    <onright>50</onright>
+                    <onup>24</onup>
+                    <ondown>9</ondown>
+                </control>
+                <control>
+                    <description>My Playlists</description>
+                    <type>button</type>
+                    <id>9</id>
+                    <label>983</label>
+                    <onright>50</onright>
+                    <ondown>100013</ondown>
+                    <onup>25</onup>
+                </control>
+				<control>
+					<description>Thumb Backdrop</description>
+					<type>checkbutton</type>
+					<id>100013</id>
+					<label>Thumb backdrop</label>
+					<selected>#(skin.hassetting('#amped.UseThumbAsBackdrop'))</selected>
+					<onclick>#(skin.togglesetting('#amped.UseThumbAsBackdrop'))</onclick>
+                    <onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>10</ondown>
+                    <onup>9</onup>
+				</control>
+				<control Style="Link">
+                    <description>Video Settings</description>
+                    <type>button</type>
+                    <id>10</id>
+                    <label>5</label>
+                    <hyperlink>703</hyperlink>
+					<onleft>50</onleft>
+                    <onright>50</onright>
+                    <ondown>11</ondown>
+                    <onup>100013</onup>
+                    <ondown>2</ondown>
+                </control>
+            </control>
+        </control>
+        <import>common.facade.video.xml</import>
+        <!-- Video Thumb - List View - No Media Playing -->
+		<control Style="Cover Icons">
+            <description>Picture</description>
+            <id>500</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+            <visible>[facadeview.playlist|facadeview.album]+control.hasfocus(50)</visible>
+        </control>
+        <!-- Video Thumb - Icons Views -->
+	   <control Style="Icons Cover">
+            <description>Picture</description>
+            <id>502</id>
+            <type>image</type>
+            <texture>#selectedthumb</texture>
+            <visible>!facadeview.playlist+!facadeview.filmstrip+!facadeview.album</visible>
+        </control>
+        <!-- Title and Data -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>1</id>
+            <label>#selecteditem</label>
+        </control>
+        <control Style="Tagline">
+            <description>Selected item2 Label</description>
+            <type>textboxscrollup</type>
+            <label>#selecteditem2</label>
+            <visible>!facadeview.playlist</visible>
+        </control>
+    </controls>
+</window>

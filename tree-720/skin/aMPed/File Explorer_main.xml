@@ -1,0 +1,128 @@
+<window>
+	<id>557311</id>
+	<defaultcontrol>11</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my explorer.png</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+        <import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <!-- Title -->
+        <control Style="Title">
+            <description>Selected item Label</description>
+            <type>textboxscrollup</type>
+            <id>51</id>
+            <label>#selecteditem</label>
+        </control>
+       <control Style="Left">
+			<description>Menu left</description>
+			<type>button</type>
+			<id>11</id>
+			<posY>640</posY>
+			<width>250</width>
+			<height>40</height>
+            <textXOff>15</textXOff>
+			<textureNoFocus>background_textbox_glass.png</textureNoFocus>
+			<label>Menu left</label>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>3</onup>
+			<ondown>3</ondown>
+		</control>
+        <control Style="Left">
+			<description>labeldir left</description>
+			<type>fadelabel</type>
+			<id>9</id>
+			<posY>160</posY>
+			<label>Test</label>
+			<font>font16</font>
+			<align>left</align>
+			<textcolor>#amped.text2f.color</textcolor>
+		</control>
+        <control Style="Left">
+			<description>file listcontrol</description>
+			<type>listcontrol</type>
+			<id>3</id>
+			<posY>200</posY>
+			<height>320</height>
+			<onright>4</onright> 
+			<onleft>11</onleft>
+			<spaceBetweenItems>0</spaceBetweenItems>
+		</control>
+        <control Style="Left">
+            <description>Separator</description>
+            <type>image</type>
+            <id>0</id>
+			<posY>490</posY>
+            <height>1</height>
+			<texture>hbar1white.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.textdiff.color</colordiffuse>
+            <visible>control.hastext(6)</visible>
+        </control>
+       <control Style="Left">
+			<description>Details left</description>
+			<type>textboxscrollup</type>
+			<id>6</id>
+			<label>Test</label>
+			<textcolor>#amped.text2dim.color</textcolor>
+            <visible>Control.hasfocus(3)|Control.hasfocus(4)</visible>
+		</control>
+       <control Style="Right">
+			<description>Menu right</description>
+			<type>button</type>
+			<id>2</id>
+			<posY>640</posY>
+			<width>250</width>
+			<height>40</height>
+			<textureNoFocus>background_textbox_glass.png</textureNoFocus>
+			<label>Menu right</label>
+            <textXOff>15</textXOff>
+			<onleft>11</onleft>
+			<onright>4</onright>
+			<onup>4</onup>
+			<ondown>4</ondown>
+		</control>
+       <control Style="Right">
+			<description>labeldir right</description>
+			<type>fadelabel</type>
+			<id>10</id>
+			<posY>160</posY>
+			<label>Test</label>
+			<font>font16</font>
+			<align>left</align>
+			<textcolor>ff5F9EA0</textcolor>
+		</control>
+       <control Style="Right">
+			<description>file listcontrol</description>
+			<type>listcontrol</type>
+			<id>4</id>
+			<posY>200</posY>
+			<height>320</height>
+			<onright>2</onright>
+			<onleft>3</onleft>
+			<spaceBetweenItems>0</spaceBetweenItems>
+		</control>
+        <control Style="Right">
+            <description>Separator</description>
+            <type>image</type>
+            <id>0</id>
+			<posY>490</posY>
+            <height>1</height>
+			<texture>hbar1white.png</texture>
+            <keepaspectratio>no</keepaspectratio>
+            <colordiffuse>#amped.textdiff.color</colordiffuse>
+            <visible>control.hastext(7)</visible>
+        </control>
+       <control Style="Right">
+			<type>textboxscrollup</type>
+			<description>Details right</description>
+			<id>7</id>
+			<label>Test</label>
+			<textcolor>ff5F9EA0</textcolor>
+            <visible>Control.hasfocus(3)|Control.hasfocus(4)</visible>
+		</control>
+	</controls>
+</window>

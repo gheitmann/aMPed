@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2014</id>
+    <defaultcontrol>6</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:102014</define>
+    <define>#header.image:-</define>
+    <define property="true">#header.hover:hover_my pictures.png</define>
+    <define>#fanart2:#selectedthumb</define>
+    <define>#multiimagepath:Pictures</define>
+    <define>#backdrop:animations\Pictures\backdrop_pictures.JPG</define>
+    <define>#itemtext:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+        <control Style="Backdrop Overlay">
+            <description>Background for Text</description>
+            <type>image</type>
+        </control>
+        <import>common.window.backdrop.overlays.xml</import>
+        <control Style="Title Label">
+            <description>Image Title</description>
+            <type>label</type>
+            <id>20</id>
+            <label>#selecteditem</label>
+        </control>
+		<control Style="Title Label">
+			<description>Image Title value</description>
+			<type>label</type>
+			<id>20</id>
+			<label>-</label>
+		</control>
+		<control>
+			<description>Date Taken txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>180</posY>
+			<align>right</align>
+			<label>9006</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Date Taken value</description>
+			<type>label</type>
+			<id>27</id>
+			<posX>370</posX>
+			<posY>180</posY>
+			<label>-</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Camera Model txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>210</posY>
+			<label>9009</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Camera Model value</description>
+			<type>fadelabel</type>
+			<id>30</id>
+			<posX>370</posX>
+			<posY>210</posY>
+			<width>430</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Equipment make txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>240</posY>
+			<align>right</align>
+			<label>9010</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Equipment Make value</description>
+			<type>fadelabel</type>
+			<id>31</id>
+			<posX>370</posX>
+			<posY>240</posY>
+			<width>430</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>View Comment txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>270</posY>
+			<align>right</align>
+			<label>9011</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>View Comments value</description>
+			<type>label</type>
+			<id>32</id>
+			<posX>370</posX>
+			<posY>270</posY>
+			<width>420</width>
+			<label>-</label>
+			<align>left</align>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Flash txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>300</posY>
+			<align>right</align>
+			<label>9002</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Flash value</description>
+			<type>fadelabel</type>
+			<id>23</id>
+			<posX>370</posX>
+			<posY>300</posY>
+			<width>420</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Fstop txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>330</posY>
+			<label>9007</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Fstop value</description>
+			<type>label</type>
+			<id>28</id>
+			<posX>370</posX>
+			<posY>330</posY>
+			<label>-</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Metering mode txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>360</posY>
+			<align>right</align>
+			<label>9003</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Metering Mode value</description>
+			<type>fadelabel</type>
+			<id>24</id>
+			<posX>370</posX>
+			<posY>360</posY>
+			<width>400</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Shutterspeed txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>390</posY>
+			<label>9005</label>
+			<align>right</align>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Shutter Speed value</description>
+			<type>fadelabel</type>
+			<id>26</id>
+			<posX>370</posX>
+			<posY>390</posY>
+			<width>200</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Exposure Compensation txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>420</posY>
+			<align>right</align>
+			<label>9004</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Exposure Compensation value</description>
+			<type>fadelabel</type>
+			<id>25</id>
+			<posX>370</posX>
+			<posY>420</posY>
+			<width>200</width>
+			<label>-</label>
+			<textcolor>#amped.text1f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Exposure Time txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>450</posY>
+			<align>right</align>
+			<label>9008</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Exposure Time value</description>
+			<type>label</type>
+			<id>29</id>
+			<posX>370</posX>
+			<posY>450</posY>
+			<label>-</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Dimensions txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>480</posY>
+			<align>right</align>
+			<label>9000</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Image Dimensions value</description>
+			<type>label</type>
+			<id>21</id>
+			<posX>370</posX>
+			<posY>480</posY>
+			<label>-</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Resolution txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>350</posX>
+			<posY>510</posY>
+			<align>right</align>
+			<label>9001</label>
+			<textcolor>#amped.text2f.color</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Resolutions value</description>
+			<type>label</type>
+			<id>22</id>
+			<posX>370</posX>
+			<posY>510</posY>
+			<label>-</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+        <control Style="Thumb">
+            <description>Image</description>
+            <type>image</type>
+            <id>3</id>
+            <texture>-</texture>
+			<valign>bottom</valign>
+        </control>
+    </controls>
+</window>

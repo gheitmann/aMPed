@@ -55,15 +55,15 @@
 			<description>Download Status</description>
 			<type>label</type>
 			<id>0</id>
-            <posY>675</posY>
+            <posY>1012</posY>
 			<label>#myfilms.cover.downloadingstatus</label>
 		</control>
         <control>
             <description>Loading Status</description>
             <type>label</type>
             <id>0</id>
-            <posX>20</posX>
-            <posY>675</posY>
+            <posX>30</posX>
+            <posY>1012</posY>
             <label>#myfilms.cover.loadingstatus</label>
         </control> -->
         <control Style="View">
@@ -84,7 +84,7 @@
 			<description>Current Cover Label</description>
 			<type>label</type>
 			<id>0</id>
-			<posY>675</posY>
+			<posY>1012</posY>
 			<label>Current</label>
 			<visible>!facadeview.filmstrip</visible>
 		</control>
@@ -92,8 +92,8 @@
 			<description>current active main cover</description>
 			<id>0</id>
 			<type>image</type>
-			<posX>35</posX>
-			<posY>180</posY>
+			<posX>52</posX>
+			<posY>270</posY>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#myfilms.picture</texture>
 			<align>left</align>
@@ -120,14 +120,14 @@
         <control Style="Tagline">
 			<type>textboxscrollup</type>
             <id>0</id>
-            <posY>670</posY>
+            <posY>1005</posY>
 			<label>#myfilms.cover.selectedcovername</label>
 		</control>
         <control Style="Title3">
 			<description>Quality</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#myfilms.cover.selectedcoverresolutionclass [#myfilms.cover.selectedcoverresolution] #myfilms.cover.selectedcoversize</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<visible>string.equals(#myfilms.cover.selectedcoverresolution)</visible>
@@ -147,7 +147,7 @@
 				<control Style="Cover Thumbs">
 					<description>Thumbnail Panel</description>
 					<type>thumbnailpanel</type>
-					<height>480</height>
+					<height>720</height>
 					<onleft>2</onleft>
                     <onright>2</onright>
 					<keepaspectratio>yes</keepaspectratio>

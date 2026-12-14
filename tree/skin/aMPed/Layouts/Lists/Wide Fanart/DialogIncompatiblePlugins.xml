@@ -24,9 +24,9 @@
       <id>0</id>
       <description>dialog line 1</description>
       <type>textboxscrollup</type>
-      <posX>60</posX>
-      <posY>110</posY>
-	  <height>160</height>
+      <posX>90</posX>
+      <posY>165</posY>
+	  <height>240</height>
       <label>#(L(1911))</label>
       <font>font14</font>
 	  <spinPosY>1530</spinPosY>
@@ -40,9 +40,9 @@
       <onup>3</onup>
       <onright>3</onright>
       <ondown>3</ondown>
-      <posX>60</posX>
-      <posY>260</posY>
-      <height>240</height>
+      <posX>90</posX>
+      <posY>390</posY>
+      <height>360</height>
       <scrollOffset>2</scrollOffset>
     </control>
 	<control>
@@ -53,8 +53,8 @@
       <onright>2</onright>
       <ondown>2</ondown>
       <onup>2</onup>
-      <posX>60</posX>
-      <posY>635</posY>
+      <posX>90</posX>
+      <posY>952</posY>
       <label>#(string.formatcount(iif(eq(#countdownseconds,''),0,#countdownseconds), 1912))</label>
     </control>
   </controls>

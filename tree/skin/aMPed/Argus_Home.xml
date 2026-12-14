@@ -14,14 +14,14 @@
 			<description>Channel Name</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>35</posY>
+            <posY>52</posY>
             <label>#TV.View.channel</label>
         </control>
         <control Style="Title2">
 			<description>Program Title</description>
             <type>textboxscrollup</type>
             <id>0</id>
-            <posY>80</posY>
+            <posY>120</posY>
             <label>#TV.View.title</label>
             <animation effect="fade" time="200">WindowOpen</animation>
             <animation effect="fade" time="200">WindowClose</animation>
@@ -32,8 +32,8 @@
             <description>group element</description>
             <animation effect="fade" time="200">WindowOpen</animation>
             <animation effect="fade" time="200">WindowClose</animation>
-            <posX>30</posX>
-            <posY>150</posY>
+            <posX>45</posX>
+            <posY>225</posY>
             <control>
 				<description>TV Guide</description>
                 <type>button</type>
@@ -114,14 +114,14 @@
             <description>group element</description>
             <animation effect="fade" time="200">WindowOpen</animation>
             <animation effect="fade" time="200">WindowClose</animation>
-            <posY>150</posY>
+            <posY>225</posY>
 			<visible>Control.isvisible(10101)</visible>
 			<control>
 				<description>TV Settings</description>
 				<type>button</type>
 				<id>66608</id>
 				<label>100700</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<hyperlink>700</hyperlink>			
 				<onleft>99</onleft>
@@ -135,7 +135,7 @@
 				<type>button</type>
 				<id>4755</id>
 				<label>Online Videos</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<hyperlink>4755</hyperlink>
 				<onup>66608</onup>
@@ -150,7 +150,7 @@
 				<id>10012</id>
 				<hyperlink>9811</hyperlink>
 				<label>1300</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<onleft>99</onleft>
 				<onright>2</onright>
@@ -164,7 +164,7 @@
 				<id>66610</id>
 				<hyperlink>96742</hyperlink>
 				<label>342</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<onleft>99</onleft>
 				<onright>2</onright>
@@ -178,7 +178,7 @@
 				<id>66618</id>
 				<hyperlink>7986</hyperlink>
 				<label>My Films</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<onleft>99</onleft>
 				<onright>2</onright>
@@ -192,7 +192,7 @@
 				<id>66619</id>
 				<hyperlink>70943675</hyperlink>
 				<label>TvWishList</label>
-				<width>270</width>
+				<width>405</width>
 				<textalign>right</textalign>
 				<onleft>99</onleft>
 				<onright>2</onright>
@@ -232,7 +232,7 @@
             <description>Description</description>
             <type>textboxscrollup</type>
             <id>15</id>
-			<width>550</width>
+			<width>825</width>
             <seperator>_________________________</seperator>
             <label>#TV.View.description</label>
         </control>
@@ -240,16 +240,16 @@
             <description>Progress background</description>
             <type>image</type>
             <id>1</id>
-            <posY>473</posY>
-            <height>25</height>
+            <posY>709</posY>
+            <height>37</height>
             <texture>osd_progress_background.png</texture>
         </control>
         <control Style="TV Window">
             <description>progress bar</description>
             <type>progress</type>
             <id>20</id>
-            <posY>474</posY>
-            <height>25</height>
+            <posY>711</posY>
+            <height>37</height>
             <label>#TV.View.Percentage</label>
             <visible>yes</visible>
         </control>
@@ -259,9 +259,9 @@
 			<description>On Now Label</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>150</posX>
-            <posY>600</posY>
-            <width>590</width>
+            <posX>225</posX>
+            <posY>900</posY>
+            <width>885</width>
 			<align>left</align>
             <label>10105</label>
 			<font>font14</font>
@@ -274,28 +274,28 @@
             <description>Channel Logo</description>
             <type>image</type>
             <id>1</id>
-            <posX>34</posX>
-            <posY>610</posY>
-            <width>90</width>
-            <height>90</height>
+            <posX>51</posX>
+            <posY>915</posY>
+            <width>135</width>
+            <height>135</height>
             <texture>#TV.View.thumb</texture>
 		</control>
         <control>
 			<description>Program Title</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>150</posX>
-            <posY>640</posY>
-            <width>490</width>
+            <posX>225</posX>
+            <posY>960</posY>
+            <width>735</width>
             <label>#TV.View.title</label>
 		</control>
 		<control>
             <description>Program Time</description>
             <type>fadelabel</type>
             <id>1</id>
-            <posX>150</posX>
-            <posY>675</posY>
-            <width>350</width>
+            <posX>225</posX>
+            <posY>1012</posY>
+            <width>525</width>
             <textcolor>#amped.text2f.color</textcolor>
             <label>#TV.View.start-#TV.View.stop</label>
 		</control>
@@ -305,9 +305,9 @@
 			<description>Next Label</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posX>1130</posX>
-            <posY>600</posY>
-            <width>590</width>
+			<posX>1695</posX>
+            <posY>900</posY>
+            <width>885</width>
 			<align>right</align>
             <label>209</label>
 			<font>font14</font>
@@ -321,8 +321,8 @@
             <description>Next Logo</description>
             <type>image</type>
             <id>1</id>
-            <posY>610</posY>
-            <height>90</height>
+            <posY>915</posY>
+            <height>135</height>
             <texture>#TV.View.thumb</texture>
 			<visible>Control.isvisible(10101)</visible>
 		</control>
@@ -330,9 +330,9 @@
 			<description>Next Program Title</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posX>1130</posX>
-            <posY>640</posY>
-            <width>490</width>
+			<posX>1695</posX>
+            <posY>960</posY>
+            <width>735</width>
 			<align>right</align>
 			<font>font14</font>
             <label>#TV.Next.title</label>
@@ -342,9 +342,9 @@
             <description>Program Time</description>
             <type>fadelabel</type>
             <id>1</id>
-			<posX>1130</posX>
-            <posY>675</posY>
-            <width>350</width>
+			<posX>1695</posX>
+            <posY>1012</posY>
+            <width>525</width>
 			<align>right</align>
             <textcolor>#amped.text2f.color</textcolor>
             <label>#TV.Next.start-#TV.Next.stop</label>
@@ -354,8 +354,8 @@
             <description>Channel label</description>
             <type>label</type>
             <id>13</id>
-            <posX>120</posX>
-            <posY>462</posY>
+            <posX>180</posX>
+            <posY>693</posY>
             <label>602</label>
             <textcolor>#amped.text2f.color</textcolor>
             <animation effect="fade" time="250">WindowOpen</animation>
@@ -365,8 +365,8 @@
             <description>record pin</description>
             <type>image</type>
             <id>24</id>
-            <posX>260</posX>
-            <posY>425</posY>
+            <posX>390</posX>
+            <posY>637</posY>
             <texture>tvguide_record_button.png</texture>
             <visible>no</visible>
             <animation effect="fade" time="200">WindowOpen</animation>

@@ -10,8 +10,8 @@
 		<control Style="Center">
 			<type>group</type>
 			<description>group element</description>
-			<width>450</width>
-            <posY>440</posY>
+			<width>675</width>
+            <posY>660</posY>
 			<layout>StackLayout(10,Horizontal,true)</layout>
 			<dimColor>ffffffff</dimColor>
         <control>
@@ -19,7 +19,7 @@
             <type>button</type>
             <id>11</id>
             <label>2552</label>
-            <width>115</width>
+            <width>172</width>
             <textalign>center</textalign>
 			<textYOff>-1</textYOff>
             <onleft>10</onleft>
@@ -33,7 +33,7 @@
             <description>Play button</description>
             <type>button</type>
             <id>10</id>
-            <width>115</width>
+            <width>172</width>
             <label>2553</label>
             <textalign>center</textalign>
 			<textYOff>-1</textYOff>
@@ -46,4 +46,4 @@
         </control>
       </control>
     </controls>
-</window>
+</window>

@@ -16,20 +16,20 @@
 			<description>tele-text rendering image</description>
 			<type>image</type>
 			<id>500</id>
-			<posY>50</posY>
+			<posY>75</posY>
 			<texture>black.png</texture>
-			<width>780</width>
-			<height>630</height>
+			<width>1170</width>
+			<height>945</height>
 			<colordiffuse>60ffffff</colordiffuse>
 		</control>
 		<control Style="BM Col 1">
 			<description>tele-text rendering image 2</description>
 			<type>image</type>
 			<id>501</id>
-			<posY>50</posY>
+			<posY>75</posY>
 			<texture>black.png</texture>
-			<width>780</width>
-			<height>630</height>
+			<width>1170</width>
+			<height>945</height>
 			<colordiffuse>60ffffff</colordiffuse>
 		</control>
 		<control>
@@ -45,8 +45,8 @@
 			<description>template for program title darkarea</description>
 			<type>label</type>
 			<visible>no</visible>
-			<posX>300</posX>
-			<posY>200</posY>
+			<posX>450</posX>
+			<posY>300</posY>
 			<id>27</id>
 			<label>-</label>
 			<animation effect="fade" time="250">WindowOpen</animation>
@@ -160,7 +160,7 @@
             <description>Dummy</description>
             <type>button</type>
             <id>1234</id>
-            <posY>-100</posY>
+            <posY>-150</posY>
             <onup>502</onup>
             <onleft>502</onleft>
             <ondown>502</ondown>

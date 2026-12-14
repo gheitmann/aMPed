@@ -46,7 +46,7 @@
 			<type>checkmark</type>
 			<description>Skip existing checkmark</description>
 			<id>40</id>
-			<posY>180</posY>
+			<posY>270</posY>
 			<onleft>31</onleft>
 			<onright>31</onright>
 			<onup>42</onup>
@@ -57,7 +57,7 @@
 			<type>checkmark</type>
 			<description>Save to album folder checkmark</description>
 			<id>41</id>
-			<posY>210</posY>
+			<posY>315</posY>
 			<onleft>31</onleft>
 			<onright>31</onright>
 			<onup>40</onup>
@@ -68,7 +68,7 @@
 			<type>checkmark</type>
 			<description>Save to thumbs folder</description>
 			<id>42</id>
-			<posY>240</posY>
+			<posY>360</posY>
 			<onleft>31</onleft>
 			<onright>31</onright>
 			<onup>41</onup>
@@ -85,15 +85,15 @@
             <type>image</type>
             <description>Amazon Logo image</description>
             <id>3</id>
-            <posX>90</posX>
-            <posY>470</posY>
+            <posX>135</posX>
+            <posY>705</posY>
             <texture>amazonlogo.png</texture>
         </control>
 	<control Style="Dialog Bg">
 		<type>image</type>
 		<id>0</id>
-		<posY>300</posY>
-		<height>330</height>
+		<posY>450</posY>
+		<height>495</height>
 		<texture>dialog_background.png</texture>
 		<visible>control.isvisible(10)|control.isvisible(11)</visible>
 	</control>
@@ -107,54 +107,54 @@
             <type>fadelabel</type>
             <description>search info label</description>
             <id>14</id>
-            <posY>635</posY>
+            <posY>952</posY>
             <label>-</label>
         </control>
 		<control Style="Dialog Text">
             <type>fadelabel</type>
             <description>Current cover progress label</description>
             <id>11</id>
-            <posY>350</posY>
+            <posY>525</posY>
             <label>-</label>
         </control>
 		<control Style="Dialog Left">
             <type>progress</type>
             <description>Current cover progress control</description>
             <id>21</id>
-            <posY>390</posY>
-            <height>20</height>
+            <posY>585</posY>
+            <height>30</height>
             <innerheight>12</innerheight>
         </control>
 		<control Style="Dialog Left">
             <description>Current progress background</description>
             <type>image</type>
             <id>101</id>
-            <posY>390</posY>
+            <posY>585</posY>
             <texture>osd_progress_background.png</texture>
-            <height>20</height>
+            <height>30</height>
 			<colordiffuse>#amped.button.color</colordiffuse>
         </control>
 		<control Style="Dialog Text">
             <type>fadelabel</type>
             <description>Overall progress label</description>
             <id>10</id>
-            <posY>420</posY>
+            <posY>630</posY>
             <label>-</label>
         </control>
 		<control Style="Dialog Left">
             <type>progress</type>
             <description>Overall progress control</description>
             <id>20</id>
-            <posY>460</posY>
-            <height>20</height>
+            <posY>690</posY>
+            <height>30</height>
             <innerheight>12</innerheight>
         </control>
 		<control Style="Dialog Left">
             <description>Overall progress background</description>
             <type>image</type>
             <id>100</id>
-            <posY>460</posY>
-            <height>20</height>
+            <posY>690</posY>
+            <height>30</height>
             <texture>osd_progress_background.png</texture>
 			<colordiffuse>#amped.button.color</colordiffuse>
         </control>
@@ -163,10 +163,10 @@
             <type>fadelabel</type>
             <description>Current album value</description>
             <id>13</id>
-            <posY>670</posY>
-            <width>435</width>
+            <posY>1005</posY>
+            <width>652</width>
             <label>-</label>
             <textcolor>BFffffff</textcolor>
         </control>
     </controls>
-</window>
+</window>

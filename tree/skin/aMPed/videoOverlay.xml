@@ -8,9 +8,9 @@
 			<description>Background</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>470</posY>
-			<width>238</width>
-			<height>225</height>
+			<posY>705</posY>
+			<width>357</width>
+			<height>337</height>
 			<texture>basic_button_nofocus.png</texture>
 			<colordiffuse>ffffffff</colordiffuse>
 			<visible>player.hasmedia</visible>
@@ -21,9 +21,9 @@
 			<description>video preview window</description>
 			<type>videowindow</type>
 			<id>99</id>
-			<posY>520</posY>
-			<width>192</width>
-			<height>112</height>
+			<posY>780</posY>
+			<width>288</width>
+			<height>168</height>
 			<action>18</action>
 			<textureFocus>tv_green_border.png</textureFocus>
 			<keepaspectratio>yes</keepaspectratio>

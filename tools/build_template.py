@@ -93,18 +93,26 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "aMPed 4.0.5 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "aMPed 4.1.0 (MP 1.39, 1080p)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Dadeo, Migue; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/aMPed"
     ET.SubElement(general, "ForumPage").text = "https://forum.team-mediaportal.com/forums/amped.495/"
     ET.SubElement(general, "UpdateUrl")
-    version(ET.SubElement(general, "Version"), 4, 0, 5, 0)
+    version(ET.SubElement(general, "Version"), 4, 1, 0, 0)
     ET.SubElement(general, "ExtensionDescription").text = (
         "aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. "
         "Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.")
     ET.SubElement(general, "VersionDescription").text = (
-        "4.0.5: Texturgroesse auf 1920 begrenzt (Mosaik-Fix). 4.0.4: die letzten 25 grossen PNGs per ESRGAN. 4.0.3: pngquant-Optimierung (66 MB gespart) und Backdrop-ESRGAN. 4.0.2: alle Grafiken per Real-ESRGAN (1.873 Alpha-Bilder mit getrenntem Alpha-Kanal, 92 grosse Backdrops). 4.0.1: 1080p asset refresh (all 2.075 images at 1.5x, large ones via Real-ESRGAN). 4.0: MediaPortal 1.39 port. Added 1.39 core windows (DialogUserRating, PictureExifInfo, "
+        "4.1.0: full 1080p layout. The skin coordinate space was moved from 1280x720 to "
+        "1920x1080, based on the aMPed HD layout conversion posted by 2BitSculptor in the "
+        "forum (all 439 xml files, including his manual corrections in references, fonts, "
+        "imdb+, trakt and tvseries settings); combined with the 1.5x upscaled artwork of "
+        "4.0.x this now maps 1:1 to a 1080p screen. "
+        "4.0.5: textures capped at 1920 px (mosaic fix). 4.0.4: the last 25 large PNGs via ESRGAN. "
+        "4.0.3: pngquant optimisation (66 MB saved) and backdrop ESRGAN. "
+        "4.0.2: all graphics via Real-ESRGAN. 4.0.1: 1080p asset refresh. "
+        "4.0: MediaPortal 1.39 port, added 1.39 core windows (DialogUserRating, PictureExifInfo, "
         "myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, "
         "rebuilt the six menu plugins for x86 and x64.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"

@@ -5,9 +5,9 @@
 			<type>label</type>
 			<description>Dummy Label for Fanart triggers</description>
 			<id>1232</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
-			<width>620</width>
+			<posX>-75</posX>
+			<posY>-75</posY>
+			<width>930</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
 			</label>
@@ -19,9 +19,9 @@
 			<type>label</type>
 			<description>Dummy Label for dark Fanart triggers</description>
 			<id>1233</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
-			<width>620</width>
+			<posX>-75</posX>
+			<posY>-75</posY>
+			<width>930</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
 			</label>
@@ -33,9 +33,9 @@
 			<type>label</type>
 			<description>Dummy Label for light Fanart triggers</description>
 			<id>1234</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
-			<width>620</width>
+			<posX>-75</posX>
+			<posY>-75</posY>
+			<width>930</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
 			</label>
@@ -47,8 +47,8 @@
 			<type>label</type>
 			<description>Dummy Label for List triggers</description>
 			<id>1235</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -61,8 +61,8 @@
 			<type>label</type>
 			<description>Dummy Label for Graphical View</description>
 			<id>1236</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -75,8 +75,8 @@
 			<type>label</type>
 			<description>Dummy Label for Series View</description>
 			<id>1237</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -89,8 +89,8 @@
 			<type>label</type>
 			<description>Dummy Label for Group View</description>
 			<id>1238</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -103,8 +103,8 @@
 		<type>label</type>
 		<description>Dummy Label for Group Filters View</description>
 		<id>1250</id>
-		<posX>-50</posX>
-		<posY>-50</posY>
+		<posX>-75</posX>
+		<posY>-75</posY>
 		<width>0</width>
 		<textcolor>d4d2d2</textcolor>
 		<label>
@@ -117,8 +117,8 @@
 			<type>label</type>
 			<description>Dummy Label for Episode View</description>
 			<id>1239</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -131,8 +131,8 @@
 			<type>label</type>
 			<description>Dummy Label for Episode groups View</description>
 			<id>1240</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -145,8 +145,8 @@
 			<type>label</type>
 			<description>Dummy Label for FanArt Colors</description>
 			<id>1241</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -159,8 +159,8 @@
 			<type>label</type>
 			<description>Dummy Label for Wide banners</description>
 			<id>1242</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -172,8 +172,8 @@
 			<type>label</type>
 			<description>Dummy Label for Series/Season/Episode Watched Flag</description>
 			<id>1243</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -186,8 +186,8 @@
 			<type>label</type>
 			<description>Dummy Label for Series/Season/Episode being Available</description>
 			<id>1244</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -200,8 +200,8 @@
 			<type>label</type>
 			<description>Dummy Label for Favorite Flag</description>
 			<id>1245</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 			<textcolor>d4d2d2</textcolor>
 			<label>
@@ -214,8 +214,8 @@
       <type>label</type>
       <description>Dummy Label for Missing Episodes Flag</description>
       <id>1246</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <label>
@@ -228,8 +228,8 @@
 		<type>label</type>
 		<description>Dummy Label for User Has Voted for Series Flag</description>
 		<id>1247</id>
-		<posX>-50</posX>
-		<posY>-50</posY>
+		<posX>-75</posX>
+		<posY>-75</posY>
 		<width>0</width>
 		<textcolor>d4d2d2</textcolor>
 		<label>
@@ -240,8 +240,8 @@
       <type>label</type>
       <description>Dummy Label for Queue Count - AniDB (greater than 0)</description>
       <id>3401</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <visible>false</visible>
@@ -250,8 +250,8 @@
       <type>label</type>
       <description>Dummy Label for Queue Count - Hasher (greater than 0)</description>
       <id>3402</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <visible>false</visible>
@@ -260,8 +260,8 @@
       <type>label</type>
       <description>Dummy Label for Queue Count - Images (greater than 0)</description>
       <id>3403</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <visible>false</visible>
@@ -270,8 +270,8 @@
       <type>label</type>
       <description>Dummy Label for find</description>
       <id>3463</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <label>
@@ -284,8 +284,8 @@
       <type>label</type>
       <description>Dummy Label for find mode t9</description>
       <id>3464</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <label>
@@ -298,8 +298,8 @@
       <type>label</type>
       <description>Dummy Label for find mode text</description>
       <id>3465</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
+      <posX>-75</posX>
+      <posY>-75</posY>
       <width>0</width>
       <textcolor>d4d2d2</textcolor>
       <label>

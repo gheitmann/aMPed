@@ -39,7 +39,7 @@
 				<control Style="Album">
                     <description>listcontrol</description>
                     <type>listcontrol</type>
-					<width>820</width>
+					<width>1230</width>
                     <onleft>25</onleft>
                     <onright>4444</onright>
                     <onup>50</onup>
@@ -61,7 +61,7 @@
 			<control Style="Menu Group">
                 <description>button group</description>
                 <type>group</type>
-                <posY>150</posY>
+                <posY>225</posY>
 				<layout>StackLayout(0,Vertical,true)</layout>
                 <visible>!Control.hasfocus(4444)+!Control.HasFocus(50)+Control.isvisible(5)</visible>
                 <control>
@@ -129,8 +129,8 @@
                 <description>Email Details</description>
                 <type>fadelabel</type>
                 <id>1</id>
-                <posY>130</posY>
-			    <width>840</width>
+                <posY>195</posY>
+			    <width>1260</width>
                 <label>#selecteditem</label>
 				<textcolor>#amped.text2f.color</textcolor>
                 <visible>Control.HasFocus(4444)</visible>
@@ -139,9 +139,9 @@
                 <description>Email Content</description>
                 <type>textboxscrollup</type>
                 <id>3</id>
-                <posY>170</posY>
-			    <width>840</width>
-                <height>510</height>
+                <posY>255</posY>
+			    <width>1260</width>
+                <height>765</height>
                 <label>Email Content:</label>
                 <visible>Control.HasFocus(4444)</visible>
             </control>
@@ -149,7 +149,7 @@
                 <description>Shows Folderinformation (Email and Foldercount)</description>
                 <type>label</type>
                 <id>5</id>
-                <posY>635</posY>
+                <posY>952</posY>
                 <label></label>
                 <textcolor>#amped.text2dim.color</textcolor>
                 <visible>!Control.HasFocus(4444)</visible>
@@ -158,9 +158,9 @@
                 <description>Help Info</description>
                 <type>fadelabel</type>
                 <id>1</id>
-                <posX>20</posX>
-                <posY>110</posY>
-                <width>650</width>
+                <posX>30</posX>
+                <posY>165</posY>
+                <width>975</width>
                 <label>Press Left Arrow to Read Email</label>
                 <font>font14</font>
                 <textcolor>#amped.text3nf.color</textcolor>
@@ -174,8 +174,8 @@
 			<type>image</type>
 			<description>Thumb</description>
 			<id>1</id>
-			<posY>320</posY>
-            <height>110</height>
+			<posY>480</posY>
+            <height>165</height>
 			<texture>outlook_read_mail.png</texture>
 			<visible>Control.isvisible(10101)+[Control.hasfocus(14)|Control.hasfocus(50)|Control.hasfocus(4444)]</visible>
 		</control>
@@ -183,8 +183,8 @@
 			<type>image</type>
 			<description>Thumb</description>
 			<id>1</id>
-			<posX>30</posX>
-			<posY>130</posY>
+			<posX>45</posX>
+			<posY>195</posY>
 			<texture>outlook_read_mail.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<visible>!control.isvisible(10101)+Control.hasfocus(14)</visible>
@@ -201,8 +201,8 @@
 				<type>label</type>
 				<label>Date:</label>
 				<id>10</id>
-				<posX>60</posX>
-				<posY>130</posY>
+				<posX>90</posX>
+				<posY>195</posY>
 				<align>left</align>
 				<textcolor>#amped.text2nf.color</textcolor>
 				<visible>False</visible>
@@ -211,8 +211,8 @@
 				<description>Date</description>
 				<type>label</type>
 				<id>11</id>
-				<posX>200</posX>
-				<posY>130</posY>
+				<posX>300</posX>
+				<posY>195</posY>
 				<align>left</align>
 				<label>Datum</label>
 				<textcolor>#amped.textf.color</textcolor>
@@ -222,8 +222,8 @@
 				<description>Static Sender</description>
 				<type>label</type>
 				<id>15</id>
-				<posX>60</posX>
-				<posY>160</posY>
+				<posX>90</posX>
+				<posY>240</posY>
 				<align>left</align>
 				<textcolor>#amped.text2nf.color</textcolor>
 				<label>Sender:</label>
@@ -233,8 +233,8 @@
 			  <description>Sender</description>
 			  <type>label</type>
 			  <id>16</id>
-			  <posX>200</posX>
-			  <posY>160</posY>
+			  <posX>300</posX>
+			  <posY>240</posY>
 			  <label>Absender</label>
 			  <textcolor>#amped.textf.color</textcolor>
 			  <visible>False</visible>
@@ -243,8 +243,8 @@
 			  <description>Static Subject</description>
 			  <type>label</type>
 			  <id>12</id>
-			  <posX>60</posX>
-			  <posY>250</posY>
+			  <posX>90</posX>
+			  <posY>375</posY>
 			  <label>Subject:</label>
 			  <textcolor>#amped.text2nf.color</textcolor>
 			  <visible>false</visible>
@@ -253,18 +253,18 @@
 			  <description>Fadelabel for Email Subject</description>
 			  <type>fadelabel</type>
 			  <id>13</id>
-			  <posX>200</posX>
-			  <posY>250</posY>
-			  <width>680</width>
+			  <posX>300</posX>
+			  <posY>375</posY>
+			  <width>1020</width>
 			  <label>Betreff</label>
 			  <textcolor>#amped.textf.color</textcolor>
 			  <visible>false</visible>
 			</control>
 			<control>
 			  <type>image</type>
-			  <posX>35</posX>
-			  <posY>295</posY>
-			  <width>850</width>
+			  <posX>52</posX>
+			  <posY>442</posY>
+			  <width>1275</width>
 			  <height>1</height>
 			  <texture>line.png</texture>
 			  <colorDiffuse>fffffffff</colorDiffuse>
@@ -276,9 +276,9 @@
 			  <description>Static Recipients</description>
 			  <type>label</type>
 			  <id>20</id>
-			  <posX>60</posX>
-			  <posY>190</posY>
-			  <width>425</width>
+			  <posX>90</posX>
+			  <posY>285</posY>
+			  <width>637</width>
 			  <align>left</align>
 			  <textcolor>#amped.text2nf.color</textcolor>
 			  <label>Reipients:</label>
@@ -288,9 +288,9 @@
 			  <description>Fadelabel for Recipients Adresses</description>
 			  <type>fadelabel</type>
 			  <id>26</id>
-			  <posX>200</posX>
-			  <posY>190</posY>
-			  <width>680</width>
+			  <posX>300</posX>
+			  <posY>285</posY>
+			  <width>1020</width>
 			  <align>left</align>
 			  <label>Empfänger</label>
 			  <textcolor>#amped.textf.color</textcolor>
@@ -300,9 +300,9 @@
 			  <description>Static CC</description>
 			  <type>label</type>
 			  <id>18</id>
-			  <posX>60</posX>
-			  <posY>220</posY>
-			  <width>425</width>
+			  <posX>90</posX>
+			  <posY>330</posY>
+			  <width>637</width>
 			  <align>left</align>
 			  <textcolor>#amped.text2nf.color</textcolor>
 			  <label>Cc:</label>
@@ -312,9 +312,9 @@
 			  <description>Fadelable for CCs</description>
 			  <type>fadelabel</type>
 			  <id>19</id>
-			  <posX>200</posX>
-			  <posY>220</posY>
-			  <width>680</width>
+			  <posX>300</posX>
+			  <posY>330</posY>
+			  <width>1020</width>
 			  <label>Kopieempfänger</label>
 			  <textcolor>#amped.textf.color</textcolor>
 			  <visible>false</visible>
@@ -324,8 +324,8 @@
 			  <description>Static Folder</description>
 			  <type>label</type>
 			  <id>21</id>
-			  <posX>60</posX>
-			  <posY>195</posY>
+			  <posX>90</posX>
+			  <posY>292</posY>
 			  <textcolor>#amped.text2nf.color</textcolor>
 			  <label>Folder:</label>
 			  <visible>false</visible>
@@ -334,9 +334,9 @@
 			  <description>Folder</description>
 			  <type>label</type>
 			  <id>22</id>
-			  <posX>200</posX>
-			  <posY>195</posY>
-			  <width>680</width>
+			  <posX>300</posX>
+			  <posY>292</posY>
+			  <width>1020</width>
 			  <label>Ordner</label>
 			  <textcolor>#amped.textf.color</textcolor>
 			  <visible>false</visible>
@@ -346,10 +346,10 @@
 			  <description>Textarea to show Email Body</description>
 			  <type>textbox</type>
 			  <id>14</id>
-			  <posY>300</posY>
-			  <width>840</width>
-			  <height>380</height>
+			  <posY>450</posY>
+			  <width>1260</width>
+			  <height>570</height>
 			  <spinPosX>690</spinPosX>
 			</control>
     </controls>
-</window>
+</window>

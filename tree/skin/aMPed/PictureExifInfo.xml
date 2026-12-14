@@ -11,8 +11,8 @@
       <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
-      <width>1920</width>
-      <height>1080</height>
+      <width>2880</width>
+      <height>1620</height>
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <zoom>yes</zoom>
@@ -28,8 +28,8 @@
       <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
-      <width>1920</width>
-      <height>1080</height>
+      <width>2880</width>
+      <height>1620</height>
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <zoom>no</zoom>
@@ -43,10 +43,10 @@
       <description>background listview</description>
       <type>image</type>
       <id>0</id>
-      <posX>10</posX>
-      <posY>252</posY>
-      <width>1903</width>
-      <height>790</height>
+      <posX>15</posX>
+      <posY>378</posY>
+      <width>2854</width>
+      <height>1185</height>
       <texture>background_glass_menu_area.png</texture>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -55,10 +55,10 @@
     <control>
       <id>0</id>
       <type>image</type>
-      <posX>66</posX>
-      <posY>36</posY>
-      <width>60</width>
-      <height>57</height>
+      <posX>99</posX>
+      <posY>54</posY>
+      <width>90</width>
+      <height>85</height>
       <texture>hover_my pictures.png</texture>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -70,10 +70,10 @@
       <description>Cover Art</description>
       <type>image</type>
       <id>2</id>
-      <posX>121</posX>
-      <posY>362</posY>
-      <width>556</width>
-      <height>556</height>
+      <posX>181</posX>
+      <posY>543</posY>
+      <width>834</width>
+      <height>834</height>
       <texture>#pictures.exif.picture</texture>
       <keepaspectratio>yes</keepaspectratio>
       <align>center</align>
@@ -87,10 +87,10 @@
       <description>Map Art</description>
       <type>image</type>
       <id>555</id>
-      <posX>121</posX>
-      <posY>362</posY>
-      <width>556</width>
-      <height>556</height>
+      <posX>181</posX>
+      <posY>543</posY>
+      <width>834</width>
+      <height>834</height>
       <texture>#pictures.exif.additional</texture>
       <keepaspectratio>yes</keepaspectratio>
       <align>center</align>
@@ -103,10 +103,10 @@
       <description>listscroller bg</description>
       <type>image</type>
       <id>0</id>
-      <posX>297</posX>
-      <posY>540</posY>
-      <width>211</width>
-      <height>211</height>
+      <posX>445</posX>
+      <posY>810</posY>
+      <width>316</width>
+      <height>316</height>
       <texture>background_textbox.png</texture>
       <visible>facadeview.list+string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -116,10 +116,10 @@
     <control>
       <type>label</type>
       <id>0</id>
-      <posX>352</posX>
-      <posY>600</posY>
-      <width>96</width>
-      <height>96</height>
+      <posX>528</posX>
+      <posY>900</posY>
+      <width>144</width>
+      <height>144</height>
       <font>font22</font>
       <textcolor>ff000000</textcolor>
       <label>#selecteditem.scrolllabel</label>
@@ -134,9 +134,9 @@
       <description>Selected item Label</description>
       <type>fadelabel</type>
       <id>1</id>
-      <posX>210</posX>
-      <posY>1015</posY>
-      <width>1500</width>
+      <posX>315</posX>
+      <posY>1522</posY>
+      <width>2250</width>
       <label>#selecteditem</label>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -148,10 +148,10 @@
       <description>List Lines</description>
       <type>image</type>
       <id>0</id>
-      <posX>800</posX>
-      <posY>385</posY>
-      <width>1029</width>
-      <height>506</height>
+      <posX>1200</posX>
+      <posY>577</posY>
+      <width>1543</width>
+      <height>759</height>
       <texture>list_sub_nofocus.png</texture>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -164,13 +164,13 @@
       <onleft>3</onleft>
       <onright>3</onright>
       <scrollOffset>1</scrollOffset>
-      <posX>745</posX>
-      <posY>331</posY>
-      <width>1085</width>
-      <height>700</height>
+      <posX>1117</posX>
+      <posY>496</posY>
+      <width>1627</width>
+      <height>1050</height>
       <textXOff>10</textXOff>
-      <itemWidth>40</itemWidth>
-      <itemHeight>40</itemHeight>
+      <itemWidth>60</itemWidth>
+      <itemHeight>60</itemHeight>
       <IconXOff>10</IconXOff>
       <IconYOff>7</IconYOff>
       <dimColor>ffffffff</dimColor>
@@ -186,10 +186,10 @@
       <description>EXIF Logo</description>
       <type>image</type>
       <id>0</id>
-      <posX>70</posX>
-      <posY>360</posY>
-      <width>30</width>
-      <height>560</height>
+      <posX>105</posX>
+      <posY>540</posY>
+      <width>45</width>
+      <height>840</height>
       <align>center</align>
       <valign>top</valign>
       <keepaspectratio>yes</keepaspectratio>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2000</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:5</define>
+    <define property="true">#header.hover:hover_info.png</define>
+    <define>#itemtext:-</define>
+    <define>#fanart:#selectedthumb</define>
+    <define>#multiimagepath:Music</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+				<description>background image</description>
+				<type>image</type>
+				<id>0</id>
+				<posY>190</posY>
+				<height>390</height>
+				<texture>context_background.png</texture>
+			</control>
+			<control Style="Title Label">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>4</id>
+				<posY>215</posY>
+				<height>35</height>
+				<label>#selecteditem</label>
+				<font>font16</font>
+			</control>
+			<control Style="Dialog List">
+				<description>albums listcontrol</description>
+				<type>listcontrol</type>
+				<id>3</id>
+				<posY>260</posY>
+				<onleft>5</onleft>
+				<onright>5</onright>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control Style="Dialog Right">
+				<description>Select</description>
+				<type>button</type>
+				<id>5</id>
+				  <textalign>center</textalign>
+				  <textYOff>0</textYOff>
+				  <width>180</width>
+				  <posY>525</posY>
+				  <label>368</label>
+				  <onleft>3</onleft>
+				  <onright>3</onright>
+				  <onup>3</onup>
+				  <ondown>3</ondown>
+				<keepaspectratio>no</keepaspectratio>
+			</control>
+	  </control>
+    </controls>
+</window>

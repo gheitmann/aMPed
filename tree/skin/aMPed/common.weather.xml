@@ -23,7 +23,7 @@
 			<description>Current Weather Provider</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>10</posY>
+			<posY>15</posY>
 			<label>#WorldWeather.Provider (#WorldWeather.TranslationCurrentCondition)</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control>
@@ -31,7 +31,7 @@
 			<description>Forecast Weather Provider</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>40</posY>
+			<posY>60</posY>
 			<label>#WorldWeather.ForecastProvider (#WorldWeather.TranslationForecastCondition - #WorldWeather.ForecastDayCount #(L(3015)))</label>
 			<textcolor>#amped.text2nf.color</textcolor>
 		</control> -->
@@ -40,7 +40,7 @@
 			<type>image</type>
 			<id>0</id>
 			<posY>0</posY>
-			<height>50</height>
+			<height>75</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastProviderImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -52,7 +52,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>50</posY>
+			<posY>75</posY>
 			<textcolor>90ffffff</textcolor>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<visible>!string.equals(#WorldWeather.RefreshDate,)</visible>
@@ -72,7 +72,7 @@
 			<description>Big text</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>310</posY>
+			<posY>465</posY>
 			<label>#WorldWeather.Location</label>
 			<textcolor>#amped.textdim.color</textcolor>
 		</control>
@@ -81,8 +81,8 @@
 			<description>Current</description>
 			<type>fadelabel</type>
 			<id>1</id>
-			<posY>365</posY>
-			<width>180</width>
+			<posY>547</posY>
+			<width>270</width>
 			<align>center</align>
 			<label>#(string.rtrim(L(143),':'))</label>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -93,8 +93,8 @@
 			<description>Temperature</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>415</posY>
-			<width>150</width>
+			<posY>622</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.TodayTemperature</label>
 			<textcolor>#amped.textf.color</textcolor>
@@ -103,9 +103,9 @@
 			<description>Weather image</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>445</posY>
-			<width>150</width>
-			<height>64</height>
+			<posY>667</posY>
+			<width>225</width>
+			<height>96</height>
 			<texture>#WorldWeather.TodayIconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
 			<align>center</align>
@@ -114,10 +114,10 @@
 			<description>Current provider logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>510</posY>
+			<posY>765</posY>
 			<align>center</align>
-			<height>30</height>
-			<width>150</width>
+			<height>45</height>
+			<width>225</width>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>#WorldWeather.ProviderImage</texture>
 		</control>
@@ -125,8 +125,8 @@
 			<description>Condition</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posY>520</posY>
-			<width>180</width>
+			<posY>780</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#WorldWeather.TodayCondition</label>
@@ -141,8 +141,8 @@
 		  <description>Forecast 1</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>365</posY>
-			<width>180</width>
+			<posY>547</posY>
+			<width>270</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay0Day</label>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -153,8 +153,8 @@
 			<description>Temperature Max</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>415</posY>
-			<width>150</width>
+			<posY>622</posY>
+			<width>225</width>
 			<align>center</align>
 			<textcolor>#amped.textf.color</textcolor>
 			<label>#WorldWeather.ForecastDay0High</label>
@@ -163,9 +163,9 @@
 		  <description>Weather image</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>445</posY>
-			<width>150</width>
-			<height>64</height>
+			<posY>667</posY>
+			<width>225</width>
+			<height>96</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastDay0IconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -174,8 +174,8 @@
 			<description>Temperature Min</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>510</posY>
-			<width>150</width>
+			<posY>765</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay0Low</label>
 			<textcolor>bbdddddd</textcolor>
@@ -184,8 +184,8 @@
 			<description>Condition</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posY>520</posY>
-			<width>180</width>
+			<posY>780</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#WorldWeather.ForecastDay0Condition</label>
@@ -199,8 +199,8 @@
 			<description>Forecast 2</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>365</posY>
-			<width>180</width>
+			<posY>547</posY>
+			<width>270</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay1Day</label>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -211,8 +211,8 @@
 			<description>Temperature Max</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>415</posY>
-			<width>150</width>
+			<posY>622</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay1High</label>
 			<textcolor>#amped.textf.color</textcolor>
@@ -221,9 +221,9 @@
 			<description>Weather image</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>445</posY>
-			<width>150</width>
-			<height>64</height>
+			<posY>667</posY>
+			<width>225</width>
+			<height>96</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastDay1IconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -232,8 +232,8 @@
 			<description>Temperature Min</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>510</posY>
-			<width>150</width>
+			<posY>765</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay1Low</label>
 			<textcolor>bbdddddd</textcolor>
@@ -242,8 +242,8 @@
 			<description>Condition</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posY>520</posY>
-			<width>180</width>
+			<posY>780</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#WorldWeather.ForecastDay1Condition</label>
@@ -257,8 +257,8 @@
 			<description>Forecast 3</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>365</posY>
-			<width>180</width>
+			<posY>547</posY>
+			<width>270</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay2Day</label>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -269,8 +269,8 @@
 			<description>Temperature Max</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>415</posY>
-			<width>150</width>
+			<posY>622</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay2High</label>
 			<textcolor>#amped.textf.color</textcolor>
@@ -279,9 +279,9 @@
 			<description>Weather image</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>445</posY>
-			<width>150</width>
-			<height>64</height>
+			<posY>667</posY>
+			<width>225</width>
+			<height>96</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastDay2IconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -290,8 +290,8 @@
 			<description>Temperature Min</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>510</posY>
-			<width>150</width>
+			<posY>765</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay2Low</label>
 			<textcolor>bbdddddd</textcolor>
@@ -300,8 +300,8 @@
 			<description>Condition</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posY>520</posY>
-			<width>180</width>
+			<posY>780</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<label>#WorldWeather.ForecastDay2Condition</label>
@@ -315,8 +315,8 @@
 			<description>Forecast 4</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>365</posY>
-			<width>180</width>
+			<posY>547</posY>
+			<width>270</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay3Day</label>
 			<textcolor>#amped.text2f.color</textcolor>
@@ -327,8 +327,8 @@
 			<description>Temperature Max</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>415</posY>
-			<width>150</width>
+			<posY>622</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay3High</label>
 			<textcolor>#amped.textf.color</textcolor>
@@ -337,9 +337,9 @@
 			<description>Weather image</description>
 			<type>image</type>
 			<id>1</id>
-			<posY>445</posY>
-			<width>150</width>
-			<height>64</height>
+			<posY>667</posY>
+			<width>225</width>
+			<height>96</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastDay3IconImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -348,8 +348,8 @@
 			<description>Temperature Min</description>
 			<type>label</type>
 			<id>1</id>
-			<posY>510</posY>
-			<width>150</width>
+			<posY>765</posY>
+			<width>225</width>
 			<align>center</align>
 			<label>#WorldWeather.ForecastDay3Low</label>
 			<textcolor>bbdddddd</textcolor>
@@ -358,8 +358,8 @@
 			<description>Condition</description>
 			<type>textbox</type>
 			<id>1</id>
-			<posY>520</posY>
-			<width>180</width>
+			<posY>780</posY>
+			<width>270</width>
 			<align>center</align>
 			<textalign>center</textalign>
 			<align>center</align>

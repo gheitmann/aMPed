@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+        <!-- Thumbnails Views -->
+<window>
+    <controls>
+		<control Style="Cover Icons">
+            <description>Cover Art</description>
+            <type>image</type>
+            <id>60</id>
+            <texture>#MovingPictures.Coverart</texture>
+			<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+Control.hasfocus(50)</visible>
+        </control>
+        <control Style="Plot Icons">
+			<description>Plot (Icons) no Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#MovingPictures.SelectedMovie.summary</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!Player.hasmedia</visible>
+       </control>
+        <control Style="Plot List">
+			<description>Plot (Icons) Media Playing</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#MovingPictures.SelectedMovie.summary</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+Player.hasmedia</visible>
+       </control>
+        <control Style="Actors BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#MovingPictures.SelectedMovie.actors)+[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)</visible>
+        </control>
+       <control Style="Actors">
+            <description>Actors (Icons)</description>
+            <type>textboxscrollup</type>
+            <id>0</id>
+            <label>#MovingPictures.SelectedMovie.actors</label>
+            <visible>[facadeview.smallicons|facadeview.largeicons]+Control.hasfocus(50)</visible>
+       </control>
+    </controls>
+</window>

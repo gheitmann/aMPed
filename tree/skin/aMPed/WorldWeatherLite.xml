@@ -58,8 +58,8 @@
 			<description>provider Logo</description>
 			<type>image</type>
 			<id>0</id>
-			<posY>130</posY>
-			<height>50</height>
+			<posY>195</posY>
+			<height>75</height>
 			<align>center</align>
 			<texture>#WorldWeather.ForecastProviderImage</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -71,7 +71,7 @@
 			<description>Icon Number</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-            <posY>600</posY>
+            <posY>900</posY>
 			<label>#WorldWeather.TodayIconNumber #WorldWeather.TodayIconDescription</label>
 			<visible>string.equals(#WorldWeather.View,Condition)</visible>
 		</control> -->
@@ -81,7 +81,7 @@
 			<description>Last Refresh</description>
 			<type>textboxscrollup</type>
 			<id>0</id>
-			<posY>180</posY>
+			<posY>270</posY>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<visible>![[control.hasfocus(2)|control.hasfocus(3)]+!Control.isvisible(10101)]]</visible>
 		</control>
@@ -90,7 +90,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>220</posY>
+			<posY>330</posY>
 			<label>#(L(1279))</label>
 			<textcolor>#amped.text2dim.color</textcolor>
 			<shadowColor>00083556</shadowColor>
@@ -102,7 +102,7 @@
 			<description>Refresh Date/Time</description>
 			<type>textboxscrollup</type>
 			<id>1</id>
-			<posY>250</posY>
+			<posY>375</posY>
 			<label>#WorldWeather.RefreshDate #WorldWeather.RefreshTime</label>
 			<textcolor>90ffffff</textcolor>
 			<shadowColor>00083556</shadowColor>
@@ -124,7 +124,7 @@
 				<type>group</type>
 				<description>group element</description>
 				<layout>StackLayout(0,Vertical,true)</layout>
-				<posY>140</posY>
+				<posY>210</posY>
 				<visible>control.hasfocus(2)|control.hasfocus(3)|Control.isvisible(10101)</visible>
 				<control>
 					<description>Location</description>
@@ -154,7 +154,7 @@
 			<description>Current Details</description>
 			<type>fadelabel</type>
 			<id>0</id>
-			<posY>635</posY>
+			<posY>952</posY>
 			<label>#(iif(neq(#WorldWeather.TodayWind,''),'#WorldWeather.TranslationWind: #WorldWeather.TodayWindSpeed, #WorldWeather.TodayWindDirection',''))#(iif(neq(#WorldWeather.TodayPressure,' '),' | #WorldWeather.TranslationPressure: #WorldWeather.TodayPressure',''))#(iif(neq(#WorldWeather.TodayPrecipitation,' '),' | #WorldWeather.TranslationPrecipitation: #WorldWeather.TodayPrecipitation',''))#(iif(neq(#WorldWeather.TodayHumidity,''),' | #WorldWeather.TranslationHumidity: #WorldWeather.TodayHumidity',''))#(iif(neq(#WorldWeather.TodayDewPoint,''),' | #WorldWeather.TranslationDewPoint: #WorldWeather.TodayDewPoint',''))#(iif(neq(#WorldWeather.TodayVisibility,' '),' | #WorldWeather.TranslationVisibility: #WorldWeather.TodayVisibility',''))</label>
 			<textcolor>#amped.text2dim.color</textcolor>
             <animation effect="fade" start="0" end="100" time="250">Visiblechange</animation>
@@ -177,8 +177,8 @@
             <id>44442</id>
             <width>1</width>
             <label></label>
-            <posX>-210</posX>
-            <posY>550</posY>
+            <posX>-315</posX>
+            <posY>825</posY>
             <onleft>2</onleft>
             <onright>2</onright>
             <onup>2</onup>

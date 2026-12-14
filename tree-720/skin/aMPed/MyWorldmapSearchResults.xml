@@ -1,0 +1,55 @@
+<window>
+    <id>10237</id>
+    <defaultcontrol>5</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <disabletopbar>yes</disabletopbar>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<control Style="Background">
+			<type>image</type>
+			<id>0</id>
+			<posY>0</posY>
+			<height>720</height>
+			<texture>black.png</texture>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<colordiffuse>60ffffff</colordiffuse>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<dimColor>ffffffff</dimColor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control Style="Dialog Bg">
+				<type>image</type>
+				<id>25</id>
+				<posY>170</posY>
+				<height>420</height>
+				<texture>context_background.png</texture>
+			</control>
+			<control Style="Title Label">
+				<type>label</type>
+				<description>Search Results</description>
+				<id>24</id>
+				<posY>210</posY>
+				<posY>210</posY>
+				<height>35</height>
+				<label>283</label>
+				<font>font16</font>
+				<align>center</align>
+			</control>
+		</control>
+		<control Style="Dialog List">
+			<type>listcontrol</type>
+			<description>options listcontrol</description>
+			<id>5</id>
+			<spinPosX>430</spinPosX>
+			<spinPosY>535</spinPosY>
+			<spinColor>ccffffff</spinColor>
+		</control>
+    </controls>
+</window>

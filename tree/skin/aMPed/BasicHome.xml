@@ -228,8 +228,8 @@
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
       <colordiffuse>ffffffff</colordiffuse>
-      <width>300</width>
-      <height>576</height>
+      <width>450</width>
+      <height>864</height>
       <dimColor>70ffffff</dimColor>
       <control>
         <type>group</type>
@@ -244,7 +244,7 @@
           <type>button</type>
           <id>35007</id>
           <hyperlink>705</hyperlink>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>300120</label>
           <hover overlay="-">menu_list_nofocus.png</hover>
           <font>font18</font>
@@ -259,7 +259,7 @@
           <id>35006</id>
           <hyperlink>801</hyperlink>
           <hyperlinkParameter>view:updates</hyperlinkParameter>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>14015</label>
           <hover overlay="-">menu_list_nofocus.png</hover>
           <onleft>350400</onleft>
@@ -273,7 +273,7 @@
           <type>button</type>
           <id>35000</id>
           <hyperlink>801</hyperlink>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>14001</label>
           <hover overlay="-">menu_list_nofocus.png</hover>
           <onleft>350400</onleft>
@@ -286,7 +286,7 @@
           <description>Settings</description>
           <type>button</type>
           <id>35001</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>5</label>
           <hyperlink>4</hyperlink>
           <hover overlay="-">menu_list_nofocus.png</hover>
@@ -299,7 +299,7 @@
           <description>Close</description>
           <type>button</type>
           <id>35002</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>4517</label>
           <action>97</action>
           <hover overlay="-">menu_list_nofocus.png</hover>
@@ -312,7 +312,7 @@
           <description>Shutdown</description>
           <type>button</type>
           <id>35003</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>1030</label>
           <action>99</action>
           <hover overlay="-">menu_list_nofocus.png</hover>
@@ -325,7 +325,7 @@
           <description>Fullscreen</description>
           <type>button</type>
           <id>35004</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>595</label>
           <action>18</action>
           <onleft>350400</onleft>
@@ -337,7 +337,7 @@
           <description>Home</description>
           <type>button</type>
           <id>35005</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>2143</label>
           <action>115</action>
           <onleft>350400</onleft>
@@ -367,8 +367,8 @@
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>
       <colordiffuse>ffffffff</colordiffuse>
-      <width>300</width>
-      <height>720</height>
+      <width>450</width>
+      <height>1080</height>
       <dimColor>70ffffff</dimColor>
       <control>
         <type>group</type>
@@ -382,7 +382,7 @@
           <description>Button 350100</description>
           <type>button</type>
           <id>350100</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>9</label>
           <hyperlink>2700</hyperlink>
           <hover overlay="hover_my news.png">menu_list_nofocus.png</hover>
@@ -395,7 +395,7 @@
           <description>Button 350200</description>
           <type>button</type>
           <id>350200</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>665</label>
           <hyperlink>30</hyperlink>
           <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
@@ -408,7 +408,7 @@
           <description>Button 350300</description>
           <type>button</type>
           <id>350300</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>2</label>
           <hyperlink>501</hyperlink>
           <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
@@ -422,7 +422,7 @@
           <description>Button 350400</description>
           <type>button</type>
           <id>350400</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>605</label>
           <hyperlink>1</hyperlink>
           <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
@@ -435,7 +435,7 @@
           <description>Button 350500</description>
           <type>button</type>
           <id>350500</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>3</label>
           <hyperlink>6</hyperlink>
           <hover overlay="hover_my videos.png">menu_list_nofocus.png</hover>
@@ -448,7 +448,7 @@
           <description>Button 350600</description>
           <type>button</type>
           <id>350600</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>1</label>
           <hyperlink>2</hyperlink>
           <hover overlay="hover_my pictures.png">menu_list_nofocus.png</hover>
@@ -461,7 +461,7 @@
           <description>Button 350700</description>
           <type>button</type>
           <id>350700</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>913</label>
           <hyperlink>34</hyperlink>
           <hover overlay="hover_my plugins.png">menu_list_nofocus.png</hover>
@@ -500,7 +500,7 @@
           <description>Button 350130</description>
           <type>button</type>
           <id>350130</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>yrWeather</label>
           <hyperlink>3231</hyperlink>
           <hover overlay="hover_yrweather.png">menu_list_nofocus.png</hover>
@@ -513,7 +513,7 @@
           <description>Button 350140</description>
           <type>button</type>
           <id>350140</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>400</label>
           <hyperlink>79770</hyperlink>
           <hover overlay="hover_my weather.png">menu_list_nofocus.png</hover>
@@ -527,7 +527,7 @@
           <description>Button 350150</description>
           <type>button</type>
           <id>350150</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>InfoService</label>
           <hyperlink>16001</hyperlink>
           <hover overlay="hover_my news.png">menu_list_nofocus.png</hover>
@@ -541,7 +541,7 @@
           <description>Button 3501600</description>
           <type>button</type>
           <id>350160</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>2516</label>
           <hyperlink>4711</hyperlink>
           <hover overlay="hover_wikipedia.png">menu_list_nofocus.png</hover>
@@ -555,7 +555,7 @@
           <description>Button 350120</description>
           <type>button</type>
           <id>350120</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>ScoreCenter</label>
           <hyperlink>42000</hyperlink>
           <hover overlay="hover_score center.png">menu_list_nofocus.png</hover>
@@ -568,7 +568,7 @@
           <description>Button 350170</description>
           <type>button</type>
           <id>350170</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>WorldMap</label>
           <hyperlink>10234</hyperlink>
           <hover overlay="hover_worldmap.png">menu_list_nofocus.png</hover>
@@ -581,7 +581,7 @@
           <description>Button 350110</description>
           <type>button</type>
           <id>350110</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>World Clock</label>
           <hyperlink>7978</hyperlink>
           <hover overlay="hover_worldclock.png">menu_list_nofocus.png</hover>
@@ -611,7 +611,7 @@
           <description>Button 350230</description>
           <type>button</type>
           <id>350230</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>Rockstar</label>
           <hyperlink>47286</hyperlink>
           <hover overlay="hover_rockstar.png">menu_list_nofocus.png</hover>
@@ -624,7 +624,7 @@
           <description>Button 350240</description>
           <type>button</type>
           <id>350240</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>TuneIn</label>
           <hyperlink>25650</hyperlink>
           <hover overlay="hover_tunein.png">menu_list_nofocus.png</hover>
@@ -637,7 +637,7 @@
           <description>Button 350250</description>
           <type>button</type>
           <id>350250</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>811</label>
           <hyperlink>763</hyperlink>
           <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
@@ -650,7 +650,7 @@
           <description>Button 350220</description>
           <type>button</type>
           <id>350220</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>WebRadio</label>
           <hyperlink>5670</hyperlink>
           <hover overlay="hover_my Streamradio.png">menu_list_nofocus.png</hover>
@@ -663,7 +663,7 @@
           <description>Button 350260</description>
           <type>button</type>
           <id>350260</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>533</label>
           <hyperlink>762</hyperlink>
           <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
@@ -676,7 +676,7 @@
           <description>Button 350270</description>
           <type>button</type>
           <id>350270</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>Radio Search</label>
           <hyperlink>8900</hyperlink>
           <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
@@ -689,7 +689,7 @@
           <description>Button 350210</description>
           <type>button</type>
           <id>350210</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>Streamradio</label>
           <hyperlink>15634330</hyperlink>
           <hover overlay="hover_my Streamradio.png">menu_list_nofocus.png</hover>
@@ -719,7 +719,7 @@
           <description>Button 350310</description>
           <type>button</type>
           <id>350310</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>Youtube.fm</label>
           <hyperlink>29050</hyperlink>
           <hover overlay="hover_youtube.fm.png">menu_list_nofocus.png</hover>
@@ -733,7 +733,7 @@
           <description>Button 350320</description>
           <type>button</type>
           <id>350320</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>mvCentral</label>
           <hyperlink>112011</hyperlink>
           <hover overlay="hover_mvCentral.png">menu_list_nofocus.png</hover>
@@ -746,7 +746,7 @@
           <description>Button 350330</description>
           <type>button</type>
           <id>350330</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>4555</label>
           <hyperlink>500</hyperlink>
           <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
@@ -760,7 +760,7 @@
           <description>Button34</description>
           <type>button</type>
           <id>350340</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>4540</label>
           <hyperlink>510</hyperlink>
           <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
@@ -773,7 +773,7 @@
           <description>Button 350350</description>
           <type>button</type>
           <id>350350</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>Lyrics</label>
           <hyperlink>90478</hyperlink>
           <hover overlay="hover_my lyrics.png">menu_list_nofocus.png</hover>
@@ -786,7 +786,7 @@
           <description>Button 350360</description>
           <type>button</type>
           <id>350360</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>137</label>
           <hyperlink>30885</hyperlink>
           <hover overlay="hover_Search Music.png">menu_list_nofocus.png</hover>
@@ -799,7 +799,7 @@
           <description>Button 350370</description>
           <type>button</type>
           <id>350370</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>Smart playlists</label>
           <hyperlink>45678</hyperlink>
           <hover overlay="hover_smart playlists.png">menu_list_nofocus.png</hover>
@@ -829,7 +829,7 @@
           <description>Button 350410</description>
           <type>button</type>
           <id>350410</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>TVWishList</label>
           <hyperlink>70943675</hyperlink>
           <hover overlay="hover_TvWishList.png">menu_list_nofocus.png</hover>
@@ -842,7 +842,7 @@
           <description>Button 350420</description>
           <type>button</type>
           <id>350420</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>604</label>
           <hyperlink>603</hyperlink>
           <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
@@ -855,7 +855,7 @@
           <description>Button 350430</description>
           <type>button</type>
           <id>350430</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>603</label>
           <hyperlink>601</hyperlink>
           <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
@@ -868,7 +868,7 @@
           <description>Button 350440</description>
           <type>button</type>
           <id>350440</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>1300</label>
           <hyperlink>9811</hyperlink>
           <hover overlay="hover_my tv series.png">menu_list_nofocus.png</hover>
@@ -881,7 +881,7 @@
           <description>Button 350450</description>
           <type>button</type>
           <id>350450</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>4</label>
           <hyperlink>600</hyperlink>
           <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
@@ -895,7 +895,7 @@
           <description>Button 350460</description>
           <type>button</type>
           <id>350460</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>100747</label>
           <hyperlink>604</hyperlink>
           <hover overlay="hover_my tv series.png">menu_list_nofocus.png</hover>
@@ -909,7 +909,7 @@
           <description>Button 350470</description>
           <type>button</type>
           <id>350470</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>Trakt</label>
           <hyperlink>87258</hyperlink>
           <hover overlay="hover_trakt.png">menu_list_nofocus.png</hover>
@@ -930,8 +930,8 @@
       <control>
         <type>group</type>
         <description>group 350500</description>
-        <posX>110</posX>
-        <posY>190</posY>
+        <posX>165</posX>
+        <posY>285</posY>
         <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
         <animation effect="fade" time="500">visible</animation>
         <animation effect="fade" time="500">hidden</animation>
@@ -941,7 +941,7 @@
           <description>Button 350520</description>
           <type>button</type>
           <id>350520</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>Showtimes</label>
           <hyperlink>7111992</hyperlink>
           <hover overlay="hover_my showtimes.png">menu_list_nofocus.png</hover>
@@ -955,7 +955,7 @@
           <description>Button 350530</description>
           <type>button</type>
           <id>350530</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>Films</label>
           <hyperlink>7986</hyperlink>
           <hover overlay="hover_MyFilms.png">menu_list_nofocus.png</hover>
@@ -968,7 +968,7 @@
           <description>Button 350540</description>
           <type>button</type>
           <id>350540</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>342</label>
           <hyperlink>96742</hyperlink>
           <hover overlay="hover_moving pictures.png">menu_list_nofocus.png</hover>
@@ -981,7 +981,7 @@
           <description>Button 350550</description>
           <type>button</type>
           <id>350550</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>Online Videos</label>
           <hyperlink>4755</hyperlink>
           <hover overlay="hover_onlinevideos.png">menu_list_nofocus.png</hover>
@@ -994,7 +994,7 @@
           <description>Button 350560</description>
           <type>button</type>
           <id>350560</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>341</label>
           <hyperlink>3001</hyperlink>
           <hover overlay="hover_play dvd.png">menu_list_nofocus.png</hover>
@@ -1007,7 +1007,7 @@
           <description>Button 350510</description>
           <type>button</type>
           <id>350510</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>Anime3</label>
           <hyperlink>6101</hyperlink>
           <hover overlay="hover_my anime.png">menu_list_nofocus.png</hover>
@@ -1020,7 +1020,7 @@
           <description>Button 350570</description>
           <type>button</type>
           <id>350570</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>SubCentral</label>
           <hyperlink>84623</hyperlink>
           <hover overlay="hover_subcentral.png">menu_list_nofocus.png</hover>
@@ -1050,7 +1050,7 @@
           <description>Button 350610</description>
           <type>button</type>
           <id>350610</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>iSpy</label>
           <hyperlink>157800</hyperlink>
           <hover overlay="hover_iSpy.png">menu_list_nofocus.png</hover>
@@ -1063,7 +1063,7 @@
           <description>Button 360620</description>
           <type>button</type>
           <id>350620</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>19101</label>
           <hyperlink>7777</hyperlink>
           <hover overlay="hover_mynumberplace.png">menu_list_nofocus.png</hover>
@@ -1077,7 +1077,7 @@
           <description>Button 350630</description>
           <type>button</type>
           <id>350630</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>Emulators</label>
           <hyperlink>7942</hyperlink>
           <hover overlay="hover_myEmulators.png">menu_list_nofocus.png</hover>
@@ -1090,7 +1090,7 @@
           <description>Button 350640</description>
           <type>button</type>
           <id>350640</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>19001</label>
           <hyperlink>7776</hyperlink>
           <hover overlay="hover_tetris.png">menu_list_nofocus.png</hover>
@@ -1104,7 +1104,7 @@
           <description>Button 350650</description>
           <type>button</type>
           <id>350650</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>BrowseTheWeb</label>
           <hyperlink>54537689</hyperlink>
           <hover overlay="hover_BrowseTheWeb.png">menu_list_nofocus.png</hover>
@@ -1117,7 +1117,7 @@
           <description>Button 350660</description>
           <type>button</type>
           <id>350660</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>Opera Mobile</label>
           <hyperlink>156778</hyperlink>
           <hover overlay="hover_Opera Mobile Launcher.png">menu_list_nofocus.png</hover>
@@ -1130,7 +1130,7 @@
           <description>Button 3506700</description>
           <type>button</type>
           <id>350670</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>mpNZB</label>
           <hyperlink>3847</hyperlink>
           <hover overlay="hover_mpnzb.png">menu_list_nofocus.png</hover>
@@ -1160,7 +1160,7 @@
           <description>Button 350720</description>
           <type>button</type>
           <id>350720</id>
-          <posY>240</posY>
+          <posY>360</posY>
           <label>Media Slayer</label>
           <hyperlink>8765</hyperlink>
           <hover overlay="hover_mediaslayer.png">menu_list_nofocus.png</hover>
@@ -1173,7 +1173,7 @@
           <description>Button 350730</description>
           <type>button</type>
           <id>350730</id>
-          <posY>290</posY>
+          <posY>435</posY>
           <label>0</label>
           <hyperlink>3</hyperlink>
           <hover overlay="hover_my programs.png">menu_list_nofocus.png</hover>
@@ -1187,7 +1187,7 @@
           <description>Button 350740</description>
           <type>button</type>
           <id>350740</id>
-          <posY>340</posY>
+          <posY>510</posY>
           <label>HTPC Info</label>
           <hyperlink>7972</hyperlink>
           <hover overlay="hover_htpcinfo.png">menu_list_nofocus.png</hover>
@@ -1200,7 +1200,7 @@
           <description>Button 350750</description>
           <type>button</type>
           <id>350750</id>
-          <posY>390</posY>
+          <posY>585</posY>
           <label>Update Control</label>
           <hyperlink>7984</hyperlink>
           <hover overlay="hover_updatecontrol.png">menu_list_nofocus.png</hover>
@@ -1213,7 +1213,7 @@
           <description>Button 350760</description>
           <type>button</type>
           <id>350760</id>
-          <posY>440</posY>
+          <posY>660</posY>
           <label>Volume Control</label>
           <hyperlink>7971</hyperlink>
           <hover overlay="hover_volumecontrol.png">menu_list_nofocus.png</hover>
@@ -1226,7 +1226,7 @@
           <description>Button 350710</description>
           <type>button</type>
           <id>350710</id>
-          <posY>190</posY>
+          <posY>285</posY>
           <label>FritzBox</label>
           <hyperlink>464554871</hyperlink>
           <hover overlay="hover_FritzBox.png">menu_list_nofocus.png</hover>
@@ -1239,7 +1239,7 @@
           <description>Button 350770</description>
           <type>button</type>
           <id>350770</id>
-          <posY>490</posY>
+          <posY>735</posY>
           <label>2200</label>
           <hyperlink>557311</hyperlink>
           <hover overlay="hover_my explorer.png">menu_list_nofocus.png</hover>

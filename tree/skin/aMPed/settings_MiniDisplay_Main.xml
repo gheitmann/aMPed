@@ -30,7 +30,7 @@
 		<type>image</type>
 		<description>Logo Image</description>
 		<id>0</id>
-		<posY>485</posY>
+		<posY>727</posY>
         <texture>hover_myEmulators.png</texture>
 		<border></border>
 		<animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
@@ -44,20 +44,20 @@
 		<description>Plugin is not configured.</description>
 		<type>label</type>
 		<id>3</id>
-		<posY>206</posY>
+		<posY>309</posY>
 		<label>9101</label>
 	</control>
 	<control Style="Plot List">
       <description>Please run configure.exe first!</description>
       <type>label</type>
       <id>4</id>
-      <posY>256</posY>
+      <posY>384</posY>
       <label>9102</label>
     </control>
 	<control Style="SettingsL">
       <description>buttons</description>
       <type>group</type>
-		<posY>150</posY>
+		<posY>225</posY>
         <dimColor>ffffffff</dimColor>
 		<animation effect="fade" time="300" reversible="true">visiblechange</animation>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -69,7 +69,7 @@
             <description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>50</height>
+            <height>75</height>
             <label>-</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>

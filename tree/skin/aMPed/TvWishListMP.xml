@@ -37,7 +37,7 @@
 			<description>button group</description>
 			<type>group</type>
 			<layout>StackLayout(0,Vertical,true)</layout>
-			<posY>140</posY>
+			<posY>210</posY>
 			<dimColor>ffffffff</dimColor>
 			<visible>[!Control.HasFocus(51)+!Control.isvisible(10101)]|control.isvisible(10101)</visible>
 			<control>
@@ -154,8 +154,8 @@
             <id>22</id>
             <description>Mode</description>
             <type>label</type>
-            <posY>635</posY>
-            <width>350</width>
+            <posY>952</posY>
+            <width>525</width>
             <label>#modus.label</label>
         </control>
 		<control Style="Plot List">
@@ -177,8 +177,8 @@
             <id>21</id>
             <description>Header</description>
             <type>label</type>
-            <posX>217</posX>
-            <posY>1885</posY>
+            <posX>325</posX>
+            <posY>2827</posY>
             <font>font16</font>
             <label>#header.label</label>
         </control>

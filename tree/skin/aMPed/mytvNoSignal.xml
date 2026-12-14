@@ -15,16 +15,16 @@
 			<control Style="Dialog Bg">
 				<type>image</type>
 				<id>0</id>
-				<posY>410</posY>
-				<height>200</height>
+				<posY>615</posY>
+				<height>300</height>
 				<texture>osd_bg.png</texture>
 			</control>
 			<control Style="Dialog Left">
 				<type>progress</type>
 				<description>Progress Bar</description>
 				<id>1</id>
-				<posY>450</posY>
-				<height>10</height>
+				<posY>675</posY>
+				<height>15</height>
 				<innerheight>6</innerheight>
 				<texturebg>osd_progress_back.png</texturebg>
 				<label />
@@ -33,27 +33,27 @@
 				<type>label</type>
 				<description>Quality</description>
 				<id>101</id>
-				<posY>480</posY>
+				<posY>720</posY>
 				<label>988</label>
 			</control>
 			<control Style="Dialog Narrow">
 				<type>label</type>
 				<description>notify</description>
 				<id>102</id>
-				<posY>510</posY>
+				<posY>765</posY>
 				<label>-</label>
 			</control>
 			<control Style="Dialog Left">
 				<description>Channel Logo</description>
 				<type>image</type>
 				<id>1</id>
-				<posY>480</posY>
-				<width>70</width>
-				<height>70</height>
+				<posY>720</posY>
+				<width>105</width>
+				<height>105</height>
 				<border texture="image_border.png" textureRotate="yes" textureRepeat="no">2</border>
 				<texture>#TV.View.thumb</texture>
                 <keepaspectratio>yes</keepaspectratio>
 			</control>
 		</control>
     </controls>
-</window>
+</window>

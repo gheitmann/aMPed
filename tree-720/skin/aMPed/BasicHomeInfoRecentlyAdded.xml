@@ -1,0 +1,68 @@
+<window>
+  <controls>
+    <!-- LATEST MEDIA (RECENTLY ADDED) For Home and Basic Home -->
+    <control>
+      <description>Recently Added Tickers</description>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+      <visible>plugin.isenabled(Latest Media Handler)|string.equals(#myvideos.latest2.enabled,true)</visible>
+      <!-- Common Ticker when no other ticker present -->
+      <control Style="Ticker2">
+        <description>TVSeries/Moving Pictures/MyFilms updates</description>
+        <type>fadelabel</type>
+        <id>98760</id>
+        <label>#(iif(and(neq(#latestMediaHandler.tvseries.latest.enabled,'false'), neq(#latestMediaHandler.tvseries.latest1.serieName,'')),'TV Series: #latestMediaHandler.tvseries.latest1.serieName #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName | #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName | #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName | ',''))#(iif(and(neq(#latestMediaHandler.movingpicture.latest.enabled,'false'), neq(#latestMediaHandler.movingpicture.latest1.title,'')),'Movies: #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year) | #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year) | #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year) | ',''))#(iif(and(neq(#latestMediaHandler.myfilms.latest.enabled,'false'), neq(#latestMediaHandler.myfilms.latest1.title,'')),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year) | #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year) | #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year) | ',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+![Control.isvisible(98761)|Control.isvisible(98762)|Control.isvisible(98763)|Control.isvisible(98764)|Control.isvisible(98765)|Control.isvisible(98766)|Control.isvisible(98767)|Control.isvisible(98768)|Control.isvisible(98769)]</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>TVSeries updates</description>
+        <type>fadelabel</type>
+        <id>98761</id>
+		<label>#(iif(neq(#latestMediaHandler.tvseries.latest1.serieName,''),'TV Series: #latestMediaHandler.tvseries.latest1.serieName - #latestMediaHandler.tvseries.latest1.seasonIndexx#latestMediaHandler.tvseries.latest1.episodeIndex: #latestMediaHandler.tvseries.latest1.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest2.serieName,''),'| #latestMediaHandler.tvseries.latest2.serieName - #latestMediaHandler.tvseries.latest2.seasonIndexx#latestMediaHandler.tvseries.latest2.episodeIndex: #latestMediaHandler.tvseries.latest2.episodeName ',''))#(iif(neq(#latestMediaHandler.tvseries.latest3.serieName,''),'| #latestMediaHandler.tvseries.latest3.serieName - #latestMediaHandler.tvseries.latest3.seasonIndexx#latestMediaHandler.tvseries.latest3.episodeIndex: #latestMediaHandler.tvseries.latest3.episodeName',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MP-TV Series)+string.equals(#latestMediaHandler.tvseries.latest.enabled,True)+control.hasfocus(350440)</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Moving Pictures updates</description>
+        <type>fadelabel</type>
+        <id>98762</id>
+		<label>#(iif(neq(#latestMediaHandler.movingpicture.latest1.title,''),'#(L(342)): #latestMediaHandler.movingpicture.latest1.title (#latestMediaHandler.movingpicture.latest1.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest2.title,''),'| #latestMediaHandler.movingpicture.latest2.title (#latestMediaHandler.movingpicture.latest2.year)',''))#(iif(neq(#latestMediaHandler.movingpicture.latest3.title ,''),'| #latestMediaHandler.movingpicture.latest3.title (#latestMediaHandler.movingpicture.latest3.year)',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(Moving Pictures)+string.equals(#latestMediaHandler.movingpicture.latest.enabled,True)+control.hasfocus(350540)</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>TV Recordings updates</description>
+        <type>fadelabel</type>
+        <id>98763</id>
+		<label>#(iif(neq(#latestMediaHandler.tvrecordings.latest1.title,''),'#(L(604)): #latestMediaHandler.tvrecordings.latest1.title (#latestMediaHandler.tvrecordings.latest1.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest2.title,''),'| #latestMediaHandler.tvrecordings.latest2.title (#latestMediaHandler.tvrecordings.latest2.dateAdded)',''))#(iif(neq(#latestMediaHandler.tvrecordings.latest3.title ,''),'| #latestMediaHandler.tvrecordings.latest3.title (#latestMediaHandler.tvrecordings.latest3.dateAdded)',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,True)+[control.hasfocus(350420) | control.hasfocus(350400)]</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Music updates</description>
+        <type>fadelabel</type>
+        <id>98764</id>
+        <label>#(L(2)): #latestMediaHandler.music.latest1.artist - #latestMediaHandler.music.latest1.album  | #latestMediaHandler.music.latest2.artist - #latestMediaHandler.music.latest2.album | #latestMediaHandler.music.latest3.artist - #latestMediaHandler.music.latest3.album</label>
+        <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.music.latest.enabled,True)+[control.hasfocus(350300) | control.hasfocus(350200) | control.hasfocus(350230) | control.hasfocus(350240) | control.hasfocus(350360) | control.hasfocus(350370) | control.hasfocus(350310) | control.hasfocus(350350) | control.hasfocus(350220) | control.hasfocus(350320) | control.hasfocus(350210) | control.hasfocus(350330) | control.hasfocus(350340)]</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Pictures updates</description>
+        <type>fadelabel</type>
+        <id>98765</id>
+        <label>#(L(1)): #latestMediaHandler.picture.latest1.title  | #latestMediaHandler.picture.latest2.title | #latestMediaHandler.picture.latest3.title</label>
+        <visible>plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.picture.latest.enabled,True)+control.hasfocus(350600)</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>My Films updates</description>
+        <type>fadelabel</type>
+        <id>98766</id>
+		<label>#(iif(neq(#latestMediaHandler.myfilms.latest1.title,''),'Films: #latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest2.title,''),'| #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest3.title ,''),'| #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year)',''))</label>
+        <visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+control.hasfocus(350530)</visible>
+      </control>
+      <control Style="Ticker2">
+        <description>Videos updates</description>
+        <type>fadelabel</type>
+        <id>98767</id>
+        <label>#(iif(neq(#myvideos.latest1.title,''),'Videos: #myvideos.latest1.title (#myvideos.latest1.year)',''))#(iif(neq(#myvideos.latest2.title,''),' | #myvideos.latest2.title (#myvideos.latest2.year)',''))#(iif(neq(#myvideos.latest3.title ,''),' | #myvideos.latest3.title (#myvideos.latest3.year)',''))</label>
+		<visible>string.equals(#myvideos.latest1.enabled,true)+control.hasfocus(350500)</visible>
+      </control>
+    </control>
+  </controls>
+</window>

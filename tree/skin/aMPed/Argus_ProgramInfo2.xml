@@ -28,10 +28,10 @@
 			<description>Current program title (dummy)</description>
             <type>fadelabel</type>
             <id>13</id>
-            <posX>1595</posX>
-            <posY>1500</posY>
-            <width>460</width>
-            <height>48</height>
+            <posX>2392</posX>
+            <posY>2250</posY>
+            <width>690</width>
+            <height>72</height>
             <label />
             <font>font14</font>
             <textcolor>#amped.textf.color</textcolor>
@@ -40,8 +40,8 @@
 			<description>upcoming episodes label (dummy)</description>
             <type>label</type>
             <id>11</id>
-            <posX>30</posX>
-            <posY>1400</posY>
+            <posX>45</posX>
+            <posY>2100</posY>
             <label>1041</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>Control.HasFocus(10)</visible>
@@ -83,7 +83,7 @@
 			<control Style="Menu Group">
                 <type>group</type>
                 <description>group element</description>
-                <posY>190</posY>
+                <posY>285</posY>
                 <layout>StackLayout(0,Vertical,true)</layout>
                 <visible>!Control.HasFocus(10)+!Control.hasfocus(4444)</visible>
                 <control>
@@ -179,7 +179,7 @@
                 <type>listcontrol</type>
                 <id>10</id>
 				<textXOff>10</textXOff>
-				<posY>180</posY>
+				<posY>270</posY>
                 <textvisible1>no</textvisible1>
                 <textvisible2>no</textvisible2>
                 <textvisible3>yes</textvisible3>
@@ -205,8 +205,8 @@
             <description>Current program time (Dummy)</description>
             <type>label</type>
             <id>14</id>
-            <posX>1500</posX>
-            <posY>1200</posY>
+            <posX>2250</posX>
+            <posY>1800</posY>
             <label/>
             <align>left</align>
             <textcolor>#amped.text2f.color</textcolor>
@@ -215,8 +215,8 @@
             <description>Current program channel</description>
             <type>fadelabel</type>
             <id>16</id>
-            <posY>640</posY>
-            <width>330</width>
+            <posY>960</posY>
+            <width>495</width>
             <label></label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -225,7 +225,7 @@
             <description>Channel Logo</description>
             <type>image</type>
             <id>1</id>
-			<posY>530</posY>
+			<posY>795</posY>
             <texture>#selectedthumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -233,8 +233,8 @@
             <description>genre</description>
             <type>label</type>
             <id>17</id>
-            <posY>670</posY>
-            <width>400</width>
+            <posY>1005</posY>
+            <width>600</width>
             <visible>!Player.hasmedia</visible>
         </control>
         <import>common.mediaoverlay.xml</import>

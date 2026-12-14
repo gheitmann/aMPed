@@ -103,7 +103,7 @@
             <description>Video Thumb - List Layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>260</posY>
+            <posY>390</posY>
             <keepaspectratio>yes</keepaspectratio>
             <texture>#selectedthumb</texture>
             <visible>facadeview.list</visible>
@@ -116,7 +116,7 @@
 			<description>Video Thumb - Big List layout</description>
             <id>500</id>
             <type>image</type>
-            <posY>220</posY>
+            <posY>330</posY>
             <texture>#selectedthumb</texture>
 			<visible>facadeview.album+[Control.HasFocus(50)|control.hasfocus(4444)]</visible>
 			<animation effect="fade" time="450" reversible="true">VisibleChange</animation>
@@ -133,7 +133,7 @@
             <description>Channel Logo</description>
             <type>image</type>
             <id>11111</id>
-			<posY>530</posY>
+			<posY>795</posY>
             <texture>#TV.RecordedTV.thumb</texture>
             <visible>!Player.hasmedia</visible>
         </control>
@@ -141,8 +141,8 @@
             <description>Current program channel</description>
             <type>fadelabel</type>
             <id>17</id>
-            <posY>640</posY>
-            <width>330</width>
+            <posY>960</posY>
+            <width>495</width>
             <label>#TV.RecordedTV.Channel</label>
             <textcolor>#amped.text2f.color</textcolor>
             <visible>!Player.hasmedia</visible>
@@ -153,8 +153,8 @@
             <description>genre</description>
             <type>label</type>
             <id>17</id>
-            <posY>670</posY>
-            <width>330</width>
+            <posY>1005</posY>
+            <width>495</width>
             <label>#TV.RecordedTV.Genre</label>
             <animation effect="fade" time="200">WindowOpen</animation>
             <animation effect="fade" time="200">WindowClose</animation>

@@ -24,9 +24,9 @@
       <type>label</type>
       <description>Does any data exist</description>
       <id>1451</id>
-      <posX>-50</posX>
-      <posY>-50</posY>
-      <width>5</width>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>7</width>
       <label>
       </label>
       <visible>false</visible>
@@ -51,7 +51,7 @@
 		<control Style="Menu Group">
 			<description>button group</description>
 			<type>group</type>
-				<posY>190</posY>
+				<posY>285</posY>
 			<layout>StackLayout(0,Vertical,true)</layout>
 			<visible>!Control.HasFocus(50)</visible>
 		  <control>
@@ -173,7 +173,7 @@
 		<description>Last Watched</description>
 		<type>fadelabel</type>
 		<id>0</id>
-		<posY>135</posY>
+		<posY>202</posY>
 		<label>#Anime3.Watching.Series.LastWatched</label>
 		<textcolor>#amped.played.color</textcolor>
 		<visible>Control.IsVisible(1451)+!string.equals(#Anime3.Watching.Series.LastWatched,-)</visible>
@@ -212,7 +212,7 @@
 	  <type>image</type>
 	  <description>Logos</description>
 	  <id>66</id>
-	  <height>32</height>
+	  <height>48</height>
 	  <texture>#Anime3.Watching.Episode.Logos</texture>
 	  <keepaspectratio>yes</keepaspectratio>
 	  <spaceBetweenItems>2</spaceBetweenItems>

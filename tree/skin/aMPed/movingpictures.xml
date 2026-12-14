@@ -52,40 +52,40 @@ multiple view modes.
             <description>Visibile when filtering by watched flag. Only unwatched movies are listed.</description>
             <type>label</type>
             <id>8</id>
-            <posX>-50</posX>
-            <posY>-50</posY>
+            <posX>-75</posX>
+            <posY>-75</posY>
             <width>0</width>
         </control>
         <control>
             <description>Visibile when the currently selected movie has been watched</description>
             <type>label</type>
             <id>9</id>
-            <posX>-50</posX>
-            <posY>-50</posY>
+            <posX>-75</posX>
+            <posY>-75</posY>
             <width>0</width>
         </control>
         <control>
             <description>Visibile when filtering by remote control searching.</description>
             <type>label</type>
             <id>10</id>
-            <posX>-50</posX>
-            <posY>-50</posY>
+            <posX>-75</posX>
+            <posY>-75</posY>
             <width>0</width>
         </control>
         <control>
             <description>Visibile when movies are filtered.</description>
             <type>image</type>
             <id>17</id>
-            <posX>-50</posX>
-            <posY>-50</posY>
+            <posX>-75</posX>
+            <posY>-75</posY>
             <width>1</width>
         </control>
         <control>
             <description>Visibile when movie playback has started</description>
             <type>image</type>
             <id>18</id>
-            <posX>-50</posX>
-            <posY>-50</posY>
+            <posX>-75</posX>
+            <posY>-75</posY>
             <width>1</width>
         </control>
         <!--********************* Top Info - Titles/Tagline/Rating Stars**************************-->
@@ -100,7 +100,7 @@ multiple view modes.
             <id>0</id>
             <description>Tagline</description>
             <type>textboxscrollup</type>
-			<posY>140</posY>
+			<posY>210</posY>
             <label>#MovingPictures.SelectedMovie.tagline</label>
             <visible>!Control.IsVisible(51)+![[facadeview.smallicons|facadeview.largeicons]+Control.isvisible(50)]</visible>
         </control>
@@ -141,10 +141,10 @@ multiple view modes.
             <description>Parental Controls Lock Indicator</description>
             <type>image</type>
             <id>16</id>
-            <posX>25</posX>
-            <posY>130</posY>
-            <width>30</width>
-            <height>30</height>
+            <posX>37</posX>
+            <posY>195</posY>
+            <width>45</width>
+            <height>45</height>
             <texture>lock.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
             <animation effect="fade" time="250">WindowOpen</animation>
@@ -154,7 +154,7 @@ multiple view modes.
             <description>Current Category</description>
             <type>label</type>
             <id>16</id>
-            <posY>10</posY>
+            <posY>15</posY>
             <font>font14</font>
             <label>#MovingPictures.CurrentNode.name</label>
             <textcolor>#amped.textdiff.color</textcolor>
@@ -167,7 +167,7 @@ multiple view modes.
             <description>Current Category / Filter</description>
             <type>label</type>
             <id>16</id>
-            <posY>10</posY>
+            <posY>15</posY>
             <font>font14</font>
             <label>#MovingPictures.CurrentNode.name / #MovingPictures.Filter.Combined</label>
             <textcolor>#amped.textdiff.color</textcolor>
@@ -205,7 +205,7 @@ multiple view modes.
 			<type>image</type>
 			<id>0</id>
 			<posY>0</posY>
-			<height>720</height>
+			<height>1080</height>
 			<texture>black.png</texture>
 			<keepaspectratio>no</keepaspectratio>
 			<centered>yes</centered>

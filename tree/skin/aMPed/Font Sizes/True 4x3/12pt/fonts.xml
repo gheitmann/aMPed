@@ -23,7 +23,7 @@
     <font>
         <name>font12</name>
         <filename>Verdana</filename>
-        <height>10</height>
+        <height>15</height>
         <start>0</start>
         <end>1536</end>
     </font>
@@ -34,14 +34,14 @@
     <font>
         <name>font14</name>
         <filename>Verdana</filename>
-        <height>12</height>
+        <height>18</height>
         <start>0</start>
         <end>1536</end>
     </font>
     <font>
         <name>font16</name>
         <filename>Verdana</filename>
-        <height>14</height>
+        <height>21</height>
         <start>0</start>
         <end>1536</end>
     </font>
@@ -52,14 +52,14 @@
     <font>
         <name>font18</name>
         <filename>Verdana</filename>
-        <height>16</height>
+        <height>24</height>
         <start>0</start>
         <end>1536</end>
     </font>
     <font>
         <name>font22</name>
         <filename>Verdana</filename>
-        <height>20</height>
+        <height>30</height>
         <start>0</start>
         <end>1536</end>
     </font>

@@ -106,7 +106,7 @@
 			<description>Actor Movie List</description>
 			<type>listcontrol</type>
 			<id>24</id>
-			<height>360</height>
+			<height>540</height>
 			<onleft>4</onleft>
 			<onright>4</onright>
 			<textvisible2>no</textvisible2>
@@ -150,4 +150,4 @@
 			<visible>control.isvisible(24)</visible>
         </control>
     </controls>
-</window>
+</window>

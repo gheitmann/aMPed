@@ -134,7 +134,7 @@
 			<description>Station Logo Album Layout (Widescreen)</description>		
 	        <id>205</id>		
 	        <type>image</type>		
-	        <posY>207</posY>		
+	        <posY>310</posY>		
 			<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
 			<border></border>
 			<visible>facadeview.list+control.isvisible(10101)+control.hasfocus(50)</visible>
@@ -149,4 +149,4 @@
 		</control>
 	<import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

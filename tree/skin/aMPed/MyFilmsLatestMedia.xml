@@ -8,10 +8,10 @@
 		<description>NewIcon</description>
 		<type>image</type>
 		<id>0</id>
-		<posX>30</posX> 
-		<posY>675</posY> 
-		<width>28</width> 
-		<height>28</height> 
+		<posX>45</posX> 
+		<posY>1012</posY> 
+		<width>42</width> 
+		<height>42</height> 
 		<texture>New_Icon.png</texture>
 		<keepaspectratio>yes</keepaspectratio>
 		<colordiffuse>ccffffff</colordiffuse>
@@ -23,7 +23,7 @@
 		<description>My Films updates</description>
 		<type>fadelabel</type>
 		<id>98766</id>
-		<posX>70</posX> 
+		<posX>105</posX> 
 		<label>#(iif(neq(#latestMediaHandler.myfilms.latest1.title,''),'#latestMediaHandler.myfilms.latest1.title (#latestMediaHandler.myfilms.latest1.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest2.title,''),'| #latestMediaHandler.myfilms.latest2.title (#latestMediaHandler.myfilms.latest2.year)',''))#(iif(neq(#latestMediaHandler.myfilms.latest3.title ,''),'| #latestMediaHandler.myfilms.latest3.title (#latestMediaHandler.myfilms.latest3.year)',''))</label>
 		<visible>Control.isvisible(40)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)</visible>
 	</control>
@@ -31,7 +31,7 @@
 	<control Style="Rating">
 		<description>Recently Added group</description>
 		<type>group</type>
-		<posY>510</posY>
+		<posY>765</posY>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(10,Horizontal,true)</layout>
 		<animation effect="fade" time="250">visiblechange</animation>
@@ -41,8 +41,8 @@
 		  <description>Cover1</description>
 		  <type>image</type>
 		  <id>1</id>
-		  <width>100</width>
-		  <height>150</height>
+		  <width>150</width>
+		  <height>225</height>
 	      <valign>bottom</valign>
 		  <texture mask="Picturethumbmask.png">#latestMediaHandler.myfilms.latest1.poster</texture>
 		  <visible>Control.isvisible(40)+!Control.isvisible(36)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+string.equals(#latestMediaHandler.myfilms.latest1.title)</visible>
@@ -52,8 +52,8 @@
 		  <description>Cover2</description>
 		  <type>image</type>
 		  <id>1</id>
-		  <width>100</width>
-		  <height>150</height>
+		  <width>150</width>
+		  <height>225</height>
 	      <valign>bottom</valign>
 		  <texture mask="Picturethumbmask.png">#latestMediaHandler.myfilms.latest2.poster</texture>
 		  <visible>Control.isvisible(40)+!Control.isvisible(36)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest2.title)</visible>
@@ -63,8 +63,8 @@
 		  <description>Cover3</description>
 		  <type>image</type>
 		  <id>1</id>
-		  <width>100</width>
-		  <height>150</height>
+		  <width>150</width>
+		  <height>225</height>
 	      <valign>bottom</valign>
 		  <texture mask="Picturethumbmask.png">#latestMediaHandler.myfilms.latest3.poster</texture>
 		  <visible>Control.isvisible(40)+!Control.isvisible(36)+plugin.isenabled(Latest Media Handler)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest3.title)</visible>

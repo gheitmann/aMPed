@@ -25,24 +25,24 @@
 			<description>Visible when in the main view mode.</description>
 			<type>label</type>
 			<id>101</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 		</control>
 		<control>
 			<description>Visible when in the file view mode.</description>
 			<type>label</type>
 			<id>102</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 		</control>
 		<control>
 			<description>Visible when in the manual search mode.</description>
 			<type>label</type>
 			<id>103</id>
-			<posX>-50</posX>
-			<posY>-50</posY>
+			<posX>-75</posX>
+			<posY>-75</posY>
 			<width>0</width>
 		</control>
 

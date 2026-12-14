@@ -167,7 +167,7 @@
                     <description>Thumbnail Panel</description>
                     <type>thumbnailpanel</type>
                     <id>50</id>
-					<height>350</height>
+					<height>525</height>
                     <onleft>2</onleft>
                     <onright>2</onright>
                  </control>
@@ -194,7 +194,7 @@
             <description>Series Title</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>40</posY>
+            <posY>60</posY>
             <label>#TVSeries.Episode.SeriesName #TVSeries.Episode.SeasonLabel</label>
 			<visible>string.equals(#TVSeries.Episode.SeriesName)</visible>
             <animation effect="fade" time="450">visiblechange</animation>
@@ -203,7 +203,7 @@
             <description>Episode Title</description>
             <type>textboxscrollup</type>
             <id>1</id>
-            <posY>80</posY>
+            <posY>120</posY>
             <label>#TVSeries.Title</label>
             <animation effect="fade" time="450">visiblechange</animation>
         </control>
@@ -211,7 +211,7 @@
             <description>Season</description>
             <type>label</type>
             <id>1</id>
-            <posY>510</posY>
+            <posY>765</posY>
             <label>#TVSeries.Episode.SeasonLabel</label>
             <font>font16</font>
             <textcolor>#amped.text2f.color</textcolor>
@@ -301,4 +301,4 @@
         </control>
         <import>common.mediaoverlay.xml</import>
     </controls>
-</window>
+</window>

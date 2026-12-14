@@ -18,9 +18,9 @@
 	  <type>label</type>
 	  <description>Do any anime exist for the current month</description>
 	  <id>1401</id>
-	  <posX>-50</posX>
-	  <posY>-50</posY>
-	  <width>5</width>
+	  <posX>-75</posX>
+	  <posY>-75</posY>
+	  <width>7</width>
 	  <label></label>
 	  <visible>false</visible>
 	</control>
@@ -35,7 +35,7 @@
 		<control>
 			<description>Filmstrip view</description>
 			<type>filmstrip</type>
-			<posY>265</posY>
+			<posY>397</posY>
 			<ondown>50</ondown>
 			<onup>84</onup>
 			<onleft>920</onleft>
@@ -56,7 +56,7 @@
 			<control Style="Menu Group">
 				<description>button group</description>
 				<type>group</type>
-				<posY>190</posY>
+				<posY>285</posY>
                 <layout>StackLayout(0,Vertical,true)</layout>
 				<visible>!Control.HasFocus(50)+!Control.HasFocus(81)+!Control.HasFocus(82)+!Control.HasFocus(83)+!Control.HasFocus(84)+!Control.HasFocus(85)+!Control.HasFocus(86)</visible>
 				<control>
@@ -130,8 +130,8 @@
 	<control>
       <description>Button group</description>
       <type>group</type>
-	  <posX>135</posX>
-	  <posY>190</posY>
+	  <posX>202</posX>
+	  <posY>285</posY>
 	  <layout>StackLayout(2,Horizontal,true)</layout>
 	  <visible>Control.HasFocus(50)|Control.HasFocus(81)|Control.HasFocus(82)|Control.HasFocus(83)|Control.HasFocus(84)|Control.HasFocus(85)|Control.HasFocus(86)</visible>
 	  <animation effect="slide" time="0" end="-5,0">WindowOpen</animation>
@@ -142,7 +142,7 @@
 		  <type>button</type>
 		  <id>81</id>
 		  <label>#Anime3.Calendar.MinusThreeMonth #Anime3.Calendar.MinusThreeYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>86</onleft>
 		  <onright>82</onright>
@@ -155,7 +155,7 @@
 		  <type>button</type>
 		  <id>82</id>
 		  <label>#Anime3.Calendar.MinusTwoMonth #Anime3.Calendar.MinusTwoYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>81</onleft>
 		  <onright>83</onright>
@@ -167,7 +167,7 @@
 		  <type>button</type>
 		  <id>83</id>
 		  <label>#Anime3.Calendar.MinusOneMonth #Anime3.Calendar.MinusOneYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>82</onleft>
 		  <onright>84</onright>
@@ -179,7 +179,7 @@
 		  <type>button</type>
 		  <id>84</id>
 		  <label>#Anime3.Calendar.PlusOneMonth #Anime3.Calendar.PlusOneYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>83</onleft>
 		  <onright>85</onright>
@@ -191,7 +191,7 @@
 		  <type>button</type>
 		  <id>85</id>
 		  <label>#Anime3.Calendar.PlusTwoMonth #Anime3.Calendar.PlusTwoYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>84</onleft>
 		  <onright>86</onright>
@@ -203,7 +203,7 @@
 		  <type>button</type>
 		  <id>86</id>
 		  <label>#Anime3.Calendar.PlusThreeMonth #Anime3.Calendar.PlusThreeYear</label>
-		  <width>170</width>
+		  <width>255</width>
 		  <textalign>center</textalign>
 		  <onleft>85</onleft>
 		  <onright>81</onright>
@@ -251,7 +251,7 @@
 	<control Style="Tagline">
 	  <description>Ticker</description>
 	  <type>textboxscrollup</type>
-	  <posY>635</posY>
+	  <posY>952</posY>
 	  <label>Airs: #Anime3.Calendar.AirDate</label>
 	  <visible>Control.IsVisible(1401)+string.equals(#Anime3.Calendar.AirDate)</visible>
 	</control>

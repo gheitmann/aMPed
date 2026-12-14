@@ -28,7 +28,7 @@
 		<type>image</type>
 		<description>Logo Image</description>
 		<id>0</id>
-		<posY>485</posY>
+		<posY>727</posY>
 		<texture>hover_watch menu.png</texture>
 		<border></border>
 		<animation effect="slide" time="0" end="25,15" condition="true">conditional</animation>
@@ -41,7 +41,7 @@
 	<control Style="SettingsL">
       <description>buttons</description>
       <type>group</type>
-	  <posY>150</posY>
+	  <posY>225</posY>
 		<layout>StackLayout(0,Vertical,true)</layout>
         <dimColor>bbffffff</dimColor>
         <visible>control.isvisible(10101)|![control.hasfocus(9991)|control.hasfocus(9992)|control.hasfocus(9993)|control.hasfocus(9994)|control.hasfocus(9995)|control.hasfocus(9996)|control.hasfocus(9997)|control.hasfocus(9998)|control.hasfocus(9999)|control.hasfocus(99910)|control.hasfocus(350000)]</visible>
@@ -52,7 +52,7 @@
 			<description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>5</height>
+            <height>7</height>
             <label>-</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -144,14 +144,14 @@
       <description>Videos section preview label</description>
       <type>fadelabel</type>
       <id>1</id>
-      <posY>595</posY>
+      <posY>892</posY>
       <label>300159</label>
       <textcolor>#amped.text2f.color</textcolor>
     </control>
 	<control Style="SettingsL">
 		<description>buttons</description>
 		<type>group</type>
-		<posY>635</posY>
+		<posY>952</posY>
         <dimColor>ffffffff</dimColor>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -161,7 +161,7 @@
           <description>Thumb columns/rows for videos</description>
           <type>label</type>
           <id>1</id>
-          <width>187</width>
+          <width>280</width>
           <label>450</label>
           <valign>top</valign>
         </control>
@@ -169,7 +169,7 @@
           <description>Rows label</description>
           <type>label</type>
           <id>1</id>
-          <width>187</width>
+          <width>280</width>
           <label>300160</label>
           <valign>middle</valign>
         </control>
@@ -196,7 +196,7 @@
 	<control Style="SettingsR">
 		<description>buttons</description>
 		<type>group</type>
-		<posY>150</posY>
+		<posY>225</posY>
         <dimColor>ffffffff</dimColor>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -205,7 +205,7 @@
 			<description>Spacer</description>
             <type>label</type>
             <id>1</id>
-            <height>5</height>
+            <height>7</height>
             <label>-</label>
             <textcolor>#amped.text2f.color</textcolor>
             <font>font18</font>
@@ -237,15 +237,15 @@
 		<description>Actors Background</description>
 		<type>image</type>
 		<id>0</id>
-		<posX>20</posX>
-		<posY>240</posY>
-        <width>300</width>
-		<height>390</height>
+		<posX>30</posX>
+		<posY>360</posY>
+        <width>450</width>
+		<height>585</height>
 	</control> -->
 	<control Style="SettingsR">
       <description>buttons</description>
       <type>group</type>
-      <posY>220</posY>
+      <posY>330</posY>
       <lineSpacing>0.8</lineSpacing>
 	  <dimColor>ffffffff</dimColor>
       <layout>StackLayout(0, Vertical, True)</layout>

@@ -11,8 +11,8 @@
             <description>Certification Logo</description>
             <type>image</type>
             <id>0</id>
-            <width>55</width>
-            <height>40</height>
+            <width>82</width>
+            <height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>Logos\Ratings\#MovingPictures.SelectedMovie.certification.png</texture>
             <visible>string.equals(#MovingPictures.SelectedMovie.certification)</visible>
@@ -21,8 +21,8 @@
 			<description>Video Codec</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>logos\mediainfo\#MovingPictures.LocalMedia.videocodec.png</texture>
         </control>
@@ -30,8 +30,8 @@
 			<description>Video Resolution</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>logos\mediainfo\#MovingPictures.LocalMedia.videoresolution.png</texture>
         </control>
@@ -39,8 +39,8 @@
             <description>Video Aspect Ratio</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
 			<keepaspectratio>yes</keepaspectratio>
@@ -49,8 +49,8 @@
             <description>Audio Codec</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.audiocodec.png</texture>
         </control>
@@ -58,8 +58,8 @@
             <description>Audio Channels</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.audiochannels.png</texture>
         </control>
@@ -67,8 +67,8 @@
 			<description>Subtitles</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
 		</control>
@@ -84,8 +84,8 @@
             <description>Certification Logo</description>
             <type>image</type>
             <id>0</id>
-            <width>55</width>
-            <height>40</height>
+            <width>82</width>
+            <height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>Logos\Ratings\#MovingPictures.SelectedMovie.certification.png</texture>
             <visible>string.equals(#MovingPictures.SelectedMovie.certification)</visible>
@@ -94,8 +94,8 @@
 			<description>Video Codec</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>logos\mediainfo\#MovingPictures.LocalMedia.videocodec.png</texture>
         </control>
@@ -103,8 +103,8 @@
 			<description>Video Resolution</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>logos\mediainfo\#MovingPictures.LocalMedia.videoresolution.png</texture>
         </control>
@@ -112,8 +112,8 @@
             <description>Video Aspect Ratio</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
         </control>
@@ -121,8 +121,8 @@
             <description>Audio Codec</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.audiocodec.png</texture>
         </control>
@@ -130,8 +130,8 @@
             <description>Audio Channels</description>
             <type>image</type>
             <id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
             <texture>logos\mediainfo\#MovingPictures.LocalMedia.audiochannels.png</texture>
         </control>
@@ -139,8 +139,8 @@
 			<description>Subtitles</description>
 			<type>image</type>
 			<id>0</id>
-			<width>50</width>
-			<height>40</height>
+			<width>75</width>
+			<height>60</height>
 			<keepaspectratio>yes</keepaspectratio>
 			<texture>Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
 		</control>

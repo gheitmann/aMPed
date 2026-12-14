@@ -11,7 +11,7 @@
       <description>UnRate (invisible)</description>
       <type>button</type>
       <id>99</id>
-      <posX>-1000</posX>
+      <posX>-1500</posX>
       <posY>0</posY>
       <onup>100</onup>
       <textureFocus>-</textureFocus>
@@ -22,8 +22,8 @@
 	  <control Style="Dialog Text">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>400</posY>
-        <width>350</width>
+		<posY>600</posY>
+        <width>525</width>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(30,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -32,8 +32,8 @@
 		  <description>Love</description>
 		  <type>button</type>
 		  <id>100</id>
-		  <width>50</width>
-		  <height>36</height>
+		  <width>75</width>
+		  <height>54</height>
 		  <onup>101</onup>
 		  <textureFocus>rate.love.on.png</textureFocus>
 		  <textureNoFocus>rate.love.off.png</textureNoFocus>
@@ -43,8 +43,8 @@
 		  <description>Hate</description>
 		  <type>button</type>
 		  <id>101</id>
-		  <width>50</width>
-		  <height>36</height>
+		  <width>75</width>
+		  <height>54</height>
 		  <onup>102</onup>
 		  <textureFocus>rate.hate.on.png</textureFocus>
 		  <textureNoFocus>rate.hate.off.png</textureNoFocus>
@@ -54,7 +54,7 @@
 		  <description>Rating Description</description>
 		  <type>label</type>
 		  <id>10</id>
-		  <width>250</width>
+		  <width>375</width>
 		  <font>font14</font>
 		</control>
       </control>
@@ -62,8 +62,8 @@
 	  <control Style="Dialog Text">
 		<type>group</type>
 		<description>rating/button group</description>
-		<posY>360</posY>
-        <width>350</width>
+		<posY>540</posY>
+        <width>525</width>
 		<dimColor>ffffffff</dimColor>
 		<layout>StackLayout(10,Horizontal,true)</layout>
 		<animation effect="fade" time="250">WindowOpen</animation>
@@ -72,8 +72,8 @@
 			<description>1 Heart</description>
 			<type>checkmark</type>
 			<id>1001</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1002</onup>
 			<textureCheckmark>Trakt\heart-1.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -83,8 +83,8 @@
 			<description>2 Heart</description>
 			<type>checkmark</type>
 			<id>1002</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1003</onup>
 			<textureCheckmark>Trakt\heart-2.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -94,10 +94,10 @@
 			<description>3 Heart</description>
 			<type>checkmark</type>
 			<id>1003</id>
-			<posX>260</posX>
-			<posY>300</posY>
-			<width>24</width>
-			<height>24</height>
+			<posX>390</posX>
+			<posY>450</posY>
+			<width>36</width>
+			<height>36</height>
 			<onup>1004</onup>
 			<textureCheckmark>Trakt\heart-3.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -107,8 +107,8 @@
 			<description>4 Heart</description>
 			<type>checkmark</type>
 			<id>1004</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1005</onup>
 			<textureCheckmark>Trakt\heart-4.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -118,8 +118,8 @@
 			<description>5 Heart</description>
 			<type>checkmark</type>
 			<id>1005</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1006</onup>
 			<textureCheckmark>Trakt\heart-5.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -129,8 +129,8 @@
 			<description>6 Heart</description>
 			<type>checkmark</type>
 			<id>1006</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1007</onup>
 			<textureCheckmark>Trakt\heart-6.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -140,8 +140,8 @@
 			<description>7 Heart</description>
 			<type>checkmark</type>
 			<id>1007</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1008</onup>
 			<textureCheckmark>Trakt\heart-7.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -151,8 +151,8 @@
 			<description>8 Heart</description>
 			<type>checkmark</type>
 			<id>1008</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1009</onup>
 			<textureCheckmark>Trakt\heart-8.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -162,8 +162,8 @@
 			<description>9 Heart</description>
 			<type>checkmark</type>
 			<id>1009</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<onup>1010</onup>
 			<textureCheckmark>Trakt\heart-9.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
@@ -173,8 +173,8 @@
 			<description>10 Heart</description>
 			<type>checkmark</type>
 			<id>1010</id>
-			<width>24</width>
-			<height>24</height>
+			<width>36</width>
+			<height>36</height>
 			<textureCheckmark>Trakt\heart-10.png</textureCheckmark>
 			<textureCheckmarkNoFocus>Trakt\heart-off.png</textureCheckmarkNoFocus>
 		    <colordiffuse>ffffffff</colordiffuse>
@@ -184,8 +184,8 @@
 		<description>Selected Rating</description>
 		<type>label</type>
 		<id>11</id>
-		<posY>410</posY>
-		<width>300</width>
+		<posY>615</posY>
+		<width>450</width>
 		<align>left</align>
 		<animation effect="fade" time="200">windowopen</animation>
 		<animation effect="fade" time="200">windowclose</animation>

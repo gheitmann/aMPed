@@ -1,0 +1,1308 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>35</id>
+  <defaultcontrol>350400</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#header.label:</define>
+  <define property="true">#header.hover:</define>
+  <define property="true">#weatherid:350140</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <define>#useRandomGamesUserFanart:Yes</define>
+  <define>#useRandomMoviesUserFanart:Yes</define>
+  <define>#useRandomMoviesScraperFanart:Yes</define>
+  <define>#useRandomMovingPicturesFanart:Yes</define>
+  <define>#useRandomMusicUserFanart:Yes</define>
+  <define>#useRandomMusicScraperFanart:Yes</define>
+  <define>#useRandomPicturesUserFanart:Yes</define>
+  <define>#useRandomPluginsUserFanart:Yes</define>
+  <define>#useRandomTVSeriesFanart:Yes</define>
+  <define>#useRandomTVUserFanart:Yes</define>
+  <define>#useRandomScoreCenterUserFanart:Yes</define>
+  <controls>
+    <!-- revaMPed -->
+    <settings>
+      <version>3.0</version>
+      <reserved>yes</reserved>
+    </settings>
+    <import>aMPed.colors.xml</import>
+    <import>aMPed.settings.xml</import>
+    <import>common.window.xml</import>
+    <!-- Fanart Handler  Dummy Controls -->
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 1 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919297</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR RANDOM FANART 2 VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919298</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <control>
+      <description>DUMMY CONTROL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>
+    <!-- BACKDROPS -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop350000</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>aMPed</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.HasFocus(350100)|Control.HasFocus(350200)|Control.HasFocus(350300)|Control.HasFocus(350400)|Control.HasFocus(350500)|Control.HasFocus(350600)|Control.HasFocus(350700)|Control.HasFocus(35000)|Control.HasFocus(35001)|Control.HasFocus(35002)|Control.HasFocus(35003)|Control.HasFocus(35004)|Control.HasFocus(35005)|Control.HasFocus(35006)|Control.HasFocus(35007)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350100</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>News</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350200</description>
+      <type>multiimage</type>
+      <id>1</id>
+      <imagepath>Music</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350300</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Music</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350400</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>TV</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350500</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Video</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350600</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Canada</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350670</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Games</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350671)|Control.hasfocus(350672)|Control.hasfocus(350673)|Control.hasfocus(350674)|Control.hasfocus(350675)|Control.hasfocus(350676)|Control.hasfocus(350677)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350700</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Plugins</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <control Style="Backdrop Wide">
+      <description>Backdrop350750</description>
+      <type>multiimage</type>
+      <id>0</id>
+      <imagepath>Plugins</imagepath>
+      <timeperimage>20000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <randomize>true</randomize>
+      <visible>Control.hasfocus(350751)|Control.hasfocus(350752)|Control.hasfocus(350753)|Control.hasfocus(350754)|Control.hasfocus(350755)|Control.hasfocus(350756)|Control.hasfocus(350757)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <!-- Weather Backdrop -->
+    <control Style="Backdrop Wide">
+      <description>Backdrop1111</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>animations\weather\#WorldWeather.TodayIconNumber.jpg</texture>
+      <visible>[plugin.isenabled(World Weather Lite)|plugin.isenabled(World Weather)]+Control.hasfocus(1111)</visible>
+      <animation effect="zoom" time="0" start="100,100" end="70,70" center="1190,424" condition="control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="slide" time="0" end="0,127" condition="!control.isvisible(10101)+!control.isvisible(10103)">conditional</animation>
+      <animation effect="fade" time="500">visible</animation>
+      <animation effect="fade" time="500">hidden</animation>
+    </control>
+    <import>common.window.home.xml</import>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu00</description>
+      <defaultcontrol>35001</defaultcontrol>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>45</buttonwidth>
+      <buttonheight>576</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <colordiffuse>ffffffff</colordiffuse>
+      <width>300</width>
+      <height>576</height>
+      <dimColor>70ffffff</dimColor>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)</visible>
+        <animation effect="fade" time="500">visiblechange</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Skin Settings</description>
+          <type>button</type>
+          <id>35007</id>
+          <hyperlink>705</hyperlink>
+          <posY>190</posY>
+          <label>300120</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <font>font18</font>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35005</onup>
+          <ondown>35006</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>MPEI Updates</description>
+          <type>button</type>
+          <id>35006</id>
+          <hyperlink>801</hyperlink>
+          <hyperlinkParameter>view:updates</hyperlinkParameter>
+          <posY>240</posY>
+          <label>14015</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35007</onup>
+          <ondown>35000</ondown>
+          <visible>!string.equals(#mpei.updates,)+plugin.isenabled(Extensions)</visible>
+        </control>
+        <control Style="Home Button">
+          <description>Extensions</description>
+          <type>button</type>
+          <id>35000</id>
+          <hyperlink>801</hyperlink>
+          <posY>240</posY>
+          <label>14001</label>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35006</onup>
+          <ondown>35001</ondown>
+          <visible>string.equals(#mpei.updates,)+plugin.isenabled(Extensions)</visible>
+        </control>
+        <control Style="Home Button">
+          <description>Settings</description>
+          <type>button</type>
+          <id>35001</id>
+          <posY>290</posY>
+          <label>5</label>
+          <hyperlink>4</hyperlink>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35000</onup>
+          <ondown>35002</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Close</description>
+          <type>button</type>
+          <id>35002</id>
+          <posY>340</posY>
+          <label>4517</label>
+          <action>97</action>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35001</onup>
+          <ondown>35003</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Shutdown</description>
+          <type>button</type>
+          <id>35003</id>
+          <posY>390</posY>
+          <label>1030</label>
+          <action>99</action>
+          <hover overlay="-">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35002</onup>
+          <ondown>35004</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Fullscreen</description>
+          <type>button</type>
+          <id>35004</id>
+          <posY>440</posY>
+          <label>595</label>
+          <action>18</action>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35003</onup>
+          <ondown>35005</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Home</description>
+          <type>button</type>
+          <id>35005</id>
+          <posY>490</posY>
+          <label>2143</label>
+          <action>115</action>
+          <onleft>350400</onleft>
+          <onright>350400</onright>
+          <onup>35004</onup>
+          <ondown>35007</ondown>
+        </control>
+      </control>
+      <!-- ACTION MENU -->
+      <control Style="Header">
+        <description>Header00</description>
+        <type>label</type>
+        <id>0</id>
+        <label>498</label>
+        <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)</visible>
+      </control>
+    </control>
+    <!-- MAIN MENU BUTTONS -->
+    <control>
+      <type>actiongroup</type>
+      <description>action menu 350000</description>
+      <defaultcontrol>350400</defaultcontrol>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>40</buttonwidth>
+      <buttonheight>720</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <colordiffuse>ffffffff</colordiffuse>
+      <width>300</width>
+      <height>720</height>
+      <dimColor>70ffffff</dimColor>
+      <control>
+        <type>group</type>
+        <description>group 350000</description>
+        <visible>Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350100</description>
+          <type>button</type>
+          <id>350100</id>
+          <posY>190</posY>
+          <label>9</label>
+          <hyperlink>2700</hyperlink>
+          <hover overlay="hover_my news.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350140</onright>
+          <onup>350700</onup>
+          <ondown>350200</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350200</description>
+          <type>button</type>
+          <id>350200</id>
+          <posY>240</posY>
+          <label>665</label>
+          <hyperlink>30</hyperlink>
+          <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350240</onright>
+          <onup>350100</onup>
+          <ondown>350300</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350300</description>
+          <type>button</type>
+          <id>350300</id>
+          <posY>290</posY>
+          <label>2</label>
+          <hyperlink>501</hyperlink>
+          <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>35002</onleft>
+          <onright>350340</onright>
+          <onup>350200</onup>
+          <ondown>350400</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350400</description>
+          <type>button</type>
+          <id>350400</id>
+          <posY>340</posY>
+          <label>605</label>
+          <hyperlink>1</hyperlink>
+          <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350440</onright>
+          <onup>350300</onup>
+          <ondown>350500</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350500</description>
+          <type>button</type>
+          <id>350500</id>
+          <posY>390</posY>
+          <label>3</label>
+          <hyperlink>6</hyperlink>
+          <hover overlay="hover_my videos.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350540</onright>
+          <onup>350400</onup>
+          <ondown>350600</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350600</description>
+          <type>button</type>
+          <id>350600</id>
+          <posY>440</posY>
+          <label>1</label>
+          <hyperlink>2</hyperlink>
+          <hover overlay="hover_my pictures.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350640</onright>
+          <onup>350500</onup>
+          <ondown>350700</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350700</description>
+          <type>button</type>
+          <id>350700</id>
+          <posY>490</posY>
+          <label>913</label>
+          <hyperlink>34</hyperlink>
+          <hover overlay="hover_my plugins.png">menu_list_nofocus.png</hover>
+          <onleft>35002</onleft>
+          <onright>350740</onright>
+          <onup>350600</onup>
+          <ondown>350100</ondown>
+        </control>
+      </control>
+      <!-- DO NOT MOVE THIS HEADER CONTROL OR HOVERS WILL DISPLAY ON TOP OF THE MEDIA OVERLAYS -->
+      <control Style="Header">
+        <description>Header 35000</description>
+        <type>label</type>
+        <id>0</id>
+        <label>2143</label>
+        <visible>Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)</visible>
+      </control>
+      <!-- SUBMENUS -->
+      <!-- SUBMENU1 -->
+      <control Style="Header">
+        <description>Header 350100</description>
+        <type>label</type>
+        <id>0</id>
+        <label>9</label>
+        <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350100</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350110)|Control.hasfocus(350120)|Control.hasfocus(350130)|Control.hasfocus(350140)|Control.hasfocus(350150)|Control.hasfocus(350160)|Control.hasfocus(350170)</visible>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350130</description>
+          <type>button</type>
+          <id>350130</id>
+          <posY>290</posY>
+          <label>yrWeather</label>
+          <hyperlink>3231</hyperlink>
+          <hover overlay="hover_yrweather.png">menu_list_nofocus.png</hover>
+          <onleft>350100</onleft>
+          <onright>350130</onright>
+          <onup>350120</onup>
+          <ondown>350140</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350140</description>
+          <type>button</type>
+          <id>350140</id>
+          <posY>340</posY>
+          <label>400</label>
+          <hyperlink>79770</hyperlink>
+          <hover overlay="hover_my weather.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350100</onleft>
+          <onright>1111</onright>
+          <onup>350130</onup>
+          <ondown>350150</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350150</description>
+          <type>button</type>
+          <id>350150</id>
+          <posY>390</posY>
+          <label>InfoService</label>
+          <hyperlink>16001</hyperlink>
+          <hover overlay="hover_my news.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350100</onleft>
+          <onright>350150</onright>
+          <onup>350140</onup>
+          <ondown>350160</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 3501600</description>
+          <type>button</type>
+          <id>350160</id>
+          <posY>440</posY>
+          <label>2516</label>
+          <hyperlink>4711</hyperlink>
+          <hover overlay="hover_wikipedia.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350100</onleft>
+          <onright>350160</onright>
+          <onup>350150</onup>
+          <ondown>350170</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350120</description>
+          <type>button</type>
+          <id>350120</id>
+          <posY>240</posY>
+          <label>ScoreCenter</label>
+          <hyperlink>42000</hyperlink>
+          <hover overlay="hover_score center.png">menu_list_nofocus.png</hover>
+          <onleft>350100</onleft>
+          <onright>350120</onright>
+          <onup>350110</onup>
+          <ondown>350130</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350170</description>
+          <type>button</type>
+          <id>350170</id>
+          <posY>490</posY>
+          <label>WorldMap</label>
+          <hyperlink>10234</hyperlink>
+          <hover overlay="hover_worldmap.png">menu_list_nofocus.png</hover>
+          <onleft>350100</onleft>
+          <onright>350170</onright>
+          <onup>350160</onup>
+          <ondown>350110</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350110</description>
+          <type>button</type>
+          <id>350110</id>
+          <posY>190</posY>
+          <label>World Clock</label>
+          <hyperlink>7978</hyperlink>
+          <hover overlay="hover_worldclock.png">menu_list_nofocus.png</hover>
+          <onleft>350100</onleft>
+          <onright>350110</onright>
+          <onup>350170</onup>
+          <ondown>350120</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU2 -->
+      <control Style="Header">
+        <description>Header 350200</description>
+        <type>label</type>
+        <id>0</id>
+        <label>665</label>
+        <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350200</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <visible>Control.hasfocus(350210)|Control.hasfocus(350220)|Control.hasfocus(350230)|Control.hasfocus(350240)|Control.hasfocus(350250)|Control.hasfocus(350260)|Control.hasfocus(350270)</visible>
+        <control Style="Home Button">
+          <description>Button 350230</description>
+          <type>button</type>
+          <id>350230</id>
+          <posY>290</posY>
+          <label>Rockstar</label>
+          <hyperlink>47286</hyperlink>
+          <hover overlay="hover_rockstar.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350230</onright>
+          <onup>350220</onup>
+          <ondown>350240</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350240</description>
+          <type>button</type>
+          <id>350240</id>
+          <posY>340</posY>
+          <label>TuneIn</label>
+          <hyperlink>25650</hyperlink>
+          <hover overlay="hover_tunein.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350240</onright>
+          <onup>350230</onup>
+          <ondown>350250</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350250</description>
+          <type>button</type>
+          <id>350250</id>
+          <posY>390</posY>
+          <label>811</label>
+          <hyperlink>763</hyperlink>
+          <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350250</onright>
+          <onup>350240</onup>
+          <ondown>350260</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350220</description>
+          <type>button</type>
+          <id>350220</id>
+          <posY>240</posY>
+          <label>WebRadio</label>
+          <hyperlink>5670</hyperlink>
+          <hover overlay="hover_my Streamradio.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350220</onright>
+          <onup>350210</onup>
+          <ondown>350230</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350260</description>
+          <type>button</type>
+          <id>350260</id>
+          <posY>440</posY>
+          <label>533</label>
+          <hyperlink>762</hyperlink>
+          <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350260</onright>
+          <onup>350250</onup>
+          <ondown>350270</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350270</description>
+          <type>button</type>
+          <id>350270</id>
+          <posY>490</posY>
+          <label>Radio Search</label>
+          <hyperlink>8900</hyperlink>
+          <hover overlay="hover_my radio.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350270</onright>
+          <onup>350260</onup>
+          <ondown>350210</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350210</description>
+          <type>button</type>
+          <id>350210</id>
+          <posY>190</posY>
+          <label>Streamradio</label>
+          <hyperlink>15634330</hyperlink>
+          <hover overlay="hover_my Streamradio.png">menu_list_nofocus.png</hover>
+          <onleft>350200</onleft>
+          <onright>350210</onright>
+          <onup>350270</onup>
+          <ondown>350220</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU3 -->
+      <control Style="Header">
+        <description>Header 350300</description>
+        <type>label</type>
+        <id>0</id>
+        <label>2</label>
+        <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350300</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <visible>Control.hasfocus(350310)|Control.hasfocus(350320)|Control.hasfocus(350330)|Control.hasfocus(350340)|Control.hasfocus(350350)|Control.hasfocus(350360)|Control.hasfocus(350370)</visible>
+        <control Style="Home Button">
+          <description>Button 350310</description>
+          <type>button</type>
+          <id>350310</id>
+          <posY>190</posY>
+          <label>Youtube.fm</label>
+          <hyperlink>29050</hyperlink>
+          <hover overlay="hover_youtube.fm.png">menu_list_nofocus.png</hover>
+          <disabledcolor>10ffffff</disabledcolor>
+          <onleft>350300</onleft>
+          <onright>350310</onright>
+          <onup>350370</onup>
+          <ondown>350320</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350320</description>
+          <type>button</type>
+          <id>350320</id>
+          <posY>240</posY>
+          <label>mvCentral</label>
+          <hyperlink>112011</hyperlink>
+          <hover overlay="hover_mvCentral.png">menu_list_nofocus.png</hover>
+          <onleft>350300</onleft>
+          <onright>350320</onright>
+          <onup>350310</onup>
+          <ondown>350330</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350330</description>
+          <type>button</type>
+          <id>350330</id>
+          <posY>290</posY>
+          <label>4555</label>
+          <hyperlink>500</hyperlink>
+          <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350300</onleft>
+          <onright>350330</onright>
+          <onup>350320</onup>
+          <ondown>350340</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button34</description>
+          <type>button</type>
+          <id>350340</id>
+          <posY>340</posY>
+          <label>4540</label>
+          <hyperlink>510</hyperlink>
+          <hover overlay="hover_my music.png">menu_list_nofocus.png</hover>
+          <onleft>350300</onleft>
+          <onright>350340</onright>
+          <onup>350330</onup>
+          <ondown>350350</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350350</description>
+          <type>button</type>
+          <id>350350</id>
+          <posY>390</posY>
+          <label>Lyrics</label>
+          <hyperlink>90478</hyperlink>
+          <hover overlay="hover_my lyrics.png">menu_list_nofocus.png</hover>
+          <onleft>350300</onleft>
+          <onright>350350</onright>
+          <onup>350340</onup>
+          <ondown>350360</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350360</description>
+          <type>button</type>
+          <id>350360</id>
+          <posY>440</posY>
+          <label>137</label>
+          <hyperlink>30885</hyperlink>
+          <hover overlay="hover_Search Music.png">menu_list_nofocus.png</hover>
+          <onleft>350300</onleft>
+          <onright>350360</onright>
+          <onup>350350</onup>
+          <ondown>350370</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350370</description>
+          <type>button</type>
+          <id>350370</id>
+          <posY>490</posY>
+          <label>Smart playlists</label>
+          <hyperlink>45678</hyperlink>
+          <hover overlay="hover_smart playlists.png">menu_list_nofocus.png</hover>
+          <onleft>350300</onleft>
+          <onright>350370</onright>
+          <onup>350360</onup>
+          <ondown>350310</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU4 -->
+      <control Style="Header">
+        <description>Header 350400</description>
+        <type>label</type>
+        <id>0</id>
+        <label>605</label>
+        <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350400</description>
+        <visible>Control.hasfocus(350410)|Control.hasfocus(350420)|Control.hasfocus(350430)|Control.hasfocus(350440)|Control.hasfocus(350450)|Control.hasfocus(350460)|Control.hasfocus(350470)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350410</description>
+          <type>button</type>
+          <id>350410</id>
+          <posY>190</posY>
+          <label>TVWishList</label>
+          <hyperlink>70943675</hyperlink>
+          <hover overlay="hover_TvWishList.png">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350410</onright>
+          <onup>350470</onup>
+          <ondown>350420</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350420</description>
+          <type>button</type>
+          <id>350420</id>
+          <posY>240</posY>
+          <label>604</label>
+          <hyperlink>603</hyperlink>
+          <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350420</onright>
+          <onup>350410</onup>
+          <ondown>350430</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350430</description>
+          <type>button</type>
+          <id>350430</id>
+          <posY>290</posY>
+          <label>603</label>
+          <hyperlink>601</hyperlink>
+          <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350430</onright>
+          <onup>350420</onup>
+          <ondown>350440</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350440</description>
+          <type>button</type>
+          <id>350440</id>
+          <posY>340</posY>
+          <label>1300</label>
+          <hyperlink>9811</hyperlink>
+          <hover overlay="hover_my tv series.png">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350440</onright>
+          <onup>350430</onup>
+          <ondown>350450</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350450</description>
+          <type>button</type>
+          <id>350450</id>
+          <posY>390</posY>
+          <label>4</label>
+          <hyperlink>600</hyperlink>
+          <hover overlay="hover_my tv.png">menu_list_nofocus.png</hover>
+          <disabledcolor>10ffffff</disabledcolor>
+          <onleft>350400</onleft>
+          <onright>350450</onright>
+          <onup>350440</onup>
+          <ondown>350460</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350460</description>
+          <type>button</type>
+          <id>350460</id>
+          <posY>440</posY>
+          <label>100747</label>
+          <hyperlink>604</hyperlink>
+          <hover overlay="hover_my tv series.png">menu_list_nofocus.png</hover>
+          <disabledcolor>10ffffff</disabledcolor>
+          <onleft>350400</onleft>
+          <onright>350460</onright>
+          <onup>350450</onup>
+          <ondown>350470</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350470</description>
+          <type>button</type>
+          <id>350470</id>
+          <posY>490</posY>
+          <label>Trakt</label>
+          <hyperlink>87258</hyperlink>
+          <hover overlay="hover_trakt.png">menu_list_nofocus.png</hover>
+          <onleft>350400</onleft>
+          <onright>350470</onright>
+          <onup>350460</onup>
+          <ondown>350410</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU5 -->
+      <control Style="Header">
+        <description>Header 350500</description>
+        <type>label</type>
+        <id>0</id>
+        <label>3</label>
+        <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350500</description>
+        <posX>110</posX>
+        <posY>190</posY>
+        <visible>Control.hasfocus(350510)|Control.hasfocus(350520)|Control.hasfocus(350530)|Control.hasfocus(350540)|Control.hasfocus(350550)|Control.hasfocus(350560)|Control.hasfocus(350570)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350520</description>
+          <type>button</type>
+          <id>350520</id>
+          <posY>240</posY>
+          <label>Showtimes</label>
+          <hyperlink>7111992</hyperlink>
+          <hover overlay="hover_my showtimes.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350500</onleft>
+          <onright>350520</onright>
+          <onup>350510</onup>
+          <ondown>350530</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350530</description>
+          <type>button</type>
+          <id>350530</id>
+          <posY>290</posY>
+          <label>Films</label>
+          <hyperlink>7986</hyperlink>
+          <hover overlay="hover_MyFilms.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350530</onright>
+          <onup>350520</onup>
+          <ondown>350540</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350540</description>
+          <type>button</type>
+          <id>350540</id>
+          <posY>340</posY>
+          <label>342</label>
+          <hyperlink>96742</hyperlink>
+          <hover overlay="hover_moving pictures.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350540</onright>
+          <onup>350530</onup>
+          <ondown>350550</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350550</description>
+          <type>button</type>
+          <id>350550</id>
+          <posY>390</posY>
+          <label>Online Videos</label>
+          <hyperlink>4755</hyperlink>
+          <hover overlay="hover_onlinevideos.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350550</onright>
+          <onup>350540</onup>
+          <ondown>350560</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350560</description>
+          <type>button</type>
+          <id>350560</id>
+          <posY>440</posY>
+          <label>341</label>
+          <hyperlink>3001</hyperlink>
+          <hover overlay="hover_play dvd.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350560</onright>
+          <onup>350550</onup>
+          <ondown>350570</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350510</description>
+          <type>button</type>
+          <id>350510</id>
+          <posY>190</posY>
+          <label>Anime3</label>
+          <hyperlink>6101</hyperlink>
+          <hover overlay="hover_my anime.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350510</onright>
+          <onup>350570</onup>
+          <ondown>350520</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350570</description>
+          <type>button</type>
+          <id>350570</id>
+          <posY>490</posY>
+          <label>SubCentral</label>
+          <hyperlink>84623</hyperlink>
+          <hover overlay="hover_subcentral.png">menu_list_nofocus.png</hover>
+          <onleft>350500</onleft>
+          <onright>350570</onright>
+          <onup>350560</onup>
+          <ondown>350510</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU6 -->
+      <control Style="Header">
+        <description>Header 350600</description>
+        <type>label</type>
+        <id>0</id>
+        <label>1</label>
+        <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350600</description>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <visible>Control.hasfocus(350610)|Control.hasfocus(350620)|Control.hasfocus(350630)|Control.hasfocus(350640)|Control.hasfocus(350650)|Control.hasfocus(350660)|Control.hasfocus(350670)</visible>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350610</description>
+          <type>button</type>
+          <id>350610</id>
+          <posY>190</posY>
+          <label>iSpy</label>
+          <hyperlink>157800</hyperlink>
+          <hover overlay="hover_iSpy.png">menu_list_nofocus.png</hover>
+          <onleft>350600</onleft>
+          <onright>350610</onright>
+          <onup>350670</onup>
+          <ondown>350620</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 360620</description>
+          <type>button</type>
+          <id>350620</id>
+          <posY>240</posY>
+          <label>19101</label>
+          <hyperlink>7777</hyperlink>
+          <hover overlay="hover_mynumberplace.png">menu_list_nofocus.png</hover>
+          <disabledcolor>10ffffff</disabledcolor>
+          <onleft>350600</onleft>
+          <onright>350620</onright>
+          <onup>350610</onup>
+          <ondown>350630</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350630</description>
+          <type>button</type>
+          <id>350630</id>
+          <posY>290</posY>
+          <label>Emulators</label>
+          <hyperlink>7942</hyperlink>
+          <hover overlay="hover_myEmulators.png">menu_list_nofocus.png</hover>
+          <onleft>350600</onleft>
+          <onright>350630</onright>
+          <onup>350620</onup>
+          <ondown>350640</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350640</description>
+          <type>button</type>
+          <id>350640</id>
+          <posY>340</posY>
+          <label>19001</label>
+          <hyperlink>7776</hyperlink>
+          <hover overlay="hover_tetris.png">menu_list_nofocus.png</hover>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>350600</onleft>
+          <onright>350640</onright>
+          <onup>350630</onup>
+          <ondown>350650</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350650</description>
+          <type>button</type>
+          <id>350650</id>
+          <posY>390</posY>
+          <label>BrowseTheWeb</label>
+          <hyperlink>54537689</hyperlink>
+          <hover overlay="hover_BrowseTheWeb.png">menu_list_nofocus.png</hover>
+          <onleft>350600</onleft>
+          <onright>350650</onright>
+          <onup>350640</onup>
+          <ondown>350660</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350660</description>
+          <type>button</type>
+          <id>350660</id>
+          <posY>440</posY>
+          <label>Opera Mobile</label>
+          <hyperlink>156778</hyperlink>
+          <hover overlay="hover_Opera Mobile Launcher.png">menu_list_nofocus.png</hover>
+          <onleft>350600</onleft>
+          <onright>350660</onright>
+          <onup>350650</onup>
+          <ondown>350670</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 3506700</description>
+          <type>button</type>
+          <id>350670</id>
+          <posY>490</posY>
+          <label>mpNZB</label>
+          <hyperlink>3847</hyperlink>
+          <hover overlay="hover_mpnzb.png">menu_list_nofocus.png</hover>
+          <onleft>350600</onleft>
+          <onright>350670</onright>
+          <onup>350660</onup>
+          <ondown>350610</ondown>
+        </control>
+      </control>
+      <!-- SUBMENU7 -->
+      <control Style="Header">
+        <description>Header 350700</description>
+        <type>label</type>
+        <id>0</id>
+        <label>913</label>
+        <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group 350700</description>
+        <visible>Control.hasfocus(350710)|Control.hasfocus(350720)|Control.hasfocus(350730)|Control.hasfocus(350740)|Control.hasfocus(350750)|Control.hasfocus(350760)|Control.hasfocus(350770)</visible>
+        <animation effect="fade" time="500">visible</animation>
+        <animation effect="fade" time="500">hidden</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+        <animation effect="fade" time="200">WindowClose</animation>
+        <control Style="Home Button">
+          <description>Button 350720</description>
+          <type>button</type>
+          <id>350720</id>
+          <posY>240</posY>
+          <label>Media Slayer</label>
+          <hyperlink>8765</hyperlink>
+          <hover overlay="hover_mediaslayer.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350720</onright>
+          <onup>350710</onup>
+          <ondown>350730</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350730</description>
+          <type>button</type>
+          <id>350730</id>
+          <posY>290</posY>
+          <label>0</label>
+          <hyperlink>3</hyperlink>
+          <hover overlay="hover_my programs.png">menu_list_nofocus.png</hover>
+          <disabledcolor>10ffffff</disabledcolor>
+          <onleft>350700</onleft>
+          <onright>350730</onright>
+          <onup>350720</onup>
+          <ondown>350740</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350740</description>
+          <type>button</type>
+          <id>350740</id>
+          <posY>340</posY>
+          <label>HTPC Info</label>
+          <hyperlink>7972</hyperlink>
+          <hover overlay="hover_htpcinfo.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350740</onright>
+          <onup>350730</onup>
+          <ondown>350750</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350750</description>
+          <type>button</type>
+          <id>350750</id>
+          <posY>390</posY>
+          <label>Update Control</label>
+          <hyperlink>7984</hyperlink>
+          <hover overlay="hover_updatecontrol.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350750</onright>
+          <onup>350740</onup>
+          <ondown>350760</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350760</description>
+          <type>button</type>
+          <id>350760</id>
+          <posY>440</posY>
+          <label>Volume Control</label>
+          <hyperlink>7971</hyperlink>
+          <hover overlay="hover_volumecontrol.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350760</onright>
+          <onup>350750</onup>
+          <ondown>350770</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350710</description>
+          <type>button</type>
+          <id>350710</id>
+          <posY>190</posY>
+          <label>FritzBox</label>
+          <hyperlink>464554871</hyperlink>
+          <hover overlay="hover_FritzBox.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350710</onright>
+          <onup>350770</onup>
+          <ondown>350720</ondown>
+        </control>
+        <control Style="Home Button">
+          <description>Button 350770</description>
+          <type>button</type>
+          <id>350770</id>
+          <posY>490</posY>
+          <label>2200</label>
+          <hyperlink>557311</hyperlink>
+          <hover overlay="hover_my explorer.png">menu_list_nofocus.png</hover>
+          <onleft>350700</onleft>
+          <onright>350770</onright>
+          <onup>350760</onup>
+          <ondown>350710</ondown>
+        </control>
+      </control>
+    </control>
+    <!-- Navigation Guide Text -->
+    <control Style="Guide">
+      <description>Guide - Action Menu - Home | Menu</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>&lt;- #(L(2143)) | #(L(924)) -&gt;</label>
+      <visible>Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Main Menu - Actions</description>
+      <type>fadelabel</type>
+      <id>1234560</id>
+      <label>&lt;- #(L(498))</label>
+      <visible>!Control.isvisible(1234561)+!Control.isvisible(1234564)+!control.hasfocus(1111)+[Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Main Menu - Sub Menu - Actions | Menu</description>
+      <type>fadelabel</type>
+      <id>1234561</id>
+      <label>&lt;- #(L(498)) | #(L(924)) -&gt;</label>
+      <visible>control.hasfocus(350100)|control.hasfocus(350200)|control.hasfocus(350300)|control.hasfocus(350400)|control.hasfocus(350500)|control.hasfocus(350600)|control.hasfocus(350700)</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Sub Menu - Prev</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <label>&lt;- #(L(210))</label>
+      <visible>!control.isvisible(1234561)+!control.isvisible(1234562)+!control.isvisible(1234563)+!control.hasfocus(1111)+![Control.hasfocus(350100)|Control.hasfocus(350200)|Control.hasfocus(350300)|Control.hasfocus(350400)|Control.hasfocus(350500)|Control.hasfocus(350600)|Control.hasfocus(350700)|Control.hasfocus(35000)|Control.hasfocus(35001)|Control.hasfocus(35002)|Control.hasfocus(35003)|Control.hasfocus(35004)|Control.hasfocus(35005)|Control.hasfocus(35006)|Control.hasfocus(35007)]</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Sub Menu - Prev | Next</description>
+      <type>fadelabel</type>
+      <id>1234562</id>
+      <label>&lt;- #(L(210)) | #(L(209)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Weather - Prev | Weather</description>
+      <type>label</type>
+      <id>1234563</id>
+      <label>&lt;- #(L(210)) | #(L(400)) -&gt;</label>
+      <visible>control.hasfocus(350140)</visible>
+    </control>
+    <control Style="Guide">
+      <description>Guide - Weather - 5 Day Forecast - Home Menu</description>
+      <type>fadelabel</type>
+      <id>1234564</id>
+      <label>&lt;- #(L(498)) | #(L(400)) -&gt;</label>
+      <visible>no</visible>
+    </control>
+    <import>common.time.xml</import>
+    <import>common.weather1.xml</import>
+    <import>BasicHomeInfoRecentlyAdded.xml</import>
+    <import>common.mediaoverlay.xml</import>
+  </controls>
+</window>

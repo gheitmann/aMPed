@@ -8,10 +8,10 @@
             <description>Shutdown button</description>
             <type>button</type>
             <id>10</id>
-            <posX>410</posX>
-            <posY>40</posY>
-            <width>56</width>
-            <height>80</height>
+            <posX>615</posX>
+            <posY>60</posY>
+            <width>84</width>
+            <height>120</height>
             <textureFocus>button_shutdown_focus.png</textureFocus>
             <textureNoFocus>button_shutdown_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -25,10 +25,10 @@
             <description>videowallpaper button</description>
             <type>button</type>
             <id>11</id>
-            <posX>470</posX>
-            <posY>40</posY>
-            <width>56</width>
-            <height>89</height>
+            <posX>705</posX>
+            <posY>60</posY>
+            <width>84</width>
+            <height>133</height>
             <textureFocus>button_tvdesktop_focus.png</textureFocus>
             <textureNoFocus>button_tvdesktop_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -42,10 +42,10 @@
             <description>basichome button button</description>
             <type>button</type>
             <id>12</id>
-            <posX>530</posX>
-            <posY>40</posY>
-            <width>56</width>
-            <height>83</height>
+            <posX>795</posX>
+            <posY>60</posY>
+            <width>84</width>
+            <height>124</height>
             <textureFocus>Basic_focus.png</textureFocus>
             <textureNoFocus>Basic_nofocus.png</textureNoFocus>
             <label>-</label>
@@ -59,10 +59,10 @@
             <description>Exit button</description>
             <type>button</type>
             <id>13</id>
-            <posX>590</posX>
-            <posY>40</posY>
-            <width>56</width>
-            <height>83</height>
+            <posX>885</posX>
+            <posY>60</posY>
+            <width>84</width>
+            <height>124</height>
             <textureFocus>button_close_focus.png</textureFocus>
             <textureNoFocus>button_close_nofocus.png</textureNoFocus>
             <label>-</label>

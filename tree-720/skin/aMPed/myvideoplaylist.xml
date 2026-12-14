@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>28</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.label:#currentmodule</define>
+    <define property="true">#header.hover:hover_my videos.png</define>
+    <define>#backdrop1:#fanarthandler.movie.backdrop1.selected</define>
+    <define>#backdrop2:#fanarthandler.movie.backdrop2.selected</define>
+    <define>#thumb_multiimagepath:Video</define>
+    <define>#thumb_backdrop:animations\Video\backdrop_myvideos.jpg</define>
+    <define>#fanart2:#selectedthumb</define>
+    <define>#multiimagepath:Video</define>
+    <define>#backdrop:animations\Video\backdrop_myvideos2.jpg</define>
+    <define>#useSelectedFanart:Yes</define>
+    <define>#itemtext:#selectedindex/#itemcount #(L(3))</define>
+    <define>#topitem:#itemcount #(L(3))</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
+		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
+		<import>common.window.backdrop.overlays.xml</import>
+		<include condition="#(eq(#amped.VideoSharesLayout,'Covers'))">myvideoplaylist.covers.xml</include>
+		<include condition="#(eq(#amped.VideoSharesLayout,'Covers'))">common.facade.video.title.xml</include>
+		<include condition="#(eq(#amped.VideoSharesLayout,'Thumbs'))">myvideoplaylist.thumbs.xml</include>
+		<include condition="#(eq(#amped.VideoSharesLayout,'Thumbs'))">common.facade.video.xml</include>
+        <import>common.mediaoverlay.xml</import>
+    </controls>
+</window>

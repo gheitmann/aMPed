@@ -27,7 +27,7 @@
             <type>image</type>
             <description>Logo Image</description>
             <id>0</id>
-            <posY>485</posY>
+            <posY>727</posY>
             <texture>hover_htpcinfo.png</texture>
             <border></border>
             <animation effect="slide" time="0" end="25,15" condition="!control.isvisible(10101)">conditional</animation>
@@ -40,7 +40,7 @@
 		<control Style="Menu Group">
             <description>buttons</description>
             <type>group</type>
-            <posY>150</posY>
+            <posY>225</posY>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
             <layout>StackLayout</layout>
@@ -121,8 +121,8 @@
 			  <id>25</id>
 			  <label>300144</label>
 			  <onright>25</onright>
-			  <posX>74</posX>
-			  <posY>550</posY>
+			  <posX>111</posX>
+			  <posY>825</posY>
 			  <ondown>19</ondown>
 			</control>
 			<control Style="View">
@@ -137,8 +137,8 @@
             <type>group</type>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
-            <posX>400</posX>
-            <posY>180</posY>
+            <posX>600</posX>
+            <posY>270</posY>
             <layout>StackLayout(25)</layout>
 			<dimColor>bbffffff</dimColor>
             <control>
@@ -146,7 +146,7 @@
                 <description>skip steps seconds</description>
                 <id>1</id>
                 <label>9997</label>
-                <height>20</height>
+                <height>30</height>
             </control>
             <control>
                 <description>Step 1</description>
@@ -158,7 +158,7 @@
                 <onright>6</onright>
                 <onup>5</onup>
                 <ondown>3</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 2</description>
@@ -170,7 +170,7 @@
                 <onright>7</onright>
                 <onup>2</onup>
                 <ondown>4</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 3</description>
@@ -182,7 +182,7 @@
                 <onright>8</onright>
                 <onup>3</onup>
                 <ondown>5</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 4</description>
@@ -194,7 +194,7 @@
                 <onright>9</onright>
                 <onup>4</onup>
                 <ondown>2</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
         </control>
         <control>
@@ -202,8 +202,8 @@
             <type>group</type>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
-            <posX>580</posX>
-            <posY>180</posY>
+            <posX>870</posX>
+            <posY>270</posY>
             <layout>StackLayout(25)</layout>
 			<dimColor>bbffffff</dimColor>
             <control>
@@ -211,7 +211,7 @@
                 <type>label</type>
                 <id>1</id>
                 <label>9998</label>
-                <height>20</height>
+                <height>30</height>
             </control>
             <control>
                 <description>Step 5</description>
@@ -223,7 +223,7 @@
                 <onright>14</onright>
                 <onup>13</onup>
                 <ondown>7</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 6</description>
@@ -235,7 +235,7 @@
                 <onright>15</onright>
                 <onup>6</onup>
                 <ondown>8</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 7</description>
@@ -247,7 +247,7 @@
                 <onright>16</onright>
                 <onup>7</onup>
                 <ondown>9</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 8</description>
@@ -259,7 +259,7 @@
                 <onright>17</onright>
                 <onup>8</onup>
                 <ondown>10</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 9</description>
@@ -271,7 +271,7 @@
                 <onright>17</onright>
                 <onup>9</onup>
                 <ondown>11</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 10</description>
@@ -283,7 +283,7 @@
                 <onright>17</onright>
                 <onup>10</onup>
                 <ondown>12</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 11</description>
@@ -295,7 +295,7 @@
                 <onright>17</onright>
                 <onup>11</onup>
                 <ondown>13</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 12</description>
@@ -307,7 +307,7 @@
                 <onright>17</onright>
                 <onup>12</onup>
                 <ondown>6</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
         </control>
         <control>
@@ -315,8 +315,8 @@
             <type>group</type>
             <animation effect="fade" time="250">WindowOpen</animation>
             <animation effect="fade" time="250">WindowClose</animation>
-            <posX>780</posX>
-            <posY>180</posY>
+            <posX>1170</posX>
+            <posY>270</posY>
             <layout>StackLayout(25)</layout>
 			<dimColor>bbffffff</dimColor>
             <control>
@@ -324,7 +324,7 @@
                 <type>label</type>
                 <id>1</id>
                 <label>9999</label>
-                <height>20</height>
+                <height>30</height>
             </control>
             <control>
                 <description>Step 13</description>
@@ -336,7 +336,7 @@
                 <onright>14</onright>
                 <onup>17</onup>
                 <ondown>15</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 14</description>
@@ -348,7 +348,7 @@
                 <onright>15</onright>
                 <onup>14</onup>
                 <ondown>16</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 15</description>
@@ -360,7 +360,7 @@
                 <onright>16</onright>
                 <onup>15</onup>
                 <ondown>17</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
             <control>
                 <description>Step 16</description>
@@ -372,7 +372,7 @@
                 <onright>17</onright>
                 <onup>16</onup>
                 <ondown>14</ondown>
-                <height>15</height>
+                <height>22</height>
             </control>
         </control>
 		<control>
@@ -385,7 +385,7 @@
                 <description>Current Settings</description>
                 <type>label</type>
                 <id>1</id>
-                <posY>635</posY>
+                <posY>952</posY>
                 <label>6028</label>
                 <textcolor>#amped.text2nf.color</textcolor>
             </control>
@@ -393,7 +393,7 @@
                 <description>Current config dynamic</description>
                 <type>label</type>
                 <id>21</id>
-                <posY>670</posY>
+                <posY>1005</posY>
                 <label>15,30,60,300</label>
                 <textcolor>#amped.textdiff.color</textcolor>
             </control>

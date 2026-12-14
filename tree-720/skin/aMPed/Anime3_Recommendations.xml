@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>6114</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+    <define property="true">#header.hover:hover_my anime.png</define>
+    <define>#header.label:Anime3 Recommendations</define>
+	<define>#multiimagepath:Video</define>
+	<define>#backdrop:animations\Video\Anime3_DefaultBackground.jpg</define>
+    <define property="true">#amped.backdrop.overlay:-</define>
+    <controls>
+        <import>aMPed.colors.xml</import>
+	<import>aMPed.settings.xml</import>
+		<import>common.window.xml</import>
+        <import>common.time.xml</import>
+
+	<!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+    <control>
+      <type>label</type>
+      <description>Does any data exist</description>
+      <id>1461</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	<control>
+      <type>label</type>
+      <description>in Watch Mode</description>
+      <id>1462</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	<control>
+      <type>label</type>
+      <description>in Download Mode</description>
+      <id>1463</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	<control>
+      <type>label</type>
+      <description>Downloading Missing Data</description>
+      <id>1464</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	
+	<!--  ************** HIDDEN MENU *****************  -->
+	<control Style="Menu">
+	  <type>actiongroup</type>
+	  <description>action menu</description>
+	  <defaultcontrol>801</defaultcontrol>
+	  <onexit>50</onexit>
+		<control Style="Menu Group">
+			<description>button group</description>
+			<type>group</type>
+			<layout>StackLayout(0,Vertical,true)</layout>
+			<visible>!Control.HasFocus(50)</visible>
+			<control>
+				<description>Recommendations to Watch</description>
+				<type>button</type>
+				<id>801</id>
+				<label>... to Watch</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>926</onup>
+				<ondown>802</ondown>
+			</control>
+			<control>
+				<description>Recommendations to Download</description>
+				<type>button</type>
+				<id>802</id>
+				<label>... to Download</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>801</onup>
+				<ondown>803</ondown>
+			</control>
+			<control>
+				<description>Get Missing Info</description>
+				<type>button</type>
+				<id>803</id>
+				<label>Get Missing Info</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>802</onup>
+				<ondown>920</ondown>
+			</control>
+			<control Style="Link">
+				<description>Continue Watching...</description>
+				<type>button</type>
+				<id>920</id>
+				<label>Continue Watching...</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>803</onup>
+				<ondown>921</ondown>
+			</control>
+			<control Style="Link">
+				<description>Utilities</description>
+				<type>button</type>
+				<id>921</id>
+				<label>Utilities</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>920</onup>
+				<ondown>922</ondown>
+			</control>
+			<control Style="Link">
+				<description>Calendar</description>
+				<type>button</type>
+				<id>922</id>
+				<label>Calendar</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>921</onup>
+				<ondown>923</ondown>
+			</control>
+			<control Style="Link">
+				<description>Downloads</description>
+				<type>button</type>
+				<id>923</id>
+				<label>Downloads</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>922</onup>
+				<ondown>926</ondown>
+			</control>
+			<control Style="Link">
+				<description>Something Random</description>
+				<type>button</type>
+				<id>926</id>
+				<label>Something Random</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>923</onup>
+				<ondown>801</ondown>
+			</control>
+		</control>
+	</control>
+
+	  <!-- :::::::::::::::::::::::::::::: Facade :::::::::::::::::::::::::::::: -->
+    <control>
+      <description>composite control</description>
+      <type>facadeview</type>
+      <id>50</id>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	  <control>
+		<description>Filmstrip view (only visible when posters and graphical is selected)</description>
+		<type>filmstrip</type>
+		<id>50</id>
+		<posY>240</posY>
+		<onup>801</onup>
+		<ondown>801</ondown>
+		<onleft>801</onleft>
+		<onright>801</onright>
+		<scrollbarYOff>387</scrollbarYOff>
+		<animation effect="fade" time="250">Focus</animation>
+		<animation effect="fade" time="250">UnFocus</animation>
+	  </control>
+    </control>
+
+     <!-- ***** GENERAL INFO ******-->	
+	<control Style="View">
+      <type>fadelabel</type>
+      <description>Recommendations View</description>
+      <id>0</id>
+      <label>#Anime3.Recommendations.CurrentView</label>
+    </control>
+	<control Style="Align Right">
+      <type>label</type>
+	  <posY>130</posY>
+	  <label>#(iif(neq(#Anime3.Recommendations.DownloadStatus,'-'),'#Anime3.Recommendations.DownloadStatus',''))</label>
+  	  <animation effect="zoom" time="250" start="75,75" end="75,75" condition="string.contains(#Anime3.Recommendations.DownloadStatus)">conditional</animation>
+	  <animation effect="slide" time="250" start="-80,0" end="-80,0" condition="string.contains(#Anime3.Recommendations.DownloadStatus)">conditional</animation>
+    </control>
+	<control Style="Title">
+      <description>No data found and loading status</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Recommendations.Status</label>
+	  <visible>!Control.IsVisible(1461)</visible>
+    </control>
+
+	<!--  ***** RECOMMENDED ANIME *****  -->
+	<control Style="Thumb">
+	  <description>Recommended Anime Image</description>
+	  <type>image</type>
+	  <id>60</id>
+	  <texture>#Anime3.Recommendations.Rec.Image</texture>
+	  <visible>Control.IsVisible(1461)+!control.hasfocus(50)</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+	<!--  <control Style="Thumb">
+	  <description>Recommended Anime Image (widescreen only)</description>
+	  <type>image</type>
+	  <id>60</id>
+      <posX>10</posX>
+	  <texture>#Anime3.Recommendations.Rec.Image</texture>
+	  <visible>Control.IsVisible(1461)+control.isvisible(10101)+control.hasfocus(50)</visible>
+	</control>  -->
+	<control Style="Thumb">
+	  <description>Based On Anime Image</description>
+	  <type>image</type>
+	  <id>60</id>
+	  <posY>450</posY>
+	  <texture>#Anime3.Recommendations.BasedOn.Image</texture>
+	  <visible>Control.IsVisible(1461)+control.hasfocus(50)</visible>
+		<animation effect="fade" time="200">WindowOpen</animation>
+		<animation effect="fade" time="200">WindowClose</animation>
+	</control>
+	<control Style="Title">
+      <description>Recommended Anime Title</description>
+	  <type>textboxscrollup</type>
+      <id>0</id>
+      <label>#Anime3.Recommendations.Rec.Title</label>
+	  <visible>Control.IsVisible(1461)</visible>
+    </control>
+	<control Style="Plot List">
+      <description>Based On</description>
+	  <type>textboxscrollup</type>
+      <label>Based on your vote of #Anime3.Recommendations.BasedOn.VoteValue - #Anime3.Recommendations.BasedOn.Title</label>
+	  <posY>635</posY>
+	  <textcolor>#amped.text2f.color</textcolor>
+      <visible>Control.IsVisible(1461)</visible>
+    </control>
+	<!--  <control Style="Title3">
+	  <type>textboxscrollup</type>
+      <label>#Anime3.Recommendations.BasedOn.Title</label>
+	  <textcolor>#amped.textf.color</textcolor>
+      <visible>Control.IsVisible(1461)</visible>
+    </control>  -->
+	<control Style="Plot List">
+	  <description>Recommended Anime Plot</description>
+	  <type>textboxscrollup</type>
+	  <id>631</id>
+	  <label>#Anime3.Recommendations.Rec.Description</label>
+	  <visible>Control.IsVisible(1461)</visible>
+	</control>
+	<control Style="Plot List">
+		<description>Approval/Ratings Ticker</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posY>670</posY>
+		<label>| #(iif(neq(#Anime3.Recommendations.Rec.ApprovalRating,''),'Approval: #Anime3.Recommendations.Rec.ApprovalRating | ',''))#(iif(neq(#Anime3.Recommendations.Rec.AniDBRating,''),'Rating: #Anime3.Recommendations.Rec.AniDBRating | ',''))</label>
+		<visible>Control.IsVisible(1461)</visible>
+	</control>
+  </controls>
+</window>

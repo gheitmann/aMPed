@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<!-- LIST layout -->
+
+<window>
+    <controls>
+        <control Style="Cover">
+            <description>Cover Art</description>
+            <type>image</type>
+            <id>60</id>
+            <texture>#MovingPictures.Coverart</texture>
+            <visible>[facadeview.list+Control.IsVisible(50)]|control.hasfocus(4444)</visible>
+        </control>
+
+       <!-- ******************** Actors Lists *******************-->
+        <control Style="Actors List BG">
+            <description>Actors Background</description>
+            <type>image</type>
+            <id>0</id>
+            <visible>string.equals(#MovingPictures.SelectedMovie.actors)+Control.hasfocus(4444)</visible>
+        </control>
+		<control Style="Actors List">
+			<description>Actors (List and Details)</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<label>#MovingPictures.SelectedMovie.actors</label>
+			<visible>Control.hasfocus(4444)</visible>
+		</control>
+		<control Style="Plot List">
+			<description>Plot</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>Control.hasfocus(4444)</visible>
+		</control>
+        <!-- <control>
+            <type>label</type>
+            <description>Certification</description>
+            <id>0</id>
+            <posX>572</posX>
+            <posY>520</posY>
+            <width>116</width>
+            <label>#MovingPictures.SelectedMovie.certification</label>
+            <textcolor>#amped.textdiff.color</textcolor>
+            <align>center</align>
+            <font>font14</font>
+            <visible>facadeview.list+Control.IsVisible(50)+!Player.hasmedia</visible>
+        </control> -->
+	</controls>
+</window>

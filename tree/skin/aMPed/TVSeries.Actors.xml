@@ -74,8 +74,8 @@
 			<control Style="Menu Group">
 				<description>button group</description>
 				<type>group</type>
-                <posX>20</posX>
-                <posY>160</posY>
+                <posX>30</posX>
+                <posY>240</posY>
                 <layout>StackLayout(0,Vertical,true)</layout>
 				<visible>!Control.HasFocus(50)</visible>
 				<control>
@@ -117,8 +117,8 @@
 			<description>Selected Item</description>
             <type>fadelabel</type>
 			<id>1</id>
-            <posY>505</posY>
-			<width>720</width>
+            <posY>757</posY>
+			<width>1080</width>
             <font>font16</font>
 			<shadowAngle>45</shadowAngle>
 			<shadowDistance>2</shadowDistance>
@@ -130,8 +130,8 @@
 			<description>Selected Item</description>
             <type>fadelabel</type>
 			<id>1</id>
-            <posY>670</posY>
-			<width>720</width>
+            <posY>1005</posY>
+			<width>1080</width>
             <font>font14</font>
             <textcolor>#amped.text2dim.color</textcolor>
 			<label>#selecteditem</label>
@@ -141,7 +141,7 @@
 			<description>Actor Name</description>
             <type>textboxscrollup</type>
 			<id>1</id>
-            <posY>635</posY>
+            <posY>952</posY>
             <font>font16</font>
 			<label>#TVSeries.Actor.Name</label>
 			<visible>!facadeview.list</visible>
@@ -150,7 +150,7 @@
 			<description>Actor Role</description>
             <type>textboxscrollup</type>
 			<id>1</id>
-            <posY>670</posY>
+            <posY>1005</posY>
             <font>font14</font>
 			<label>#TVSeries.Actor.Role</label>
 			<visible>!facadeview.list</visible>
