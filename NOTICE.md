@@ -1,25 +1,25 @@
-# aMPed — unofficial MediaPortal 1.39 port
+# aMPed - unofficial MediaPortal 1.39 port
 
-Dieses Repository enthält eine portierte Fassung des MediaPortal-1-Skins **aMPed**.
+This repository contains a ported version of the MediaPortal 1 skin **aMPed**.
 
-- Original: aMPed 3.6.3.2060 von **Dadeo** und **Migue**, veröffentlicht am 3. Januar 2015
-  über team-mediaportal.com (GUID `2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d`).
-- Port: Anpassung an MediaPortal 1.39 (x86 und x64), Version 4.0.
-- Dieser Port ist **nicht offiziell** und steht in keiner Verbindung zu den
-  ursprünglichen Autoren. Alle Rechte am Design, an den Grafiken und an den
-  mitgelieferten Werkzeugen liegen bei den ursprünglichen Rechteinhabern.
+- Original: aMPed 3.6.3.2060 by **Dadeo** and **Migue**, released on 3 January 2015
+  through team-mediaportal.com (GUID `2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d`).
+- Port: adaptation to MediaPortal 1.39 (x86 and x64), version 4.0.
+- This port is **unofficial** and not connected to the original authors in any way.
+  All rights to the design, the graphics and the bundled tools remain with the
+  original rights holders.
 
-## Inhalt
+## Contents
 
-| Pfad | Inhalt |
+| Path | Content |
 |---|---|
-| `tree/skin/aMPed/` | Skin-Dateien (XML, Media, Themes, Layouts, Font Sizes, Sounds) |
-| `tree/plugins/windows/` | sechs Menü-Plugins (aMPed, Extra, Game, News, System, Watch Menu) |
+| `tree/skin/aMPed/` | skin files (XML, media, themes, layouts, font sizes, sounds) |
+| `tree/plugins/windows/` | six menu plugins (aMPed, Extra, Game, News, System, Watch Menu) |
 | `tree/base/` | `aMPedConfig.exe`, `SetRights.exe` |
-| `docs/` | Plan, Baseline, Testmatrix |
-| `tools/` | Mess- und Paketierungswerkzeuge (aus dem Titanius-Port übernommen) |
+| `docs/` | plan, baseline, test matrix |
+| `tools/` | measurement and packaging tools (taken over from the Titanius port) |
 
 ## Status
 
-Port-Plan: `docs/PLAN-1.39.md`. Stand 11.12.2026: Upstream importiert, Portierung
-läuft. Die 4:3-Varianten bleiben als Dateien erhalten, werden aber nicht gepflegt.
+Port plan: `docs/PLAN-1.39.md`. As of 11 December 2026: upstream imported, port
+in progress. The 4:3 variants are kept as files but are not maintained.
