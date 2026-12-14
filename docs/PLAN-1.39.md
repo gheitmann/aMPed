@@ -1,151 +1,151 @@
-# aMPed 3.6.3 → MediaPortal 1.39 (x86/x64) — Port-Plan
+# aMPed 3.6.3 → MediaPortal 1.39 (x86/x64) — Port Plan
 
-Stand: 11. Dezember 2026. Grundlage: aMPed-3.6.3.2060.mpe1 von
-team-mediaportal.com, entpackt und vermessen (nicht installiert).
+Status: 11 December 2026. Basis: aMPed-3.6.3.2060.mpe1 from
+team-mediaportal.com, unpacked and measured (not installed).
 
-## Ausgangslage (gemessen)
+## Starting point (measured)
 
-| Merkmal | Wert |
+| Item | Value |
 |---|---|
-| Paket | `aMPed-3.6.3.2060.mpe1`, 46.636.436 B (44,48 MB) |
-| Version / Datum | 3.6.3.2060, 3. Januar 2015 (für MP 1.9+) |
-| Autor | Dadeo, Migue; eingereicht von CyberSimian |
+| Package | `aMPed-3.6.3.2060.mpe1`, 46.636.436 B (44,48 MB) |
+| Version / date | 3.6.3.2060, 3 January 2015 (for MP 1.9+) |
+| Author | Dadeo, Migue; submitted by CyberSimian |
 | GUID | `2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d` |
-| Skin-Version in `references.xml` | **1.4.0.0** (passt zu 1.39) |
-| Skin-Dateien | 2.602 Dateien, 48,3 MB (davon `Media/` 2.051 Dateien, 41,5 MB) |
-| XML-Dateien | 525, **0 Parse-Fehler** |
-| Fenster-IDs | 287 (Titanius 263, Titan 167) |
-| Doppelte IDs | 29 Gruppen (gewollte Varianten: 4:3/16:9, ARGUS/mytv*, OSD-Varianten) |
+| Skin version in `references.xml` | **1.4.0.0** (matches 1.39) |
+| Skin files | 2.602 files, 48,3 MB (of which `Media/` 2.051 files, 41,5 MB) |
+| XML files | 525, **0 parse errors** |
+| Window IDs | 287 (Titanius 263, Titan 167) |
+| Duplicate IDs | 29 groups (intentional variants: 4:3/16:9, ARGUS/mytv*, OSD variants) |
 | Themes | 14 (`aMPed`, `Arctic Ice`, `Bollywood`, …, `Wine Glass`) |
-| Layouts | 3 BasicHome-Layouts + `Layouts/` 34 Dateien |
-| Fontgrößen | 2 Varianten, `Font Sizes/` 24 Dateien, nur 5 Basisfonts in `fonts.xml` |
-| Mitgelieferte Plugins | 6 Menü-DLLs, **alle x86**: aMPed/Extra/Game/News/System/Watch Menu.dll |
-| Konfigurationstool | `aMPedConfig.exe` (x86) + `SetRights.exe` |
-| Texturreferenzen | 571; 66 ohne direkten Dateitreffer (überwiegend `#property`-/Plugin-Logos) |
+| Layouts | 3 BasicHome layouts + `Layouts/` 34 files |
+| Font sizes | 2 variants, `Font Sizes/` 24 files, only 5 base fonts in `fonts.xml` |
+| Bundled plugins | 6 menu DLLs, **all x86**: aMPed/Extra/Game/News/System/Watch Menu.dll |
+| Configuration tool | `aMPedConfig.exe` (x86) + `SetRights.exe` |
+| Texture references | 571; 66 without a direct file match (mostly `#property`/plugin logos) |
 
-## Was gegenüber 1.39 fehlt (gleiche Lücken wie Titanius)
+## What is missing compared with 1.39 (same gaps as Titanius)
 
-Nicht vorhanden und für 1.39 nachzubauen:
+Not present and to be rebuilt for 1.39:
 
-- `DialogUserRating.xml` (Bewertungsdialog, MP 1.13+)
+- `DialogUserRating.xml` (rating dialog, MP 1.13+)
 - `PictureExifInfo.xml` (1.16+)
 - `myNotifier.xml` (1.19+)
 - `settings_Extras.xml`
 - `common.default.background.xml` / `common.default.background.overlay.xml`
 
-Zusätzlich fehlen 16 Fenster-IDs, die Titan 1.39 mitbringt:
+In addition, 16 window IDs that Titan 1.39 ships are missing:
 `18, 702, 706, 707, 761, 1987, 2022, 2345, 3013, 6799, 7969, 7979, 7983, 7991, 8917`
-(überwiegend Plugin-Fenster: Wetter, Gemist, PowerControl, MP1 Studio, Shoutcast).
+(mostly plugin windows: weather, Gemist, PowerControl, MP1 Studio, Shoutcast).
 
-## Zielbild (identisch zu Titanius)
+## Target state (identical to Titanius)
 
-1. aMPed läuft auf MediaPortal 1.39 vollständig, **x86 und x64**.
-2. Eigenes privates Repo `gheitmann/aMPed`, Upstream-Tag `v3.6.3.2060-upstream`.
-3. Installierbares MPEI **3.6.4.0 (MP 1.39)** mit derselben GUID (Update-Pfad von 3.6.3).
-4. Tests nur in isolierten Clients, echte Installation nur mit ausdrücklicher Freigabe
-   (Install → Prüfen → Deinstallieren).
-5. Dokumentation: `docs/PLAN-1.39.md`, `docs/BASELINE.md`, `docs/TESTMATRIX.md`, `report/`.
+1. aMPed runs fully on MediaPortal 1.39, **x86 and x64**.
+2. Own private repo `gheitmann/aMPed`, upstream tag `v3.6.3.2060-upstream`.
+3. Installable MPEI **3.6.4.0 (MP 1.39)** with the same GUID (update path from 3.6.3).
+4. Tests only in isolated clients, real installation only with explicit approval
+   (install → verify → uninstall).
+5. Documentation: `docs/PLAN-1.39.md`, `docs/BASELINE.md`, `docs/TESTMATRIX.md`, `report/`.
 
-## Besonderheiten, die aMPed schwerer machen als Titanius
+## Characteristics that make aMPed harder than Titanius
 
-| Thema | Warum es zählt | Konsequenz |
+| Topic | Why it matters | Consequence |
 |---|---|---|
-| **6 Menü-Plugins nur x86** | Auf MP 1.39 x64 laden x86-DLLs nicht; ohne sie fehlen aMPed-Menüs (Extra/Game/News/System/Watch) | Höchster Aufwandspunkt: Quellcode suchen/portieren oder x64-Variante über Skin-XML nachbauen. Muss vor Phase 5 entschieden werden |
-| Layout-/Fontgrößen-Matrix | 3 Layouts × 2 Fontgrößen × 4:3/16:9 über `#define` und Includes | Jede XML-Änderung muss in allen Varianten erfolgen; Testmatrix vervielfacht sich |
-| 14 Themes | `aMPedColors.xml` je Theme steuert Farben/Texturen | Themes einzeln laden und auf fehlende Texturen prüfen |
-| 29 doppelte Fenster-IDs | gewollte Varianten (ARGUS vs. mytv*, OSD-Varianten) | Nur echte Konflikte trennen, sonst Titanius-Regel: Duplikate dokumentieren, nicht „aufräumen“ |
-| `aMPedConfig.exe` | schreibt Skin-Settings/Profile, x86 | Läuft auf x64-Windows weiter, prüfen ob Pfade (%ProgramData%) korrekt sind |
-| 2.051 Mediendateien | 41,5 MB, viele themenfarbige Overlays | Textur-Abgleich nötig, Aliase statt Neuerstellung (wie Titanius) |
+| **6 menu plugins x86 only** | On MP 1.39 x64, x86 DLLs do not load; without them the aMPed menus are missing (Extra/Game/News/System/Watch) | Highest effort item: find/port the source code, or replicate the x64 variant via skin XML. Must be decided before phase 5 |
+| Layout/font-size matrix | 3 layouts × 2 font sizes × 4:3/16:9 via `#define` and includes | Every XML change must be made in all variants; the test matrix multiplies |
+| 14 themes | `aMPedColors.xml` per theme controls colors/textures | Load each theme and check for missing textures |
+| 29 duplicate window IDs | intentional variants (ARGUS vs. mytv*, OSD variants) | Separate only real conflicts; otherwise the Titanius rule applies: document duplicates, do not "clean them up" |
+| `aMPedConfig.exe` | writes skin settings/profiles, x86 | Still runs on x64 Windows; verify that paths (%ProgramData%) are correct |
+| 2.051 media files | 41,5 MB, many theme-colored overlays | Texture reconciliation required, aliases instead of recreation (as with Titanius) |
 
-## Phasen
+## Phases
 
-### P0 — Import und Repo (0,5 h)
-- `C:\OpenCode\aMPed` als git-Repo, `tree/` aus dem MPEI rekonstruiert (Zielpfade
+### P0 — Import and repo (0,5 h)
+- `C:\OpenCode\aMPed` as a git repo, `tree/` reconstructed from the MPEI (target paths
   `%Skin%`, `%Plugins%`, `%Base%`), `.gitattributes`, `.gitignore`, `NOTICE.md`
-  (Dadeo/Migue, Lizenzhinweis, „unofficial 1.39 port“).
-- Commit + Tag `v3.6.3.2060-upstream`, privates Repo `gheitmann/aMPed`, Push.
+  (Dadeo/Migue, license notice, "unofficial 1.39 port").
+- Commit + tag `v3.6.3.2060-upstream`, private repo `gheitmann/aMPed`, push.
 
 ### P1 — Baseline (1 h)
-- `tools/skin_report.py` aus Titanius übernehmen und auf aMPed-Pfade zeigen:
-  XML-Parse, Fenster-IDs, Fonts, Includes/Imports, Texturreferenzen.
-- Fenstermatrix im x64-Testclient (1, 2, 4, 6, 501, 510, 4587, 30, 600) als
-  Referenzlauf; zusätzlich Titan 1.39 als Vergleich (wie bei Titanius).
-- Ergebnis nach `report/skin-report.json` + `docs/BASELINE.md`.
+- Take over `tools/skin_report.py` from Titanius and point it at the aMPed paths:
+  XML parse, window IDs, fonts, includes/imports, texture references.
+- Window matrix in the x64 test client (1, 2, 4, 6, 501, 510, 4587, 30, 600) as the
+  reference run; in addition Titan 1.39 as a comparison (as with Titanius).
+- Result to `report/skin-report.json` + `docs/BASELINE.md`.
 
-### P2 — Struktur-Port (3–4 h)
-- Fehlende 1.39-Dateien ergänzen (DialogUserRating, PictureExifInfo, myNotifier,
-  settings_Extras, common.default.background[.overlay]) — Vorlage: Titan 1.39,
-  Farben/Positionen an aMPed-Themes anpassen.
-- Kollidierende Fenster-IDs trennen (nur echte Konflikte, z. B. Topbar/Volume,
+### P2 — Structure port (3–4 h)
+- Add the missing 1.39 files (DialogUserRating, PictureExifInfo, myNotifier,
+  settings_Extras, common.default.background[.overlay]) — template: Titan 1.39,
+  adapt colors/positions to the aMPed themes.
+- Separate colliding window IDs (only real conflicts, e.g. Topbar/Volume,
   DialogPreview 2012 → 4587).
-- Plugin-Fenster-IDs der 6 Menü-Plugins gegen 1.39 prüfen.
+- Check the plugin window IDs of the 6 menu plugins against 1.39.
 
-### P3 — Fonts, Texturen, Themes (2–3 h)
-- `fonts.xml`: 5 Basisfonts + Font-Size-Varianten gegen 1.39-Fontnamen abgleichen.
-- 66 unaufgelöste Texturreferenzen triagieren: `#property`-Pfade (kein Fehler),
-  Plugin-Logos (plugin-provided), echte Lücken per Alias schließen.
-- Alle 14 Themes je einmal starten; fehlende Theme-Texturen ergänzen.
+### P3 — Fonts, textures, themes (2–3 h)
+- `fonts.xml`: reconcile 5 base fonts + font-size variants against the 1.39 font names.
+- Triage the 66 unresolved texture references: `#property` paths (not an error),
+  plugin logos (plugin-provided), close real gaps via alias.
+- Start all 14 themes once each; add missing theme textures.
 
-### P4 — OSD, TV, Radio, Wiedergabe (2 h)
-- Video-/TV-OSD gegen 1.39: Speed-Indikatoren, Aufnahme-Modi, `keepaspectratio`.
-- TV-Guide/Radio strukturell vergleichen (bei Titanius war Radio unverändert).
-- Musik-NowPlaying (aMPed hat eigene Ansichten) prüfen.
+### P4 — OSD, TV, radio, playback (2 h)
+- Video/TV OSD against 1.39: speed indicators, recording modes, `keepaspectratio`.
+- Compare TV guide/radio structurally (with Titanius, radio was unchanged).
+- Check music NowPlaying (aMPed has its own views).
 
-### P5 — Plugins x64 (Aufwand offen, 2–8 h)
-- Quellcode der 6 Menü-DLLs suchen (Forum, Google-Code-Archiv, Dadeo).
-- Variante A: x64-Rebuild (bevorzugt, wenn Quellen vorhanden).
-- Variante B: Menüs im Skin als reine XML-Menüs nachbauen, Plugins auf x64 deaktivieren.
-- Variante C: x64-Auslieferung ohne Menü-Plugins dokumentieren (Rückfall).
-- `aMPedConfig.exe` auf x64-Windows testen (schreibt `%ProgramData%`-Pfade).
+### P5 — Plugins x64 (effort open, 2–8 h)
+- Search for the source code of the 6 menu DLLs (forum, Google Code archive, Dadeo).
+- Variant A: x64 rebuild (preferred if sources are available).
+- Variant B: rebuild the menus in the skin as pure XML menus, deactivate the plugins on x64.
+- Variant C: document x64 delivery without menu plugins (fallback).
+- Test `aMPedConfig.exe` on x64 Windows (writes `%ProgramData%` paths).
 
-### P6 — MPEI-Paket (1–2 h)
-- Titanius-Pipeline übernehmen (`build_template.py`, `MpeIndex.cs`, `package.py`).
-- Wichtig aus Titanius: `<Sections>` (Welcome/Install/Finish) müssen im Paket
-  stehen, sonst schließt der Wizard sofort; `Force to uninstall on update = no`;
-  `UniqueFileList` mit MpeCore regenerieren.
-- GUID `2dbc3d05-…` behalten, Version **3.6.4.0**, `PlatformCompatibility` je nach
-  P5-Entscheidung (AnyCPU bei reinen Skin-Dateien, x86/x64-spezifisch bei DLLs).
+### P6 — MPEI package (1–2 h)
+- Take over the Titanius pipeline (`build_template.py`, `MpeIndex.cs`, `package.py`).
+- Important from Titanius: `<Sections>` (Welcome/Install/Finish) must be present in
+  the package, otherwise the wizard closes immediately; `Force to uninstall on update = no`;
+  regenerate `UniqueFileList` with MpeCore.
+- Keep GUID `2dbc3d05-…`, version **3.6.4.0**, `PlatformCompatibility` depending on the
+  P5 decision (AnyCPU for pure skin files, x86/x64-specific for DLLs).
 
-### P7 — Testmatrix und echte Installation (2 h)
-- Fenstermatrix, Themes, 4:3-Variante (falls Auflösung simulierbar), OSD.
-- Wizard-Installation auf der echten Installation nur mit Freigabe, danach
-  Deinstallation und Reste-Prüfung (Skin, Fonts, Plugins, Registry-Einträge).
+### P7 — Test matrix and real installation (2 h)
+- Window matrix, themes, 4:3 variant (if the resolution can be simulated), OSD.
+- Wizard installation on the real installation only with approval, then
+  uninstallation and residue check (skin, fonts, plugins, registry entries).
 
 ### P8 — Release (0,5 h)
-- Tag `v3.6.4.0`, Release mit MPEI + SHA-256, Changelog im Forum-Thread (Freigabe
-  des Nutzers abwarten).
+- Tag `v3.6.4.0`, release with MPEI + SHA-256, changelog in the forum thread (wait for
+  user approval).
 
-## Aufwand (Schätzung)
+## Effort (estimate)
 
-| Phase | Stunden |
+| Phase | Hours |
 |---|---|
-| P0 Import/Repo | 0,5 |
+| P0 Import/repo | 0,5 |
 | P1 Baseline | 1 |
-| P2 Struktur | 3–4 |
-| P3 Fonts/Texturen/Themes | 2–3 |
+| P2 Structure | 3–4 |
+| P3 Fonts/textures/themes | 2–3 |
 | P4 OSD/TV | 2 |
 | P5 Plugins x64 | 2–8 |
-| P6 Paket | 1–2 |
+| P6 Package | 1–2 |
 | P7 Tests | 2 |
 | P8 Release | 0,5 |
-| **Summe** | **14–23 h** |
+| **Total** | **14–23 h** |
 
-## Offene Entscheidungen (vor P2/P5)
+## Open decisions (before P2/P5)
 
-Entschieden am 11.12.2026 durch den Nutzer:
+Decided on 11.12.2026 by the user:
 
-1. **x64-Strategie: Variante A** — Quellcode der sechs Menü-Plugins suchen und x64
-   neu bauen. Fällt der Code weg, wird dekompiliert/portiert; XML-Nachbau nur als
-   Rückfall.
-2. **Version: 4.0** — MPEI `4.0.0.0`, Skin-Version bleibt `1.4.0.0` (API-Version).
-3. **Themes: alle 14** — jede Theme-Variante wird mitgepflegt und getestet.
-4. **4:3: doch mitpflegen** (Nachtrag 12.12.2026) — die Varianten `4x3` (900x720)
-   und `True 4x3` (960x720) werden getestet und bleiben im Paket.
+1. **x64 strategy: variant A** — search for the source code of the six menu plugins and
+   rebuild for x64. If the code is lost, it is decompiled/ported; XML rebuild only as a
+   fallback.
+2. **Version: 4.0** — MPEI `4.0.0.0`, skin version remains `1.4.0.0` (API version).
+3. **Themes: all 14** — every theme variant is maintained and tested.
+4. **4:3: maintain it after all** (addendum 12.12.2026) — the variants `4x3` (900x720)
+   and `True 4x3` (960x720) are tested and remain in the package.
 
-## Quellen
+## Sources
 
-- Extension-Seite: <https://www.team-mediaportal.com/extensions/skins/widescreen/aMPed>
-- Forum-Unterforum: <https://forum.team-mediaportal.com/forums/amped.495/>
-- Thread „4:3 skin ::: aMPed 2.0 final“: <https://forum.team-mediaportal.com/threads/4-3-skin-amped-2-0-final.55261/>
-- Wiki-Seiten zu aMPed (Custom Themes, Features) auf team-mediaportal.com/wiki
-- Paket `aMPed-3.6.3.2060.mpe1` (Download über `att_download&link_id=3&cf_id=24`)
+- Extension page: <https://www.team-mediaportal.com/extensions/skins/widescreen/aMPed>
+- Forum subforum: <https://forum.team-mediaportal.com/forums/amped.495/>
+- Thread "4:3 skin ::: aMPed 2.0 final": <https://forum.team-mediaportal.com/threads/4-3-skin-amped-2-0-final.55261/>
+- Wiki pages on aMPed (custom themes, features) at team-mediaportal.com/wiki
+- Package `aMPed-3.6.3.2060.mpe1` (download via `att_download&link_id=3&cf_id=24`)

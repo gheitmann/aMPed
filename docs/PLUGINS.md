@@ -1,62 +1,67 @@
-# Die sechs Menü-Plugins (P5, Variante A)
+# The six menu plugins (P5, variant A)
 
-## Befund
+## Findings
 
-Alle sechs DLLs in `tree/plugins/windows/` sind **8.704 Bytes** groß, .NET, x86 und
-enthalten jeweils nur eine Klasse: `GUIWindow` + `ISetupForm` mit einer festen
-Fenster-ID und eingebetteten Icons. Kein eigener Code, keine Abhängigkeit außer
-`MediaPortal.GUI.Library`, `MediaPortal.Configuration` und
+All six DLLs in `tree/plugins/windows/` are **8,704 bytes**, .NET, x86, and each
+contains a single class: `GUIWindow` + `ISetupForm` with a fixed window ID and
+embedded icons. No code of their own, no dependency beyond
+`MediaPortal.GUI.Library`, `MediaPortal.Configuration` and
 `MediaPortal.Common.Utils`.
 
-| DLL | Fenster-ID | PluginName | Assembly-GUID |
+| DLL | Window ID | PluginName | Assembly GUID |
 |---|---|---|---|
 | aMPed Menu.dll | 88887 | aMPed Menu | `27F5A82F-3EAE-4159-931A-97AA7A440CC0` |
 | Extra Menu.dll | 88884 | Extra Menu | `2aaa77f1-6631-4549-b602-a73607d2396c` |
 | Game Menu.dll | 888811 | Game Menu | `bb23e3c6-cab0-44ce-8756-d1c72f26410c` |
 | News Menu.dll | 88885 | News Menu | `0D0CF476-6275-4815-9367-546637B1F8BE` |
 | System Menu.dll | 88886 | System Menu | `DD504C28-8FBC-47E2-9A30-07D1603A4C0C` |
-| Watch Menu.dll | (siehe Quelle) | Watch Menu | (siehe Quelle) |
+| Watch Menu.dll | (see source) | Watch Menu | (see source) |
 
-## Ergebnis (11.12.2026)
+## Result (11 December 2026)
 
-Neu gebaut: `src/AmpedMenus/*.cs` (klassisches C# 5, eine Datei je Plugin),
-Build über `tools/build_menus.py` mit `csc` gegen die 1.39-`Core.dll`:
+Rebuilt: `src/AmpedMenus/*.cs` (plain C# 5, one file per plugin), build via
+`tools/build_menus.py` with `csc` against the 1.39 `Core.dll`:
 
-| Plattform | Ergebnis |
+| Platform | Result |
 |---|---|
-| x86 | 6 × 7.680 B, `art=0x14c` |
-| x64 | 6 × 7.168 B, `art=0x8664` |
+| x86 | 6 x 7,680 B, `art=0x14c` |
+| x64 | 6 x 7,168 B, `art=0x8664` |
 
-Im x64-Testclient geladen: `PluginManager` meldet „not found in Mediaportal.xml
-so adding it now“, Fenster 88887 öffnet, 0 Typfehler.
+Loaded in the x64 test client: `PluginManager` reports "not found in
+Mediaportal.xml so adding it now", window 88887 opens, 0 type errors.
 
-Zwei Stolpersteine:
+Two pitfalls:
 
-- **`PluginIcons`** ist in 1.39 nicht mehr öffentlich auflösbar (Attribut fehlt in
-  `Core.dll`/`Utils.dll`) — Attribut entfernt, Icons liegen weiter als Resource
-  in `src/AmpedMenus/res/`, werden aber nicht mehr deklariert.
-- **`CompatibleVersion` ist Pflicht:** ohne `[assembly: CompatibleVersion("1.39.0.0")]`
-  lädt MP das Plugin nicht („tagged as incompatible“), obwohl die DLL lädt.
+- **`PluginIcons`** can no longer be resolved publicly in 1.39 (the attribute is
+  gone from `Core.dll`/`Utils.dll`) - the attribute was removed, the icons remain
+  as resources in `src/AmpedMenus/res/` but are no longer declared.
+- **`CompatibleVersion` is mandatory:** without
+  `[assembly: CompatibleVersion("1.39.0.0")]` MediaPortal refuses to load the
+  plugin ("tagged as incompatible"), even though the DLL itself loads.
 
-## Konsequenz für x64
+## Consequence for x64
 
-Weil der Code ein Stub ist, ist Variante A billig: **neu schreiben statt Quellen
-suchen.** Die dekompilierten Quellen liegen in `src/plugins/*.cs` (ILSpy,
-ICSharpCode.Decompiler 8.2 gegen die 1.39-Core.dll aufgelöst).
+Because the code is a stub, variant A is cheap: **rewrite instead of hunting for
+sources.** The decompiled sources are in `src/plugins/*.cs` (ILSpy,
+ICSharpCode.Decompiler 8.2 resolved against the 1.39 `Core.dll`).
 
-Vorgehen:
+Procedure:
 
-1. Aus den sechs Dekompilaten ein gemeinsames C#-Projekt bauen (`src/AmpedMenus`),
-   pro Plugin eine Datei, Fenster-ID und GUID unverändert.
-2. Gegen **MediaPortal 1.39 Core** kompilieren, `PlatformTarget=AnyCPU` oder zwei
-   Ausgaben (`x86` und `x64`) — MP lädt die DLLs als Plugins in denselben Prozess.
-3. `CompatibleVersion`-Attribut auf 1.4.0.0 / 1.39 setzen (Original: 1.1.6.27644).
-4. Icons (`aMPedMenuPlugin.Images.aMPedLogo.png`) als Embedded Resource übernehmen.
-5. Test: Plugin-Liste in MP-Config, Fenster öffnen (IDs 88884–88887, 888811).
+1. Build one shared C# project from the six decompilates (`src/AmpedMenus`), one
+   file per plugin, window ID and GUID unchanged.
+2. Compile against **MediaPortal 1.39 Core**, `PlatformTarget=AnyCPU` or two
+   outputs (`x86` and `x64`) - MediaPortal loads the DLLs as plugins into the
+   same process.
+3. Set the `CompatibleVersion` attribute to 1.4.0.0 / 1.39 (original:
+   1.1.6.27644).
+4. Take the icons (`aMPedMenuPlugin.Images.aMPedLogo.png`) over as an embedded
+   resource.
+5. Test: plugin list in the MediaPortal configuration, open the windows
+   (IDs 88884-88887, 888811).
 
-## Herkunft und Rechte
+## Origin and rights
 
-Die DLLs stammen aus aMPed 3.6.3.2060 (Dadeo/Migue, 2015). Die Quellen sind nicht
-öffentlich; die hier abgelegten Dateien sind Dekompilate zum Zweck der
-Interoperabilität mit MediaPortal 1.39. Sie werden nicht als eigenständiges
-Produkt veröffentlicht, sondern nur im Rahmen dieses Ports neu gebaut.
+The DLLs come from aMPed 3.6.3.2060 (Dadeo/Migue, 2015). The sources are not
+public; the files kept here are decompilates for interoperability with
+MediaPortal 1.39. They are not published as a standalone product, only rebuilt as
+part of this port.

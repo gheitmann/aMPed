@@ -1,33 +1,33 @@
-# aMPed 4.0 — Testmatrix
+# aMPed 4.0 - test matrix
 
-Stand 11. Dezember 2026.
+As of 11 December 2026.
 
-## Statisch (`tools/skin_report.py`)
+## Static (`tools/skin_report.py`)
 
-| Prüfung | Ergebnis |
+| Check | Result |
 |---|---|
-| XML-Dateien | 444 |
-| Parse-Fehler | 0 |
-| Fenster-IDs | 291 |
-| Unaufgelöste Texturen | 10 (alle plugin-provided: 8 GameMenu-Logos, RSS-Thumb, Wetter-Kanal) |
-| Unbekannte Fonts | 0 |
-| Fehlende Includes/Imports | 0 |
-| Fenster-ID-Abweichungen zu 1.39 | 0 |
+| XML files | 444 |
+| Parse errors | 0 |
+| Window IDs | 291 |
+| Unresolved textures | 10 (all plugin-provided: 8 GameMenu logos, RSS thumb, weather channel) |
+| Unknown fonts | 0 |
+| Missing includes/imports | 0 |
+| Window ID deviations from 1.39 | 0 |
 
-## Laufzeit, x64-Testclient
+## Runtime, x64 test client
 
-| Test | Ergebnis |
+| Test | Result |
 |---|---|
-| Fenster 1, 2, 4, 6, 501, 510 | Skin aMPed, 0 Typfehler, 48–52 Engine-Warnungen |
-| Themen 14/14 | geladen, 0 Typfehler |
-| Layouts Touch / Vintage / revaMPed | geladen, 0 Typfehler |
-| Fontgrößen 12 / 15 / 18 pt | geladen, 0 Typfehler |
-| Menü-Plugin aMPed Menu (x64) | Fenster 88887 öffnet, PluginManager trägt es ein |
+| Windows 1, 2, 4, 6, 501, 510 | skin aMPed, 0 type errors, 48-52 engine warnings |
+| Themes 14/14 | loaded, 0 type errors |
+| Layouts Touch / Vintage / revaMPed | loaded, 0 type errors |
+| Font sizes 12 / 15 / 18 pt | loaded, 0 type errors |
+| Menu plugin aMPed Menu (x64) | window 88887 opens, PluginManager registers it |
 
-## Echte Installation (elevated, 11.12.2026)
+## Real installation (elevated, 11 December 2026)
 
-`tools/MpeRealAmped.cs`, x64, gegen `ProgramData\…\MediaPortal` und
-`Program Files\…\MediaPortal`:
+`tools/MpeRealAmped.cs`, x64, against `ProgramData\...\MediaPortal` and
+`Program Files\...\MediaPortal`:
 
 ```
 is64=True
@@ -36,41 +36,41 @@ uninstall: files=0 ampedMenu=False
 registration removed
 ```
 
-| Prüfung | Ergebnis |
+| Check | Result |
 |---|---|
-| Skin-Dateien | 2.621 |
-| `DialogUserRating.xml` | vorhanden |
-| Plugin-DLLs (vorher 33) | 39 → 33 nach dem Uninstall |
-| Uninstall | Skin-Ordner entfernt, `aMPed Menu.dll` entfernt |
-| Registry | GUID-Eintrag entfernt, keine Reste |
+| Skin files | 2,621 |
+| `DialogUserRating.xml` | present |
+| Plugin DLLs (33 before) | 39 -> 33 after the uninstall |
+| Uninstall | skin folder removed, `aMPed Menu.dll` removed |
+| Registry | GUID entry removed, no leftovers |
 
-## Offen
+## Open
 
-- Wizard-Durchlauf mit dem MPEI (Sections/Force sind vorbereitet, aber der
-  GUI-Weg wurde noch nicht durchgeklickt)
-- Theme-Wechsel über die MP-GUI (bisher über `SkinSettings.xml` gesetzt)
-- Live-TV/Radio, echte Medienwiedergabe
+- Wizard run with the MPEI (sections/force are prepared, but the GUI path has not
+  been clicked through)
+- Theme switching via the MediaPortal GUI (so far set through `SkinSettings.xml`)
+- Live TV/radio, real media playback
 
-## Architektur-Bedingung der Plugins (isoliert, 12.12.2026)
+## Architecture condition of the plugins (isolated, 12 December 2026)
 
-Gleiches Paket, zwei Prozessarchitekturen, Ziel = MP-Kopie:
+Same package, two process architectures, target = MediaPortal copy:
 
-| Lauf | pluginArch | Skin-Dateien | Plugins | Uninstall |
+| Run | pluginArch | skin files | plugins | uninstall |
 |---|---|---|---|---|
-| x86-Prozess | **x86** | 2.621 | 6 | 0 Dateien, Registrierung entfernt |
-| x64-Prozess | **x64** | 2.621 | 6 | 0 Dateien, Registrierung entfernt |
+| x86 process | **x86** | 2,621 | 6 | 0 files, registration removed |
+| x64 process | **x64** | 2,621 | 6 | 0 files, registration removed |
 
-Damit ist belegt: `Condition="PlatformTarget_x86|x64"` wählt im Installer das
-passende Plugin-Set, und das Paket enthält keine doppelten Ziele.
+This proves that `Condition="PlatformTarget_x86|x64"` selects the matching plugin
+set in the installer and that the package contains no duplicate targets.
 
-## 4:3-Varianten (Nachtrag 12.12.2026)
+## 4:3 variants (addendum 12 December 2026)
 
-| Variante / Größe | Skin | Skin-Größe | Typfehler |
+| Variant / size | Skin | Skin size | Type errors |
 |---|---|---|---|
 | 4x3 / 12, 15, 18 pt | aMPed | 900x720 | 0 |
 | True 4x3 / 12, 15, 18 pt | aMPed | 960x720 | 0 |
-| 4x3 / 12 pt, Fenster 1 (Home) | aMPed | 900x720 | 0 (48 Engine-Warnungen) |
+| 4x3 / 12 pt, window 1 (Home) | aMPed | 900x720 | 0 (48 engine warnings) |
 
-Statische Prüfung der Varianten-Dateien: keine fehlenden Texturen (nur der
-Platzhalter `-` in zwei 16x9-`references.xml`). Am Paket ändert sich nichts —
-die 4:3-Dateien waren bereits enthalten, `aMPed-4.0.0.0-MP139.mpe1` bleibt gültig.
+Static check of the variant files: no missing textures (only the placeholder `-`
+in two 16x9 `references.xml`). Nothing changes for the package - the 4:3 files
+were already included, `aMPed-4.0.0.0-MP139.mpe1` stays valid.
