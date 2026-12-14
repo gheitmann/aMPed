@@ -10,11 +10,27 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.0.5 |
-| Package | `aMPed-4.0.5.0-MP139.mpe1`, about 122.8 MB |
+| Current version | 4.1.0 (1080p layout) |
+| Package | `aMPed-4.1.0.0-MP139-1080.mpe1`, 122.8 MB |
+| Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
 | 4:3 variants | kept as files, not maintained |
+
+## 4.1.0 — full 1080p layout
+
+The skin now works in a 1920x1080 coordinate space instead of 1280x720:
+
+- all 439 skin XML files scaled by 1.5 (positions, sizes, texture sizes, text and
+  shadow offsets, list spacing);
+- the manual corrections of the community conversion **aMPed HD (1920x1080)** by
+  *2BitSculptor* (forum thread 132480, same 3.6.3.2060 base) are included value by
+  value - `references.xml`, `fonts.xml`, `imdb+`, `trakt`, `tvseries`, overlays;
+  verification: 11,193 geometry values compared, 0 deviations;
+- together with the 1.5x upscaled artwork of 4.0.x, layout and textures map 1:1
+  to a 1080p screen;
+- verified in the 1.39 x64 client: full-width Basic Home, 3x2 tile grid, sharp
+  text, nothing clipped.
 
 ## What the port changes
 
