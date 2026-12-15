@@ -58,3 +58,16 @@ Titanius port. `docs/PACKAGING.md` describes the pipeline and the checks.
 This port is unofficial and not connected to the original authors. All rights to
 the design, the graphics and the bundled tools remain with the original rights
 holders - see `NOTICE.md`.
+
+## Forum thread "Fixes for Amped" (reviewed 15 December 2026)
+
+Thread: https://forum.team-mediaportal.com/threads/fixes-for-amped.138246/ (3 pages, 22 posts,
+June 2018 - April 2025, no attachments).
+
+- 2018 findings by CyberSimian: (1) Radio Guide panel empty, (2) Radio Guide showed 7 rows with the
+  8-row setting, (3) missing XML file warning. All three are addressed in aMPed 4.1.0.0: the include
+  typo in `myradioguide.xml` (`myadioguide.8lines.xml`) was fixed in phase P2 and the static check is
+  down to 0 missing includes (see `docs/BASELINE.md`).
+- 2025 question (tano_grasa, with TLD): extracting fanart frames from a video file only worked with
+  aMPed + My Films; the thread ends with "I will look into this, but not immediately" and contains no
+  patch. Open upstream (My Films feature question), nothing to merge into the skin.
