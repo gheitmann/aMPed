@@ -10,12 +10,29 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.1.0 (1080p layout) |
-| Package | `aMPed-4.1.0.0-MP139-1080.mpe1`, 122.8 MB |
+| Current version | 4.1.1 (1080p layout) |
+| Package | `aMPed-4.1.1.0-MP139-1080.mpe1`, 127.9 MB |
 | Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
 | 4:3 variants | kept as files, not maintained |
+
+## 4.1.1 — plugin layouts in the skin
+
+Since 4.1.1 the package carries the plugin layouts and media the skin owns:
+419 files that plugin packages used to install into the aMPed folder
+(VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MySports, Trakt,
+MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, DownloadCentral,
+MovingPictures and 28 more plugins), plus the plugins' invisible compatibility
+stub controls appended to `movingpictures.xml` and `TVSeries.xml`. 74 older
+aMPed layouts that differ from the plugin copies stay as they are.
+
+Verified on the MediaPortal 1.39 portable clients x64 and x86: 56/56 plugin
+windows open, 0 skin errors. Open: aMPed's older layouts of eight plugins do not
+define every control the current plugin builds look up (`FritzManager.xml`,
+`MailTip.xml`, `myextensions2.xml`, `myEmulators.xml`, `MyFilms.xml`,
+`myprograms.xml`, `ShowTimesGUI.xml`, `WorldClock.xml`); those plugin packages
+keep shipping their own layouts until the skin layouts are updated.
 
 ## 4.1.0 — full 1080p layout
 
