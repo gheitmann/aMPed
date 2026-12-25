@@ -83,7 +83,7 @@ def main() -> None:
 
     dependencies = ET.SubElement(root, "Dependencies")
     dep_items = ET.SubElement(dependencies, "Items")
-    message = ("aMPed 4.1.4 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("aMPed 4.1.5 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(dep_items, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(dep_items, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -93,18 +93,18 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "aMPed 4.1.4 (MP 1.39, 1080p)"
+    ET.SubElement(general, "Name").text = "aMPed 4.1.5 (MP 1.39, 1080p)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Dadeo, Migue; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/aMPed"
     ET.SubElement(general, "ForumPage").text = "https://forum.team-mediaportal.com/forums/amped.495/"
     ET.SubElement(general, "UpdateUrl")
-    version(ET.SubElement(general, "Version"), 4, 1, 4, 0)
+    version(ET.SubElement(general, "Version"), 4, 1, 5, 0)
     ET.SubElement(general, "ExtensionDescription").text = (
         "aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. "
         "Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.")
     ET.SubElement(general, "VersionDescription").text = (
-        "4.1.4: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
+        "4.1.5: myextensions2.xml carries the invisible MPEIPlugin compatibility stub controls (10 Show Only Stable, 11 Show Only Compatible, 9 Check for Updates where missing). 4.1.4: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
         "4.1.3: myEmulators.xml carries the invisible compatibility stub controls (9 headerText, "
         "40 text_description, 101-110 starimage1-10) that the MyEmulators plugin layout defines. "
         "4.1.2: FritzManager.xml carries the FritzBox Feed label control (4711) that the plugin layout "

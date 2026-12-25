@@ -10,8 +10,8 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.1.4 (1080p layout) |
-| Package | `aMPed-4.1.4.0-MP139-1080.mpe1`, 134,080,726 bytes |
+| Current version | 4.1.5 (1080p layout) |
+| Package | `aMPed-4.1.5.0-MP139-1080.mpe1`, 134,081,654 bytes |
 | Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
@@ -106,3 +106,7 @@ June 2018 - April 2025, no attachments).
 - 2025 question (tano_grasa, with TLD): extracting fanart frames from a video file only worked with
   aMPed + My Films; the thread ends with "I will look into this, but not immediately" and contains no
   patch. Open upstream (My Films feature question), nothing to merge into the skin.
+
+## Changes
+
+- 4.1.5.0: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.

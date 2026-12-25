@@ -6,19 +6,19 @@
    `dist/plugins/{x86,x64}` and writes `packaging/template.xml`.
 2. `_incoming/mpe/MpeIndex.exe packaging/template.xml packaging/indexed.xml` -
    regenerates the serialized `UniqueFileList` with MpeCore.
-3. `python tools/package.py --output dist/aMPed-4.1.4.0-MP139-1080.mpe1` - ZIP with
+3. `python tools/package.py --output dist/aMPed-4.1.5.0-MP139-1080.mpe1` - ZIP with
    `Installer{CopyFile}/...` entries plus the manifest, then SHA-256.
 
 ## Package data
 
 | Field | Value |
 |---|---|
-| File | `dist/aMPed-4.1.4.0-MP139-1080.mpe1` |
+| File | `dist/aMPed-4.1.5.0-MP139-1080.mpe1` |
 | Size | 134,081,317 B |
 | SHA-256 | `87a0cf4da113472afe8f1ca8c904eaab00c62e65935cf3077955406538763a93` |
 | Entries | 3,060 ZIP entries = 3,059 files + manifest |
 | GUID | `2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d` (unchanged) |
-| Version | 4.1.4.0 |
+| Version | 4.1.5.0 |
 | Sections | 4 (Welcome Screen, Tree View Selector, Install Section, Setup Complete) - taken over from 3.6.3 |
 | Force to uninstall on update | `no` |
 | PlatformCompatibility | AnyCPU |
