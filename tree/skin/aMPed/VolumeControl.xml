@@ -1,403 +1,71 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
-	<id>7971</id>
-	<defaultcontrol>2</defaultcontrol>
-	<allowoverlay>no</allowoverlay>
-	<define>#header.label:Volume Control</define>
-	<define>#header.hover:hover_volumecontrol.png</define>
-    <define>#multiimagepath:Plugins</define>
-    <define>#backdrop:animations\Plugins\backdrop_settings.jpg</define>
-    <define property="true">#amped.backdrop.overlay:text</define>
-	<controls>
-        <import>aMPed.colors.xml</import>
-	<import>aMPed.settings.xml</import>
-		<import>common.window.xml</import>
-        <import>common.time.xml</import>
-        <include condition="#(eq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.wide.xml</include>
-		<include condition="#(neq(#amped.listslayout,'Wide Fanart'))">common.window.backdrop.xml</include>
-        <import>common.window.backdrop.overlays.xml</import>
-
-		<control Style="Title">
-			<type>textboxscrollup</type>
-			<description>Device</description>
-			<id>1</id>
-			<label>#VolumeControl.DeviceType</label>
-		</control>
-		<control Style="Thumb">
-			<type>image</type>
-			<description>Logo Image</description>
-			<id>0</id>
-			<texture>defaultAudioBig.png</texture>
-			<border></border>
-			<colordiffuse>90ffffff</colordiffuse>
-			<visible>control.isvisible(10101)</visible>
-		</control>
-
-		<!-- *** Button *** -->
-		<control Style="Menu Group">
-			<type>group</type>
-			<description>group element</description>
-			<layout>StackLayout(0, Vertical, true)</layout>
-			<control>
-				<description>Device Type</description>
-				<type>button</type>
-				<id>2</id>
-				<label>Device type</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>7</onup>
-				<ondown>3</ondown>
-			</control>
-			<control>
-				<description>Devices</description>
-				<type>button</type>
-				<id>3</id>
-				<label>Devices</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>2</onup>
-				<ondown>4</ondown>
-			</control>
-			<control>
-				<description>Profile</description>
-				<type>button</type>
-				<id>4</id>
-				<label>Profiles</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>3</onup>
-				<ondown>5</ondown>
-			</control>
-			<control>
-				<description>Adjustment</description>
-				<type>checkbutton</type>
-				<id>5</id>
-				<label>Adjustments</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>4</onup>
-				<ondown>6</ondown>
-			</control>
-			<control>
-				<description>Notification</description>
-				<type>checkbutton</type>
-				<id>6</id>
-				<label>Notifications</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>5</onup>
-				<ondown>7</ondown>
-			</control>
-			<control>
-				<description>Channel Master Mode</description>
-				<type>checkbutton</type>
-				<id>7</id>
-				<label>Channel Mode</label>
-				<onleft>12</onleft>
-				<onright>10</onright>
-				<onup>6</onup>
-				<ondown>2</ondown>
-			</control>
-		</control>
-
-		<import>volumecontrolplayback.xml</import>
-		<import>volumecontrolrecord.xml</import>
-
-		<!-- *** Master Volume *** -->
+  <!--Volume Control for DefaultWideHD (1920x1080)-->
+  <id>3362</id>
+  <defaultcontrol>5</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <import>aMPed.settings.xml</import>
     <control>
-		<description>Master Mute Button</description>
-		<type>button</type>
-		<id>12</id>
-		<posX>840</posX>
-		<posY>948</posY>
-		<width>60</width>
-		<height>60</height>
-		<onleft>7</onleft>
-		<onright>10</onright>
-		<ondown>2</ondown>
-		<textureFocus>top_mute_enabled.png</textureFocus>
-		<textureNoFocus>top_mute_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>VolumeControl_panel.png</texture>
     </control>
     <control>
-		<description>Master Volume Up Button</description>
-		<type>button</type>
-		<id>10</id>
-		<posX>937</posX>
-		<posY>948</posY>
-		<width>60</width>
-		<height>60</height>
-		<onleft>12</onleft>
-		<onright>11</onright>
-		<onup>7</onup>
-		<ondown>2</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,true)</visible>
+      <description>header</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>96</posX>
+      <posY>80</posY>
+      <width>1728</width>
+      <height>60</height>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>Volume</label>
     </control>
     <control>
-		<description>Master Volume Down Button</description>
-		<type>button</type>
-		<id>11</id>
-		<posX>1035</posX>
-		<posY>948</posY>
-		<width>60</width>
-		<height>60</height>
-		<onleft>10</onleft>
-		<onright>12</onright>
-		<onup>7</onup>
-		<ondown>2</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,true)</visible>
-    </control>
-
-		<!-- *** Channel 0 *** -->
-    <control>
-		<description>Channel 0 Volume Up Button</description>
-		<type>button</type>
-		<id>20</id>
-		<posX>772</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>12</onleft>
-		<onright>21</onright>
-		<onup>30</onup>
-		<ondown>30</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel0Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
+      <description>volume value</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>96</posX>
+      <posY>260</posY>
+      <width>1728</width>
+      <height>120</height>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <align>center</align>
+      <label>-</label>
     </control>
     <control>
-		<description>Channel 0 Volume Down Button</description>
-		<type>button</type>
-		<id>21</id>
-		<posX>907</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>20</onleft>
-		<onright>40</onright>
-		<onup>31</onup>
-		<ondown>31</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel0Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel0Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-
-		<!-- *** Channel 1 *** -->
-    <control>
-		<description>Channel 1 Volume Up Button</description>
-		<type>button</type>
-		<id>30</id>
-		<posX>772</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>12</onleft>
-		<onright>31</onright>
-		<onup>20</onup>
-		<ondown>20</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel1Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
+      <description>volume bar</description>
+      <type>label</type>
+      <id>6</id>
+      <posX>96</posX>
+      <posY>410</posY>
+      <width>1728</width>
+      <height>60</height>
+      <font>font12</font>
+      <textcolor>ff7FB1E5</textcolor>
+      <align>center</align>
+      <label>-</label>
     </control>
     <control>
-		<description>Channel 1 Volume Down Button</description>
-		<type>button</type>
-		<id>31</id>
-		<posX>907</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>30</onleft>
-		<onright>50</onright>
-		<onup>21</onup>
-		<ondown>21</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel1Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel1Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
+      <description>status</description>
+      <type>label</type>
+      <id>7</id>
+      <posX>96</posX>
+      <posY>900</posY>
+      <width>1728</width>
+      <height>60</height>
+      <font>font12</font>
+      <textcolor>ffcccccc</textcolor>
+      <align>left</align>
+      <label>-</label>
     </control>
-
-		<!-- *** Channel 2 *** -->
-    <control>
-		<description>Channel 2 Volume Up Button</description>
-		<type>button</type>
-		<id>40</id>
-		<posX>975</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>21</onleft>
-		<onright>41</onright>
-		<onup>50</onup>
-		<ondown>50</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-    <control>
-		<description>Channel 2 Volume Down Button</description>
-		<type>button</type>
-		<id>41</id>
-		<posX>1102</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>40</onleft>
-		<onright>60</onright>
-		<onup>51</onup>
-		<ondown>51</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel2Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel2Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-
-		<!-- *** Channel 3 *** -->
-    <control>
-		<description>Channel 3 Volume Up Button</description>
-		<type>button</type>
-		<id>50</id>
-		<posX>975</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>31</onleft>
-		<onright>51</onright>
-		<onup>40</onup>
-		<ondown>40</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-    <control>
-		<description>Channel 3 Volume Down Button</description>
-		<type>button</type>
-		<id>51</id>
-		<posX>1102</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>50</onleft>
-		<onright>70</onright>
-		<onup>41</onup>
-		<ondown>41</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel3Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel3Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-
-		<!-- *** Channel 4 *** -->
-    <control>
-		<description>Channel 4 Volume Up Button</description>
-		<type>button</type>
-		<id>60</id>
-		<posX>1165</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>41</onleft>
-		<onright>61</onright>
-		<onup>70</onup>
-		<ondown>70</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-    <control>
-		<description>Channel 4 Volume Down Button</description>
-		<type>button</type>
-		<id>61</id>
-		<posX>1293</posX>
-		<posY>390</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>60</onleft>
-		<onright>20</onright>
-		<onup>71</onup>
-		<ondown>71</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel4Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel4Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-
-	<!-- *** Channel 5 *** -->
-    <control>
-		<description>Channel 5 Volume Up Button</description>
-		<type>button</type>
-		<id>70</id>
-		<posX>1165</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>51</onleft>
-		<onright>71</onright>
-		<onup>60</onup>
-		<ondown>60</ondown>
-		<textureFocus>top_volume+_enabled.png</textureFocus>
-		<textureNoFocus>top_volume+_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-    <control>
-		<description>Channel 5 Volume Down Button</description>
-		<type>button</type>
-		<id>71</id>
-		<posX>1293</posX>
-		<posY>750</posY>
-		<width>45</width>
-		<height>45</height>
-		<onleft>70</onleft>
-		<onright>30</onright>
-		<onup>61</onup>
-		<ondown>61</ondown>
-		<textureFocus>top_volume-_enabled.png</textureFocus>
-		<textureNoFocus>top_volume-_disabled.png</textureNoFocus>
-        <colordiffuse>ddffffff</colordiffuse>
-		<visible>string.equals(#VolumeControl.MasterChannelMode,false)+[[string.equals(#VolumeControl.PlaybackDeviceChannel5Enabled,true)+string.equals(#VolumeControl.DeviceType,Playback)] | [string.equals(#VolumeControl.RecordDeviceChannel5Enabled,true)+string.equals(#VolumeControl.DeviceType,Record)]]</visible>
-    </control>
-
-		<!-- *** Device Information *** -->
-		<control Style="Count">
-			<description>Device Count</description>
-			<type>fadelabel</type>
-			<id>0</id>
-			<label>#VolumeControl.PlaybackDeviceCount #VolumeControl.TranslationDeviceCount</label>
-			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
-		</control>
-		<control Style="Count">
-			<description>Device Count</description>
-			<type>fadelabel</type>
-			<id>0</id>
-			<label>#VolumeControl.RecordDeviceCount #VolumeControl.TranslationDeviceCount</label>
-			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
-		</control>
-		<control Style="Ticker">
-			<description>Device</description>
-			<type>fadelabel</type>
-			<id>0</id>
-			<label>#VolumeControl.TranslationDeviceDefault: #VolumeControl.PlaybackDeviceDefaultName - #VolumeControl.PlaybackDeviceChannelCount Channel(s), #VolumeControl.TranslationDeviceRange #VolumeControl.PlaybackDeviceMinimumDecibel/#VolumeControl.PlaybackDeviceMaximumDecibel (#VolumeControl.PlaybackDeviceDefaultState)</label>
-			<visible>string.equals(#VolumeControl.DeviceType,Playback)</visible>
-		</control>
-		<control Style="Ticker">
-			<description>Device</description>
-			<type>fadelabel</type>
-			<id>0</id>
-			<label>#VolumeControl.TranslationDeviceDefault: #VolumeControl.RecordDeviceDefaultName - #VolumeControl.RecordDeviceChannelCount Channel(s), #VolumeControl.TranslationDeviceRange #VolumeControl.RecordDeviceMinimumDecibel/#VolumeControl.RecordDeviceMaximumDecibel (#VolumeControl.RecordDeviceDefaultState)</label>
-			<visible>string.equals(#VolumeControl.DeviceType,Record)</visible>
-		</control>
-	</controls>
+  </controls>
 </window>

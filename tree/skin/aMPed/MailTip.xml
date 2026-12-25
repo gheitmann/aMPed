@@ -7,6 +7,7 @@
 <define>#header.label:E-Mail</define>
 <import>common.window.xml</import>
 <controls>
+<import>aMPed.settings.xml</import>
 <!--            :: BACKGROUNDS ::           	 -->
 <control>
 <description>BackGround</description>
@@ -302,7 +303,8 @@
 <textcolor2>FF00b7ff</textcolor2>
 <textYOff>-5</textYOff>
 <textYOff2>24</textYOff2>
-<font2>TitanLight10</font2>
+<font>font12</font>
+<font2>font12</font2>
 <textureHeight>81</textureHeight>
 <scrollOffset>1</scrollOffset>
 <IconXOff>5</IconXOff>
