@@ -10,12 +10,16 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.1.3 (1080p layout) |
-| Package | `aMPed-4.1.3.0-MP139-1080.mpe1`, 134,081,317 bytes |
+| Current version | 4.1.4 (1080p layout) |
+| Package | `aMPed-4.1.4.0-MP139-1080.mpe1`, 134,080,726 bytes |
 | Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
 | 4:3 variants | kept as files, not maintained |
+
+## 4.1.4 — MyPrograms layout contract
+
+`myprograms.xml` adapted to the 1.39 MyPrograms layout contract: the Layout and Switch View buttons are menubutton controls (controls 2 and 5), Refresh stays control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for aMPed. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 
 ## 4.1.3 — MyEmulators compatibility stubs
 

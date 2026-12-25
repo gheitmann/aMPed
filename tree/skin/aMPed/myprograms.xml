@@ -44,7 +44,7 @@
                 <visible>!Control.HasFocus(50)</visible>
                 <control>
                     <description>Layout</description>
-                    <type>button</type>
+                    <type>menubutton</type>
                     <id>2</id>
                     <label>100</label>
 					<onleft>50</onleft>
@@ -54,7 +54,7 @@
                 </control>
                 <control>
                     <description>Switch View</description>
-                    <type>button</type>
+                    <type>menubutton</type>
                     <id>5</id>
                     <label>457</label>
 					<onleft>50</onleft>
@@ -90,5 +90,15 @@
         </control>
         <import>common.facade.pictures.xml</import>
         <import>common.mediaoverlay.xml</import>
+    <control>
+      <description>compat stub sort</description>
+      <type>sortbutton</type>
+      <id>3</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+    </control>
     </controls>
 </window>
