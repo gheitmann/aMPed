@@ -22217,7 +22217,7 @@ Directory.Delete(dir);
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>aMPed 4.1.2 targets MediaPortal 1.39. Other MP1 releases are unverified; continue only if the skin engine is available.</Message>
+        <Message>aMPed 4.1.3 targets MediaPortal 1.39. Other MP1 releases are unverified; continue only if the skin engine is available.</Message>
         <Name>MediaPortal</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -22237,7 +22237,7 @@ Directory.Delete(dir);
           <Revision>999</Revision>
         </MaxVersion>
         <WarnOnly>true</WarnOnly>
-        <Message>aMPed 4.1.2 targets MediaPortal 1.39. Other MP1 releases are unverified; continue only if the skin engine is available.</Message>
+        <Message>aMPed 4.1.3 targets MediaPortal 1.39. Other MP1 releases are unverified; continue only if the skin engine is available.</Message>
         <Name>Installer</Name>
         <Condition>None</Condition>
       </DependencyItem>
@@ -22267,7 +22267,7 @@ Directory.Delete(dir);
     <Items />
   </PluginDependencies>
   <GeneralInfo>
-    <Name>aMPed 4.1.2 (MP 1.39, 1080p)</Name>
+    <Name>aMPed 4.1.3 (MP 1.39, 1080p)</Name>
     <Id>2dbc3d05-e7a7-4cc3-b082-a6806dc4c79d</Id>
     <Author>Dadeo, Migue; 1.39 port by gheitmann</Author>
     <HomePage>https://github.com/gheitmann/aMPed</HomePage>
@@ -22276,11 +22276,11 @@ Directory.Delete(dir);
     <Version>
       <Major>4</Major>
       <Minor>1</Minor>
-      <Build>2</Build>
+      <Build>3</Build>
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.</ExtensionDescription>
-    <VersionDescription>4.1.2: FritzManager.xml carries the FritzBox Feed label control (4711) that the plugin layout defines. 4.1.1: ships the plugin layouts and media the skin owns - 419 files from the plugin packages (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MySports, Trakt, MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, DownloadCentral, MovingPictures and 28 more), plus compatibility stub controls in movingpictures.xml and TVSeries.xml. 4.1.0: full 1080p layout. The skin coordinate space was moved from 1280x720 to 1920x1080, based on the aMPed HD layout conversion posted by 2BitSculptor in the forum (all 439 xml files, including his manual corrections in references, fonts, imdb+, trakt and tvseries settings); combined with the 1.5x upscaled artwork of 4.0.x this now maps 1:1 to a 1080p screen. 4.0.5: textures capped at 1920 px (mosaic fix). 4.0.4: the last 25 large PNGs via ESRGAN. 4.0.3: pngquant optimisation (66 MB saved) and backdrop ESRGAN. 4.0.2: all graphics via Real-ESRGAN. 4.0.1: 1080p asset refresh. 4.0: MediaPortal 1.39 port, added 1.39 core windows (DialogUserRating, PictureExifInfo, myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, rebuilt the six menu plugins for x86 and x64.</VersionDescription>
+    <VersionDescription>4.1.3: myEmulators.xml carries the invisible compatibility stub controls (9 headerText, 40 text_description, 101-110 starimage1-10) that the MyEmulators plugin layout defines. 4.1.2: FritzManager.xml carries the FritzBox Feed label control (4711) that the plugin layout defines. 4.1.1: ships the plugin layouts and media the skin owns - 419 files from the plugin packages (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MySports, Trakt, MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, DownloadCentral, MovingPictures and 28 more), plus compatibility stub controls in movingpictures.xml and TVSeries.xml. 4.1.0: full 1080p layout. The skin coordinate space was moved from 1280x720 to 1920x1080, based on the aMPed HD layout conversion posted by 2BitSculptor in the forum (all 439 xml files, including his manual corrections in references, fonts, imdb+, trakt and tvseries settings); combined with the 1.5x upscaled artwork of 4.0.x this now maps 1:1 to a 1080p screen. 4.0.5: textures capped at 1920 px (mosaic fix). 4.0.4: the last 25 large PNGs via ESRGAN. 4.0.3: pngquant optimisation (66 MB saved) and backdrop ESRGAN. 4.0.2: all graphics via Real-ESRGAN. 4.0.1: 1080p asset refresh. 4.0: MediaPortal 1.39 port, added 1.39 core windows (DialogUserRating, PictureExifInfo, myNotifier, VolumeOverlay, settings_Extras), fixed window IDs, fonts and textures, rebuilt the six menu plugins for x86 and x64.</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation />
     <ReleaseDate>2026-12-25T00:00:00</ReleaseDate>

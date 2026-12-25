@@ -10,12 +10,19 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.1.2 (1080p layout) |
-| Package | `aMPed-4.1.2.0-MP139-1080.mpe1`, 134,081,061 bytes |
+| Current version | 4.1.3 (1080p layout) |
+| Package | `aMPed-4.1.3.0-MP139-1080.mpe1`, 134,081,317 bytes |
 | Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
 | 4:3 variants | kept as files, not maintained |
+
+## 4.1.3 — MyEmulators compatibility stubs
+
+`myEmulators.xml` carries the invisible MyEmulators compatibility stub controls
+(9 `headerText`, 40 `text_description`, 101-110 `starimage1-10`) that the
+MyEmulators plugin layout defines; the rest of the layout is unchanged.
+MyEmulators no longer logs missing control ids for aMPed.
 
 ## 4.1.2 — FritzBox Feed label
 
