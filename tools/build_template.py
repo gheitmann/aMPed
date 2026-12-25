@@ -83,7 +83,7 @@ def main() -> None:
 
     dependencies = ET.SubElement(root, "Dependencies")
     dep_items = ET.SubElement(dependencies, "Items")
-    message = ("aMPed 4.1.1 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("aMPed 4.1.2 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(dep_items, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(dep_items, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -93,17 +93,19 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "aMPed 4.1.1 (MP 1.39, 1080p)"
+    ET.SubElement(general, "Name").text = "aMPed 4.1.2 (MP 1.39, 1080p)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Dadeo, Migue; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/aMPed"
     ET.SubElement(general, "ForumPage").text = "https://forum.team-mediaportal.com/forums/amped.495/"
     ET.SubElement(general, "UpdateUrl")
-    version(ET.SubElement(general, "Version"), 4, 1, 1, 0)
+    version(ET.SubElement(general, "Version"), 4, 1, 2, 0)
     ET.SubElement(general, "ExtensionDescription").text = (
         "aMPed - the alternative skin with multiple layouts, font sizes and 14 themes. "
         "Unofficial MediaPortal 1.39 port (x86 and x64), original design by Dadeo and Migue.")
     ET.SubElement(general, "VersionDescription").text = (
+        "4.1.2: FritzManager.xml carries the FritzBox Feed label control (4711) that the plugin layout "
+        "defines. "
         "4.1.1: ships the plugin layouts and media the skin owns - 419 files from the plugin "
         "packages (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MySports, Trakt, "
         "MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, DownloadCentral, MovingPictures and "
@@ -121,7 +123,7 @@ def main() -> None:
         "rebuilt the six menu plugins for x86 and x64.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-24T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-25T00:00:00"
     ET.SubElement(general, "Tags").text = "skin,hometheater,4themes"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"
