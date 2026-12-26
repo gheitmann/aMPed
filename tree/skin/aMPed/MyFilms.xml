@@ -720,7 +720,7 @@
 			<posY>270</posY>
 			<texture mask="Picturethumbmask.png">#myfilms.groupcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
-			<border>-</border>
+			<border></border>
 			<visible>!Control.IsVisible(10101)+Control.isvisible(39)+!Player.hasmedia</visible>
 		</control>
 		<control Style="Thumb">
@@ -776,7 +776,7 @@
             <posY>82</posY>
             <width>105</width>
             <height>105</height>
-			<border>-</border>
+			<border></border>
 			<align>left</align>
 			<valign>middle</valign>
 			<texture mask="Picturethumbmask.png">#myfilms.viewcoverimage</texture>
@@ -829,7 +829,7 @@
             <posY>82</posY>
             <width>105</width>
             <height>105</height>
-			<border>-</border>
+			<border></border>
 			<align>left</align>
 			<valign>middle</valign>
 			<texture mask="Picturethumbmask.png">#myfilms.personcoverimage</texture>

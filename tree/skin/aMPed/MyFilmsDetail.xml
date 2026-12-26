@@ -724,7 +724,7 @@
 			<valign>middle</valign>
 			<texture mask="Picturethumbmask.png">#myfilms.viewcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
-			<border>-</border>
+			<border></border>
 		</control>
 		<control Style="Logo Small">
 			<type>image</type>
@@ -738,7 +738,7 @@
 			<valign>middle</valign>
 			<texture mask="Picturethumbmask.png">#myfilms.personcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
-			<border>-</border>
+			<border></border>
 		</control>
 		<control Style="Thumb">
 			<type>image</type>
@@ -747,7 +747,7 @@
 			<posY>270</posY>
 			<texture mask="Picturethumbmask.png">#myfilms.groupcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
-			<border>-</border>
+			<border></border>
 			<visible>string.equals(#myfilms.user.mastertitle.groupname)+!control.hasfocus(10099)+!Control.isvisible(10101)+!Player.hasmedia</visible>
 		</control>
 		<control Style="Logo">
@@ -759,7 +759,7 @@
             <height>225</height>
 			<texture mask="Picturethumbmask.png">#myfilms.groupcoverimage</texture>
 			<keepaspectratio>yes</keepaspectratio>
-			<border>-</border>
+			<border></border>
 			<visible>string.equals(#myfilms.user.mastertitle.groupname)+!control.hasfocus(10099)+Control.isvisible(10101)</visible>
 		</control>
 		

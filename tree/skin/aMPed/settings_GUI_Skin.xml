@@ -46,7 +46,7 @@
 		<type>image</type>
 		<id>0</id>
 		<texture>aMPed_icon.png</texture>
-		<border>-</border>
+		<border></border>
 		<visible>!facadeview.playlist</visible>
 	</control>
 	<control Style="SettingsL">
