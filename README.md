@@ -171,3 +171,7 @@ MediaPortal 1.39 skin fixes.
 * MyVideoImporter*.xml: replace fonts that the skin does not define (TitanLight12/16/22/32, fontB12/B16) with existing aMPed fonts; add a media info summary label shown while #importer.hasmediainfo is true.
 * Package 4.1.13.2 rebuilt with the replaced/added payload members; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86).
+
+## MyVideoImporter aMPed layout (4.1.13.3)
+
+The aMPed MyVideoImporter layout now imports the aMPed color definitions and uses existing focus textures, so the list row and media-info labels are visible; MyVideoImporter passes on aMPed x64 and x86.

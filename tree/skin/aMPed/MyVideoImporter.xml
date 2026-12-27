@@ -19,6 +19,7 @@
 
 
   <controls>
+    <import>aMPed.colors.xml</import>
     <import>aMPed.settings.xml</import>
 
  

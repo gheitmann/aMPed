@@ -23,7 +23,7 @@
 
     <height>211</height>
 
-    <texture>listscroller_bg.png</texture>
+    <texture>-</texture>
 
     <visible>facadeview.list+string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)</visible>
 
@@ -121,7 +121,7 @@
 
     <height>506</height>
 
-    <texture>list_lines_wide.png</texture>
+    <texture>-</texture>
 
     <visible>[facadeview.list|facadeview.playlist] + control.isvisible(50)</visible>
 
@@ -147,7 +147,7 @@
 
     <height>333</height>
 
-    <texture>list_lines_big.png</texture>
+    <texture>-</texture>
 
     <visible>facadeview.album + control.isvisible(50)</visible>
 
@@ -201,7 +201,7 @@
 
           <dimColor>ffffffff</dimColor>
 
-          <textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+          <textureFocus>menu_focus.png</textureFocus>
 
           <textureNoFocus>-</textureNoFocus>
 
@@ -285,7 +285,7 @@
 
           <scrollOffset>1</scrollOffset>
 
-          <textureFocus>listcontrol_item_selected_big.png</textureFocus>
+          <textureFocus>menu_focus.png</textureFocus>
 
           <textureNoFocus>-</textureNoFocus>
 
@@ -635,9 +635,9 @@
 
           <dimColor>ffffffff</dimColor>
 
-          <textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+          <textureFocus>menu_focus.png</textureFocus>
 
-          <textureNoFocus>listcontrol_item_selected_wide.png</textureNoFocus>
+          <textureNoFocus>menu_focus.png</textureNoFocus>
 
           <spinPosX>1828</spinPosX>
 
