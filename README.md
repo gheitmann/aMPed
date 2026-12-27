@@ -155,3 +155,11 @@ The verification run logged `GUIImage:ParseParameters error while parsing -` for
 `MyVideoImporter.hiddenmenu.xml` needed the hidden menu textures that aMPed never shipped: the five standard 1.39 textures (`hiddenmenu_tab.png`, `hiddenmenu_tab_up.png`, `semi_trans_back_hidden_menu.png`, `menu_bg.png`, `hiddenmenu_separator.png`) are now part of the package.
 
 Package 4.1.13.0 rebuilt with the replaced and added payload files; all other bytes are identical to 4.1.11.0. Portable x64 client: MyFilms, MyFilmsDetail, MyEmulators and MyLyrics open on aMPed with 0 image parse errors, 0 missing textures and 0 skin errors.
+
+## MediaPortal 1.39 REVIEW baseline fixes (4.1.13.1)
+
+MediaPortal 1.39 skin layout fix.
+
+* Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
+* Package 4.1.13.1 rebuilt with the added payload member; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
