@@ -163,3 +163,11 @@ MediaPortal 1.39 skin layout fix.
 * Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
 * Package 4.1.13.1 rebuilt with the added payload member; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
+
+## MediaPortal 1.39 REVIEW baseline fixes (4.1.13.2)
+
+MediaPortal 1.39 skin fixes.
+
+* MyVideoImporter*.xml: replace fonts that the skin does not define (TitanLight12/16/22/32, fontB12/B16) with existing aMPed fonts; add a media info summary label shown while #importer.hasmediainfo is true.
+* Package 4.1.13.2 rebuilt with the replaced/added payload members; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86).
