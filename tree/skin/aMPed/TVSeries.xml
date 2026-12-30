@@ -249,7 +249,7 @@
         <control>
             <description>Unwatched Icon (Season)</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>30</posX>
             <posY>964</posY>
             <height>30</height>

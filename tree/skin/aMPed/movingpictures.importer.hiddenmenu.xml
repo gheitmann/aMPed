@@ -88,7 +88,7 @@
 			<posX>116</posX>
 			<posY>100</posY>
 			<label>924</label>
-			<font>fontB16</font>
+			<font>font16</font>
 			<textcolor>393939</textcolor>
 			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>
@@ -103,7 +103,7 @@
 			<posX>116</posX>
 			<posY>316</posY>
 			<label>100004</label>
-			<font>fontB12</font>
+			<font>font12</font>
 			<textcolor>393939</textcolor>
  			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>
@@ -118,7 +118,7 @@
 			<posX>116</posX>
 			<posY>525</posY>
 			<label>1065</label>
-			<font>fontB12</font>
+			<font>font12</font>
 			<textcolor>393939</textcolor>
  			<visible>!Control.HasFocus(310)+!Control.HasFocus(311)+!Control.HasFocus(312)</visible>
     	<animation effect="fade" time="0">WindowClose</animation>

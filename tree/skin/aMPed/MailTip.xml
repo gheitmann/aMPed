@@ -21,7 +21,7 @@
 <control>
 <description>BG</description>
 <type>image</type>
-<id>1</id>
+<id>0</id>
 <width>2880</width>
 <height>1620</height>
 <texture>hover_my alarm.png</texture>
@@ -48,7 +48,7 @@
 <control>
 <description>Mailbox icon</description>
 <type>image</type>
-<id>1</id>
+<id>0</id>
 <posX>552</posX>
 <posY>723</posY>
 <width>480</width>
@@ -107,7 +107,7 @@
 <control>
 <description>Menu label</description>
 <type>label</type>
-<id>1</id>
+<id>0</id>
 <posX>174</posX>
 <posY>150</posY>
 <label>924</label>
@@ -279,7 +279,7 @@
 <control>
 <description>List Lines</description>
 <type>image</type>
-<id>1</id>
+<id>0</id>
 <posX>1620</posX>
 <posY>577</posY>
 <width>1110</width>
@@ -323,7 +323,7 @@
 <visible>string.equals(#MailTip.Action,Idle)</visible>
 </control>
 <control>
-<id>1</id>
+<id>0</id>
 <type>image</type>
 <posX>0</posX>
 <posY>660</posY>
@@ -338,7 +338,7 @@
 <control>
 <description>Selected item Label</description>
 <type>fadelabel</type>
-<id>1</id>
+<id>0</id>
 <posX>135</posX>
 <posY>495</posY>
 <align>left</align>

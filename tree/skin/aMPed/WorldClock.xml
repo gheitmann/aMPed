@@ -558,7 +558,7 @@
 			<id>86</id>
 			<posY>2505</posY>
 			<textalign>center</textalign>
-			<lineSpacing>.9</lineSpacing>
+			<lineSpacing>0.9</lineSpacing>
 			<label>#WorldClock.AdditionalClock6DateTime</label>
 			<textcolor>#amped.textdiff.color</textcolor>
 		</control>

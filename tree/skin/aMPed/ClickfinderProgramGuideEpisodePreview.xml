@@ -62,7 +62,7 @@
       <posY>38</posY>
       <label>#date | #time</label>
       <align>right</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffa9d0f7</textcolor>
     </control>
 
@@ -74,7 +74,7 @@
       <posX>60</posX>
       <posY>38</posY>
       <label>#SettingLastUpdate</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>left</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -98,7 +98,7 @@
       <posX>60</posX>
       <posY>114</posY>
       <label>#EpisodePreviewLabel</label>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
@@ -141,7 +141,7 @@
       <IconYOff>6</IconYOff>
       <textXOff>6</textXOff>
       <textYOff>15</textYOff>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <textXOff2>885</textXOff2>
       <textYOff2>75</textYOff2>
@@ -178,7 +178,7 @@
       <posX>1005</posX>
       <posY>114</posY>
       <label>#EpisodesPreviewSeriesHeaderLabel</label>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
@@ -223,7 +223,7 @@
       <IconYOff>6</IconYOff>
       <textXOff>3</textXOff>
       <textYOff>3</textYOff>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <textXOff2>885</textXOff2>
       <textYOff2>45</textYOff2>
@@ -288,7 +288,7 @@
       <onup>2</onup>
       <ondown>30</ondown>
       <textalign>center</textalign>
-      <font>mediastream10tc</font>
+      <font>font10</font>
       <visible>string.equals(#EpisodesPreviewTvWishEntryFounded,false)+plugin.isenabled(TvWishListMP)</visible>
       <animation effect="fade" time="500">WindowOpen</animation>
       <animation effect="fade" time="500">WindowClose</animation>
@@ -302,7 +302,7 @@
       <posY>180</posY>
       <width>660</width>
       <align>left</align>
-      <font>mediastream14tc</font>
+      <font>font14</font>
       <textcolor>ffffffff</textcolor>
       <label>#EpisodesPreviewTitle</label>
       <wrapString> | </wrapString>
@@ -340,7 +340,7 @@
       <posY>300</posY>
       <width>660</width>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <label>#EpisodesPreviewLabel1</label>
       <wrapString> | </wrapString>
@@ -357,7 +357,7 @@
       <posY>348</posY>
       <width>660</width>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <label>#EpisodesPreviewLabel2</label>
       <wrapString> | </wrapString>
@@ -374,7 +374,7 @@
       <posY>396</posY>
       <width>660</width>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <label>#EpisodesPreviewLabel3</label>
       <wrapString> | </wrapString>
@@ -393,7 +393,7 @@
       <height>540</height>
       <label>#EpisodesPreviewSeriesSummary</label>
       <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
-      <font>mediastream12</font>
+      <font>font12</font>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
       <animation effect="fade" time="500">WindowClose</animation>
@@ -409,7 +409,7 @@
       <height>255</height>
       <label>#EpisodesPreviewEpisodeDescription</label>
       <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
-      <font>mediastream12</font>
+      <font>font12</font>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
       <animation effect="fade" time="500">WindowClose</animation>

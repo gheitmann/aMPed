@@ -62,7 +62,7 @@
       <posY>38</posY>
       <label>#date | #time</label>
       <align>right</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffa9d0f7</textcolor>
     </control>
 
@@ -74,7 +74,7 @@
       <posX>60</posX>
       <posY>38</posY>
       <label>#SettingLastUpdate</label>
-      <font>mediastream12</font>
+      <font>font12</font>
       <align>left</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -115,7 +115,7 @@
       <posY>150</posY>
       <width>1125</width>
       <align>left</align>
-      <font>mediastream14tc</font>
+      <font>font14</font>
       <textcolor>ffffffff</textcolor>
       <label>#DetailTitle</label>
       <wrapString> | </wrapString>
@@ -131,7 +131,7 @@
       <posY>195</posY>
       <width>1125</width>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <label>#DetailorgTitle</label>
       <wrapString> | </wrapString>
@@ -188,7 +188,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.GenreLabel</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -204,7 +204,7 @@
       <width>690</width>
       <label>#DetailGenre</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <wrapString> | </wrapString>
       <visible></visible>
@@ -221,7 +221,7 @@
       <width>75</width>
       <label>#ClickfinderPG.Translation.YearLabel</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -237,7 +237,7 @@
       <width>1020</width>
       <label>#DetailCountry #DetailYear</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <wrapString> | </wrapString>
       <visible></visible>
@@ -254,7 +254,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.RegieLabel</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -270,7 +270,7 @@
       <width>690</width>
       <label>#DetailRegie</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <wrapString> | </wrapString>
       <visible></visible>
@@ -287,7 +287,7 @@
       <width>180</width>
       <label>#ClickfinderPG.Translation.ActorsLabel</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -303,7 +303,7 @@
       <width>1020</width>
       <label>#DetailActors</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <wrapString> | </wrapString>
       <visible></visible>
@@ -320,7 +320,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.Critic</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -336,7 +336,7 @@
       <width>1020</width>
       <label>#DetailKritik</label>
       <align>left</align>
-      <font>mediastream12</font>
+      <font>font12</font>
       <textcolor>ff909090</textcolor>
       <wrapString> | </wrapString>
       <visible></visible>
@@ -354,7 +354,7 @@
       <height>420</height>
       <label>#DetailDescription</label>
       <seperator>-------------------------------------------------------------------------------------------------------------------------------------------</seperator>
-      <font>mediastream12</font>
+      <font>font12</font>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
       <animation effect="fade" time="500">WindowClose</animation>
@@ -426,7 +426,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.TimeLabel</label>
       <align>left</align>
-      <font>mediastream10tc</font>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -440,7 +440,7 @@
       <posY>420</posY>
       <width>225</width>
       <align>right</align>
-      <font>mediastream10</font>
+      <font>font10</font>
       <textcolor>ff909090</textcolor>
       <label>#DetailTime</label>
       <wrapString> | </wrapString>
@@ -457,7 +457,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.DurationLabel</label>
       <align>left</align>
-      <font>mediastream10tc</font>
+      <font>font10</font>
       <textcolor>ffffffff</textcolor>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
@@ -472,7 +472,7 @@
       <posY>456</posY>
       <width>180</width>
       <align>right</align>
-      <font>mediastream10</font>
+      <font>font10</font>
       <textcolor>ff909090</textcolor>
       <label>#DetailDuration</label>
       <wrapString> | </wrapString>
@@ -491,7 +491,7 @@
       <width>150</width>
       <label>#ClickfinderPG.Translation.ChannelLabel</label>
       <align>left</align>
-      <font>mediastream10tc</font>
+      <font>font10</font>
       <visible></visible>
       <animation effect="fade" time="500">WindowOpen</animation>
       <animation effect="fade" time="500">WindowClose</animation>
@@ -505,7 +505,7 @@
       <posY>492</posY>
       <width>450</width>
       <align>right</align>
-      <font>mediastream10</font>
+      <font>font10</font>
       <textcolor>ff909090</textcolor>
       <label>#DetailChannel</label>
       <wrapString> | </wrapString>
@@ -580,7 +580,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.FunLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -613,7 +613,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.ActionLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -646,7 +646,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.EmotionsLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -679,7 +679,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.EroticLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -712,7 +712,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.SuspenseLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -745,7 +745,7 @@
       <posY>960</posY>
       <width>150</width>
       <label>#ClickfinderPG.Translation.LevelLabel</label>
-      <font>mediastream10</font>
+      <font>font10</font>
       <align>center</align>
       <textcolor>FFdddddd</textcolor>
     </control>
@@ -797,7 +797,7 @@
         <onup>10</onup>
         <ondown>14</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible>!string.equals(#DetailSeriesID,0)+plugin.isenabled(MP-TV Series)</visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -815,7 +815,7 @@
         <onup>120</onup>
         <ondown>150</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible>!string.equals(#DetailSeriesID,0)+plugin.isenabled(MP-TV Series)|!string.equals(#DetailMovPicID,0)+plugin.isenabled(Moving Pictures)</visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -835,7 +835,7 @@
         <onup>14</onup>
         <ondown>130</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible>plugin.isenabled(OnlineVideos)</visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -855,7 +855,7 @@
         <onup>150</onup>
         <ondown>13</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible>plugin.isenabled(OnlineVideos)</visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -873,7 +873,7 @@
         <onup>130</onup>
         <ondown>12</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible></visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -891,7 +891,7 @@
         <onup>13</onup>
         <ondown>11</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible></visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -909,7 +909,7 @@
         <onup>12</onup>
         <ondown>10</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible></visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>
@@ -927,7 +927,7 @@
         <onup>11</onup>
         <ondown>120</ondown>
         <textalign>center</textalign>
-        <font>mediastream10</font>
+        <font>font10</font>
         <visible></visible>
         <animation effect="fade" time="500">WindowOpen</animation>
         <animation effect="fade" time="500">WindowClose</animation>

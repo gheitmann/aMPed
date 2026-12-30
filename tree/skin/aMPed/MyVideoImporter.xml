@@ -62,7 +62,7 @@
 
       <height>56</height>
 
-      <texture>icon_movies.png</texture>
+      textureicon_movies.pngicon_movies.png
 
       <visible>control.isvisible(50)</visible>
 

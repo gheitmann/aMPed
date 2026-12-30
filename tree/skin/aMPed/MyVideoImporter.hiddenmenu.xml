@@ -35,7 +35,7 @@
 
   <control>
 
-    <id>1</id>
+    <id>0</id>
 
     <type>image</type>
 
@@ -157,7 +157,7 @@
 
         <type>label</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posX>116</posX>
 
@@ -187,7 +187,7 @@
 
         <type>label</type>
 
-        <id>1</id>
+        <id>0</id>
 
         <posX>116</posX>
 
