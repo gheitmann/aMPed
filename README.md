@@ -1,5 +1,13 @@
 # aMPed for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/aMPed
+- Original author(s): Dadeo, Migue
+- Licence: No licence file was found in the original package; all rights to the design, graphics and bundled tools remain with the original authors.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **aMPed** skin (upstream 3.6.3.2060 by Dadeo and Migue,
 released 3 January 2015) to MediaPortal 1.39, x86 and x64.
 
