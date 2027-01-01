@@ -18,8 +18,8 @@ The port plan, baseline and test matrix live in `docs/`.
 
 | Item | Value |
 |---|---|
-| Current version | 4.1.5 (1080p layout) |
-| Package | `aMPed-4.1.5.0-MP139-1080.mpe1`, 134,081,654 bytes |
+| Current version | 4.1.13.3 (1080p layout) |
+| Package | `aMPed-4.1.13.3-MP139-1080.mpe1`, 137,535,675 bytes |
 | Skin coordinate space | 1920x1080 (4.1.0 and later); the 720p layout is kept in `tree-720/` |
 | Skin files | 3,000+ (XML, media, themes, layouts, font sizes, sounds) |
 | Menu plugins | six, rebuilt against the 1.39 assemblies (AnyCPU) |
